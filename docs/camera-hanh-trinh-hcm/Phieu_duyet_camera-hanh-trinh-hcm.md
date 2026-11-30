@@ -51,3 +51,10 @@
 | 12 | https://auto365.vn/lynk-co-06-2024-hyper-pro-lap-70mai-a800se |
 
 Ảnh thẻ case hotlink trực tiếp ảnh trong từng bài trên. Phần "Đánh giá trên Google" lấy từ hồ sơ Google Trụ Sở Chính (xem CAM1, snapshot 28/11/2026).
+
+## Xử lý phiếu V2.3 ngày 30/11/2026 (bản v9)
+
+| Mục | Xử lý |
+|---|---|
+| CAM1 – số "27 đánh giá" | Snapshot Maps chụp 28/11/2026 (hồ sơ "Auto365.vn Trụ Sở Chính", đúng Place ID ChIJidnSDowpdTERwwtQPvQanoo) hiển thị **5,0 ★ (27)**. Reviewer truy xuất tại: https://manhcuong365group.github.io/preview-365group/camera-hanh-trinh-hcm/ho-so/google-maps-tru-so-chinh-20261128.jpg (bản lưu repo: `docs/camera-hanh-trinh-hcm/google-maps-tru-so-chinh-20261128.jpg`). Snapshot chụp khi đã mở đủ hồ sơ Maps (không ở chế độ hạn chế). Trang giữ nguyên "5,0 · 27 đánh giá trên Google (28/11/2026)". |
+| NAP 4/4/1/7 vs 4/23A | Cùng một cơ sở: 4/4/1/7 Đường số 3 là địa chỉ hiện hành dùng trên website; 4/23A, Số 3 là cách ghi cũ còn trên Google Maps (đã chốt từ landing phim-3m-hcm). Không phải hai cơ sở; cập nhật Maps thuộc người quản lý Google Business. |
