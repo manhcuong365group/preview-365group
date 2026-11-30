@@ -11,8 +11,8 @@
 | H1 | Lắp bi gầm Volvo: chọn đèn theo từng dòng xe |
 | dateModified | 2026-11-27 |
 | Schema | CollectionPage, BreadcrumbList, Organization, ItemList (4), FAQPage |
-| SHA-256 index.html | `ba36ac270d3bed89972991842232bc03219b8656cfedca3dedf60a4f40c58585` |
-| SHA-256 content-src.html | `e910cf41a2cabf457d67c6757f44d553c72aabaf60dde906cf94a3f652435d7b` |
+| SHA-256 index.html | `97db8d3806d3f2b6cf3baf3894ecad5825201cb5fc52b66e1d6be42e99bdfa7a` |
+| SHA-256 content-src.html | `f8b49225ad8fd0137cfbdd5e93ce5035fed64c0e8bebe8622847889a95512c1a` |
 
 ## Sapo (kiêm trả lời nhanh)
 
