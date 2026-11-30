@@ -86,6 +86,38 @@ const BR = {
     ['Swift', 'Swift', 1, 's', 'm-swift.webp'], ['Ciaz', 'Ciaz', 1, 's', 'm-ciaz.webp', 'bi-gam/suzuki/hinh'], ['Celerio', 'Celerio', 1, 's', 'm-celerio.webp', 'bi-gam/suzuki/hinh'],
     ['Fronx', 'Fronx', 2, 'u', 'm-fronx.webp'], ['Vitara', 'Vitara', 2, 'u', 'm-vitara.webp', 'bi-gam/suzuki/hinh'], ['Jimny', 'Jimny', 2, 'u', 'm-jimny.webp', 'bi-gam/suzuki/hinh'],
     ['XL7', 'XL7', 2, 'm', 'm-xl7.webp', 'bi-gam/suzuki/hinh'], ['Ertiga', 'Ertiga', 2, 'm', 'm-ertiga.webp', 'bi-gam/suzuki/hinh']] },
+  // 30/11: 7 hãng mới — Mercedes/Volvo ảnh designer bi-gam, 5 hãng ảnh NAS 261110 (_src-media/film-models)
+  mercedes: { name: 'Mercedes-Benz', urlRx: 'mercedes|maybach', rev: '2026-11-30', def: 'EClass', video: [], dia: ['m-c-class.webp', 'm-glc.webp'], diaP: [[[40,26],[72,28],[84,30],[55,17],[90,34]],[[40,28],[72,27],[85,27],[60,18],[92,32]]], cars: [
+    ['A-Class', 'AClass', 1, 's', 'm-a-class.webp', 'bi-gam/mercedes/hinh', ['A-?Class']], ['C-Class', 'CClass', 1, 's', 'm-c-class.webp', 'bi-gam/mercedes/hinh', ['C-?Class', '\\bC ?\\d{3}\\b']], ['CLA', 'CLA', 1, 's', 'm-cla.webp', 'bi-gam/mercedes/hinh', ['\\bCLA\\b']],
+    ['E-Class', 'EClass', 1, 's', 'm-e-class.webp', 'bi-gam/mercedes/hinh', ['E-?Class', '\\bE ?\\d{3}\\b']], ['CLS', 'CLS', 1, 's', 'm-cls.webp', 'bi-gam/mercedes/hinh', ['\\bCLS\\b']], ['S-Class', 'SClass', 1, 's', 'm-s-class.webp', 'bi-gam/mercedes/hinh', ['S-?Class', '\\bS ?\\d{3}\\b']],
+    ['Maybach S-Class', 'Maybach', 1, 's', 'm-maybach.webp', 'bi-gam/mercedes/hinh', ['Maybach(?! GLS)']], ['EQE', 'EQE', 1, 's', 'm-eqe.webp', 'bi-gam/mercedes/hinh', ['EQE(?! SUV)']], ['EQS', 'EQS', 1, 's', 'm-eqs.webp', 'bi-gam/mercedes/hinh', ['EQS(?! SUV)']],
+    ['AMG GT', 'AMGGT', 1, 'c', 'm-amg-gt.webp', 'bi-gam/mercedes/hinh', ['AMG GT']], ['SL', 'SL', 1, 'c', 'm-sl.webp', 'bi-gam/mercedes/hinh', ['\\bSL\\b']],
+    ['GLA', 'GLA', 2, 'u', 'm-gla.webp', 'bi-gam/mercedes/hinh', ['\\bGLA\\b']], ['GLB', 'GLB', 2, 'u', 'm-glb.webp', 'bi-gam/mercedes/hinh', ['\\bGLB\\b']], ['GLC', 'GLC', 2, 'u', 'm-glc.webp', 'bi-gam/mercedes/hinh', ['\\bGLC\\b(?! Coup)']], ['GLC Coupé', 'GLCC', 2, 'u', 'm-glc-coupe.webp', 'bi-gam/mercedes/hinh', ['GLC Coup']],
+    ['GLE', 'GLE', 2, 'u', 'm-gle.webp', 'bi-gam/mercedes/hinh', ['\\bGLE\\b(?! Coup)']], ['GLE Coupé', 'GLEC', 2, 'u', 'm-gle-coupe.webp', 'bi-gam/mercedes/hinh', ['GLE Coup']], ['Maybach GLS', 'MGLS', 2, 'u', 'm-maybach-gls.webp', 'bi-gam/mercedes/hinh', ['Maybach GLS']], ['GLS', 'GLS', 2, 'u', 'm-gls.webp', 'bi-gam/mercedes/hinh', ['\\bGLS\\b']],
+    ['G-Class', 'GClass', 2, 'u', 'm-g-class.webp', 'bi-gam/mercedes/hinh', ['G-?Class', '\\bG ?63\\b']], ['EQB', 'EQB', 2, 'u', 'm-eqb.webp', 'bi-gam/mercedes/hinh'], ['EQE SUV', 'EQESUV', 2, 'u', 'm-eqe-suv.webp', 'bi-gam/mercedes/hinh', ['EQE SUV']], ['EQS SUV', 'EQSSUV', 2, 'u', 'm-eqs-suv.webp', 'bi-gam/mercedes/hinh', ['EQS SUV']],
+    ['V-Class', 'VClass', 2, 'm', 'm-v-class.webp', 'bi-gam/mercedes/hinh', ['V-?Class']]] },
+  lexus: { name: 'Lexus', rev: '2026-11-30', def: 'RX', video: [], dia: ['m-es.webp', 'm-rx.webp'], diaP: [[[42,30],[69,32],[81,35],[56,22],[89,38]],[[35,30],[65,30],[78,28],[50,22],[90,34]]], cars: [
+    ['IS', 'IS', 1, 's', 'm-is.webp', '../_src-media/film-models/lexus', ['\\bIS ?\\d*h?\\b']], ['ES', 'ES', 1, 's', 'm-es.webp', '../_src-media/film-models/lexus', ['\\bES ?\\d*h?\\b']], ['LS', 'LS', 1, 's', 'm-ls.webp', '../_src-media/film-models/lexus', ['\\bLS ?\\d*h?\\b']],
+    ['UX', 'UX', 2, 'u', 'm-ux.webp', '../_src-media/film-models/lexus', ['\\bUX']], ['NX', 'NX', 2, 'u', 'm-nx.webp', '../_src-media/film-models/lexus', ['\\bNX']], ['RX', 'RX', 2, 'u', 'm-rx.webp', '../_src-media/film-models/lexus', ['\\bRX']],
+    ['GX', 'GX', 2, 'u', 'm-gx.webp', '../_src-media/film-models/lexus', ['\\bGX']], ['LX', 'LX', 2, 'u', 'm-lx.webp', '../_src-media/film-models/lexus', ['\\bLX']], ['LM', 'LM', 2, 'm', 'm-lm.webp', '../_src-media/film-models/lexus', ['\\bLM']]] },
+  volvo: { name: 'Volvo', rev: '2026-11-30', def: 'XC60', video: [], dia: ['m-s60.webp', 'm-xc60.webp'], diaP: [[[40,32],[69,28],[82,32],[56,24],[90,35]],[[35,32],[75,33],[85,33],[50,22],[93,36]]], cars: [
+    ['S60', 'S60', 1, 's', 'm-s60.webp', 'bi-gam/volvo/hinh', ['\\bS ?60']], ['S90', 'S90', 1, 's', 'm-s90.webp', 'bi-gam/volvo/hinh', ['\\bS ?90']], ['V60 Cross Country', 'V60', 1, 's', 'm-v60-cc.webp', 'bi-gam/volvo/hinh', ['\\bV ?60']], ['V90 Cross Country', 'V90', 1, 's', 'm-v90-cc.webp', 'bi-gam/volvo/hinh', ['\\bV ?90']],
+    ['EX30', 'EX30', 2, 'u', 'm-ex30.webp', 'bi-gam/volvo/hinh'], ['XC40', 'XC40', 2, 'u', 'm-xc40.webp', 'bi-gam/volvo/hinh', ['XC ?40']], ['EX40', 'EX40', 2, 'u', 'm-ex40.webp', 'bi-gam/volvo/hinh'], ['EC40', 'EC40', 2, 'u', 'm-ec40.webp', 'bi-gam/volvo/hinh'],
+    ['XC60', 'XC60', 2, 'u', 'm-xc60.webp', 'bi-gam/volvo/hinh', ['XC ?60']], ['XC90', 'XC90', 2, 'u', 'm-xc90.webp', 'bi-gam/volvo/hinh', ['XC ?90']]] },
+  subaru: { name: 'Subaru', rev: '2026-11-30', def: 'Forester', video: [], dia: ['m-wrx.webp', 'm-forester.webp'], diaP: [[[46,37],[69,35],[80,37],[58,30],[88,40]],[[44,33],[65,33],[77,33],[54,25],[89,36]]], cars: [
+    ['WRX', 'WRX', 1, 's', 'm-wrx.webp', '../_src-media/film-models/subaru'], ['BRZ', 'BRZ', 1, 'c', 'm-brz.webp', '../_src-media/film-models/subaru'],
+    ['XV', 'XV', 2, 'u', 'm-xv.webp', '../_src-media/film-models/subaru', ['\\bXV\\b']], ['Crosstrek', 'Crosstrek', 2, 'u', 'm-crosstrek.webp', '../_src-media/film-models/subaru'], ['Forester', 'Forester', 2, 'u', 'm-forester.webp', '../_src-media/film-models/subaru'],
+    ['Outback', 'Outback', 2, 'u', 'm-outback.webp', '../_src-media/film-models/subaru'], ['Evoltis', 'Evoltis', 2, 'u', 'm-evoltis.webp', '../_src-media/film-models/subaru']] },
+  jaecoo: { name: 'Jaecoo', rev: '2026-11-30', def: 'J5', video: [], dia: ['m-j5.webp', 'm-j7.webp'], diaP: [[[44,28],[69,30],[83,30],[60,19],[92,33]],[[44,28],[67,28],[80,28],[58,20],[90,32]]], cars: [
+    ['J5', 'J5', 2, 'u', 'm-j5.webp', '../_src-media/film-models/jaecoo', ['\\bJ5\\b(?! EV)']], ['J5 EV', 'J5EV', 2, 'u', 'm-j5-ev.webp', '../_src-media/film-models/jaecoo', ['J5 EV']],
+    ['J7', 'J7', 2, 'u', 'm-j7.webp', '../_src-media/film-models/jaecoo', ['\\bJ7\\b(?! PHEV)']], ['J7 PHEV', 'J7PHEV', 2, 'u', 'm-j7-phev.webp', '../_src-media/film-models/jaecoo', ['J7 PHEV']]] },
+  jeep: { name: 'Jeep', rev: '2026-11-30', def: 'Wrangler', video: [], dia: ['m-compass.webp', 'm-grand-cherokee.webp'], diaP: [[[37,23],[71,25],[83,25],[56,15],[92,28]],[[44,25],[73,25],[85,25],[58,17],[95,28]]], cars: [
+    ['Compass', 'Compass', 2, 'u', 'm-compass.webp', '../_src-media/film-models/jeep'], ['Cherokee', 'Cherokee', 2, 'u', 'm-cherokee.webp', '../_src-media/film-models/jeep', ['(?<!Grand )Cherokee']], ['Grand Cherokee', 'GrandCherokee', 2, 'u', 'm-grand-cherokee.webp', '../_src-media/film-models/jeep'],
+    ['Wrangler', 'Wrangler', 2, 'u', 'm-wrangler.webp', '../_src-media/film-models/jeep', ['Wrangler', 'Rubicon']], ['Gladiator', 'Gladiator', 2, 'p', 'm-gladiator.webp', '../_src-media/film-models/jeep']] },
+  'lynk-co': { name: 'Lynk & Co', rev: '2026-11-30', def: 'L06', video: [], dia: ['m-03.webp', 'm-06.webp'], diaP: [[[50,35],[75,35],[84,37],[62,28],[90,40]],[[42,33],[69,32],[80,32],[54,24],[88,36]]], cars: [
+    ['03', 'L03', 1, 's', 'm-03.webp', '../_src-media/film-models/lynk-co', ['Co 03']],
+    ['01', 'L01', 2, 'u', 'm-01.webp', '../_src-media/film-models/lynk-co', ['Co 01']], ['05', 'L05', 2, 'u', 'm-05.webp', '../_src-media/film-models/lynk-co', ['Co 05']], ['06', 'L06', 2, 'u', 'm-06.webp', '../_src-media/film-models/lynk-co', ['Co 06']],
+    ['08', 'L08', 2, 'u', 'm-08.webp', '../_src-media/film-models/lynk-co', ['Co 08']], ['09', 'L09', 2, 'u', 'm-09.webp', '../_src-media/film-models/lynk-co', ['Co 09']]] },
 };
 
 const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
@@ -120,7 +152,7 @@ for (const [slug, B] of Object.entries(BR)) {
 
   // ---- case ----
   const rx = c => new RegExp('(' + (c[6] || [c[0].replace(/ /g, ' ?')]).join('|') + ')', 'i');
-  const list = CASES.filter(o => new RegExp(slug, 'i').test(o.u)).map(o => {
+  const list = CASES.filter(o => new RegExp(B.urlRx || slug, 'i').test(o.u)).map(o => {
     const t = dec(o.t).replace(/\s*\|\s*Auto365$/, ''), car = B.cars.find(c => rx(c).test(t) || rx(c).test(o.u.replace(/-/g, ' ')));
     return car && { u: o.u, t, img: o.img, d: o.d.slice(0, 10), car, k: kindOf(o.u, t), f: filmOf(t) };
   }).filter(Boolean).sort((a, b) => b.d.localeCompare(a.d));
@@ -153,7 +185,7 @@ for (const [slug, B] of Object.entries(BR)) {
   h = h.replace(/alt="VinFast VF 5 dán phim 3M Crystalline CR BLK 50 tại Auto365"/, 'alt="Kỹ thuật viên Auto365 dán phim cách nhiệt 3M tại 3M Pro Shop"');
   // bộ lọc dòng xe
   const tabs = Object.keys(T).filter(k => B.cars.some(c => c[3] === k));
-  h = h.replace(/<div class="vf-tabs" role="tablist" aria-label="Lọc dòng xe">[\s\S]*?<\/div>/, `<div class="vf-tabs" role="tablist" aria-label="Lọc dòng xe"><button type="button" data-t="all" aria-pressed="true">Tất cả (${B.cars.length})</button>${tabs.map(k => `<button type="button" data-t="${k}" aria-pressed="false">${T[k]} (${B.cars.filter(c => c[3] === k).length})</button>`).join('')}</div>`);
+  h = h.replace(/<div class="vf-tabs" role="(?:tablist|group)" aria-label="Lọc dòng xe">[\s\S]*?<\/div>/, `<div class="vf-tabs" role="tablist" aria-label="Lọc dòng xe"><button type="button" data-t="all" aria-pressed="true">Tất cả (${B.cars.length})</button>${tabs.map(k => `<button type="button" data-t="${k}" aria-pressed="false">${T[k]} (${B.cars.filter(c => c[3] === k).length})</button>`).join('')}</div>`);
   const tvList = B.cars.filter(c => TV[c[0]]);
   h = h.replace(/<p class="vf-mlinks">[\s\S]*?<\/p>/, tvList.length ? `<p class="vf-mlinks">Tư vấn phim 3M theo dòng xe: ${tvList.map(c => `<a href="${TV[c[0]]}" target="_blank" rel="noopener">${c[0]}</a>`).join(' · ')}</p>` : '');
   // JS data
@@ -173,6 +205,7 @@ for (const [slug, B] of Object.entries(BR)) {
   h = h.replace(/var DP=\{[\s\S]*?\]\]\},/, `var DP={},DIAP=${JSON.stringify(B.diaP || [[[35, 44], [48, 44], [66, 44], [62, 36], [80, 46]], [[33, 42], [55, 42], [72, 42], [65, 34], [90, 42]]])},`);
   h = h.replace(/NC\.VF5=NC\.VF5\|\|1;?/, '');
   // sơ đồ: ẩn tab Minicar
+  if (!sedan.length) h = rep(h, '<button type="button" data-d="1">Sedan</button>', '<button type="button" data-d="1" hidden>Sedan</button>');
   if (!mini.length) h = rep(h, '<button type="button" data-d="0">Minicar</button>', '<button type="button" data-d="0" hidden>Minicar</button>');
   // bảng giá
   h = rep(h, 'Bảng giá trọn xe 6 gói phim 3M theo nhóm xe VinFast', 'Bảng giá trọn xe 6 gói phim 3M theo nhóm xe ' + N);
