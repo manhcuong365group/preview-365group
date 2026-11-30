@@ -7,7 +7,7 @@ const ROOT = path.resolve(import.meta.dirname, '..');
 const BASE = path.join(ROOT, 'auto365/phim-cach-nhiet-o-to');
 const TPL = fs.readFileSync(path.join(BASE, 'vinfast/index.html'), 'utf8').split('\r\n').join('\n');
 const IMGSRC = [path.join(ROOT, 'auto365/bi-gam/theo-hang-xe/hinh')];
-const TODAY = '2026-11-30', TODAY_VN = '30/11/2026', REVIEWED = '2026-11-26';
+const TODAY = '2026-11-30', TODAY_VN = '30/11/2026', REVIEWED = '2026-11-30';
 const casesArg = process.argv.indexOf('--cases');
 const CASES = JSON.parse(fs.readFileSync(casesArg > 0 ? process.argv[casesArg + 1] : path.join(ROOT, 'docs/phim-cach-nhiet-hang-xe/cases.json'), 'utf8'));
 const only = process.argv.slice(2).filter(a => !a.startsWith('--') && !a.endsWith('.json'));
@@ -46,43 +46,43 @@ const BR = {
     ['CX-3', 'CX3', 2, 'u', 'm-cx-3.webp', 'bi-gam/mazda/hinh', ['CX-?3\\b']], ['CX-30', 'CX30', 2, 'u', 'm-cx-30.webp', 'bi-gam/mazda/hinh', ['CX-?30']], ['CX-5', 'CX5', 2, 'u', 'm-cx-5.webp', null, ['CX-?5\\b']],
     ['CX-8', 'CX8', 2, 'u', 'm-cx-8.webp', null, ['CX-?8\\b']], ['CX-60', 'CX60', 2, 'u', 'm-cx-60.webp', 'bi-gam/mazda/hinh', ['CX-?60']], ['CX-90', 'CX90', 2, 'u', 'm-cx-90.webp', 'bi-gam/mazda/hinh', ['CX-?90']],['BT-50', 'BT50', 2, 'p', 'm-bt-50.webp', 'bi-gam/mazda/hinh', ['BT-?50']]] },
   // 28/11: 5 hãng mới (ảnh designer trong bi-gam/<hãng>/hinh); nhóm giá theo bài đã đăng (Geely EX2 = Minicar, Peugeot 408 = SUV/MPV)
-  honda: { name: 'Honda', rev: '2026-11-28', def: 'Civic', video: [], dia: ['m-city.webp', 'm-cr-v.webp'], diaP: [[[45,36],[60,38],[73,37],[60,30],[80,40]],[[47,32],[68,33],[77,32],[62,23],[84,32]]], cars: [
+  honda: { name: 'Honda', rev: '2026-11-30', def: 'Civic', video: [], dia: ['m-city.webp', 'm-cr-v.webp'], diaP: [[[45,36],[60,38],[73,37],[60,30],[80,40]],[[47,32],[68,33],[77,32],[62,23],[84,32]]], cars: [
     ['City', 'City', 1, 's', 'm-city.webp'], ['Civic', 'Civic', 1, 's', 'm-civic.webp', null, ['Civic(?! Type)']], ['Accord', 'Accord', 1, 's', 'm-accord.webp', 'bi-gam/honda/hinh'],
     ['Brio', 'Brio', 1, 's', 'm-brio.webp', 'bi-gam/honda/hinh'], ['Jazz', 'Jazz', 1, 's', 'm-jazz.webp', 'bi-gam/honda/hinh'], ['Civic Type R', 'TypeR', 1, 's', 'm-civic-type-r.webp', 'bi-gam/honda/hinh', ['Type R']],
     ['HR-V', 'HRV', 2, 'u', 'm-hr-v.webp', null, ['HR-?V']], ['CR-V', 'CRV', 2, 'u', 'm-cr-v.webp', null, ['CR-?V']],
     ['BR-V', 'BRV', 2, 'm', 'm-br-v.webp', null, ['BR-?V']], ['Odyssey', 'Odyssey', 2, 'm', 'm-odyssey.webp', 'bi-gam/honda/hinh']] },
-  bmw: { name: 'BMW', rev: '2026-11-28', def: 'S3', video: [], dia: ['m-3-series.webp', 'm-x3.webp'], diaP: [[[47,24],[79,25],[86,27],[52,11],[92,30]],[[52,20],[75,21],[83,20],[62,9],[92,23]]], cars: [
+  bmw: { name: 'BMW', rev: '2026-11-30', def: 'S3', video: [], dia: ['m-3-series.webp', 'm-x3.webp'], diaP: [[[47,24],[79,25],[86,27],[52,11],[92,30]],[[52,20],[75,21],[83,20],[62,9],[92,23]]], cars: [
     ['3 Series', 'S3', 1, 's', 'm-3-series.webp', 'bi-gam/bmw/hinh', ['3 Series', '3\\d\\di\\b']], ['5 Series', 'S5', 1, 's', 'm-5-series.webp', 'bi-gam/bmw/hinh', ['5 Series', '5\\d\\di\\b']],
     ['2 Series Gran Coupe', 'S2', 1, 's', 'm-2-series-gran-coupe.webp', 'bi-gam/bmw/hinh', ['2 Series']], ['4 Series', 'S4', 1, 'c', 'm-4-series.webp', 'bi-gam/bmw/hinh', ['4 Series', '4\\d\\di\\b']],
     ['7 Series', 'S7', 1, 's', 'm-7-series.webp', 'bi-gam/bmw/hinh', ['7 Series', '7\\d\\dLi?\\b']], ['8 Series', 'S8', 1, 'c', 'm-8-series.webp', 'bi-gam/bmw/hinh', ['8 Series']], ['Z4', 'Z4', 1, 'c', 'm-z4.webp', 'bi-gam/bmw/hinh'],
     ['X1', 'X1', 2, 'u', 'm-x1.webp', 'bi-gam/bmw/hinh', ['X1\\b']], ['X3', 'X3', 2, 'u', 'm-x3.webp', 'bi-gam/bmw/hinh', ['X3\\b']], ['X4', 'X4', 2, 'u', 'm-x4.webp', 'bi-gam/bmw/hinh', ['X4\\b']],
     ['X5', 'X5', 2, 'u', 'm-x5.webp', 'bi-gam/bmw/hinh', ['X5\\b']], ['X6', 'X6', 2, 'u', 'm-x6.webp', 'bi-gam/bmw/hinh', ['X6\\b']], ['X7', 'X7', 2, 'u', 'm-x7.webp', 'bi-gam/bmw/hinh', ['X7\\b']]] },
-  geely: { name: 'Geely', rev: '2026-11-28', def: 'EX2', video: [], dia: ['m-ex2.webp', 'm-emgrand.webp', 'm-ex5.webp'], diaP: [[[44,28],[63,30],[77,30],[60,20],[84,31]],[[43,30],[60,33],[73,32],[58,23],[82,35]],[[47,30],[69,32],[78,32],[62,21],[85,32]]], cars: [
+  geely: { name: 'Geely', rev: '2026-11-30', def: 'EX2', video: [], dia: ['m-ex2.webp', 'm-emgrand.webp', 'm-ex5.webp'], diaP: [[[44,28],[63,30],[77,30],[60,20],[84,31]],[[43,30],[60,33],[73,32],[58,23],[82,35]],[[47,30],[69,32],[78,32],[62,21],[85,32]]], cars: [
     ['EX2', 'EX2', 0, 's', 'm-ex2.webp', 'bi-gam/geely/hinh', ['EX2']], ['Emgrand', 'Emgrand', 1, 's', 'm-emgrand.webp', 'bi-gam/geely/hinh'],
     ['EX5', 'EX5', 2, 'u', 'm-ex5.webp', 'bi-gam/geely/hinh', ['EX5']], ['Coolray', 'Coolray', 2, 'u', 'm-coolray.webp', 'bi-gam/geely/hinh'], ['Monjaro', 'Monjaro', 2, 'u', 'm-monjaro.webp', 'bi-gam/geely/hinh'],
     ['Okavango', 'Okavango', 2, 'u', 'm-okavango.webp', 'bi-gam/geely/hinh']] },
-  peugeot: { name: 'Peugeot', rev: '2026-11-28', def: 'P5008', video: [], dia: ['m-508.webp', 'm-5008.webp'], diaP: [[[39,36],[52,35],[69,35],[55,27],[84,38]],[[36,33],[47,33],[70,32],[60,23],[87,32]]], cars: [
+  peugeot: { name: 'Peugeot', rev: '2026-11-30', def: 'P5008', video: [], dia: ['m-508.webp', 'm-5008.webp'], diaP: [[[39,36],[52,35],[69,35],[55,27],[84,38]],[[36,33],[47,33],[70,32],[60,23],[87,32]]], cars: [
     ['208', 'P208', 1, 's', 'm-208.webp', 'bi-gam/peugeot/hinh', ['\\b208\\b']], ['508', 'P508', 1, 's', 'm-508.webp', 'bi-gam/peugeot/hinh', ['\\b508\\b']], ['308', 'P308', 1, 's', 'm-308.webp', 'bi-gam/peugeot/hinh', ['\\b308\\b']],
     ['107', 'P107', 1, 's', 'm-107.webp', 'bi-gam/peugeot/hinh', ['\\b107\\b']], ['207', 'P207', 1, 's', 'm-207.webp', 'bi-gam/peugeot/hinh', ['\\b207\\b']], ['307', 'P307', 1, 's', 'm-307.webp', 'bi-gam/peugeot/hinh', ['\\b307\\b']], ['407', 'P407', 1, 's', 'm-407.webp', 'bi-gam/peugeot/hinh', ['\\b407\\b']],
     ['408', 'P408', 2, 'u', 'm-408.webp', 'bi-gam/peugeot/hinh', ['\\b408\\b']], ['2008', 'P2008', 2, 'u', 'm-2008.webp', 'bi-gam/peugeot/hinh', ['\\b2008\\b']], ['3008', 'P3008', 2, 'u', 'm-3008.webp', 'bi-gam/peugeot/hinh', ['\\b3008\\b']], ['5008', 'P5008', 2, 'u', 'm-5008.webp', 'bi-gam/peugeot/hinh', ['\\b5008\\b']],
     ['Traveller', 'Traveller', 2, 'm', 'm-traveller.webp', 'bi-gam/peugeot/hinh'], ['Partner', 'Partner', 2, 'm', 'm-partner.webp', 'bi-gam/peugeot/hinh']] },
-  mg: { name: 'MG', rev: '2026-11-28', def: 'ZS', video: [], dia: ['m-mg5.webp', 'm-zs.webp'], diaP: [[[42,27],[68,28],[80,28],[62,19],[90,32]],[[47,32],[68,33],[77,32],[62,23],[84,32]]], cars: [
+  mg: { name: 'MG', rev: '2026-11-30', def: 'ZS', video: [], dia: ['m-mg5.webp', 'm-zs.webp'], diaP: [[[42,27],[68,28],[80,28],[62,19],[90,32]],[[47,32],[68,33],[77,32],[62,23],[84,32]]], cars: [
     ['MG5', 'MG5', 1, 's', 'm-mg5.webp', 'bi-gam/mg/hinh', ['MG ?5\\b']], ['MG GT', 'GT', 1, 's', 'm-gt.webp', 'bi-gam/mg/hinh', ['MG ?GT\\b', '\\bGT\\b']], ['MG3', 'MG3', 1, 's', 'm-mg3.webp', 'bi-gam/mg/hinh', ['MG ?3\\b']],
     ['MG6', 'MG6', 1, 's', 'm-mg6.webp', 'bi-gam/mg/hinh', ['MG ?6\\b']], ['MG7', 'MG7', 1, 's', 'm-mg7.webp', 'bi-gam/mg/hinh', ['MG ?7\\b']], ['MG4 EV', 'MG4', 1, 's', 'm-mg4-ev.webp', 'bi-gam/mg/hinh', ['MG ?4\\b']], ['Cyberster', 'Cyberster', 1, 'c', 'm-cyberster.webp', 'bi-gam/mg/hinh'],
     ['ZS', 'ZS', 2, 'u', 'm-zs.webp', 'bi-gam/mg/hinh', ['\\bZS\\b']], ['HS', 'HS', 2, 'u', 'm-hs.webp', 'bi-gam/mg/hinh', ['MG ?HS\\b']], ['RX5', 'RX5', 2, 'u', 'm-rx5.webp', 'bi-gam/mg/hinh', ['RX ?5\\b']],
     ['G50', 'G50', 2, 'm', 'm-g50.webp', 'bi-gam/mg/hinh', ['G50']]] },
-  volkswagen: { name: 'Volkswagen', rev: '2026-11-28', def: 'Viloran', video: [], dia: ['m-virtus.webp', 'm-tiguan.webp'], diaP: [[[45,36],[66,33],[75,34],[60,29],[84,38]],[[47,32],[68,33],[77,32],[62,23],[84,32]]], cars: [
+  volkswagen: { name: 'Volkswagen', rev: '2026-11-30', def: 'Viloran', video: [], dia: ['m-virtus.webp', 'm-tiguan.webp'], diaP: [[[45,36],[66,33],[75,34],[60,29],[84,38]],[[47,32],[68,33],[77,32],[62,23],[84,32]]], cars: [
     ['Virtus', 'Virtus', 1, 's', 'm-virtus.webp', 'bi-gam/volkswagen/hinh'], ['Polo', 'Polo', 1, 's', 'm-polo.webp', 'bi-gam/volkswagen/hinh'], ['Jetta', 'Jetta', 1, 's', 'm-jetta.webp', 'bi-gam/volkswagen/hinh'],
     ['Golf', 'Golf', 1, 's', 'm-golf.webp', 'bi-gam/volkswagen/hinh'], ['Passat', 'Passat', 1, 's', 'm-passat.webp', 'bi-gam/volkswagen/hinh'], ['Arteon', 'Arteon', 1, 's', 'm-arteon.webp', 'bi-gam/volkswagen/hinh'],
     ['Beetle', 'Beetle', 1, 's', 'm-beetle.webp', 'bi-gam/volkswagen/hinh'], ['Scirocco', 'Scirocco', 1, 's', 'm-scirocco.webp', 'bi-gam/volkswagen/hinh'],
     ['T-Cross', 'TCross', 2, 'u', 'm-t-cross.webp', 'bi-gam/volkswagen/hinh', ['T-?Cross']], ['Tiguan', 'Tiguan', 2, 'u', 'm-tiguan.webp', 'bi-gam/volkswagen/hinh'],
     ['Teramont', 'Teramont', 2, 'u', 'm-teramont.webp', 'bi-gam/volkswagen/hinh', ['Teramont(?! ?X)']], ['Teramont X', 'TeramontX', 2, 'u', 'm-teramont-x.webp', 'bi-gam/volkswagen/hinh', ['Teramont ?X']], ['Touareg', 'Touareg', 2, 'u', 'm-touareg.webp', 'bi-gam/volkswagen/hinh'],
     ['Viloran', 'Viloran', 2, 'm', 'm-viloran.webp', 'bi-gam/volkswagen/hinh'], ['Sharan', 'Sharan', 2, 'm', 'm-sharan.webp', 'bi-gam/volkswagen/hinh']] },
-  porsche: { name: 'Porsche', rev: '2026-11-28', def: 'Panamera', video: [], dia: ['m-panamera.webp', 'm-cayenne.webp'], diaP: [[[45,36],[60,38],[73,37],[60,30],[80,40]],[[47,32],[68,33],[77,32],[60,26],[84,32]]], cars: [
+  porsche: { name: 'Porsche', rev: '2026-11-30', def: 'Panamera', video: [], dia: ['m-panamera.webp', 'm-cayenne.webp'], diaP: [[[45,36],[60,38],[73,37],[60,30],[80,40]],[[47,32],[68,33],[77,32],[60,26],[84,32]]], cars: [
     ['Panamera', 'Panamera', 1, 's', 'm-panamera.webp', 'bi-gam/porsche/hinh'], ['Taycan', 'Taycan', 1, 's', 'm-taycan.webp', 'bi-gam/porsche/hinh'], ['911', 'P911', 1, 'c', 'm-911.webp', 'bi-gam/porsche/hinh', ['\\b911\\b']],
     ['718 Boxster', 'Boxster', 1, 'c', 'm-718-boxster.webp', 'bi-gam/porsche/hinh', ['Boxster']], ['718 Cayman', 'Cayman', 1, 'c', 'm-718-cayman.webp', 'bi-gam/porsche/hinh', ['Cayman']],
     ['Macan', 'Macan', 2, 'u', 'm-macan.webp', 'bi-gam/porsche/hinh'], ['Cayenne', 'Cayenne', 2, 'u', 'm-cayenne.webp', 'bi-gam/porsche/hinh']] },
-  suzuki: { name: 'Suzuki', rev: '2026-11-28', def: 'Swift', video: [], dia: ['m-ciaz.webp', 'm-xl7.webp'], diaP: [[[40,28],[60,32],[72,31],[58,19],[82,34]],[[41,27],[63,30],[77,29],[62,19],[87,29]]], cars: [
+  suzuki: { name: 'Suzuki', rev: '2026-11-30', def: 'Swift', video: [], dia: ['m-ciaz.webp', 'm-xl7.webp'], diaP: [[[40,28],[60,32],[72,31],[58,19],[82,34]],[[41,27],[63,30],[77,29],[62,19],[87,29]]], cars: [
     ['Swift', 'Swift', 1, 's', 'm-swift.webp'], ['Ciaz', 'Ciaz', 1, 's', 'm-ciaz.webp', 'bi-gam/suzuki/hinh'], ['Celerio', 'Celerio', 1, 's', 'm-celerio.webp', 'bi-gam/suzuki/hinh'],
     ['Fronx', 'Fronx', 2, 'u', 'm-fronx.webp'], ['Vitara', 'Vitara', 2, 'u', 'm-vitara.webp', 'bi-gam/suzuki/hinh'], ['Jimny', 'Jimny', 2, 'u', 'm-jimny.webp', 'bi-gam/suzuki/hinh'],
     ['XL7', 'XL7', 2, 'm', 'm-xl7.webp', 'bi-gam/suzuki/hinh'], ['Ertiga', 'Ertiga', 2, 'm', 'm-ertiga.webp', 'bi-gam/suzuki/hinh']] },
