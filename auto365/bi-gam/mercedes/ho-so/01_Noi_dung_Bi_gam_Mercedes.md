@@ -11,8 +11,8 @@
 | H1 | Lắp bi gầm Mercedes: chọn đèn theo từng dòng xe |
 | dateModified | 2026-11-27 |
 | Schema | CollectionPage, BreadcrumbList, Organization, ItemList (7), FAQPage |
-| SHA-256 index.html | `2cb305ab666a276f17deba393f68e14097ff03ab522777161408789909febc3d` |
-| SHA-256 content-src.html | `640ba6d2ce33c1da7617812a10efe85c8bfeaa69f5035f740d0969fab97ceb9e` |
+| SHA-256 index.html | `89d9d8721fd38a1f7bd6d47e2666979680a165eed6f3900013994d47b0db9add` |
+| SHA-256 content-src.html | `866b64b71285ff87022c304ffb4bc1f7646d20813731156e85ee4d059263822e` |
 
 ## Sapo (kiêm trả lời nhanh)
 
