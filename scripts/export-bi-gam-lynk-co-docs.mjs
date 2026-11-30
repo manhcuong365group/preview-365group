@@ -91,7 +91,7 @@ const checked = '2026-11-24'; // case, cẩm nang, link thẻ dòng xe: kiểm H
 const checkedModel = checked;
 // Hồ sơ ca lấy từ chính bài đã đăng (nguồn chuẩn, đọc lại 20/11/2026). Thời điểm thi công: bài không ghi → không điền bằng ngày đăng.
 const CASEINFO = {
-  'https://auto365.vn/lynk-co-06-2024-hyper-pro-lap-70mai-a800se': ['LYN-06-2024-CAMERA', 'Xe: Lynk & Co 06 2024 Hyper Pro lắp 70mai A800SE 2 kênh (theo bài). Hạng mục: Camera. Cơ sở và thời điểm thi công: chờ chủ quản xác nhận (ngày đăng 2026-09-07 không phải ngày làm). Tư liệu: ảnh trong bài (ảnh Auto365).'],
+  'https://auto365.vn/lynk-co-06-2024-hyper-pro-lap-70mai-a800se': ['LYN-06-2024-CAMERA', 'Xe: Lynk & Co 06 2024 Hyper Pro lắp 70mai A800SE 2 kênh (theo bài). Hạng mục: Camera. Cơ sở: Auto365.vn – Trụ Sở Chính (theo bài). Ngày thi công: 01/08/2026 (theo bài). Tư liệu: ảnh trong bài (ảnh Auto365).'],
   'https://auto365.vn/lynk-co-06-dan-phim-cach-nhiet-3m': ['LYN-06-NA-PHIMCA', 'Xe: Lynk & Co 06 dán phim cách nhiệt 3M (theo bài). Hạng mục: Phim cách nhiệt. Cơ sở và thời điểm thi công: chờ chủ quản xác nhận (ngày đăng 2026-08-22 không phải ngày làm). Tư liệu: ảnh trong bài (ảnh Auto365).'],
 };
 const rows = [['content_type', 'model_id', 'model', 'group', 'status', 'title', 'url', 'published', 'case_id', 'sku_version', 'label', 'image', 'source', 'checked_at', 'note']];
