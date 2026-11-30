@@ -4,7 +4,7 @@
 |---|---|
 | URL preview | https://preview-365group.pages.dev/bang-tra-chan-bong-den/ |
 | Canonical | https://auto365.vn/bang-tra-chan-bong-den |
-| Bản kiểm (SHA-256) | `1d70dee5dbb4f7eab29fef9dfc3b0b8d8f9998437f4a95e6c1a0c023ac5c1626` (bản 26/11/2026: thêm mã hàng cb-001…cb-331, sửa câu "Phạm vi xác nhận", nội dung bảng không đổi so với bản reviewer chấm 24–25/11 `a9605f…`) |
+| Bản kiểm (SHA-256) | `aa0a130b4ed4cece710d0e8ffdb76aa1fa37ceb02062e35421814de83f663f3c` (bản 26/11/2026: thêm mã hàng cb-001…cb-331, sửa câu "Phạm vi xác nhận", nội dung bảng không đổi so với bản reviewer chấm 24–25/11 `a9605f…`) |
 | Kiểm duyệt kỹ thuật | Anh Nguyễn Quang Đạo — duyệt 20/11/2026; duyệt 12 dòng Audi/Lexus 21/11/2026; xác nhận toàn bảng 331 dòng cho xe lưu hành tại Việt Nam 24/11/2026 (lastReviewed 2026-11-24) |
 | Chuẩn | Auto365 V2.3; ngưỡng: Tổng ≥95 · SEO ≥28,50/30 · GEO ≥23,75/25 |
 | Lưu ý | Điểm tự chấm của team, chờ reviewer xác nhận |
@@ -72,3 +72,17 @@ Mục tiêu: đóng CX C1/G3/U3 cho 209 dòng. Một tài liệu có thể dùng
 Khi nhận được: Content/SEO điền cột "Nguồn/trang/mục" + "Link" trong hồ sơ CSV theo mã hàng cb-xxx, đổi cột "Cần Kỹ thuật bổ sung" từ CX sang "Đã bổ sung", cập nhật SHA nếu trang đổi, rồi gửi reviewer chấm lại.
 
 Nếu không có tài liệu: trang giữ trạng thái "qua phần đã kiểm", chưa nghiệm thu đầy đủ; phương án ẩn bớt dòng chưa có căn cứ cần sếp duyệt trước.
+
+## Bổ sung 30/11/2026 — trả lời phiếu tái kiểm 30/11 (CB1–CB7)
+
+Bản kiểm mới: SHA-256 `aa0a130b4ed4cece710d0e8ffdb76aa1fa37ceb02062e35421814de83f663f3c` (byte gốc file deploy; cột SHA trong hồ sơ CSV đã cập nhật). Nội dung 331 dòng/mã không đổi.
+
+| Mã | Xử lý |
+|---|---|
+| CB1, CB2 | Giữ CX — chờ Kỹ thuật (mục "Việc còn mở"). Các dòng ưu tiên cb-001, cb-029, cb-044, cb-057, cb-097, cb-098 cần anh Đạo xác nhận: D3S dùng chung Cos/Pha (Bi-Xenon); D1S phạm vi theo thị trường BMW F10/F15; Captiva và City chưa rõ vị trí Cos/Pha; City 2013–2016 vs 2014–2016 khác cấu hình nào |
+| CB3 | SHA lệch do reviewer tính trên file TXT sao chép. Đối chiếu bằng byte tải trực tiếp từ URL preview; SHA trên = file trong repo = bản live |
+| CB4 | Đã bỏ `reviewedBy` trùng trong WebPage JSON-LD, còn 1; JSON-LD parse OK |
+| CB5 | `article:modified_time`, `dateModified` và ngày "Cập nhật" hiển thị cùng 30/11/2026; lastReviewed giữ 24/11 |
+| CB6 | Thay đoạn "Lưu ý" bằng "Cách đọc ký hiệu": phân biệt —, Không trang bị, † / cặp mã tham khảo, cùng mã Cos+Pha (Bi-Xenon) và LED cụm nguyên bản. Không đổi mã nào |
+| — | Bỏ chữ "bac my/bắc mỹ" còn sót trong thuộc tính tìm kiếm data-key (không hiển thị) |
+| CB7 | CX — IT/SEO nghiệm thu khi đưa lên production |
