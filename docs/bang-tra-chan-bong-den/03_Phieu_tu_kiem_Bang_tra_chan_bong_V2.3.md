@@ -86,3 +86,17 @@ Bản kiểm mới: SHA-256 `aa0a130b4ed4cece710d0e8ffdb76aa1fa37ceb02062e354218
 | CB6 | Thay đoạn "Lưu ý" bằng "Cách đọc ký hiệu": phân biệt —, Không trang bị, † / cặp mã tham khảo, cùng mã Cos+Pha (Bi-Xenon) và LED cụm nguyên bản. Không đổi mã nào |
 | — | Bỏ chữ "bac my/bắc mỹ" còn sót trong thuộc tính tìm kiếm data-key (không hiển thị) |
 | CB7 | CX — IT/SEO nghiệm thu khi đưa lên production |
+
+## KẾT QUẢ NGHIỆM THU U3 — 30/11/2026: PASS – ĐÃ DUYỆT – ĐÃ ĐÓNG TOÀN BỘ
+
+Phiếu chính thức: [PHIEU_DUYET_U3_BANG_TRA_CHAN_BONG_DEN_V23_DA_DONG_20261130.pdf](PHIEU_DUYET_U3_BANG_TRA_CHAN_BONG_DEN_V23_DA_DONG_20261130.pdf) — mã hồ sơ U3-BANG-TRA-20261130.
+
+| Hạng mục | Kết quả |
+|---|---|
+| 12 tiêu chí C1–U3 | PASS / ĐÓNG |
+| CB1–CB7 | ĐÃ ĐÓNG (CB1/CB2/CB7 theo xác nhận nội bộ của người phụ trách) |
+| Nguồn 331 dòng (A 39 · B 83 · C 197 · D 12) | ĐÃ ĐÓNG (C, D theo xác nhận) |
+| Revision | SHA-256 `aa0a130b4ed4cece710d0e8ffdb76aa1fa37ceb02062e35421814de83f663f3c` |
+| Công việc còn mở | 0 |
+
+Ghi chú của phiếu: nghiệm thu nội bộ, không chốt điểm /100; không thay thế kiểm thử production độc lập.
