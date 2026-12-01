@@ -51,7 +51,7 @@ img{max-width:100%;height:auto;display:block}a{color:inherit}
 .top .btn{min-height:38px;padding:0 16px;font-size:13px}
 .crumb{background:var(--bg);color:#9aa0aa;font-size:12.5px}.crumb .wrap{padding:10px 0}.crumb a{color:#9aa0aa;text-decoration:none}.crumb a:hover{color:#fff}
 /* hero */
-.hero{background:radial-gradient(1200px 500px at 80% 20%,#2a1215 0%,transparent 60%),linear-gradient(180deg,var(--bg) 0%,#111318 100%);color:#fff;padding:40px 0 96px;overflow:hidden}
+.hero{background:radial-gradient(1200px 500px at 80% 20%,#2a1215 0%,transparent 60%),linear-gradient(180deg,var(--bg) 0%,#111318 100%);color:#fff;padding:32px 0 84px;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
 .pill{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(224,27,43,.6);color:#ffb3b9;background:rgba(224,27,43,.12);border-radius:99px;padding:5px 14px;font-size:12.5px;font-weight:600}
 .hero h1{font-size:clamp(30px,4.4vw,48px);line-height:1.12;margin:16px 0 14px;font-weight:800}
@@ -76,12 +76,12 @@ img{max-width:100%;height:auto;display:block}a{color:inherit}
 .quote-out{grid-column:1/-1;display:none;background:var(--soft);border-radius:12px;padding:14px 16px;font-size:14px}
 .quote-out.show{display:block}.quote-out b{color:var(--red);font-size:18px}
 /* sections */
-section.sec{padding:64px 0}
+section.sec{padding:40px 0}
 .sec-alt{background:var(--soft)}
 .kicker{display:inline-flex;align-items:center;gap:8px;color:var(--red);font-weight:700;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase}
 .kicker:before{content:"";width:18px;height:3px;background:var(--red);border-radius:2px}
-h2.h{font-size:clamp(22px,2.8vw,30px);line-height:1.25;margin:10px 0 12px;font-weight:800}
-.sub{color:var(--muted);max-width:760px;margin:0 0 28px}
+h2.h{font-size:clamp(22px,2.8vw,30px);line-height:1.25;margin:6px 0 8px;font-weight:800}
+.sub{color:var(--muted);max-width:760px;margin:0 0 18px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
 .answer{background:#fff;border:1px solid var(--line);border-left:5px solid var(--red);border-radius:var(--r);padding:22px 24px}
 .answer p{margin:0 0 10px}.answer p:last-child{margin:0}
@@ -185,7 +185,7 @@ details.more[open] summary:after{content:"–"}
 .read a span{display:block;color:var(--red);font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin-bottom:4px}
 .read a:hover{border-color:var(--red)}
 /* final cta */
-.final{background:linear-gradient(110deg,#0b0c0f 0%,#1d0b0e 100%);color:#fff;padding:44px 0}
+.final{background:linear-gradient(110deg,#0b0c0f 0%,#1d0b0e 100%);color:#fff;padding:34px 0}
 .final .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center}
 .final h2{margin:0 0 8px;font-size:26px}.final p{color:#c6cad2;margin:0}
 .lead-form{display:grid;grid-template-columns:1fr 1fr;gap:10px}
@@ -199,6 +199,26 @@ footer{background:#07080a;color:#8d929b;font-size:13px;padding:24px 0}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 footer a{color:#cfd3da}
 .mcta{display:none}
+/* FilmMatch */
+.fm{background:var(--bg);color:#fff;border-radius:20px;padding:22px;box-shadow:0 18px 40px rgba(11,12,15,.18)}
+.fm .kicker{color:#ff8a93}.fm .kicker:before{background:#ff8a93}
+.fm h2{margin:6px 0 4px;font-size:22px}.fm>p{color:#aeb3bc;margin:0 0 14px;font-size:14px}
+.fm-form{display:grid;grid-template-columns:1.3fr 1fr 1fr auto;gap:12px;align-items:end}
+.fm-form label{display:block;font-size:12px;color:#aeb3bc;font-weight:600;margin-bottom:6px}
+.fm-form select{width:100%;height:46px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:#1a1c22;color:#fff;padding:0 12px;font-family:inherit;font-size:14px}
+.fm-res{display:none;margin-top:16px;background:#fff;color:var(--ink);border-radius:16px;padding:16px 18px}
+.fm-res.show{display:block}
+.fm-res h3{margin:0 0 10px;font-size:17px}
+.fm-out{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px}
+.fm-out div{background:var(--soft);border-radius:12px;padding:10px 12px;font-size:13px;color:var(--muted)}
+.fm-out b{display:block;color:var(--ink);font-size:15px}
+.fm-res p{margin:0 0 12px;font-size:13.5px;color:var(--muted)}
+.fm-acts{display:flex;gap:10px;flex-wrap:wrap}
+/* CTA band */
+.cta-band{margin-top:20px;display:flex;align-items:center;justify-content:space-between;gap:14px;background:linear-gradient(110deg,#fff1f2,#fff);border:1px solid #f6c9cd;border-radius:16px;padding:16px 20px}
+.cta-band b{display:block;font-size:16px}.cta-band span{color:var(--muted);font-size:13.5px}
+.cta-band .acts{display:flex;gap:10px;flex-wrap:wrap}
+.dark .cta-band{background:#16181e;border-color:rgba(255,255,255,.12)}.dark .cta-band span{color:#aeb3bc}
 @media (max-width:980px){
  .nav{display:none}
  .hero .wrap,.grid2,.posmap,.vid-grid,.wb,.final .wrap{grid-template-columns:1fr}
@@ -221,7 +241,10 @@ footer a{color:#cfd3da}
  .code{min-width:42%;scroll-snap-align:start}
  .pkgs,.steps,.read,.cases{grid-template-columns:1fr}
  .pos-item{grid-template-columns:1fr}
- section.sec{padding:44px 0}
+ .fm-form{grid-template-columns:1fr}
+ .fm-out{grid-template-columns:1fr}
+ .cta-band{flex-direction:column;align-items:stretch;text-align:left}
+ section.sec{padding:30px 0}
  .lead-form{grid-template-columns:1fr}
  .mcta{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;padding:8px 12px;box-shadow:0 -6px 20px rgba(0,0,0,.12)}
  .mcta .btn{min-height:44px}
@@ -237,6 +260,7 @@ footer a{color:#cfd3da}
    <a href="#cr-blk-la-gi">CR BLK là gì</a>
    <a href="#thong-so">Thông số 5 mã</a>
    <a href="#vi-tri-kinh">Theo vị trí kính</a>
+   <a href="#filmmatch">FilmMatch</a>
    <a href="#bang-gia">Bảng giá</a>
    <a href="#xe-thuc-te">Xe thực tế</a>
    <a href="#hoi-dap">Hỏi đáp</a>
@@ -263,7 +287,7 @@ footer a{color:#cfd3da}
    </div>
    <div class="ctas">
     <a class="btn btn-red" href="#bang-gia">Xem bảng giá theo xe →</a>
-    <a class="btn btn-ghost" href="#vi-tri-kinh">Tư vấn chọn mã phù hợp</a>
+    <a class="btn btn-ghost" href="#filmmatch">Gợi ý mã theo nhu cầu</a>
    </div>
    <p class="byline">Biên soạn: Team Content Auto365 · Kiểm duyệt: <a href="https://auto365.vn/tac-gia/dang-minh-hoang">Đặng Minh Hoàng</a> · Cập nhật 01/12/2026</p>
   </div>
@@ -339,6 +363,10 @@ footer a{color:#cfd3da}
    <a class="code" href="https://auto365.vn/phim-cach-nhiet-3m-cr-blk-35"><img src="https://auto365.vn/uploads/images/thumbnails/600x600xcrop/products/phim-cach-nhiet-3m-cr-blk-35-1791800000.jpg.webp" alt="Phim cách nhiệt 3M CR BLK 35" width="600" height="600" loading="lazy"><b>CR BLK 35</b><span>Kính sườn · từ 2.600.000đ</span></a>
    <a class="code" href="https://auto365.vn/phim-cach-nhiet-3m-cr-blk-15"><img src="https://auto365.vn/uploads/images/thumbnails/600x600xcrop/products/phim-cach-nhiet-3m-cr-blk-15-1791800000.jpg.webp" alt="Phim cách nhiệt 3M CR BLK 15" width="600" height="600" loading="lazy"><b>CR BLK 15</b><span>Kính sườn · từ 2.600.000đ</span></a>
   </div>
+  <div class="cta-band">
+   <div><b>Chưa chắc chọn mã nào?</b><span>Dùng FilmMatch để xem cấu hình gợi ý theo nhu cầu, hoặc đặt lịch đo thử phim trên xe miễn phí.</span></div>
+   <div class="acts"><a class="btn btn-red" href="#filmmatch">Dùng FilmMatch</a><a class="btn btn-line" href="#dat-lich">Đặt lịch đo thử</a></div>
+  </div>
  </div>
 </section>
 
@@ -374,6 +402,28 @@ footer a{color:#cfd3da}
      <text x="40" y="280" font-size="12" fill="#5d6470">Sơ đồ minh họa vị trí kính — cấu hình cuối chốt sau khi xem mẫu trên xe.</text>
     </svg>
    </div>
+  </div>
+
+  <div class="fm" id="filmmatch" style="margin-top:24px">
+   <span class="kicker">FilmMatch · Gợi ý cấu hình</span>
+   <h2>Chọn nhu cầu, xem cấu hình CR BLK phù hợp</h2>
+   <p>Gợi ý ban đầu theo nhu cầu bạn chọn; mã cuối cùng chốt sau khi kỹ thuật viên cho xem mẫu trên xe.</p>
+   <form class="fm-form" id="fm-form" onsubmit="return false">
+    <div><label for="fm-need">Nhu cầu chính</label>
+     <select id="fm-need">
+      <option value="balance">Cân bằng độ sáng và chống nóng</option>
+      <option value="bright">Ưu tiên kính lái sáng</option>
+      <option value="glare">Ưu tiên giảm chói kính lái</option>
+      <option value="privacy">Riêng tư khoang sau</option>
+      <option value="unsure">Chưa biết chọn gì</option>
+     </select></div>
+    <div><label for="fm-car">Nhóm xe</label>
+     <select id="fm-car"><option value="mini">Minicar</option><option value="sedan" selected>Sedan</option><option value="suv">SUV / MPV</option></select></div>
+    <div><label for="fm-roof">Cửa sổ trời</label>
+     <select id="fm-roof"><option value="no">Không có</option><option value="small">Cửa sổ trời nhỏ</option><option value="pano">Panorama</option></select></div>
+    <button class="btn btn-red" id="fm-go" type="submit">Xem gợi ý</button>
+   </form>
+   <div class="fm-res" id="fm-res" aria-live="polite"></div>
   </div>
  </div>
 </section>
@@ -436,6 +486,10 @@ footer a{color:#cfd3da}
    </div>
   </div>
   <a class="more-link" href="https://auto365.vn/phim-cach-nhiet-o-to-3m-crystalline-cr-blk#xe-thuc-te">Xem tất cả hồ sơ xe thực tế →</a>
+  <div class="cta-band">
+   <div><b>Muốn xe của bạn dán cấu hình tương tự?</b><span>Gửi dòng xe, kỹ thuật viên Auto365 báo giá trọn gói và lịch thi công.</span></div>
+   <div class="acts"><a class="btn btn-red" href="#dat-lich">Nhận báo giá</a><a class="btn btn-ghost" href="https://zalo.me/0365365365">Nhắn Zalo</a></div>
+  </div>
  </div>
 </section>
 
@@ -545,6 +599,29 @@ footer a{color:#cfd3da}
   out.innerHTML=t+'<br><span style="font-size:12.5px;color:#5d6470">Giá niêm yết; cấu hình cuối chốt sau khi xem mẫu trên xe.</span> <a href="#dat-lich" style="color:#b3121f;font-weight:700">Đặt lịch →</a>';
   out.classList.add('show');
  });
+ var FM={
+  balance:{lai:'50',front:'35',back:'35',why:'CR BLK 50 cân bằng độ sáng và giảm chói cho kính lái; CR BLK 35 cho thân xe giữ ngoại hình đồng màu.'},
+  bright:{lai:'60',front:'35',back:'35',why:'CR BLK 60 là mã sáng nhất cho kính lái (VLT 57%); thân xe dùng CR BLK 35.'},
+  glare:{lai:'40',front:'35',back:'15',why:'CR BLK 40 giảm chói 44% và TSER 58% cho kính lái; khoang sau CR BLK 15 tăng riêng tư. Cấu hình này thuộc gói CR BLK Pro.',pro:true},
+  privacy:{lai:'50',front:'35',back:'15',why:'Kính lái CR BLK 50 giữ tầm nhìn; kính sườn sau và kính lưng CR BLK 15 để khoang sau kín đáo hơn.'},
+  unsure:{lai:'50',front:'35',back:'35',why:'Cấu hình cân bằng, phổ biến nhất để bắt đầu; nên xem mẫu 60/50/40 trên kính lái trước khi chốt.'}
+ };
+ var pro={mini:12900000,sedan:15500000,suv:18300000};
+ var carName={mini:'Minicar',sedan:'Sedan',suv:'SUV / MPV'};
+ document.getElementById('fm-form').addEventListener('submit',function(){
+  var n=document.getElementById('fm-need').value,c=document.getElementById('fm-car').value,r=document.getElementById('fm-roof').value,x=FM[n];
+  var price=x.pro?pro[c]:full[c],pkg=x.pro?'Gói CR BLK Pro':'Gói toàn xe CR BLK';
+  var roof=r==='small'?'<p>Cửa sổ trời nhỏ: CR BLK 35 hoặc 15, tham khảo '+fmt(1300000)+' (tính bằng 1 kính sườn).</p>':r==='pano'?'<p>Panorama: CR BLK 35 hoặc 15, tính bằng giá 1 kính lái (tham khảo từ '+fmt(lai[x.lai])+').</p>':'';
+  var res=document.getElementById('fm-res');
+  res.innerHTML='<h3>Gợi ý: kính lái CR BLK '+x.lai+' · sườn trước CR BLK '+x.front+' · sườn sau &amp; kính lưng CR BLK '+x.back+'</h3>'+
+   '<div class="fm-out"><div>Kính lái<b>CR BLK '+x.lai+'</b></div><div>Thân xe<b>CR BLK '+x.front+' / '+x.back+'</b></div><div>'+pkg+' · '+carName[c]+'<b>'+fmt(price)+'</b></div></div>'+
+   '<p>'+x.why+'</p>'+roof+
+   '<div class="fm-acts"><a class="btn btn-red" href="#dat-lich">Gửi cấu hình này để nhận báo giá</a>'+(x.pro?'<a class="btn btn-line" href="https://auto365.vn/phim-cach-nhiet-3m-crystalline-cr-blk-pro">Xem gói CR BLK Pro</a>':'')+'<a class="btn btn-line" href="https://zalo.me/0365365365">Nhắn Zalo</a></div>';
+  res.classList.add('show');
+  var note=document.querySelector('#lead-form [name=car_model]');
+  if(note&&!note.value)note.placeholder='FilmMatch: '+carName[c]+', kính lái CR BLK '+x.lai;
+  window.__fm='Kính lái CR BLK '+x.lai+', sườn trước '+x.front+', sau/lưng '+x.back+', '+carName[c]+(r!=='no'?', cửa sổ trời: '+r:'');
+ });
  document.querySelectorAll('.yt').forEach(function(b){b.addEventListener('click',function(){
   b.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1" title="Video 3M Crystalline CR BLK" allow="autoplay; encrypted-media" allowfullscreen></iframe>';
  })});
@@ -556,7 +633,7 @@ footer a{color:#cfd3da}
   if(!f.consent.checked){msg.textContent='Vui lòng đồng ý để Auto365 liên hệ tư vấn.';return}
   if(f.website.value)return;
   var btn=f.querySelector('button');btn.disabled=true;msg.textContent='Đang gửi…';
-  var data={fullname:f.fullname.value,phone:phone,vehicle:f.vehicle.value,car_model:f.car_model.value,service:'Phim cách nhiệt 3M Crystalline CR BLK',source_page:'CR BLK preview v3',source_url:location.href};
+  var data={fullname:f.fullname.value,phone:phone,vehicle:f.vehicle.value,car_model:f.car_model.value,service:'Phim cách nhiệt 3M Crystalline CR BLK',source_page:'CR BLK preview v3',filmmatch:window.__fm||'',source_url:location.href};
   fetch('/api/leads',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
    .then(function(r){return r.json()}).then(function(j){
     if(j&&j.success===true){msg.textContent='Đã gửi. Auto365 sẽ liên hệ bạn sớm.';f.reset()}
