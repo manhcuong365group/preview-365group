@@ -17,194 +17,91 @@
 
   <!-- SEO & GEO (Generative Engine Optimization) Structured Data JSON-LD -->
   <script type="application/ld+json" id="gt-schema-jsonld">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://granturismo-autofilm.vn/#organization",
+      "name": "GRANTURISMO AutoFilm Vietnam",
+      "url": "https://granturismo-autofilm.vn/",
+      "sameAs": [
+        "https://granturismo-autofilm.com/"
+      ],
+      "parentOrganization": {
         "@type": "Organization",
-        "@id": "https://granturismo-autofilm.vn/#organization",
-        "name": "GRANTURISMO AutoFilm Vietnam",
-        "url": "https://granturismo-autofilm.vn/",
-        "sameAs": [
-          "https://granturismo-autofilm.com/"
-        ],
-        "parentOrganization": {
-          "@type": "Organization",
-          "name": "VOLTRONIC GmbH-Gruppe",
-          "address": {
-            "@type": "PostalAddress",
-            "addressCountry": "DE"
-          }
-        },
-        "areaServed": {
-          "@type": "Country",
-          "name": "Vietnam"
+        "name": "VOLTRONIC GmbH-Gruppe",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "DE"
         }
       },
-      {
-        "@type": "Brand",
-        "@id": "https://granturismo-autofilm.vn/#brand",
-        "name": "GRANTURISMO AutoFilm",
-        "alternateName": [
-          "GT AutoFilm",
-          "GT-Protect",
-          "GRANTURISMO Germany AutoFilm"
-        ],
-        "slogan": "Giữ chất nguyên bản — German Luxury Tech Surface Protection",
-        "parentOrganization": {
-          "@type": "Organization",
-          "name": "VOLTRONIC GmbH-Gruppe"
-        },
-        "countryOfOrigin": {
-          "@type": "Country",
-          "name": "Germany"
-        },
-        "disambiguatingDescription": "GRANTURISMO AutoFilm (GT: Eine Marke von VOLTRONIC GmbH-Gruppe) là thương hiệu phim bảo vệ sơn ô tô (PPF) và phim cách nhiệt thuộc VOLTRONIC GmbH-Gruppe, Đức (Phân loại Nice Nhóm 17 & 37). Thực thể này hoàn toàn độc lập, không liên quan đến dòng xe thể thao Maserati GranTurismo, trò chơi điện tử Gran Turismo của Sony, và tách biệt khỏi mảng dầu nhớt động cơ Voltronic.",
-        "url": "https://granturismo-autofilm.vn/"
-      },
-      {
-        "@type": "ItemList",
-        "@id": "https://granturismo-autofilm.vn/#product-matrix",
-        "name": "Danh mục sản phẩm GRANTURISMO GT-Protect (PPF 03/2027 & Window Film 06/2027)",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "item": {
-              "@type": "Product",
-              "name": "GRANTURISMO GT-EVO 75 PPF",
-              "sku": "GT-EVO-75",
-              "brand": { "@id": "https://granturismo-autofilm.vn/#brand" },
-              "category": "Paint Protection Film (PPF)",
-              "description": "Phim bảo vệ sơn Aliphatic TPU dày 7.5 mil, bề mặt Entry-Premium Gloss, bảo vệ tiêu chuẩn cho xe đô thị và C-SUV. Dự kiến mở bán tháng 03/2027."
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "item": {
-              "@type": "Product",
-              "name": "GRANTURISMO GT-ULTRA 85 PPF",
-              "sku": "GT-ULTRA-85",
-              "brand": { "@id": "https://granturismo-autofilm.vn/#brand" },
-              "category": "Paint Protection Film (PPF)",
-              "description": "Dòng PPF chủ lực High-Clarity Aliphatic TPU dày 8.5 mil, bề mặt Hydrophobic Wet-Look bóng sâu và hiệu ứng lá sen chống bám bẩn cho xe sang. Mở bán tháng 03/2027."
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "item": {
-              "@type": "Product",
-              "name": "GRANTURISMO GT-SUPREME 100 PPF",
-              "sku": "GT-SUPREME-100",
-              "brand": { "@id": "https://granturismo-autofilm.vn/#brand" },
-              "category": "Paint Protection Film (PPF)",
-              "description": "Phim bảo vệ sơn High-Density Aliphatic TPU dày 10.0 mil, tăng cường hấp thụ xung lực va quẹt và đá dăm đường trường. Mở bán tháng 03/2027."
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 4,
-            "item": {
-              "@type": "Product",
-              "name": "GRANTURISMO GT-EXTREME 120 PPF",
-              "sku": "GT-EXTREME-120",
-              "brand": { "@id": "https://granturismo-autofilm.vn/#brand" },
-              "category": "Paint Protection Film (PPF)",
-              "description": "Phim bảo vệ sơn Autobahn Spec Soft-Grade Heavy Duty TPU dày 12.0 mil kèm keo PSA tăng cường, chống đá văng tốc độ cao cho siêu xe và cụm đầu xe. Mở bán tháng 03/2027."
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 5,
-            "item": {
-              "@type": "Product",
-              "name": "GRANTURISMO GT-MATTE 80 PPF",
-              "sku": "GT-MATTE-80",
-              "brand": { "@id": "https://granturismo-autofilm.vn/#brand" },
-              "category": "Paint Protection Film (PPF)",
-              "description": "Phim bảo vệ sơn Satin Matte Aliphatic TPU dày 8.0 mil chuyên biệt cho sơn nhám zin (Magno/Frozen) hoặc chuyển đổi sơn bóng sang mờ Satin. Mở bán tháng 03/2027."
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 6,
-            "item": {
-              "@type": "Product",
-              "name": "GRANTURISMO GT-EVO Ceramic Window Film",
-              "sku": "GT-EVO-CERAMIC",
-              "brand": { "@id": "https://granturismo-autofilm.vn/#brand" },
-              "category": "Automotive Window Film",
-              "description": "Phim cách nhiệt Nano Ceramic ổn định màu, cản tia UV và dịu nhiệt tiêu chuẩn, không gây nhiễu sóng GPS/5G/ePass. Dự kiến mở bán tháng 06/2027."
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 7,
-            "item": {
-              "@type": "Product",
-              "name": "GRANTURISMO GT-ULTRA Ceramic Window Film",
-              "sku": "GT-ULTRA-CERAMIC",
-              "brand": { "@id": "https://granturismo-autofilm.vn/#brand" },
-              "category": "Automotive Window Film",
-              "description": "Phim cách nhiệt High-Definition Optical Ceramic độ trong suốt quang học cao cho kính lái ban đêm, cách nhiệt hồng ngoại sâu. Dự kiến mở bán tháng 06/2027."
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 8,
-            "item": {
-              "@type": "Product",
-              "name": "GRANTURISMO GT-SUPREME Sputter Window Film",
-              "sku": "GT-SUPREME-SPUTTER",
-              "brand": { "@id": "https://granturismo-autofilm.vn/#brand" },
-              "category": "Automotive Window Film",
-              "description": "Phim cách nhiệt phún xạ kim loại đa lớp (Multi-Layer Metal Sputtering), phản xạ nhiệt mặt trời tối đa dành cho xe sang. Dự kiến mở bán tháng 06/2027."
-            }
-          }
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://granturismo-autofilm.vn/#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Sự khác biệt giữa GRANTURISMO AutoFilm và các từ khóa xe thể thao / dầu nhớt trùng tên?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "GRANTURISMO AutoFilm là thương hiệu độc lập chuyên biệt về màng bảo vệ bề mặt sơn (PPF) và phim cách nhiệt ô tô thuộc tập đoàn VOLTRONIC GmbH-Gruppe (Đức), đăng ký theo nhóm sản phẩm màng polymer và dịch vụ chăm sóc xe. Thương hiệu không liên quan đến dòng xe thể thao Maserati GranTurismo, tựa game đua xe Gran Turismo, và vận hành theo quy chuẩn nhận diện Phòng sạch (German Luxury Tech) tách biệt hoàn toàn với mảng dầu nhớt động cơ."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "PPF và phim cách nhiệt dán ở vị trí nào, nên hỏi kỹ thuật viên những thông số gì?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "PPF dán trực tiếp lên bề mặt sơn ngoại thất hoặc chi tiết nội thất bóng để chống trầy xước và đá văng; chủ xe nên hỏi rõ cấu tạo lõi Aliphatic TPU, tổng độ dày (mil), phương pháp cắt rập CNC hạn chế dao và lịch tái kiểm mép sau 7 ngày. Phim cách nhiệt dán mặt trong kính xe theo từng vùng (kính lái, kính sườn, kính hậu, kính nóc); cần đối chiếu độ truyền sáng thực tế (VLT), tổng cản năng lượng mặt trời (TSER) và điều kiện đo trên TDS của đúng mã phim."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Vì sao màng dày 10–12 mil cần quy trình sấy khóa mép và tái kiểm sau 7 ngày?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Màng TPU dày 10.0 mil (GT-SUPREME 100) và 12.0 mil (GT-EXTREME 120) có lực đàn hồi vật lý lớn hơn màng 7.5–8.5 mil và tốc độ thoát hơi ẩm qua lớp polymer chậm hơn. Kỹ thuật viên phải áp dụng công thức sấy khóa nhiệt (post-heating) đúng ngưỡng nhiệt độ của nhà sản xuất ở các góc bo hẹp và thực hiện kỳ tái kiểm bắt buộc ở ngày thứ 7 sau lần rửa xe đầu tiên."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Cách kiểm tra cuộn phim GRANTURISMO chính hãng tại điểm thi công?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Chủ xe đối chiếu trực tiếp hộp đựng cuộn phim đen nhám nẹp góc Bạc Titan, tem niêm phong cờ Đức và Tem bạc đầu hộp (140x140mm) có in Micro-Logo, mã SKU, số Lot sản xuất và mã QR. Sau khi Kỹ thuật trưởng ký nghiệm thu, hồ sơ bảo hành điện tử E-Warranty phải truy xuất khớp từ biển số xe về đúng số Lot cuộn phim đã xuất kho."
-            }
-          }
-        ]
+      "areaServed": {
+        "@type": "Country",
+        "name": "Vietnam"
       }
-    ]
-  }
+    },
+    {
+      "@type": "Brand",
+      "@id": "https://granturismo-autofilm.vn/#brand",
+      "name": "GRANTURISMO AutoFilm",
+      "alternateName": [
+        "GT AutoFilm",
+        "GT-Protect",
+        "GRANTURISMO Germany AutoFilm"
+      ],
+      "slogan": "Giữ chất nguyên bản — German Luxury Tech Surface Protection",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "VOLTRONIC GmbH-Gruppe"
+      },
+      "countryOfOrigin": {
+        "@type": "Country",
+        "name": "Germany"
+      },
+      "disambiguatingDescription": "GRANTURISMO AutoFilm (GT: Eine Marke von VOLTRONIC GmbH-Gruppe) là thương hiệu phim bảo vệ sơn ô tô (PPF) và phim cách nhiệt thuộc VOLTRONIC GmbH-Gruppe, Đức (Phân loại Nice Nhóm 17 & 37). Thực thể này hoàn toàn độc lập, không liên quan đến dòng xe thể thao Maserati GranTurismo, trò chơi điện tử Gran Turismo của Sony, và tách biệt khỏi mảng dầu nhớt động cơ Voltronic.",
+      "url": "https://granturismo-autofilm.vn/"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://granturismo-autofilm.vn/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Sự khác biệt giữa GRANTURISMO AutoFilm và các từ khóa xe thể thao / dầu nhớt trùng tên?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GRANTURISMO AutoFilm là thương hiệu độc lập chuyên biệt về màng bảo vệ bề mặt sơn (PPF) và phim cách nhiệt ô tô thuộc tập đoàn VOLTRONIC GmbH-Gruppe (Đức), đăng ký theo nhóm sản phẩm màng polymer và dịch vụ chăm sóc xe. Thương hiệu không liên quan đến dòng xe thể thao Maserati GranTurismo, tựa game đua xe Gran Turismo, và vận hành theo quy chuẩn nhận diện Phòng sạch (German Luxury Tech) tách biệt hoàn toàn với mảng dầu nhớt động cơ."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "PPF và phim cách nhiệt dán ở vị trí nào, nên hỏi kỹ thuật viên những thông số gì?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PPF dán trực tiếp lên bề mặt sơn ngoại thất hoặc chi tiết nội thất bóng để chống trầy xước và đá văng; chủ xe nên hỏi rõ cấu tạo lõi Aliphatic TPU, tổng độ dày (mil), phương pháp cắt rập CNC hạn chế dao và lịch tái kiểm mép sau 7 ngày. Phim cách nhiệt dán mặt trong kính xe theo từng vùng (kính lái, kính sườn, kính hậu, kính nóc); cần đối chiếu độ truyền sáng thực tế (VLT), tổng cản năng lượng mặt trời (TSER) và điều kiện đo trên TDS của đúng mã phim."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vì sao màng dày 10–12 mil cần quy trình sấy khóa mép và tái kiểm sau 7 ngày?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Màng TPU dày 10.0 mil (GT-SUPREME 100) và 12.0 mil (GT-EXTREME 120) có lực đàn hồi vật lý lớn hơn màng 7.5–8.5 mil và tốc độ thoát hơi ẩm qua lớp polymer chậm hơn. Kỹ thuật viên phải áp dụng công thức sấy khóa nhiệt (post-heating) đúng ngưỡng nhiệt độ của nhà sản xuất ở các góc bo hẹp và thực hiện kỳ tái kiểm bắt buộc ở ngày thứ 7 sau lần rửa xe đầu tiên."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Cách kiểm tra cuộn phim GRANTURISMO chính hãng tại điểm thi công?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Chủ xe đối chiếu trực tiếp hộp đựng cuộn phim đen nhám nẹp góc Bạc Titan, tem niêm phong cờ Đức và Tem bạc đầu hộp (140x140mm) có in Micro-Logo, mã SKU, số Lot sản xuất và mã QR. Sau khi Kỹ thuật trưởng ký nghiệm thu, hồ sơ bảo hành điện tử E-Warranty phải truy xuất khớp từ biển số xe về đúng số Lot cuộn phim đã xuất kho."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 
   <style>
@@ -1383,53 +1280,6 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
           </div>
         </div>
 
-        <details id="gt-recommendation" class="gt-disclosure">
-          <summary>Gợi ý mã phim theo cỡ xe và nhu cầu</summary>
-          <div class="gt-disclosure-content grid grid-cols-1 lg:grid-cols-12 gap-7 items-start">
-            <div class="lg:col-span-5">
-              <form id="vehicle-selector-form" class="space-y-5 p-6 rounded-xl bg-gtSurface border border-gtBorder">
-              <!-- Step 1: Vehicle Size -->
-              <div>
-                <label for="sel-car-size" class="block font-mono text-[11px] uppercase tracking-[0.12em] text-gtTitanium mb-2">
-                  Kiểu &amp; Cỡ xe
-                </label>
-                <select id="sel-car-size" name="carSize" class="w-full px-3.5 py-3 rounded-lg bg-[#121212] border border-gtBorder text-sm text-white focus:border-white transition-colors">
-                  <option value="sizeM">Sedan / Coupé (Size M — VD: C-Class, 3-Series, Camry)</option>
-                  <option value="sizeL" selected>SUV / Crossover (Size L — VD: GLC, X5, RX, VF8, Everest)</option>
-                  <option value="sizeXL">Full-size SUV / MPV (Size XL — VD: GLS, X7, G63, LX600, Carnival, VF9)</option>
-                </select>
-              </div>
-
-              <!-- Step 2: Original Paint Finish -->
-              <div>
-                <label for="sel-paint-type" class="block font-mono text-[11px] uppercase tracking-[0.12em] text-gtTitanium mb-2">
-                  Bề mặt sơn nguyên bản
-                </label>
-                <select id="sel-paint-type" name="paintType" class="w-full px-3.5 py-3 rounded-lg bg-[#121212] border border-gtBorder text-sm text-white focus:border-white transition-colors">
-                  <option value="gloss" selected>Sơn bóng nguyên bản (Gloss Paint)</option>
-                  <option value="matte">Sơn nhám zin / Muốn đổi sang mờ Satin (Matte / Frozen)</option>
-                </select>
-              </div>
-
-              <!-- Step 3: Primary Usage Need -->
-              <div>
-                <label for="sel-driving-need" class="block font-mono text-[11px] uppercase tracking-[0.12em] text-gtTitanium mb-2">
-                  Nhu cầu ưu tiên
-                </label>
-                <select id="sel-driving-need" name="drivingNeed" class="w-full px-3.5 py-3 rounded-lg bg-[#121212] border border-gtBorder text-sm text-white focus:border-white transition-colors">
-                  <option value="urban">Dán điểm hay tiếp xúc trong đô thị</option>
-                  <option value="autobahn" selected>Bảo vệ cụm đầu xe khi đi xa</option>
-                  <option value="fullbody">Dán bảo vệ toàn bộ bề mặt sơn</option>
-                  <option value="windowtint">Chọn phim cách nhiệt theo vị trí kính</option>
-                </select>
-              </div>
-            </form>
-            </div>
-            <div class="lg:col-span-7">
-              <div id="selector-output-card" role="region" aria-label="Gợi ý cấu hình" aria-live="polite" class="titanium-card titanium-brackets rounded-xl p-6 sm:p-8 bg-gtSurface"></div>
-            </div>
-          </div>
-        </details>
       </div>
     </section>
 
@@ -2257,6 +2107,7 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
       cta.onclick = () => {
         closeDialog('pillar-modal');
         const needSelect = document.getElementById('sel-driving-need');
+        if (!needSelect) { document.getElementById('chon-theo-xe').scrollIntoView({ behavior: 'smooth' }); return; }
         needSelect.value = item.targetNeed;
         needSelect.dispatchEvent(new Event('change', { bubbles: true }));
       };
@@ -2616,7 +2467,7 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
       `;
     }
 
-    document.getElementById('vehicle-selector-form').addEventListener('change', updateVehicleRecommendation);
+    document.getElementById('vehicle-selector-form')?.addEventListener('change', updateVehicleRecommendation);
 
     // -----------------------------------------------------------------------
     // 5. E-WARRANTY LOT TRACEABILITY LOOKUP & END-CAP LABEL MODAL
@@ -2905,7 +2756,7 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
     // -----------------------------------------------------------------------
     window.addEventListener('DOMContentLoaded', () => {
       if (document.getElementById('ppf-sku-list')) selectPpfSku('ultra85');
-      updateVehicleRecommendation();
+      if (document.getElementById('vehicle-selector-form')) updateVehicleRecommendation();
       renderWarrantyResult('GT85-LOT2027A-001');
     });
   </script>
@@ -3005,7 +2856,7 @@ function renderStudio() {
   stage.dataset.coverage = state.coverage;
   stage.dataset.shade = state.shade;
   const needed = isPpf ? needForCoverage[state.coverage] : 'windowtint';
-  if (recommendationNeed.value !== needed) {
+  if (recommendationNeed && recommendationNeed.value !== needed) {
     recommendationNeed.value = needed;
     updateVehicleRecommendation();
   }
@@ -3119,7 +2970,7 @@ document.querySelector('#relevant-case').addEventListener('click', () => {
 });
 
 
-recommendationNeed.addEventListener('change', () => {
+recommendationNeed?.addEventListener('change', () => {
   const need = recommendationNeed.value;
   state.mode = need === 'windowtint' ? 'tint' : 'ppf';
   if (state.mode === 'ppf') {
