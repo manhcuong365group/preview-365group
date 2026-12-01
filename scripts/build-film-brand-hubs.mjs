@@ -130,10 +130,10 @@ const BR = {
     ['Atto 2', 'Atto2', 2, 'u', 'm-atto-2.webp', 'bi-gam/byd/hinh', ['Atto ?2']], ['Atto 3', 'Atto3', 2, 'u', 'm-atto-3.webp', 'bi-gam/byd/hinh', ['Atto ?3']],
     ['Sealion 5', 'Sealion5', 2, 'u', 'm-sealion-5.webp', 'bi-gam/byd/hinh', ['Sealion ?5']], ['Sealion 6', 'Sealion6', 2, 'u', 'm-sealion-6.webp', 'bi-gam/byd/hinh', ['Sealion ?6']], ['Sealion 7', 'Sealion7', 2, 'u', 'm-sealion-7.webp', 'bi-gam/byd/hinh', ['Sealion ?7']],
     ['M6', 'M6', 2, 'm', 'm-m6.webp', 'bi-gam/byd/hinh', ['\\bM6\\b']]] },
-  isuzu: { name: 'Isuzu', rev: '2026-12-01', def: 'MUX', video: [], dia: ['m-mu-x.webp', 'm-mu-x.webp'], diaP: [[[44,33],[67,32],[83,30],[60,22],[94,33]],[[44,33],[67,32],[83,30],[60,22],[94,33]]], cars: [
+  isuzu: { name: 'Isuzu', meta: ['D-Max', 'mu-X'], rev: '2026-12-01', def: 'MUX', video: [], dia: ['m-mu-x.webp', 'm-mu-x.webp'], diaP: [[[44,33],[67,32],[83,30],[60,22],[94,33]],[[44,33],[67,32],[83,30],[60,22],[94,33]]], cars: [
     ['mu-X', 'MUX', 2, 'u', 'm-mu-x.webp', 'bi-gam/isuzu/hinh', ['mu-?X']], ['mu-7', 'MU7', 2, 'u', 'm-mu-7.webp', 'bi-gam/isuzu/hinh', ['mu-?7']], ['Trooper', 'Trooper', 2, 'u', 'm-trooper.webp', 'bi-gam/isuzu/hinh'],
     ['Hi-Lander', 'HiLander', 2, 'm', 'm-hi-lander.webp', 'bi-gam/isuzu/hinh', ['Hi-?Lander']], ['D-Max', 'DMax', 2, 'p', 'm-d-max.webp', 'bi-gam/isuzu/hinh', ['D-?Max']]] },
-  'land-rover': { name: 'Land Rover', rev: '2026-12-01', urlRx: 'land-rover|range-rover', def: 'RangeRover', video: [], dia: ['m-range-rover.webp', 'm-range-rover.webp'], diaP: [[[48,33],[63,35],[79,35],[67,23],[96,33]],[[48,33],[63,35],[79,35],[67,23],[96,33]]], cars: [
+  'land-rover': { name: 'Land Rover', meta: ['Range Rover', 'Defender', 'Discovery'], rev: '2026-12-01', urlRx: 'land-rover|range-rover', def: 'RangeRover', video: [], dia: ['m-range-rover.webp', 'm-range-rover.webp'], diaP: [[[48,33],[63,35],[79,35],[67,23],[96,33]],[[48,33],[63,35],[79,35],[67,23],[96,33]]], cars: [
     ['Range Rover', 'RangeRover', 2, 'u', 'm-range-rover.webp', 'bi-gam/land-rover/hinh', ['Range Rover(?! (Sport|Velar|Evoque))']], ['Range Rover Sport', 'RRSport', 2, 'u', 'm-range-rover-sport.webp', 'bi-gam/land-rover/hinh', ['Range Rover Sport']],
     ['Range Rover Velar', 'Velar', 2, 'u', 'm-range-rover-velar.webp', 'bi-gam/land-rover/hinh', ['Velar']], ['Range Rover Evoque', 'Evoque', 2, 'u', 'm-range-rover-evoque.webp', 'bi-gam/land-rover/hinh', ['Evoque']],
     ['Defender', 'Defender', 2, 'u', 'm-defender.webp', 'bi-gam/land-rover/hinh'], ['Discovery', 'Discovery', 2, 'u', 'm-discovery.webp', 'bi-gam/land-rover/hinh', ['Discovery(?! Sport)']], ['Discovery Sport', 'DiscoverySport', 2, 'u', 'm-discovery-sport.webp', 'bi-gam/land-rover/hinh', ['Discovery Sport']],
@@ -215,7 +215,7 @@ for (const [slug, B] of Object.entries(BR)) {
 
   let h = TPL;
   // head + schema
-  h = rep(h, 'Dán phim cách nhiệt 3M cho VinFast VF3–VF9 tại Auto365: giá trọn xe từ 5.900.000đ', `Dán phim cách nhiệt 3M cho ${N} ${B.cars.slice(0, 3).map(c => c[0]).join(', ')}… tại Auto365: giá trọn xe từ ${vnd(lowP)}`);
+  h = rep(h, 'Dán phim cách nhiệt 3M cho VinFast VF3–VF9 tại Auto365: giá trọn xe từ 5.900.000đ', `Dán phim cách nhiệt 3M cho ${N} ${(B.meta || B.cars.slice(0, 3).map(c => c[0])).join(', ')}… tại Auto365: giá trọn xe từ ${vnd(lowP)}`);
   h = rep(h, 'hinh/hero-vinfast.webp', 'hinh/pro-shop-thi-cong.webp', true); // hero: ảnh thật thi công tại 3M Pro Shop (không dùng thumbnail bài có chữ)
   h = rep(h, 'https://preview-365group.pages.dev/phim-cach-nhiet-o-to/vinfast/' + hero.img, hero.img);
   h = rep(h, '"lowPrice":"5900000"', `"lowPrice":"${lowP * 1e6}"`);
