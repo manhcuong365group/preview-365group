@@ -156,6 +156,58 @@ const BR = {
     ['C5', 'C5', 2, 'u', 'm-c5.webp', 'bi-gam/omoda/hinh', ['\\bC5\\b']], ['E5', 'E5', 2, 'u', 'm-e5.webp', 'bi-gam/omoda/hinh', ['\\bE5\\b']], ['C7', 'C7', 2, 'u', 'm-c7.webp', 'bi-gam/omoda/hinh', ['\\bC7\\b']]] },
 };
 
+// 01/12: nội dung kỹ thuật riêng từng hãng (lưu ý kính + FAQ) — chỉ đặc điểm thân xe/kính, không giá, không số liệu chưa duyệt
+const EXTRA = {
+  audi: { tips: [
+    ['Kính lái nhiều cảm biến', 'Các dòng Audi đời mới đặt camera, cảm biến mưa – ánh sáng sau gương chiếu hậu trong; một số phiên bản có hiển thị kính lái (HUD). Kỹ thuật viên chừa đúng vùng này và kiểm tra lại HUD sau khi dán.'],
+    ['Q5, Q7, Q8 và cửa sổ trời', 'Nhiều phiên bản Q5, Q7, Q8 có cửa sổ trời panorama; Q7 có hàng ghế thứ ba nên cần tính đủ kính sườn sau. Báo đúng phiên bản để Auto365 tính số ô kính.']],
+    faq: [
+      ['Audi có HUD dán phim kính lái được không?', 'Được, với mã kính lái đủ sáng (CR BLK 60/50/40, IR 50 hoặc NR 35). Kỹ thuật viên chừa vùng camera, cảm biến và kiểm tra hình ảnh HUD trên xe trước khi bàn giao; chủ xe nên xem mẫu phim trên kính lái trước khi chốt.'],
+      ['Audi Q7 7 chỗ dán phim khác Q5 thế nào?', 'Q7 có thêm hàng ghế thứ ba nên kính sườn sau dài hơn và nhiều ô kính hơn Q5. Giá tính theo nhóm xe trong bảng giá 3M; cửa sổ trời panorama (nếu có) tính bằng giá một kính lái.']] },
+  byd: { tips: [
+    ['Xe điện, điều hòa chạy bằng pin', 'Các dòng BYD đều dùng điện; phim cách nhiệt giúp giảm nắng chiếu vào cabin nên điều hòa đỡ phải làm việc khi đỗ ngoài trời. Mức chênh phụ thuộc mã phim, màu xe và điều kiện sử dụng.'],
+    ['Mái kính toàn cảnh', 'Một số dòng như Seal, Sealion 7 có mái kính toàn cảnh, tùy phiên bản. Mái kính lớn tính bằng giá một kính lái; kỹ thuật viên kiểm tra mái kính cố định hay có rèm che trước khi báo giá.']],
+    faq: [
+      ['Xe điện BYD dán phim có ảnh hưởng sóng, cảm biến không?', 'Crystalline CR BLK và Ceramic IR có cấu trúc không kim loại theo tài liệu 3M. Ceramic NR có lớp phủ kim loại, nên với cấu hình có NR kỹ thuật viên kiểm tra điện thoại, GPS, thẻ thu phí và kết nối ứng dụng xe trước khi bàn giao. Vùng camera, cảm biến trên kính lái luôn được chừa.'],
+      ['BYD Seal, Sealion 7 có mái kính toàn cảnh dán phim được không?', 'Được. Mái kính toàn cảnh tính bằng giá một kính lái. Nên chọn mã cản nhiệt cao cho mái kính vì đây là vùng nhận nắng trực tiếp; kỹ thuật viên xem mái kính trên xe thực tế trước khi báo cấu hình.']] },
+  isuzu: { tips: [
+    ['D-Max bán tải cabin kép', 'D-Max chỉ dán kính cabin: kính lái, 4 kính sườn và kính hậu cabin (kính nhỏ sau hàng ghế sau). Thùng hàng không có kính nên không tính.'],
+    ['mu-X 7 chỗ', 'mu-X có hàng ghế thứ ba, kính sườn sau và kính hông hàng ba cần tính đủ để hàng ghế cuối cũng được che nắng.']],
+    faq: [
+      ['Isuzu D-Max dán phim gồm những kính nào?', 'Kính lái, 4 kính sườn và kính hậu cabin. D-Max tính theo nhóm SUV/MPV trong bảng giá 3M; kính lái chỉ dùng CR BLK 60/50/40, IR 50 hoặc NR 35, kính sườn và kính hậu dùng CR BLK 35/15 hoặc NR 25/15/5.'],
+      ['D-Max chạy công trình, đường bụi có nên dán phim không?', 'Có thể dán. Phim 3M có lớp chống trầy, nhưng nên lau kính bằng khăn mềm, tránh khăn lẫn cát bụi và không dùng dao cạo trên mặt phim. Lỗi kỹ thuật được bảo hành điện tử 3M theo gói đã chọn.']] },
+  'land-rover': { tips: [
+    ['Kính lái có sưởi', 'Nhiều dòng Land Rover có kính lái sưởi bằng dây mảnh trong kính. Phim dán ở mặt trong không chạm dây sưởi; kỹ thuật viên vẫn kiểm tra chức năng sưởi và vùng camera, cảm biến sau khi dán.'],
+    ['Defender và Range Rover có kính mái', 'Defender có thể có kính trần Alpine (ô kính nhỏ ở mép mái), Range Rover có cửa sổ trời panorama tùy phiên bản. Báo đúng phiên bản để Auto365 tính đủ ô kính mái.']],
+    faq: [
+      ['Kính lái sưởi của Land Rover dán phim được không?', 'Được. Phim dán ở mặt trong kính, không chạm vào dây sưởi nằm trong kính. Kỹ thuật viên chọn mã kính lái đủ sáng (CR BLK 60/50/40, IR 50 hoặc NR 35), chừa vùng camera và kiểm tra lại sưởi kính trước khi bàn giao.'],
+      ['Defender có kính trần Alpine tính giá thế nào?', 'Ô kính trần Alpine là kính nhỏ nên tính bằng giá một ô kính sườn; cửa sổ trời panorama tính bằng giá một kính lái. Số ô kính mái khác nhau theo phiên bản Defender 90/110/130.']] },
+  nissan: { tips: [
+    ['Navara bán tải', 'Navara chỉ dán kính cabin: kính lái, 4 kính sườn và kính hậu cabin; thùng hàng không tính.'],
+    ['Terra 7 chỗ', 'Terra có hàng ghế thứ ba, kính sườn sau và kính hông hàng ba cần tính đủ.']],
+    faq: [
+      ['Nissan Almera nên dán gói phim nào?', 'Almera thuộc nhóm Sedan trong bảng giá 3M. Chủ xe chọn mã kính lái trước theo độ sáng (CR BLK 60/50/40, IR 50 hoặc NR 35), rồi chọn kính sườn/sau theo ngân sách. Auto365 đã thi công Crystalline Hybrid cho Almera, xem ca trong mục xe thực tế.'],
+      ['Nissan Navara dán phim gồm những kính nào?', 'Kính lái, 4 kính sườn và kính hậu cabin. Navara tính theo nhóm SUV/MPV trong bảng giá 3M.']] },
+  chevrolet: { tips: [
+    ['Xe đời cũ cần bóc phim cũ', 'Nhiều xe Chevrolet đang lưu hành như Spark, Cruze, Lacetti là đời cũ, thường đã có phim. Kỹ thuật viên bóc phim cũ, làm sạch keo và kiểm tra dây sấy kính hậu trước khi dán phim mới.'],
+    ['Colorado bán tải', 'Colorado chỉ dán kính cabin: kính lái, 4 kính sườn và kính hậu cabin; thùng hàng không tính.']],
+    faq: [
+      ['Xe Chevrolet đời cũ đã có phim, dán lại có cần bóc phim cũ không?', 'Cần. Phim mới phải dán trên kính sạch, nên kỹ thuật viên bóc phim cũ và làm sạch keo trước. Với kính hậu có dây sấy, thao tác bóc cẩn thận để không làm đứt dây; tình trạng dây sấy được kiểm tra cùng chủ xe trước khi làm.'],
+      ['Chevrolet Colorado dán phim gồm những kính nào?', 'Kính lái, 4 kính sườn và kính hậu cabin. Colorado tính theo nhóm SUV/MPV trong bảng giá 3M.']] },
+  skoda: { tips: [
+    ['Octavia cửa hậu kiểu liftback', 'Octavia có cửa hậu mở cả kính (liftback), kính hậu lớn và nghiêng; kỹ thuật viên dán kính hậu và kiểm tra dây sấy sau khi dán.'],
+    ['Kodiaq 7 chỗ', 'Kodiaq có hàng ghế thứ ba, một số phiên bản có cửa sổ trời panorama. Báo đúng phiên bản để Auto365 tính đủ ô kính.']],
+    faq: [
+      ['Skoda Kodiaq có cửa sổ trời panorama dán phim thế nào?', 'Cửa sổ trời panorama tính bằng giá một kính lái. Kodiaq tính theo nhóm SUV/MPV trong bảng giá 3M; kính lái chỉ dùng CR BLK 60/50/40, IR 50 hoặc NR 35.'],
+      ['Skoda Octavia dán phim khác sedan thường không?', 'Octavia tính theo nhóm Sedan trong bảng giá 3M. Khác biệt là kính hậu liftback lớn, nghiêng và có dây sấy, nên kỹ thuật viên dán và kiểm tra dây sấy sau khi dán.']] },
+  omoda: { tips: [
+    ['C5 và E5 bản điện', 'Omoda có C5 bản xăng và E5 bản điện. Với xe điện, phim cách nhiệt giúp giảm nắng vào cabin nên điều hòa đỡ phải làm việc khi đỗ ngoài trời; mức chênh phụ thuộc mã phim và điều kiện sử dụng.'],
+    ['Kính lái có camera ADAS', 'Các phiên bản có hỗ trợ lái đặt camera sau gương chiếu hậu trong; kỹ thuật viên chừa đúng vùng camera và kiểm tra cảnh báo trên xe sau khi dán.']],
+    faq: [
+      ['Omoda C5 dán phim gói nào?', 'C5 tính theo nhóm SUV/MPV trong bảng giá 3M. Chọn mã kính lái trước theo độ sáng (CR BLK 60/50/40, IR 50 hoặc NR 35), rồi chọn kính sườn/sau theo ngân sách (CR BLK 35/15 hoặc NR 25/15/5).'],
+      ['Omoda E5 điện dán phim có ảnh hưởng camera ADAS không?', 'Kỹ thuật viên chừa vùng camera trên kính lái, nên phim không che ống kính. Sau khi dán, xe được kiểm tra không báo lỗi camera trước khi bàn giao.']] },
+};
+
 const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 const dec = s => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#039;/g, "'");
 const vnd = n => (n * 1e6).toLocaleString('de-DE') + 'đ';
@@ -286,6 +338,15 @@ for (const [slug, B] of Object.entries(BR)) {
     if (!/Xe thực tế đã thi công tại <em>Auto365/.test(h)) console.warn(slug, 'không đổi được tiêu đề mục ca');
     if (!caseCars.length) h = h.replace('<div class="vf-cx-f"><span>Dòng xe:</span>', '<div class="vf-cx-f" hidden><span>Dòng xe:</span>').replace('.vf-cx-f{display:flex;', '.vf-cx-f[hidden]{display:none}\n.vf-cx-f{display:flex;');
     h = rep(h, "' hồ sơ " + N + "'+(F.m?", "' hồ sơ'+(F.m?");
+  }
+  // 01/12: nội dung kỹ thuật riêng hãng
+  const X = EXTRA[slug];
+  if (X) {
+    const jq = t => JSON.stringify(t).slice(1, -1);
+    h = rep(h, '<div><b>Sóng điện thoại, GPS, thẻ thu phí</b>', X.tips.map(t => '<div><b>' + t[0] + '</b><p>' + t[1] + '</p></div>\n  ').join('') + '<div><b>Sóng điện thoại, GPS, thẻ thu phí</b>');
+    const fi = h.indexOf('<div class="vf-faq">'), fe = h.indexOf('<details><summary>', fi);
+    h = h.slice(0, fe) + X.faq.map(q => '\n  <details><summary>' + q[0] + '</summary><p>' + q[1] + '</p></details>').join('') + h.slice(fe);
+    h = rep(h, '"@type":"FAQPage","mainEntity":[\n', '"@type":"FAQPage","mainEntity":[\n' + X.faq.map(q => '{"@type":"Question","name":"' + jq(q[0]) + '","acceptedAnswer":{"@type":"Answer","text":"' + jq(q[1]) + '"}},\n').join(''));
   }
   fs.writeFileSync(path.join(out, 'index.html'), h);
   console.log(slug, 'xe', B.cars.length, 'bù', fill.length, 'case', list.length, '(tt', list.filter(o => o.k === 'tt').length + ')', 'TV', Object.keys(TV).length);
