@@ -1060,7 +1060,6 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
       <!-- Desktop Navigation -->
       <nav aria-label="Điều hướng chính" class="hidden xl:flex items-center gap-7 text-[13.5px] font-medium text-gtMuted">
         <a href="#dong-phim" class="hover:text-white transition-colors py-1">Dòng phim</a>
-        <a href="#danh-muc-gt" class="hover:text-white transition-colors py-1">Danh mục mã GT</a>
         <a href="#chon-theo-xe" class="hover:text-white transition-colors py-1">Chọn theo xe</a>
         <a href="#quy-chuan-lab" class="hover:text-white transition-colors py-1">Quy chuẩn phòng Lab</a>
         <a href="#bao-hanh-diem-mau" class="hover:text-white transition-colors py-1">Bảo hành &amp; Điểm mẫu</a>
@@ -1091,7 +1090,6 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
     <div id="mobile-nav-drawer" hidden class="xl:hidden bg-gtSurface border-b border-gtBorder px-4 sm:px-6 pt-3 pb-6">
       <nav aria-label="Điều hướng di động" class="flex flex-col divide-y divide-gtBorder/70 text-sm">
         <a href="#dong-phim" class="mobile-nav-link py-3 text-gtSilver hover:text-white">Dòng phim cốt lõi</a>
-        <a href="#danh-muc-gt" class="mobile-nav-link py-3 text-gtSilver hover:text-white">Danh mục mã GT-Protect</a>
         <a href="#chon-theo-xe" class="mobile-nav-link py-3 text-gtSilver hover:text-white">Chọn giải pháp theo xe</a>
         <a href="#quy-chuan-lab" class="mobile-nav-link py-3 text-gtSilver hover:text-white">Quy chuẩn phòng Lab &amp; Nghiệm thu</a>
         <a href="#bao-hanh-diem-mau" class="mobile-nav-link py-3 text-gtSilver hover:text-white">Bảo hành E-Warranty &amp; Điểm mẫu</a>
@@ -1235,9 +1233,6 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
                   <span>Xem chi tiết kỹ thuật PPF</span>
                   
                 </button>
-                <a href="#danh-muc-gt" onclick="switchCatalogTab('ppf')" class="font-mono text-xs text-gtMuted hover:text-white transition-colors">
-                  5 Mã SKU (7.5–12.0 mil)
-                </a>
               </div>
             </div>
           </article>
@@ -1290,9 +1285,6 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
                   <span>Xem cấu hình theo vị trí kính</span>
                   
                 </button>
-                <a href="#danh-muc-gt" onclick="switchCatalogTab('tint')" class="font-mono text-xs text-gtMuted hover:text-white transition-colors">
-                  3 Cấu hình Quang học
-                </a>
               </div>
             </div>
           </article>
@@ -1304,263 +1296,6 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
     <!-- =================================================================== -->
     <!-- D. INTERACTIVE GT-PROTECT SKU MATRIX & 4-LAYER SURFACE SWITCHER     -->
     <!-- =================================================================== -->
-    <section id="danh-muc-gt" class="py-20 lg:py-28 bg-gtSurface/50 lab-grid-surface border-b border-gtBorder">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
-
-        <!-- Section Header & Tab Switcher -->
-        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
-          <div>
-            <div class="inline-flex items-center gap-3 mb-3">
-              <span class="w-5 h-[1px] bg-gtTitanium"></span>
-              <span class="font-mono text-xs uppercase tracking-[0.18em] text-gtTitanium">GT-PROTECT SPECIFICATION MATRIX</span>
-            </div>
-            <h2 class="text-3xl sm:text-4xl lg:text-[44px] font-bold text-white tracking-[-0.035em] leading-[1.1]">
-              Danh mục mã phim GT-Protect.
-            </h2>
-          </div>
-
-          <!-- Accessible Tablist -->
-          <div role="tablist" aria-label="Danh mục dòng sản phẩm GT-Protect" class="inline-flex p-1 rounded-xl bg-[#121212] border border-gtBorder self-start lg:self-auto">
-            <button
-              id="tab-btn-ppf"
-              role="tab"
-              type="button"
-              aria-selected="true"
-              aria-controls="tabpanel-ppf"
-              onclick="switchCatalogTab('ppf')"
-              class="px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold transition-colors bg-white text-[#121212]"
-            >
-              5 Mã Phim PPF (03/2027)
-            </button>
-            <button
-              id="tab-btn-tint"
-              role="tab"
-              type="button"
-              aria-selected="false"
-              aria-controls="tabpanel-tint"
-              onclick="switchCatalogTab('tint')"
-              class="px-4 py-2.5 rounded-lg text-xs sm:text-sm font-medium transition-colors text-gtMuted hover:text-white"
-            >
-              3 Cấu Hình Cách Nhiệt (06/2027)
-            </button>
-          </div>
-        </div>
-
-        <!-- TAB PANEL 1: 5 CORE PPF SKUs + INTERACTIVE 4-LAYER CROSS-SECTION -->
-        <div id="tabpanel-ppf" role="tabpanel" aria-labelledby="tab-btn-ppf">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-
-            <!-- Left 7 Columns: Selectable 5 PPF SKU Rows -->
-            <div class="lg:col-span-7 space-y-3" id="ppf-sku-list" aria-label="Chọn mã PPF để xem mặt cắt cấu tạo">
-              <!-- Populated dynamically via JS for seamless interactive selection -->
-            </div>
-
-            <!-- Right 5 Columns: Interactive 4-Layer TPU Cross-Section & Surface Preview -->
-            <div class="lg:col-span-5 lg:sticky lg:top-28">
-              <div class="titanium-card titanium-brackets rounded-xl p-6 sm:p-7 bg-[#121212]">
-                <div class="flex items-start justify-between gap-3 pb-4 border-b border-gtBorder">
-                  <div>
-                    <span class="font-mono text-[11px] uppercase tracking-[0.16em] text-gtTitanium block">
-                      MẶT CẮT CẤU TẠO &amp; BỀ MẶT
-                    </span>
-                    <h3 id="preview-sku-name" class="text-2xl font-bold text-white mt-1 font-mono">
-                      GT-ULTRA 85
-                    </h3>
-                  </div>
-                  <div class="text-right">
-                    <span id="preview-sku-tier" class="inline-block font-mono text-[11px] px-2.5 py-1 rounded bg-white text-[#121212] font-semibold">
-                      PHÂN KHÚC FLAGSHIP
-                    </span>
-                    <span id="preview-sku-mil" class="block font-mono text-sm text-gtSilver mt-1.5 font-semibold">
-                      Tổng độ dày: 8.5 mil
-                    </span>
-                  </div>
-                </div>
-
-                <!-- Visual Surface Finish Preview (Wet-Look Gloss vs Satin Matte) -->
-                <div class="mt-5">
-                  <div class="flex items-center justify-between text-xs mb-2">
-                    <span class="text-gtMuted">Mô phỏng hiệu ứng quang học bề mặt:</span>
-                    <span id="preview-finish-label" class="font-mono text-white font-medium">Hydrophobic Wet-Look Gloss</span>
-                  </div>
-                  <div class="relative h-28 rounded-lg bg-[#0D0E10] border border-gtBorder overflow-hidden flex items-center justify-center">
-                    <svg class="w-full h-full px-6 py-2" viewBox="0 0 400 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                      <defs>
-                        <!-- Deep Mirror Wet-Look Gloss Gradient -->
-                        <linearGradient id="hoodGlossGrad" x1="20" y1="10" x2="380" y2="90" gradientUnits="userSpaceOnUse">
-                          <stop offset="0%" stop-color="#26282C"/>
-                          <stop offset="38%" stop-color="#141517"/>
-                          <stop offset="50%" stop-color="#757980"/>
-                          <stop offset="60%" stop-color="#141517"/>
-                          <stop offset="100%" stop-color="#232529"/>
-                        </linearGradient>
-                        <!-- Diffused Satin Stealth Matte Gradient -->
-                        <linearGradient id="hoodMatteGrad" x1="20" y1="10" x2="380" y2="90" gradientUnits="userSpaceOnUse">
-                          <stop offset="0%" stop-color="#292B30"/>
-                          <stop offset="50%" stop-color="#35383E"/>
-                          <stop offset="100%" stop-color="#26282C"/>
-                        </linearGradient>
-                      </defs>
-                      <!-- Sculpted Hood Profile -->
-                      <path id="preview-hood-shape" d="M24 82 C75 30, 145 18, 200 18 C255 18, 325 30, 376 82 Z" fill="url(#hoodGlossGrad)" stroke="#8A8D8F" stroke-width="1.5"/>
-                      <!-- Specular Studio Light Strip (Crisp on Gloss, Soft/Hidden on Matte) -->
-                      <path id="preview-hood-specular" d="M88 42 Q200 28 312 42 L322 50 Q200 36 78 50 Z" fill="#FFFFFF" fill-opacity="0.32"/>
-                    </svg>
-                    <span id="preview-water-badge" class="absolute bottom-2.5 right-3 font-mono text-[10px] px-2 py-0.5 rounded bg-[#18191B]/90 border border-gtBorder text-gtSilver">
-                      Hiệu ứng lá sen Hydrophobic
-                    </span>
-                  </div>
-                </div>
-
-                <!-- Dynamic Thickness Gauge Bar (7.5 to 12.0 mil) -->
-                <div class="mt-5">
-                  <div class="flex items-center justify-between text-xs mb-1.5">
-                    <span class="text-gtMuted">Tỷ lệ độ dày màng TPU (7.5 – 12.0 mil):</span>
-                    <span id="preview-micron-text" class="font-mono text-xs text-gtTitanium">~216 µm (8.5 mil)</span>
-                  </div>
-                  <div class="w-full h-2.5 rounded-full bg-gtElevated border border-gtBorder overflow-hidden">
-                    <div id="preview-thickness-bar" class="h-full bg-white rounded-full transition-all duration-300" style="width: 71%;"></div>
-                  </div>
-                </div>
-
-                <!-- 4-Layer TPU Cross-Section Stack -->
-                <div class="mt-5 pt-4 border-t border-gtBorder space-y-2 text-xs">
-                  <div class="flex items-center justify-between p-2.5 rounded-lg bg-gtSurface border border-gtBorder/80">
-                    <div>
-                      <span class="font-mono text-[10px] text-gtTitanium block">LỚP 01 · TOPCOAT</span>
-                      <strong id="layer-topcoat-text" class="text-white font-medium">Phủ tự phục hồi nhiệt &amp; kháng nước lá sen</strong>
-                    </div>
-                    <span class="font-mono text-[11px] text-gtMuted shrink-0">~0.5 mil</span>
-                  </div>
-                  <div class="flex items-center justify-between p-2.5 rounded-lg bg-gtElevated border border-gtTitanium/50">
-                    <div>
-                      <span class="font-mono text-[10px] text-gtTitanium block">LỚP 02 · LÕI CƠ HỌC CHỊU LỰC</span>
-                      <strong id="layer-core-text" class="text-white font-medium">High-Clarity Aliphatic TPU chống ố vàng</strong>
-                    </div>
-                    <span id="layer-core-mil" class="font-mono text-[11px] text-white font-semibold shrink-0">~6.7 mil</span>
-                  </div>
-                  <div class="flex items-center justify-between p-2.5 rounded-lg bg-gtSurface border border-gtBorder/80">
-                    <div>
-                      <span class="font-mono text-[10px] text-gtTitanium block">LỚP 03 · HỆ KEO ĐỊNH VỊ</span>
-                      <strong id="layer-psa-text" class="text-gtSilver font-medium">Keo Acrylic PSA ổn định mép gấp, an toàn sơn zin</strong>
-                    </div>
-                    <span id="layer-psa-mil" class="font-mono text-[11px] text-gtMuted shrink-0">~1.3 mil</span>
-                  </div>
-                  <div class="flex items-center justify-between px-2.5 py-2 rounded-lg bg-[#141517] border border-gtBorder/50 text-gtMuted">
-                    <span>LỚP 04 · Đế lót PET bảo vệ phẳng quang học (tách bỏ khi dán)</span>
-                    <span class="font-mono text-[10px] shrink-0">Release Liner</span>
-                  </div>
-                </div>
-
-                <!-- Application Note & Quote Trigger -->
-                <p id="preview-app-note" class="mt-4 text-xs text-gtMuted leading-relaxed">
-                  Khuyên dùng cho dòng xe sang (Mercedes, BMW, Porsche, Lexus) ưu tiên độ trong suốt như gương và hạn chế bám cặn nước mưa.
-                </p>
-
-                <button
-                  type="button"
-                  id="preview-quote-btn"
-                  onclick="requestSkuQuote('GT-ULTRA 85 (8.5 mil — Flagship Gloss)')"
-                  class="mt-5 w-full py-3 px-4 rounded-lg bg-white hover:bg-gtSilver text-[#121212] font-semibold text-sm transition-colors flex items-center justify-center gap-2"
-                >
-                  <span>Nhận báo giá theo cỡ xe</span>
-                  
-                </button>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
-        <!-- TAB PANEL 2: 3 WINDOW FILM PACKAGES (COMING 06/2027) -->
-        <div id="tabpanel-tint" role="tabpanel" aria-labelledby="tab-btn-tint" hidden>
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-
-            <!-- Window Film 1: GT-EVO Ceramic -->
-            <article class="titanium-card titanium-brackets rounded-xl p-6 sm:p-7 bg-[#121212] flex flex-col justify-between">
-              <div>
-                <div class="flex items-center justify-between gap-2 mb-4">
-                  <span class="font-mono text-[11px] px-2.5 py-1 rounded bg-gtElevated border border-gtBorder text-gtSilver">
-                    NANO CERAMIC
-                  </span>
-                  <span class="font-mono text-[11px] text-gtTitanium">RA MẮT 06/2027</span>
-                </div>
-                <h3 class="font-mono text-xl font-bold text-white">GT-EVO Ceramic</h3>
-                <p class="text-xs font-mono text-gtTitanium mt-1">Cấu hình Tiêu chuẩn · Ổn định màu sắc</p>
-                <p class="mt-4 text-sm text-gtSilver/90 leading-relaxed">
-                  Ứng dụng hạt gốm Nano vô cơ ổn định quang phổ, giúp ngăn chặn tia cực tím (UV), làm dịu sức nóng khoang cabin và hoàn toàn không gây nhiễu sóng điện tử.
-                </p>
-                <ul class="mt-5 pt-4 border-t border-gtBorder space-y-2 text-xs text-gtMuted">
-                  <li>• Kết cấu phi kim loại: thông suốt 100% sóng GPS, 5G, thẻ thu phí tự động ePass/VETC.</li>
-                  <li>• Phù hợp cho xe gia đình &amp; xe đô thị cần hiệu năng bền bỉ.</li>
-                </ul>
-              </div>
-              <button type="button" onclick="requestSkuQuote('Phim cách nhiệt GT-EVO Ceramic (Mở bán 06/2027)')" class="mt-6 w-full py-2.5 px-4 rounded-lg bg-gtElevated hover:bg-white hover:text-[#121212] border border-gtBorder text-white text-xs font-semibold transition-colors">
-                Đăng ký nhận thông báo &amp; Báo giá theo xe
-              </button>
-            </article>
-
-            <!-- Window Film 2: GT-ULTRA Ceramic -->
-            <article class="titanium-card titanium-brackets rounded-xl p-6 sm:p-7 bg-[#121212] border-gtTitanium flex flex-col justify-between">
-              <div>
-                <div class="flex items-center justify-between gap-2 mb-4">
-                  <span class="font-mono text-[11px] px-2.5 py-1 rounded bg-white text-[#121212] font-semibold">
-                    HD OPTICAL CERAMIC
-                  </span>
-                  <span class="font-mono text-[11px] text-white">CHỦ LỰC 06/2027</span>
-                </div>
-                <h3 class="font-mono text-xl font-bold text-white">GT-ULTRA Ceramic</h3>
-                <p class="text-xs font-mono text-gtTitanium mt-1">Độ trong suốt quang học cao · Kính lái ban đêm</p>
-                <p class="mt-4 text-sm text-gtSilver/90 leading-relaxed">
-                  Tối ưu độ trong suốt quang học (Low Haze), hạn chế tối đa hiện tượng tán xạ ánh sáng đèn pha ngược chiều khi di chuyển cao tốc ban đêm hoặc dưới trời mưa lớn.
-                </p>
-                <ul class="mt-5 pt-4 border-t border-gtBorder space-y-2 text-xs text-gtMuted">
-                  <li>• Khả năng hấp thụ bức xạ hồng ngoại (IR) chuyên sâu.</li>
-                  <li>• Ghép cặp đồng bộ lý tưởng cùng gói bảo vệ sơn <strong class="text-white">GT-ULTRA 85</strong>.</li>
-                </ul>
-              </div>
-              <button type="button" onclick="requestSkuQuote('Phim cách nhiệt GT-ULTRA Ceramic (Mở bán 06/2027)')" class="mt-6 w-full py-2.5 px-4 rounded-lg bg-white hover:bg-gtSilver text-[#121212] text-xs font-semibold transition-colors">
-                Đăng ký nhận thông báo &amp; Báo giá theo xe
-              </button>
-            </article>
-
-            <!-- Window Film 3: GT-SUPREME Sputter -->
-            <article class="titanium-card titanium-brackets rounded-xl p-6 sm:p-7 bg-[#121212] flex flex-col justify-between">
-              <div>
-                <div class="flex items-center justify-between gap-2 mb-4">
-                  <span class="font-mono text-[11px] px-2.5 py-1 rounded bg-gtElevated border border-gtTitanium text-white">
-                    MULTI-LAYER SPUTTER
-                  </span>
-                  <span class="font-mono text-[11px] text-gtTitanium">THƯƠNG GIA 06/2027</span>
-                </div>
-                <h3 class="font-mono text-xl font-bold text-white">GT-SUPREME Sputter</h3>
-                <p class="text-xs font-mono text-gtTitanium mt-1">Phún xạ kim loại đa lớp · Phản xạ nhiệt mặt trời</p>
-                <p class="mt-4 text-sm text-gtSilver/90 leading-relaxed">
-                  Công nghệ phún xạ kim loại đa lớp trong môi trường chân không giúp phản xạ trực tiếp năng lượng mặt trời ngay từ bề mặt kính, giảm tải nhanh cho hệ thống điều hòa.
-                </p>
-                <ul class="mt-5 pt-4 border-t border-gtBorder space-y-2 text-xs text-gtMuted">
-                  <li>• Tối ưu cho xe sang thường xuyên di chuyển đường dài hoặc đỗ dưới nắng gắt.</li>
-                  <li>• Tư vấn kỹ thuật riêng cho các dòng xe có kính chắn gió phủ kim loại sẵn.</li>
-                </ul>
-              </div>
-              <button type="button" onclick="requestSkuQuote('Phim cách nhiệt GT-SUPREME Sputter (Mở bán 06/2027)')" class="mt-6 w-full py-2.5 px-4 rounded-lg bg-gtElevated hover:bg-white hover:text-[#121212] border border-gtBorder text-white text-xs font-semibold transition-colors">
-                Đăng ký nhận thông báo &amp; Báo giá theo xe
-              </button>
-            </article>
-
-          </div>
-        </div>
-
-        <!-- Mandatory Technical Transparency Footnote -->
-        <div class="mt-8 p-4 rounded-xl bg-[#121212] border border-gtBorder flex items-start gap-3">
-          <span class="font-mono text-xs text-gtTitanium mt-0.5 shrink-0">[TDS]</span>
-          <p class="text-xs text-gtMuted leading-relaxed">
-            <strong class="text-gtSilver font-medium">Nguyên tắc minh bạch thông số:</strong> Thông số VLT/IRR/TSER (đo trên tổ hợp kính thực tế), chỉ số độ bóng GU và báo cáo kiểm định lão hóa tia UV (QUV) được đối chiếu trực tiếp trên tài liệu kỹ thuật (TDS) của từng lô cuộn thương mại trước khi thi công.
-          </p>
-        </div>
-
-      </div>
-    </section>
 
     <!-- =================================================================== -->
     <!-- E. INTERACTIVE VEHICLE & DRIVING HABIT SELECTOR                     -->
@@ -1654,7 +1389,6 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
             </div>
             <div class="gt-studio-links">
               <a class="text-link" id="relevant-case" href="#ho-so-mau">Xem hồ sơ mẫu</a>
-              <a class="text-link" id="gt-view-catalog" href="#danh-muc-gt">Xem mã phim GT</a>
             </div>
             <noscript><p>Bật JavaScript để thử các vị trí dán trên xe.</p></noscript>
           </div>
@@ -3192,7 +2926,7 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
     // INITIALIZE APPLICATION STATE ON LOAD
     // -----------------------------------------------------------------------
     window.addEventListener('DOMContentLoaded', () => {
-      selectPpfSku('ultra85');
+      if (document.getElementById('ppf-sku-list')) selectPpfSku('ultra85');
       updateVehicleRecommendation();
       renderWarrantyResult('GT85-LOT2027A-001');
     });
@@ -3417,7 +3151,7 @@ recommendationNeed.addEventListener('change', () => {
   }
   renderStudio();
 });
-document.querySelector('#gt-view-catalog').addEventListener('click', () => {
+document.querySelector('#gt-view-catalog')?.addEventListener('click', () => {
   switchCatalogTab(state.mode);
 });
 renderStudio();
