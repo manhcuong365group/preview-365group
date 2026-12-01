@@ -11,7 +11,7 @@
 | H1 | Lắp bi gầm Subaru: chọn đèn theo từng dòng xe |
 | dateModified | 2026-12-01 |
 | Schema | CollectionPage, BreadcrumbList, Organization, ItemList (5), FAQPage |
-| SHA-256 index.html | `7376f34ebe432b8078d7f04714cfaf0cab98dab9e7f478fd192e4a84c00afad7` |
+| SHA-256 index.html | `285d6b74d9c4704324460710cf8fc7f2a611c2ac07a16797cfb65804148ef060` |
 | SHA-256 content-src.html | `0d7db5286b3848d200c4c971c8e52ac5f41245607cc90f53a3280f8eef0c51d5` |
 
 ## Sapo (kiêm trả lời nhanh)

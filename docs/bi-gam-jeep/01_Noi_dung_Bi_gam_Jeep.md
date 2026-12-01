@@ -11,7 +11,7 @@
 | H1 | Lắp bi gầm Jeep: chọn đèn theo từng dòng xe |
 | dateModified | 2026-12-01 |
 | Schema | CollectionPage, BreadcrumbList, Organization, ItemList (1), ItemList (2), FAQPage |
-| SHA-256 index.html | `1fbc01ccf7c6f1cec16e2c46ba872271ccf35de57605bb9849c049542261631a` |
+| SHA-256 index.html | `ef0cac7e734141988430bc065acb02e1583029959dd4f3c5fbed4572b31887fe` |
 | SHA-256 content-src.html | `915b341547ea24cc46099e693c96858d85d8cc84e91ee275838ccd6586773bd0` |
 
 ## Sapo (kiêm trả lời nhanh)

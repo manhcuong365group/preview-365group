@@ -11,7 +11,7 @@
 | H1 | Lắp bi gầm Skoda: chọn đèn theo từng dòng xe |
 | dateModified | 2026-12-01 |
 | Schema | CollectionPage, BreadcrumbList, Organization, ItemList (1), FAQPage |
-| SHA-256 index.html | `8a50fdee15eb5a03d780a8dc5d47d877b2b2b69978e62dd09ce69246dd819f91` |
+| SHA-256 index.html | `72e7e219ffbbd878b1a6991bc9c20b91516b218955d6fc46326b6306701abe53` |
 | SHA-256 content-src.html | `b74147e4418a4e6e1c5235f86d146f648be180549e751e6b9d531e457d7c4dfd` |
 
 ## Sapo (kiêm trả lời nhanh)

@@ -11,7 +11,7 @@
 | H1 | Lắp bi gầm Omoda: chọn đèn theo từng dòng xe |
 | dateModified | 2026-12-01 |
 | Schema | CollectionPage, BreadcrumbList, Organization, ItemList (2), FAQPage |
-| SHA-256 index.html | `66b6e8ec3054557fd5183af2f4bc08ecbea10de0d189c371a6ff1d41fbd8b770` |
+| SHA-256 index.html | `9025975f017f373a83f59be4335978288337c0a15fe7cb7207ac2e2882dde4d3` |
 | SHA-256 content-src.html | `c023aab4a2a6c67337683a47a31c260212267b6282490168a1c27cabfe37c5da` |
 
 ## Sapo (kiêm trả lời nhanh)

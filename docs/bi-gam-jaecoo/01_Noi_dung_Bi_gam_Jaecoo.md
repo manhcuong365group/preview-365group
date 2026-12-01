@@ -11,7 +11,7 @@
 | H1 | Lắp bi gầm Jaecoo: chọn đèn theo từng dòng xe |
 | dateModified | 2026-12-01 |
 | Schema | CollectionPage, BreadcrumbList, Organization, ItemList (1), FAQPage |
-| SHA-256 index.html | `be361c1c5252eab4bfbc8d5a9f0e7dd7e883f9aa81c7d5a5352de2fdf2404001` |
+| SHA-256 index.html | `648fbfe492b0bf101073c9d9cd704e0f2ef883a25c888b183a340365fd3660cc` |
 | SHA-256 content-src.html | `0309e3e551a214ae0266f5b56d735bb61be6692a37a441c102d1dd81979cd40e` |
 
 ## Sapo (kiêm trả lời nhanh)
