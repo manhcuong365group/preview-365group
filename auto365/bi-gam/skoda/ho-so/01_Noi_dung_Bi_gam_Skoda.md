@@ -9,10 +9,10 @@
 | Title (65 ký tự) | Bi gầm Skoda: độ đèn gầm theo dòng xe, giá và xe đã làm \| Auto365 |
 | Meta description (152 ký tự) | Độ bi gầm Skoda theo đời xe: chọn bi gầm 2.0/3.0 inch, 1 màu hay 3 màu thay đèn gầm (đèn sương mù) zin; xem xe Skoda đã làm tại Auto365 và nhận báo giá. |
 | H1 | Lắp bi gầm Skoda: chọn đèn theo từng dòng xe |
-| dateModified | 2026-11-28 |
+| dateModified | 2026-12-01 |
 | Schema | CollectionPage, BreadcrumbList, Organization, ItemList (1), FAQPage |
-| SHA-256 index.html | `2b401c800b5a87ff3273c1c22070657259658390f638ef8b32fe757ce616fcde` |
-| SHA-256 content-src.html | `2bd04ea27493bb72e6947b5ee2efdf7cab9414647afa74f9c755a413316db11f` |
+| SHA-256 index.html | `8a50fdee15eb5a03d780a8dc5d47d877b2b2b69978e62dd09ce69246dd819f91` |
+| SHA-256 content-src.html | `b74147e4418a4e6e1c5235f86d146f648be180549e751e6b9d531e457d7c4dfd` |
 
 ## Sapo (kiêm trả lời nhanh)
 

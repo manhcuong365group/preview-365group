@@ -9,10 +9,10 @@
 | Title (65 ký tự) | Bi gầm Lexus: độ đèn gầm theo dòng xe, giá và xe đã làm \| Auto365 |
 | Meta description (152 ký tự) | Độ bi gầm Lexus theo đời xe: chọn bi gầm 2.0/3.0 inch, 1 màu hay 3 màu thay đèn gầm (đèn sương mù) zin; xem xe Lexus đã làm tại Auto365 và nhận báo giá. |
 | H1 | Lắp bi gầm Lexus: chọn đèn theo từng dòng xe |
-| dateModified | 2026-11-28 |
+| dateModified | 2026-12-01 |
 | Schema | CollectionPage, BreadcrumbList, Organization, ItemList (2), ItemList (11), FAQPage |
-| SHA-256 index.html | `516a846d3eedb3ec6dd96c4b7e430bdb839b577bc3ab9d0413e41f9296f0e730` |
-| SHA-256 content-src.html | `0758e06f383996673b95c7ce7142731b1530e08068c3408ac106d94cfee63f2f` |
+| SHA-256 index.html | `081d80ae56b5294d21e7fb1f92e69b087b3ab17a0b6dd0bcb512698343ff7027` |
+| SHA-256 content-src.html | `d0b9e57df5fba46cb2131a95926d4f885938cdc5c932e3b82b6b14ee5630e74e` |
 
 ## Sapo (kiêm trả lời nhanh)
 

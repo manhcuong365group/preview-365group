@@ -9,10 +9,10 @@
 | Title (65 ký tự) | Bi gầm Omoda: độ đèn gầm theo dòng xe, giá và xe đã làm \| Auto365 |
 | Meta description (152 ký tự) | Độ bi gầm Omoda theo đời xe: chọn bi gầm 2.0/3.0 inch, 1 màu hay 3 màu thay đèn gầm (đèn sương mù) zin; xem xe Omoda đã làm tại Auto365 và nhận báo giá. |
 | H1 | Lắp bi gầm Omoda: chọn đèn theo từng dòng xe |
-| dateModified | 2026-11-28 |
+| dateModified | 2026-12-01 |
 | Schema | CollectionPage, BreadcrumbList, Organization, ItemList (2), FAQPage |
-| SHA-256 index.html | `5f7b36efe147458f0443b959383b84ade6c299e9de63f1d82cf727906ca8d30e` |
-| SHA-256 content-src.html | `25b162f6b3bc132fb9ea8c56c30074a6b93626fff7994a16751f43c53f0a2ec6` |
+| SHA-256 index.html | `66b6e8ec3054557fd5183af2f4bc08ecbea10de0d189c371a6ff1d41fbd8b770` |
+| SHA-256 content-src.html | `c023aab4a2a6c67337683a47a31c260212267b6282490168a1c27cabfe37c5da` |
 
 ## Sapo (kiêm trả lời nhanh)
 

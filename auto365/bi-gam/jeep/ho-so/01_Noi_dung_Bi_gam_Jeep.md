@@ -9,10 +9,10 @@
 | Title (64 ký tự) | Bi gầm Jeep: độ đèn gầm theo dòng xe, giá và xe đã làm \| Auto365 |
 | Meta description (150 ký tự) | Độ bi gầm Jeep theo đời xe: chọn bi gầm 2.0/3.0 inch, 1 màu hay 3 màu thay đèn gầm (đèn sương mù) zin; xem xe Jeep đã làm tại Auto365 và nhận báo giá. |
 | H1 | Lắp bi gầm Jeep: chọn đèn theo từng dòng xe |
-| dateModified | 2026-11-28 |
+| dateModified | 2026-12-01 |
 | Schema | CollectionPage, BreadcrumbList, Organization, ItemList (1), ItemList (2), FAQPage |
-| SHA-256 index.html | `6a63a724dab0485165912e49193a876f33fd4b2ab20a1c2f198b481bf5326e59` |
-| SHA-256 content-src.html | `02ad0379b63beced9d1856806ba32dfcf052414b48e131675bf4703c7561e7dd` |
+| SHA-256 index.html | `1fbc01ccf7c6f1cec16e2c46ba872271ccf35de57605bb9849c049542261631a` |
+| SHA-256 content-src.html | `915b341547ea24cc46099e693c96858d85d8cc84e91ee275838ccd6586773bd0` |
 
 ## Sapo (kiêm trả lời nhanh)
 

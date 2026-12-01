@@ -9,10 +9,10 @@
 | Title (69 ký tự) | Bi gầm Lynk & Co: độ đèn gầm theo dòng xe, giá và xe đã làm \| Auto365 |
 | Meta description (160 ký tự) | Độ bi gầm Lynk & Co theo đời xe: chọn bi gầm 2.0/3.0 inch, 1 màu hay 3 màu thay đèn gầm (đèn sương mù) zin; xem xe Lynk & Co đã làm tại Auto365 và nhận báo giá. |
 | H1 | Lắp bi gầm Lynk & Co: chọn đèn theo từng dòng xe |
-| dateModified | 2026-11-28 |
+| dateModified | 2026-12-01 |
 | Schema | CollectionPage, BreadcrumbList, Organization, ItemList (2), FAQPage |
-| SHA-256 index.html | `482f0963c0a52ccdd3722343fe107cb6f5d39e394d8637bcbd8d76bfbe757973` |
-| SHA-256 content-src.html | `5d2a219d125edd39147abc952536444696482aebcf3f4f536694e69f679b9fc6` |
+| SHA-256 index.html | `1a57963c084cc795e6096a23eb914f49d671e469e14ed31d9e45e2917c47dfe1` |
+| SHA-256 content-src.html | `e759f20199a0481294b126f94c6f0a2425c895d43685008bb91e36c6709c7d72` |
 
 ## Sapo (kiêm trả lời nhanh)
 

@@ -9,10 +9,10 @@
 | Title (66 ký tự) | Bi gầm Jaecoo: độ đèn gầm theo dòng xe, giá và xe đã làm \| Auto365 |
 | Meta description (154 ký tự) | Độ bi gầm Jaecoo theo đời xe: chọn bi gầm 2.0/3.0 inch, 1 màu hay 3 màu thay đèn gầm (đèn sương mù) zin; xem xe Jaecoo đã làm tại Auto365 và nhận báo giá. |
 | H1 | Lắp bi gầm Jaecoo: chọn đèn theo từng dòng xe |
-| dateModified | 2026-11-28 |
+| dateModified | 2026-12-01 |
 | Schema | CollectionPage, BreadcrumbList, Organization, ItemList (1), FAQPage |
-| SHA-256 index.html | `863481410fa7cc8dc0d8bbce7f6d6c00d7d4bbbc422cd3dea9926a7e076fd2dd` |
-| SHA-256 content-src.html | `bebc4b9f8947e9d16cc9c2b20fca3bc59ec64fce41bbd9f2f1838bdfd816122c` |
+| SHA-256 index.html | `be361c1c5252eab4bfbc8d5a9f0e7dd7e883f9aa81c7d5a5352de2fdf2404001` |
+| SHA-256 content-src.html | `0309e3e551a214ae0266f5b56d735bb61be6692a37a441c102d1dd81979cd40e` |
 
 ## Sapo (kiêm trả lời nhanh)
 

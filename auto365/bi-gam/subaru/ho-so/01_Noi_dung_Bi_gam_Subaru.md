@@ -9,10 +9,10 @@
 | Title (66 ký tự) | Bi gầm Subaru: độ đèn gầm theo dòng xe, giá và xe đã làm \| Auto365 |
 | Meta description (154 ký tự) | Độ bi gầm Subaru theo đời xe: chọn bi gầm 2.0/3.0 inch, 1 màu hay 3 màu thay đèn gầm (đèn sương mù) zin; xem xe Subaru đã làm tại Auto365 và nhận báo giá. |
 | H1 | Lắp bi gầm Subaru: chọn đèn theo từng dòng xe |
-| dateModified | 2026-11-28 |
+| dateModified | 2026-12-01 |
 | Schema | CollectionPage, BreadcrumbList, Organization, ItemList (5), FAQPage |
-| SHA-256 index.html | `7e95e0b39109caa569869ca3f50d223b8a49d67aa2e734fad13a3f82398abc4c` |
-| SHA-256 content-src.html | `6258946b9c8555c2c6bd415311c20a5af21ab3e850e5f31f187862dd9f5ad4f6` |
+| SHA-256 index.html | `7376f34ebe432b8078d7f04714cfaf0cab98dab9e7f478fd192e4a84c00afad7` |
+| SHA-256 content-src.html | `0d7db5286b3848d200c4c971c8e52ac5f41245607cc90f53a3280f8eef0c51d5` |
 
 ## Sapo (kiêm trả lời nhanh)
 
