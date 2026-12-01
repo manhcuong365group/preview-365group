@@ -7,7 +7,7 @@ const ROOT = path.resolve(import.meta.dirname, '..');
 const BASE = path.join(ROOT, 'auto365/phim-cach-nhiet-o-to');
 const TPL = fs.readFileSync(path.join(BASE, 'vinfast/index.html'), 'utf8').split('\r\n').join('\n');
 const IMGSRC = [path.join(ROOT, 'auto365/bi-gam/theo-hang-xe/hinh')];
-const TODAY = '2026-11-30', TODAY_VN = '30/11/2026', REVIEWED = '2026-11-30';
+const TODAY = '2026-12-01', TODAY_VN = '01/12/2026', REVIEWED = '2026-11-30';
 const casesArg = process.argv.indexOf('--cases');
 const CASES = JSON.parse(fs.readFileSync(casesArg > 0 ? process.argv[casesArg + 1] : path.join(ROOT, 'docs/phim-cach-nhiet-hang-xe/cases.json'), 'utf8'));
 const only = process.argv.slice(2).filter(a => !a.startsWith('--') && !a.endsWith('.json'));
@@ -118,6 +118,42 @@ const BR = {
     ['03', 'L03', 1, 's', 'm-03.webp', '../_src-media/film-models/lynk-co', ['Co 03']],
     ['01', 'L01', 2, 'u', 'm-01.webp', '../_src-media/film-models/lynk-co', ['Co 01']], ['05', 'L05', 2, 'u', 'm-05.webp', '../_src-media/film-models/lynk-co', ['Co 05']], ['06', 'L06', 2, 'u', 'm-06.webp', '../_src-media/film-models/lynk-co', ['Co 06']],
     ['08', 'L08', 2, 'u', 'm-08.webp', '../_src-media/film-models/lynk-co', ['Co 08']], ['09', 'L09', 2, 'u', 'm-09.webp', '../_src-media/film-models/lynk-co', ['Co 09']]] },
+  // 01/12: 8 hãng mới, ảnh designer bi-gam/<hãng>/hinh; hãng chưa đủ ca → mục ca bù ca hãng khác
+  audi: { name: 'Audi', rev: '2026-12-01', def: 'Q5', video: [], dia: ['m-a4.webp', 'm-q5.webp'], diaP: [[[45,35],[62,35],[75,35],[58,29],[90,37]],[[42,33],[67,33],[81,33],[58,25],[91,33]]], cars: [
+    ['A1', 'A1', 1, 's', 'm-a1.webp', 'bi-gam/audi/hinh', ['\\bA1\\b']], ['A3', 'A3', 1, 's', 'm-a3.webp', 'bi-gam/audi/hinh', ['\\bA3\\b']], ['A4', 'A4', 1, 's', 'm-a4.webp', 'bi-gam/audi/hinh', ['\\bA4\\b']], ['A5 Sportback', 'A5', 1, 's', 'm-a5-sportback.webp', 'bi-gam/audi/hinh', ['\\bA5\\b']],
+    ['A6', 'A6', 1, 's', 'm-a6.webp', 'bi-gam/audi/hinh', ['\\bA6\\b']], ['A7 Sportback', 'A7', 1, 's', 'm-a7-sportback.webp', 'bi-gam/audi/hinh', ['\\bA7\\b']], ['A8', 'A8', 1, 's', 'm-a8.webp', 'bi-gam/audi/hinh', ['\\bA8\\b']], ['e-tron GT', 'eTronGT', 1, 's', 'm-e-tron-gt.webp', 'bi-gam/audi/hinh', ['e-?tron GT']],
+    ['TT', 'TT', 1, 'c', 'm-tt.webp', 'bi-gam/audi/hinh', ['\\bTT\\b']], ['R8', 'R8', 1, 'c', 'm-r8.webp', 'bi-gam/audi/hinh', ['\\bR8\\b']],
+    ['Q2', 'Q2', 2, 'u', 'm-q2.webp', 'bi-gam/audi/hinh', ['\\bQ2\\b']], ['Q3', 'Q3', 2, 'u', 'm-q3.webp', 'bi-gam/audi/hinh', ['\\bQ3\\b']], ['Q5', 'Q5', 2, 'u', 'm-q5.webp', 'bi-gam/audi/hinh', ['\\bQ5\\b']], ['Q7', 'Q7', 2, 'u', 'm-q7.webp', 'bi-gam/audi/hinh', ['\\bQ7\\b']],
+    ['Q8', 'Q8', 2, 'u', 'm-q8.webp', 'bi-gam/audi/hinh', ['\\bQ8\\b(?! e-?tron)']], ['e-tron', 'eTron', 2, 'u', 'm-e-tron.webp', 'bi-gam/audi/hinh', ['(?<!Q8 )e-?tron(?! GT)']], ['Q8 e-tron', 'Q8eTron', 2, 'u', 'm-q8-e-tron.webp', 'bi-gam/audi/hinh', ['Q8 e-?tron']]] },
+  byd: { name: 'BYD', rev: '2026-12-01', def: 'Sealion5', video: [], dia: ['m-seal.webp', 'm-sealion-6.webp'], diaP: [[[48,28],[70,28],[82,30],[62,22],[92,33]],[[46,30],[73,28],[85,28],[62,22],[94,33]]], cars: [
+    ['Dolphin', 'Dolphin', 1, 's', 'm-dolphin.webp', 'bi-gam/byd/hinh'], ['Seal', 'Seal', 1, 's', 'm-seal.webp', 'bi-gam/byd/hinh', ['\\bSeal\\b(?! ?5)']], ['Seal 5', 'Seal5', 1, 's', 'm-seal-5.webp', 'bi-gam/byd/hinh', ['\\bSeal ?5']], ['Han', 'Han', 1, 's', 'm-han.webp', 'bi-gam/byd/hinh', ['\\bHan\\b']],
+    ['Atto 2', 'Atto2', 2, 'u', 'm-atto-2.webp', 'bi-gam/byd/hinh', ['Atto ?2']], ['Atto 3', 'Atto3', 2, 'u', 'm-atto-3.webp', 'bi-gam/byd/hinh', ['Atto ?3']],
+    ['Sealion 5', 'Sealion5', 2, 'u', 'm-sealion-5.webp', 'bi-gam/byd/hinh', ['Sealion ?5']], ['Sealion 6', 'Sealion6', 2, 'u', 'm-sealion-6.webp', 'bi-gam/byd/hinh', ['Sealion ?6']], ['Sealion 7', 'Sealion7', 2, 'u', 'm-sealion-7.webp', 'bi-gam/byd/hinh', ['Sealion ?7']],
+    ['M6', 'M6', 2, 'm', 'm-m6.webp', 'bi-gam/byd/hinh', ['\\bM6\\b']]] },
+  isuzu: { name: 'Isuzu', rev: '2026-12-01', def: 'MUX', video: [], dia: ['m-mu-x.webp', 'm-mu-x.webp'], diaP: [[[44,33],[67,32],[83,30],[60,22],[94,33]],[[44,33],[67,32],[83,30],[60,22],[94,33]]], cars: [
+    ['mu-X', 'MUX', 2, 'u', 'm-mu-x.webp', 'bi-gam/isuzu/hinh', ['mu-?X']], ['mu-7', 'MU7', 2, 'u', 'm-mu-7.webp', 'bi-gam/isuzu/hinh', ['mu-?7']], ['Trooper', 'Trooper', 2, 'u', 'm-trooper.webp', 'bi-gam/isuzu/hinh'],
+    ['Hi-Lander', 'HiLander', 2, 'm', 'm-hi-lander.webp', 'bi-gam/isuzu/hinh', ['Hi-?Lander']], ['D-Max', 'DMax', 2, 'p', 'm-d-max.webp', 'bi-gam/isuzu/hinh', ['D-?Max']]] },
+  'land-rover': { name: 'Land Rover', rev: '2026-12-01', urlRx: 'land-rover|range-rover', def: 'RangeRover', video: [], dia: ['m-range-rover.webp', 'm-range-rover.webp'], diaP: [[[48,33],[63,35],[79,35],[67,23],[96,33]],[[48,33],[63,35],[79,35],[67,23],[96,33]]], cars: [
+    ['Range Rover', 'RangeRover', 2, 'u', 'm-range-rover.webp', 'bi-gam/land-rover/hinh', ['Range Rover(?! (Sport|Velar|Evoque))']], ['Range Rover Sport', 'RRSport', 2, 'u', 'm-range-rover-sport.webp', 'bi-gam/land-rover/hinh', ['Range Rover Sport']],
+    ['Range Rover Velar', 'Velar', 2, 'u', 'm-range-rover-velar.webp', 'bi-gam/land-rover/hinh', ['Velar']], ['Range Rover Evoque', 'Evoque', 2, 'u', 'm-range-rover-evoque.webp', 'bi-gam/land-rover/hinh', ['Evoque']],
+    ['Defender', 'Defender', 2, 'u', 'm-defender.webp', 'bi-gam/land-rover/hinh'], ['Discovery', 'Discovery', 2, 'u', 'm-discovery.webp', 'bi-gam/land-rover/hinh', ['Discovery(?! Sport)']], ['Discovery Sport', 'DiscoverySport', 2, 'u', 'm-discovery-sport.webp', 'bi-gam/land-rover/hinh', ['Discovery Sport']],
+    ['Freelander', 'Freelander', 2, 'u', 'm-freelander.webp', 'bi-gam/land-rover/hinh']] },
+  nissan: { name: 'Nissan', rev: '2026-12-01', def: 'Almera', video: [], dia: ['m-almera.webp', 'm-x-trail.webp'], diaP: [[[35,38],[48,38],[65,38],[56,30],[83,42]],[[31,40],[46,38],[67,38],[58,30],[85,42]]], cars: [
+    ['Almera', 'Almera', 1, 's', 'm-almera.webp', 'bi-gam/nissan/hinh'], ['Sunny', 'Sunny', 1, 's', 'm-sunny.webp', 'bi-gam/nissan/hinh'], ['Sylphy', 'Sylphy', 1, 's', 'm-sylphy.webp', 'bi-gam/nissan/hinh'], ['Teana', 'Teana', 1, 's', 'm-teana.webp', 'bi-gam/nissan/hinh'], ['Tiida', 'Tiida', 1, 's', 'm-tiida.webp', 'bi-gam/nissan/hinh'],
+    ['Kicks', 'Kicks', 2, 'u', 'm-kicks.webp', 'bi-gam/nissan/hinh'], ['Juke', 'Juke', 2, 'u', 'm-juke.webp', 'bi-gam/nissan/hinh'], ['Qashqai', 'Qashqai', 2, 'u', 'm-qashqai.webp', 'bi-gam/nissan/hinh'], ['X-Trail', 'XTrail', 2, 'u', 'm-x-trail.webp', 'bi-gam/nissan/hinh', ['X-?Trail']],
+    ['Terra', 'Terra', 2, 'u', 'm-terra.webp', 'bi-gam/nissan/hinh'], ['Murano', 'Murano', 2, 'u', 'm-murano.webp', 'bi-gam/nissan/hinh'], ['Pathfinder', 'Pathfinder', 2, 'u', 'm-pathfinder.webp', 'bi-gam/nissan/hinh'], ['Patrol', 'Patrol', 2, 'u', 'm-patrol.webp', 'bi-gam/nissan/hinh'],
+    ['Livina', 'Livina', 2, 'm', 'm-livina.webp', 'bi-gam/nissan/hinh', ['(?<!Grand )Livina']], ['Grand Livina', 'GrandLivina', 2, 'm', 'm-grand-livina.webp', 'bi-gam/nissan/hinh'], ['Urvan', 'Urvan', 2, 'm', 'm-urvan.webp', 'bi-gam/nissan/hinh'],
+    ['Navara', 'Navara', 2, 'p', 'm-navara.webp', 'bi-gam/nissan/hinh']] },
+  chevrolet: { name: 'Chevrolet', rev: '2026-12-01', def: 'Trailblazer', video: [], dia: ['m-cruze.webp', 'm-trailblazer.webp'], diaP: [[[44,30],[67,30],[77,32],[60,23],[85,33]],[[42,30],[65,30],[75,30],[58,23],[83,32]]], cars: [
+    ['Spark', 'Spark', 1, 's', 'm-spark.webp', 'bi-gam/chevrolet/hinh'], ['Matiz', 'Matiz', 1, 's', 'm-matiz.webp', 'bi-gam/chevrolet/hinh'], ['Aveo', 'Aveo', 1, 's', 'm-aveo.webp', 'bi-gam/chevrolet/hinh'], ['Cruze', 'Cruze', 1, 's', 'm-cruze.webp', 'bi-gam/chevrolet/hinh'], ['Lacetti', 'Lacetti', 1, 's', 'm-lacetti.webp', 'bi-gam/chevrolet/hinh'],
+    ['Trax', 'Trax', 2, 'u', 'm-trax.webp', 'bi-gam/chevrolet/hinh'], ['Captiva', 'Captiva', 2, 'u', 'm-captiva.webp', 'bi-gam/chevrolet/hinh'], ['Trailblazer', 'Trailblazer', 2, 'u', 'm-trailblazer.webp', 'bi-gam/chevrolet/hinh'],
+    ['Vivant', 'Vivant', 2, 'm', 'm-vivant.webp', 'bi-gam/chevrolet/hinh'], ['Orlando', 'Orlando', 2, 'm', 'm-orlando.webp', 'bi-gam/chevrolet/hinh'], ['Colorado', 'Colorado', 2, 'p', 'm-colorado.webp', 'bi-gam/chevrolet/hinh']] },
+  skoda: { name: 'Skoda', rev: '2026-12-01', def: 'Kodiaq', video: [], dia: ['m-octavia.webp', 'm-kodiaq.webp'], diaP: [[[44,33],[67,32],[79,33],[60,25],[88,37]],[[44,33],[69,32],[81,33],[58,25],[91,37]]], cars: [
+    ['Slavia', 'Slavia', 1, 's', 'm-slavia.webp', 'bi-gam/skoda/hinh'], ['Octavia', 'Octavia', 1, 's', 'm-octavia.webp', 'bi-gam/skoda/hinh'],
+    ['Kushaq', 'Kushaq', 2, 'u', 'm-kushaq.webp', 'bi-gam/skoda/hinh'], ['Karoq', 'Karoq', 2, 'u', 'm-karoq.webp', 'bi-gam/skoda/hinh'], ['Kodiaq', 'Kodiaq', 2, 'u', 'm-kodiaq.webp', 'bi-gam/skoda/hinh']] },
+  omoda: { name: 'Omoda', rev: '2026-12-01', def: 'C5', video: [], dia: ['m-s5.webp', 'm-c5.webp'], diaP: [[[46,35],[67,33],[79,35],[62,27],[88,38]],[[46,35],[69,33],[81,35],[62,27],[90,38]]], cars: [
+    ['S5', 'S5', 1, 's', 'm-s5.webp', 'bi-gam/omoda/hinh', ['\\bS5\\b']],
+    ['C5', 'C5', 2, 'u', 'm-c5.webp', 'bi-gam/omoda/hinh', ['\\bC5\\b']], ['E5', 'E5', 2, 'u', 'm-e5.webp', 'bi-gam/omoda/hinh', ['\\bE5\\b']], ['C7', 'C7', 2, 'u', 'm-c7.webp', 'bi-gam/omoda/hinh', ['\\bC7\\b']]] },
 };
 
 const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
@@ -140,6 +176,14 @@ function kindOf(u, t) {
   return 'tt';
 }
 
+function caseList(slug, B) {
+  const rx = c => new RegExp('(' + (c[6] || [c[0].replace(/ /g, ' ?')]).join('|') + ')', 'i');
+  return CASES.filter(o => new RegExp(B.urlRx || slug, 'i').test(o.u)).map(o => {
+    const t = dec(o.t).replace(/\s*\|\s*Auto365$/, ''), car = B.cars.find(c => rx(c).test(t) || rx(c).test(o.u.replace(/-/g, ' ')));
+    return car && { u: o.u, t, img: o.img, d: o.d.slice(0, 10), car, brand: B.name, k: kindOf(o.u, t), f: filmOf(t) };
+  }).filter(Boolean).sort((a, b) => b.d.localeCompare(a.d));
+}
+
 for (const [slug, B] of Object.entries(BR)) {
   if (only.length && !only.includes(slug)) continue;
   const N = B.name, out = path.join(BASE, slug), hm = path.join(out, 'hinh/m');
@@ -151,20 +195,18 @@ for (const [slug, B] of Object.entries(BR)) {
   for (const d of B.dia) if (!fs.existsSync(path.join(hm, d))) throw new Error('Thiếu ảnh sơ đồ ' + d);
 
   // ---- case ----
-  const rx = c => new RegExp('(' + (c[6] || [c[0].replace(/ /g, ' ?')]).join('|') + ')', 'i');
-  const list = CASES.filter(o => new RegExp(B.urlRx || slug, 'i').test(o.u)).map(o => {
-    const t = dec(o.t).replace(/\s*\|\s*Auto365$/, ''), car = B.cars.find(c => rx(c).test(t) || rx(c).test(o.u.replace(/-/g, ' ')));
-    return car && { u: o.u, t, img: o.img, d: o.d.slice(0, 10), car, k: kindOf(o.u, t), f: filmOf(t) };
-  }).filter(Boolean).sort((a, b) => b.d.localeCompare(a.d));
-  const KL = { tt: ['Xe thực tế', ''], tv: ['Tư vấn theo xe', ' vf-case__k--g'], cn: ['Cẩm nang', ' vf-case__k--g'] };
-  const cardsHtml = list.map(o => {
-    const loai = o.f || (o.k === 'tv' ? 'Phim 3M' : 'Phim 3M'), em = o.k === 'tv' && !o.f ? '6 gói phim 3M' : loai, dd = o.d.split('-').reverse().join('/');
-    return `  <a class="vf-case"${o.k !== 'tt' ? ' data-tv="1"' : ''} data-m="${o.car[1]}" data-loai="${loai}" href="${o.u}" target="_blank" rel="noopener"><span class="vf-case__img"><img src="${o.img}" alt="${esc(o.t)}" loading="lazy" width="800" height="450"></span><span class="vf-case__b"><span class="vf-case__xe">${N} ${o.car[0]}</span><span class="vf-case__t">${esc(o.t)}</span><span class="vf-case__f"><time datetime="${o.d}">${dd}</time><strong>Xem chi tiết →</strong></span></span></a>\n`;
+  const list = caseList(slug, B);
+  // 01/12: hãng ít/chưa có ca thực tế → bù bằng ca đã thi công của hãng khác (ghi đúng tên xe), mục đổi tên "Xe thực tế đã thi công tại Auto365"
+  const nOwnTT = list.filter(o => o.k === 'tt').length;
+  const fill = nOwnTT >= 3 ? [] : Object.entries(BR).filter(([s2]) => s2 !== slug).flatMap(([s2, B2]) => caseList(s2, B2).filter(o => o.k === 'tt')).sort((a, b) => b.d.localeCompare(a.d)).slice(0, 6 - nOwnTT);
+  const cardsHtml = list.concat(fill).map(o => {
+    const loai = o.f || 'Phim 3M', dd = o.d.split('-').reverse().join('/'), other = o.brand !== N;
+    return `  <a class="vf-case"${o.k !== 'tt' ? ' data-tv="1"' : ''} data-m="${other ? 'x-' + o.car[1] : o.car[1]}" data-loai="${loai}" href="${o.u}" target="_blank" rel="noopener"><span class="vf-case__img"><img src="${o.img}" alt="${esc(o.t)}" loading="lazy" width="800" height="450"></span><span class="vf-case__b"><span class="vf-case__xe">${o.brand} ${o.car[0]}</span><span class="vf-case__t">${esc(o.t)}</span><span class="vf-case__f"><time datetime="${o.d}">${dd}</time><strong>Xem chi tiết →</strong></span></span></a>\n`;
   }).join('');
   const caseCars = B.cars.filter(c => list.some(o => o.car === c));
-  const loais = [...new Set(list.map(o => o.f || 'Phim 3M'))].sort();
+  const loais = [...new Set(list.concat(fill).map(o => o.f || 'Phim 3M'))].sort();
   const TV = {}; for (const o of list.slice().reverse()) if (o.k === 'tv') TV[o.car[0]] = o.u;
-  const hero = list.find(o => o.k === 'tt') || list[0];
+  const hero = list.find(o => o.k === 'tt') || list[0] || fill[0];
 
   const mini = B.cars.filter(c => c[2] === 0).map(c => c[0]), sedan = B.cars.filter(c => c[2] === 1).map(c => c[0]), suv = B.cars.filter(c => c[2] === 2).map(c => c[0]);
   const lowP = mini.length ? 5.9 : sedan.length ? 7.9 : 9.5;
@@ -239,6 +281,12 @@ for (const [slug, B] of Object.entries(BR)) {
   if (/không chứa lớp kim loại/.test(h)) console.warn(slug, 'CÒN câu kim loại cũ');
   // V2.3 P2 30/11: bộ lọc là nhóm nút (aria-pressed), không phải tablist
   h = h.replace('<div class="vf-tabs" role="tablist" aria-label="Lọc dòng xe">', '<div class="vf-tabs" role="group" aria-label="Lọc dòng xe">');
+  if (fill.length) {
+    h = h.replace(/<h2 class="vf-h2">Xe <em>[^<]*<\/em> đã dán phim tại Auto365 và tư vấn theo xe<\/h2>/, '<h2 class="vf-h2">Xe thực tế đã thi công tại <em>Auto365</em></h2>');
+    if (!/Xe thực tế đã thi công tại <em>Auto365/.test(h)) console.warn(slug, 'không đổi được tiêu đề mục ca');
+    if (!caseCars.length) h = h.replace('<div class="vf-cx-f"><span>Dòng xe:</span>', '<div class="vf-cx-f" hidden><span>Dòng xe:</span>').replace('.vf-cx-f{display:flex;', '.vf-cx-f[hidden]{display:none}\n.vf-cx-f{display:flex;');
+    h = rep(h, "' hồ sơ " + N + "'+(F.m?", "' hồ sơ'+(F.m?");
+  }
   fs.writeFileSync(path.join(out, 'index.html'), h);
-  console.log(slug, 'xe', B.cars.length, 'case', list.length, '(tt', list.filter(o => o.k === 'tt').length + ')', 'TV', Object.keys(TV).length);
+  console.log(slug, 'xe', B.cars.length, 'bù', fill.length, 'case', list.length, '(tt', list.filter(o => o.k === 'tt').length + ')', 'TV', Object.keys(TV).length);
 }
