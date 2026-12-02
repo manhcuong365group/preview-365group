@@ -202,7 +202,7 @@ footer a{color:#cfd3da}
 .fm-form{display:grid;grid-template-columns:1.3fr 1fr 1fr auto;gap:12px;align-items:end}
 .fm-form label{display:block;font-size:12px;color:#aeb3bc;font-weight:600;margin-bottom:6px}
 .fm-form select{width:100%;height:46px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:#1a1c22;color:#fff;padding:0 12px;font-family:inherit;font-size:14px}
-.fm-res{display:none;margin-top:16px;background:#fff;color:var(--ink);border-radius:16px;padding:16px 18px}
+.fm-res{display:none;grid-column:1/-1;background:var(--soft);color:var(--ink);border-radius:12px;padding:14px 16px}
 .fm-res.show{display:block}
 .fm-res h3{margin:0 0 10px;font-size:17px}
 .fm-out{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px}
@@ -311,6 +311,11 @@ table.cmp{min-width:720px}table.cmp th,table.cmp td{text-align:left;vertical-ali
 .rv-i h3{font-size:14.5px;margin:12px 0 6px}.rv-i p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.55}
 @media(max-width:900px){.fit5{grid-template-columns:repeat(3,1fr)}.rv{grid-template-columns:1fr}.rv-list{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){.fit5,.rv-list{display:grid!important;grid-template-columns:none!important;grid-auto-flow:column;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 10px}.fit5>*,.rv-list>*{scroll-snap-align:start}}
+.quote .box{grid-template-columns:220px 1.3fr 1fr 1fr auto}.quote h2{font-size:18px}
+.vpl-list{max-height:none}
+.fm-res .fm-out div{background:#fff;border:1px solid var(--line)}
+@media(max-width:900px){.quote .box{grid-template-columns:1fr 1fr}.quote .box h2,.quote .box .go{grid-column:1/-1}}
+@media(max-width:640px){.quote .box{grid-template-columns:1fr}.fm-out{grid-template-columns:1fr}.fm-acts .btn{flex:1 1 100%}}
 </style>
 </head>
 <body>
@@ -363,16 +368,22 @@ table.cmp{min-width:720px}table.cmp th,table.cmp td{text-align:left;vertical-ali
 
 <div class="quote" id="bao-gia-nhanh">
  <div class="wrap">
-  <form class="box" id="quick-quote" onsubmit="return false">
-   <h2>Ước tính giá nhanh theo xe</h2>
-   <div><label for="q-group">Nhóm xe</label>
-    <select id="q-group"><option value="mini">Minicar</option><option value="sedan" selected>Sedan</option><option value="suv">SUV / MPV</option></select></div>
-   <div><label for="q-pos">Vị trí dán</label>
-    <select id="q-pos"><option value="all">Toàn xe</option><option value="lai">Kính lái</option><option value="suon">Kính sườn (1 cặp)</option><option value="sau">Kính sau</option><option value="troi">Cửa sổ trời nhỏ</option></select></div>
-   <div><label for="q-code" id="q-code-lb">Mã kính lái</label>
-    <select id="q-code"><option value="60">CR BLK 60</option><option value="50" selected>CR BLK 50</option><option value="40">CR BLK 40</option></select></div>
-   <button class="btn btn-red go" type="submit" id="q-go">Xem giá</button>
-   <div class="quote-out" id="q-out" aria-live="polite"></div>
+  <form class="box" id="fm-form" onsubmit="return false">
+   <h2 id="filmmatch">Gợi ý cấu hình &amp; giá theo nhu cầu</h2>
+   <div><label for="fm-need">Nhu cầu chính</label>
+    <select id="fm-need">
+     <option value="balance">Cân bằng độ sáng và chống nóng</option>
+     <option value="bright">Ưu tiên kính lái sáng</option>
+     <option value="glare">Ưu tiên giảm chói kính lái</option>
+     <option value="privacy">Riêng tư khoang sau</option>
+     <option value="unsure">Chưa biết chọn gì</option>
+    </select></div>
+   <div><label for="fm-car">Nhóm xe</label>
+    <select id="fm-car"><option value="mini">Minicar</option><option value="sedan" selected>Sedan</option><option value="suv">SUV / MPV</option></select></div>
+   <div><label for="fm-roof">Cửa sổ trời</label>
+    <select id="fm-roof"><option value="no">Không có</option><option value="small">Cửa sổ trời nhỏ</option><option value="pano">Panorama</option></select></div>
+   <button class="btn btn-red go" type="submit" id="fm-go">Xem gợi ý</button>
+   <div class="fm-res" id="fm-res" aria-live="polite"></div>
   </form>
  </div>
 </div>
@@ -473,26 +484,6 @@ table.cmp{min-width:720px}table.cmp th,table.cmp td{text-align:left;vertical-ali
    <blockquote><p>Trước khi dán CR BLK, khách nên kiểm tra và test phim trước: ngồi ghế lái xem mẫu ngay trên kính xe mình, thử độ sáng, độ mát rồi mới chốt mã. Dán xong thì tra e-Warranty để chắc chắn đúng mã từng kính.</p></blockquote>
    <div class="xp-by"><img src="https://auto365.vn/uploads/images/pages/auto365vn-anh-hoang-2jpg-img_6a3bb853249d55.69742047_auto365vn.jpg.webp" alt="Đặng Minh Hoàng" width="52" height="52" loading="lazy"><div><b>Đặng Minh Hoàng</b><span>Giám đốc điều hành 3M Pro Shop &amp; 3M Training Center</span></div></div>
   </aside>
-  <div class="fm" id="filmmatch" style="margin-top:16px">
-   <h2>Chọn nhu cầu, xem cấu hình CR BLK phù hợp</h2>
-   <p>Gợi ý ban đầu theo nhu cầu bạn chọn; mã cuối cùng chốt sau khi kỹ thuật viên cho xem mẫu trên xe.</p>
-   <form class="fm-form" id="fm-form" onsubmit="return false">
-    <div><label for="fm-need">Nhu cầu chính</label>
-     <select id="fm-need">
-      <option value="balance">Cân bằng độ sáng và chống nóng</option>
-      <option value="bright">Ưu tiên kính lái sáng</option>
-      <option value="glare">Ưu tiên giảm chói kính lái</option>
-      <option value="privacy">Riêng tư khoang sau</option>
-      <option value="unsure">Chưa biết chọn gì</option>
-     </select></div>
-    <div><label for="fm-car">Nhóm xe</label>
-     <select id="fm-car"><option value="mini">Minicar</option><option value="sedan" selected>Sedan</option><option value="suv">SUV / MPV</option></select></div>
-    <div><label for="fm-roof">Cửa sổ trời</label>
-     <select id="fm-roof"><option value="no">Không có</option><option value="small">Cửa sổ trời nhỏ</option><option value="pano">Panorama</option></select></div>
-    <button class="btn btn-red" id="fm-go" type="submit">Xem gợi ý</button>
-   </form>
-   <div class="fm-res" id="fm-res" aria-live="polite"></div>
-  </div>
  </div>
 </section>
 
@@ -550,10 +541,6 @@ table.cmp{min-width:720px}table.cmp th,table.cmp td{text-align:left;vertical-ali
     <li><button type="button" class="vpl-item" data-id="vg4tiT4t8eE" data-t="Mazda CX-8 dán phim 3M Crystalline CR BLK"><img src="https://i.ytimg.com/vi/vg4tiT4t8eE/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span>Mazda CX-8 dán phim 3M Crystalline CR BLK</span></button></li>
     <li><button type="button" class="vpl-item" data-id="Bu-T0h1ND3s" data-t="VinFast VF7 dán CR BLK 40 và CR BLK 15"><img src="https://i.ytimg.com/vi/Bu-T0h1ND3s/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span>VinFast VF7 dán CR BLK 40 và CR BLK 15</span></button></li>
     <li><button type="button" class="vpl-item" data-id="Qq_DXAv24qw" data-t="Review mã CR BLK 50 trên Toyota Camry"><img src="https://i.ytimg.com/vi/Qq_DXAv24qw/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span>Review mã CR BLK 50 trên Toyota Camry</span></button></li>
-    <li><button type="button" class="vpl-item" data-id="sFAEW-fShOA" data-t="Dán 3M CR BLK Pro cho Volvo"><img src="https://i.ytimg.com/vi/sFAEW-fShOA/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span>Dán 3M CR BLK Pro cho Volvo</span></button></li>
-    <li><button type="button" class="vpl-item" data-id="QNTRoh-TDqU" data-t="Vì sao phim cản 99% UV vẫn nóng? Sự thật về TSER"><img src="https://i.ytimg.com/vi/QNTRoh-TDqU/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span>Vì sao phim cản 99% UV vẫn nóng? Sự thật về TSER</span></button></li>
-    <li><button type="button" class="vpl-item" data-id="_FCazgy4eCg" data-t="Phim 3M giả gây chói lóa và cách phân biệt"><img src="https://i.ytimg.com/vi/_FCazgy4eCg/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span>Phim 3M giả gây chói lóa và cách phân biệt</span></button></li>
-    <li><button type="button" class="vpl-item" data-id="jUgCQLpy42E" data-t="3M Pro Shop tại trụ sở chính Auto365"><img src="https://i.ytimg.com/vi/jUgCQLpy42E/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span>3M Pro Shop tại trụ sở chính Auto365</span></button></li>
    </ol>
   </div>
  </div>
@@ -821,27 +808,6 @@ table.cmp{min-width:720px}table.cmp th,table.cmp td{text-align:left;vertical-ali
  var full={mini:12200000,sedan:14800000,suv:17600000};
  var lai={'60':5700000,'50':5700000,'40':6500000};
  var fmt=function(n){return n.toLocaleString('vi-VN')+'đ'};
- var out=document.getElementById('q-out');
- document.getElementById('quick-quote').addEventListener('submit',function(){
-  calc();});
- var pro={mini:12900000,sedan:15500000,suv:18300000};
- var OPT={all:[['std','Gói CR BLK (60/50 + 35/15)'],['pro','Gói CR BLK Pro (40 + 35/15)']],lai:[['60','CR BLK 60'],['50','CR BLK 50'],['40','CR BLK 40']],side:[['35','CR BLK 35'],['15','CR BLK 15']]};
- var LB={all:'Gói',lai:'Mã kính lái',side:'Mã phim'};
- function setOpts(){var p=document.getElementById('q-pos').value,k=(p==='all'||p==='lai')?p:'side',sel=document.getElementById('q-code');
-  document.getElementById('q-code-lb').textContent=LB[k];sel.innerHTML=OPT[k].map(function(o){return '<option value="'+o[0]+'">'+o[1]+'</option>'}).join('');if(k==='lai')sel.value='50';}
- setOpts();
- document.getElementById('q-pos').addEventListener('change',function(){setOpts();if(out.classList.contains('show'))calc();});
- ['q-group','q-code'].forEach(function(id){document.getElementById(id).addEventListener('change',function(){if(out.classList.contains('show'))calc();});});
- function calc(){
-  var g=document.getElementById('q-group').value,p=document.getElementById('q-pos').value,c=document.getElementById('q-code').value,t;
-  if(p==='all')t=(c==='pro'?'Toàn xe CR BLK Pro (':'Toàn xe CR BLK (')+document.getElementById('q-group').selectedOptions[0].text+'): <b>'+fmt((c==='pro'?pro:full)[g])+'</b>';
-  else if(p==='lai')t='Kính lái CR BLK '+c+': <b>'+fmt(lai[c])+'</b>';
-  else if(p==='suon')t='Kính sườn CR BLK '+c+' (1 cặp): <b>'+fmt(2600000)+'</b>';
-  else if(p==='sau')t='Kính sau CR BLK '+c+': <b>'+fmt(4100000)+'</b>';
-  else t='Cửa sổ trời nhỏ CR BLK '+c+': <b>'+fmt(1300000)+'</b> (panorama tính bằng 1 kính lái)';
-  out.innerHTML=t+'<br><span style="font-size:12.5px;color:#5d6470">Giá niêm yết; cấu hình cuối chốt sau khi xem mẫu trên xe.</span> <a href="#dat-lich" style="color:#b3121f;font-weight:700">Đặt lịch →</a>';
-  out.classList.add('show');
- }
  var FM={
   balance:{lai:'50',front:'35',back:'35',why:'CR BLK 50 cân bằng độ sáng và giảm chói cho kính lái; CR BLK 35 cho thân xe giữ ngoại hình đồng màu.'},
   bright:{lai:'60',front:'35',back:'35',why:'CR BLK 60 là mã sáng nhất cho kính lái (VLT 57%); thân xe dùng CR BLK 35.'},
@@ -867,7 +833,6 @@ table.cmp{min-width:720px}table.cmp th,table.cmp td{text-align:left;vertical-ali
  });
  document.getElementById('cf-more').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')!=='true';document.querySelectorAll('.cf-x').forEach(function(x){x.hidden=!o});this.setAttribute('aria-expanded',o);this.textContent=o?'Thu gọn':'+10 hãng';});
  document.querySelectorAll('.cf-b').forEach(function(b){b.addEventListener('click',function(){var br=b.dataset.brand,n=0;
-  document.getElementById('cf-more').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')!=='true';document.querySelectorAll('.cf-x').forEach(function(x){x.hidden=!o});this.setAttribute('aria-expanded',o);this.textContent=o?'Thu gọn':'+10 hãng';});
  document.querySelectorAll('.cf-b').forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)});
   document.querySelectorAll('#cc-rail .cc').forEach(function(c){var show=!br||c.dataset.brand===br;c.hidden=!show;if(show)n++});
   document.getElementById('cf-n').textContent='Hiển thị '+n+' hồ sơ xe thực tế';document.getElementById('cc-rail').scrollLeft=0;})});
@@ -876,9 +841,7 @@ table.cmp{min-width:720px}table.cmp th,table.cmp td{text-align:left;vertical-ali
   var y=document.getElementById('vpl-yt');y.dataset.id=it.dataset.id;y.setAttribute('aria-label','Phát video: '+it.dataset.t);
   y.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+it.dataset.id+'?autoplay=1" title="'+it.dataset.t+'" allow="autoplay; encrypted-media" allowfullscreen></iframe>';
   document.getElementById('vpl-now').textContent=it.dataset.t;
-  document.getElementById('cf-more').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')!=='true';document.querySelectorAll('.cf-x').forEach(function(x){x.hidden=!o});this.setAttribute('aria-expanded',o);this.textContent=o?'Thu gọn':'+10 hãng';});
  document.querySelectorAll('.cf-b').forEach(function(b){b.addEventListener('click',function(){var br=b.dataset.brand,n=0;
-  document.getElementById('cf-more').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')!=='true';document.querySelectorAll('.cf-x').forEach(function(x){x.hidden=!o});this.setAttribute('aria-expanded',o);this.textContent=o?'Thu gọn':'+10 hãng';});
  document.querySelectorAll('.cf-b').forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)});
   document.querySelectorAll('#cc-rail .cc').forEach(function(c){var show=!br||c.dataset.brand===br;c.hidden=!show;if(show)n++});
   document.getElementById('cf-n').textContent='Hiển thị '+n+' hồ sơ xe thực tế';document.getElementById('cc-rail').scrollLeft=0;})});
