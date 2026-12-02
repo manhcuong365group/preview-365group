@@ -1430,19 +1430,25 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
     <!-- =================================================================== -->
     <!-- G. SUPPORT, E-WARRANTY TRACEABILITY & PRE-LAUNCH PILOT CENTER       -->
     <!-- BANNER: GIA NHẬP ĐẠI LÝ ỦY QUYỀN -->
-    <aside id="gia-nhap-dai-ly" aria-label="Gia nhập đại lý ủy quyền" class="border-b border-gtBorder" style="background:linear-gradient(90deg,#16171A 0%,#1E2024 50%,#16171A 100%)">
+    <aside id="gia-nhap-dai-ly" aria-label="Gia nhập đại lý ủy quyền" class="gt-join-band border-b border-gtBorder">
       <style>
-        .gt-join{display:flex;flex-direction:column;gap:14px;padding:22px 0}
-        @media(min-width:768px){.gt-join{flex-direction:row;align-items:center;justify-content:space-between;gap:24px}}
-        .gt-join-title{color:#fff;font-weight:700;font-size:18px;letter-spacing:-.01em;margin:0}
-        .gt-join-sub{font-size:13px;line-height:1.55;margin:4px 0 0}
-        .gt-join-btn{white-space:nowrap}
+        .gt-join-band{position:relative;overflow:hidden;background:#0B0C0E url('hinh/studio-car.webp') center 60%/cover no-repeat}
+        .gt-join-band:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,9,11,.94) 0%,rgba(8,9,11,.78) 50%,rgba(8,9,11,.55) 100%)}
+        .gt-join{position:relative;display:flex;flex-direction:column;gap:16px;padding:34px 0}
+        @media(min-width:768px){.gt-join{flex-direction:row;align-items:center;justify-content:space-between;gap:32px;min-height:180px;padding:0}}
+        .gt-join-kicker{font-family:ui-monospace,monospace;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#C9CDD2;margin:0 0 8px}
+        .gt-join-title{color:#fff;font-weight:800;font-size:22px;letter-spacing:-.02em;line-height:1.2;margin:0}
+        @media(min-width:1024px){.gt-join-title{font-size:28px}}
+        .gt-join-sub{font-size:13.5px;line-height:1.6;margin:8px 0 0;max-width:620px;color:rgba(230,232,235,.78)}
+        .gt-join-btn{white-space:nowrap;align-self:flex-start}
+        @media(min-width:768px){.gt-join-btn{align-self:center}}
       </style>
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
         <div class="gt-join">
           <div>
+            <p class="gt-join-kicker">Authorized Dealer Program</p>
             <p class="gt-join-title">Gia nhập mạng lưới đại lý ủy quyền GRANTURISMO</p>
-            <p class="gt-join-sub text-gtMuted">Dành cho xưởng dán phim, PPF và detailing: đào tạo kỹ thuật, bộ mẫu B2B Sample Kit và hệ thống E-Warranty cho khách hàng của đại lý.</p>
+            <p class="gt-join-sub">Dành cho xưởng dán phim, PPF và detailing: đào tạo kỹ thuật, bộ mẫu B2B Sample Kit và hệ thống E-Warranty cho khách hàng của đại lý.</p>
           </div>
           <button type="button" onclick="openLeadModal('b2b')" class="gt-join-btn inline-flex items-center justify-center px-6 py-3 rounded-lg bg-white hover:bg-gtSilver text-[#121212] font-semibold text-sm transition-colors">Đăng ký gia nhập →</button>
         </div>
