@@ -128,3 +128,4 @@ Bản kiểm mới: SHA-256 `31540759edf5655adda01e34162eecce0fc7bb511964d753c7c
 - Anh Nguyễn Quang Đạo đã ký xác nhận danh sách 213 dòng (`danh-sach-213-dong-can-bo-sung-nguon.csv`); 12/12 tiêu chí PASS/ĐÓNG, CB1–CB7 ĐÃ ĐÓNG, điều kiện còn mở: 0.
 - CB2 giữ giới hạn tra cứu: 5 dòng † (cb-029/034/044/045/195) giữ nguyên trên trang.
 - Bản trang tại thời điểm đóng: SHA-256 `31540759edf5655adda01e34162eecce0fc7bb511964d753c7ca8ce7e0f699e8`. Giá trị mã bóng và các trường nguồn trong CSV giữ nguyên để truy vết.
+- Xác nhận 02/12/2026 (người phụ trách): bản có chữ ký của anh Nguyễn Quang Đạo đã được sếp và reviewer duyệt. Hồ sơ đóng toàn bộ.
