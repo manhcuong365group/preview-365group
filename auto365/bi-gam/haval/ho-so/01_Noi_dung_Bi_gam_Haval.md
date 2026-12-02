@@ -9,10 +9,10 @@
 | Title (64 ký tự) | Bi gầm Haval: độ đèn gầm theo dòng xe, giá và cách lắp \| Auto365 |
 | Meta description (168 ký tự) | Độ bi gầm Haval theo đời xe: chọn bi gầm 2.0/3.0 inch, 1 màu hay 3 màu thay đèn gầm (đèn sương mù) zin; gửi đời xe để kỹ thuật viên Auto365 kiểm tra hốc đèn và báo giá. |
 | H1 | Lắp bi gầm Haval: chọn đèn theo từng dòng xe |
-| dateModified | 2026-12-01 |
+| dateModified | 2026-12-02 |
 | Schema | CollectionPage, BreadcrumbList, Organization, FAQPage |
-| SHA-256 index.html | `5622e8355658a4079858f9f89ee2180f746bbc0002a656c889c1535e12471389` |
-| SHA-256 content-src.html | `7f771094a4e4d4db9a459b24577898b00cef76d08bb6cbc659180bc5e97d4df2` |
+| SHA-256 index.html | `42d70c001f5af1c2ad10f6e22b793bb706e7352eddade33679363b6c6ff2a143` |
+| SHA-256 content-src.html | `e81c4387c3288dd414a5865df5235a8ef927b496c6e68ca9449b9c9200a860e4` |
 
 ## Sapo (kiêm trả lời nhanh)
 
@@ -42,7 +42,7 @@ Các dòng Haval khác nhau về kích thước hốc đèn gầm, thiết kế 
 
 ### Gợi ý chọn bi gầm Haval theo nhu cầu sử dụng (accordion đóng sẵn, cuối box lưu ý)
 
-Cùng một mẫu bi gầm, mỗi nhóm xe cần ưu tiên khác nhau. Gợi ý dưới đây theo cách dùng xe và các xe đã lắp tại Auto365.
+Cùng một mẫu bi gầm, mỗi nhóm xe cần ưu tiên khác nhau. Gợi ý theo nhu cầu, cần kiểm hốc đèn và phiên bản xe trước khi chọn.
 
 #### Đi đường dài, đi mưa
 
@@ -80,7 +80,7 @@ Chưa có hồ sơ bi gầm: gửi đời xe để kỹ thuật viên kiểm tra
 
 CTA: — (chưa có bài tư vấn dòng xe)
 
-Xem mẫu đèn và giá thiết bị tại trang bi gầm Auto365. Phụ kiện, số lượng đèn, công lắp và VAT được xác nhận trong báo giá sau khi kiểm tra xe; các hồ sơ bên trên giúp tham khảo cấu hình đã từng thi công.
+Xem mẫu đèn và giá thiết bị tại trang bi gầm Auto365. Phụ kiện, số lượng đèn, công lắp và VAT được xác nhận trong báo giá sau khi kiểm tra xe.
 
 ## Vì sao chọn Auto365 để nâng cấp bi gầm Haval?
 

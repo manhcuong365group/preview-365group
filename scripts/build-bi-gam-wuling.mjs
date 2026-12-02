@@ -84,6 +84,8 @@ const whyCss = '<style>' + whyRules.slice(0, 7).join('\n')
   + '\n@media (max-width:767px){.bw-grid{grid-template-columns:none;grid-auto-flow:column;grid-template-rows:repeat(2,auto);grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.bw-card{scroll-snap-align:start}}</style>\n';
 content = content.replace('<!-- @branch -->', () => branch.replace(/\n<\/div><\/section>$/, () => '\n' + provinceBlock + '\n</div></section>')).replace('<!-- @lead -->', () => lead).replace('<!-- @why -->', () => whyCss + why);
 
+// trang chưa duyệt: không ghi tên người kiểm duyệt (reviewer V2.3 02/12)
+if (content.includes('Trạng thái: CHỜ DUYỆT')) content = content.replace('; nội dung tư vấn do kỹ thuật viên Nguyễn Quang Đạo kiểm duyệt.', '.');
 // ---- render sẵn phần JS (tab, thẻ dòng xe, case) vào HTML tĩnh cho bot SEO/AI ----
 const dom = new JSDOM(content, { runScripts: 'dangerously', pretendToBeVisual: true });
 const doc = dom.window.document;

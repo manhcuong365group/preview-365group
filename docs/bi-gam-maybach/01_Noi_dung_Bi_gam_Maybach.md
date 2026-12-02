@@ -9,10 +9,10 @@
 | Title (67 ký tự) | Bi gầm Maybach: độ đèn gầm theo dòng xe, giá và xe đã làm \| Auto365 |
 | Meta description (156 ký tự) | Độ bi gầm Maybach theo đời xe: chọn bi gầm 2.0/3.0 inch, 1 màu hay 3 màu thay đèn gầm (đèn sương mù) zin; xem xe Maybach đã làm tại Auto365 và nhận báo giá. |
 | H1 | Lắp bi gầm Maybach: chọn đèn theo từng dòng xe |
-| dateModified | 2026-12-01 |
+| dateModified | 2026-12-02 |
 | Schema | CollectionPage, BreadcrumbList, Organization, ItemList (1), ItemList (3), FAQPage |
-| SHA-256 index.html | `d05348ef0bdfc8ab2af1a9bd430edd17cb01123a852841e12832628187752ba2` |
-| SHA-256 content-src.html | `3a83b06b572a6a157936eb7197d00bd2a5d9ca3837402cb37dbf053846606490` |
+| SHA-256 index.html | `3b7814b8d75078f55f012c4a851ab94f2f2e5c6a0a35e089c53e5208aee5fc91` |
+| SHA-256 content-src.html | `be824001436091c3e162ec01810d4bfc6ac3de1a0ba8b026e28f168a20fe300f` |
 
 ## Sapo (kiêm trả lời nhanh)
 

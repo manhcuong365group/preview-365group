@@ -9,10 +9,10 @@
 | Title (64 ký tự) | Bi gầm Chery: độ đèn gầm theo dòng xe, giá và cách lắp \| Auto365 |
 | Meta description (168 ký tự) | Độ bi gầm Chery theo đời xe: chọn bi gầm 2.0/3.0 inch, 1 màu hay 3 màu thay đèn gầm (đèn sương mù) zin; gửi đời xe để kỹ thuật viên Auto365 kiểm tra hốc đèn và báo giá. |
 | H1 | Lắp bi gầm Chery: chọn đèn theo từng dòng xe |
-| dateModified | 2026-12-01 |
+| dateModified | 2026-12-02 |
 | Schema | CollectionPage, BreadcrumbList, Organization, FAQPage |
-| SHA-256 index.html | `8283bcea730388a3dd00c9a8a10432e02bea5f54ef249ad09fc72c68ed7b5b67` |
-| SHA-256 content-src.html | `57170fc242f5868594ccccd4da11af4aa426de6177de8ef79b05cdf8875cd525` |
+| SHA-256 index.html | `3d111cf676158466ecac135859168ffe9801cdba546baad83822aed902b0589f` |
+| SHA-256 content-src.html | `4b8344d3c6052447ae6d7c41e28f5a21ba92d184b1cb442426f1b1c1a2200d8b` |
 
 ## Sapo (kiêm trả lời nhanh)
 
@@ -42,7 +42,7 @@ Các dòng Chery khác nhau về kích thước hốc đèn gầm, thiết kế 
 
 ### Gợi ý chọn bi gầm Chery theo nhu cầu sử dụng (accordion đóng sẵn, cuối box lưu ý)
 
-Cùng một mẫu bi gầm, mỗi nhóm xe cần ưu tiên khác nhau. Gợi ý dưới đây theo cách dùng xe và các xe đã lắp tại Auto365.
+Cùng một mẫu bi gầm, mỗi nhóm xe cần ưu tiên khác nhau. Gợi ý theo nhu cầu, cần kiểm hốc đèn và phiên bản xe trước khi chọn.
 
 #### Xe đi phố, đi tỉnh
 
@@ -80,7 +80,7 @@ Chưa có hồ sơ bi gầm: gửi đời xe để kỹ thuật viên kiểm tra
 
 CTA: — (chưa có bài tư vấn dòng xe)
 
-Xem mẫu đèn và giá thiết bị tại trang bi gầm Auto365. Phụ kiện, số lượng đèn, công lắp và VAT được xác nhận trong báo giá sau khi kiểm tra xe; các hồ sơ bên trên giúp tham khảo cấu hình đã từng thi công.
+Xem mẫu đèn và giá thiết bị tại trang bi gầm Auto365. Phụ kiện, số lượng đèn, công lắp và VAT được xác nhận trong báo giá sau khi kiểm tra xe.
 
 ## Vì sao chọn Auto365 để nâng cấp bi gầm Chery?
 

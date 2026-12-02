@@ -326,6 +326,7 @@ let b = tr(fs.readFileSync('scripts/build-bi-gam-peugeot.mjs', 'utf8'))
   .replace("if (!el || !el.innerHTML.trim()) throw new Error('prerender empty: ' + id);", c.C.length ? '$&' : "if (!el || (!el.innerHTML.trim() && !['bgvf-cf', 'bgvf-rail'].includes(id))) throw new Error('prerender empty: ' + id); // hãng chưa có ca: mục xe thực tế ẩn")
   .replace(/    itemList\('xe-thuc-te', ([^\n]*), cases\),/, c.C.length ? '$&' : "    ...(cases.length ? [itemList('xe-thuc-te', $1, cases)] : []),")
   .replace(/    itemList\('dong-xe', ([^\n]*), models\),/, "    ...(models.length ? [itemList('dong-xe', $1, models)] : []),");
+b = b.replace("// ---- render sẵn phần JS", "// trang chưa duyệt: không ghi tên người kiểm duyệt (reviewer V2.3 02/12)\nif (content.includes('Trạng thái: CHỜ DUYỆT')) content = content.replace('; nội dung tư vấn do kỹ thuật viên Nguyễn Quang Đạo kiểm duyệt.', '.');\n// ---- render sẵn phần JS");
 fs.writeFileSync(`scripts/build-bi-gam-${slug}.mjs`, b);
 let e = tr(fs.readFileSync('scripts/export-bi-gam-peugeot-docs.mjs', 'utf8')).replace('Bộ lọc: dòng xe, hãng đèn (suy từ tên đèn trong tiêu đề bài).', 'Bộ lọc: dòng xe, hạng mục (bi gầm / đèn gầm rời / bi LED / phim / PPF / camera).');
 const a = e.indexOf('const CASEINFO = {'), z = e.indexOf('};', a) + 2;

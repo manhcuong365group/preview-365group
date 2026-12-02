@@ -9,10 +9,10 @@
 | Title (65 ký tự) | Bi gầm Wuling: độ đèn gầm theo dòng xe, giá và cách lắp \| Auto365 |
 | Meta description (169 ký tự) | Độ bi gầm Wuling theo đời xe: chọn bi gầm 2.0/3.0 inch, 1 màu hay 3 màu thay đèn gầm (đèn sương mù) zin; gửi đời xe để kỹ thuật viên Auto365 kiểm tra hốc đèn và báo giá. |
 | H1 | Lắp bi gầm Wuling: chọn đèn theo từng dòng xe |
-| dateModified | 2026-12-01 |
+| dateModified | 2026-12-02 |
 | Schema | CollectionPage, BreadcrumbList, Organization, FAQPage |
-| SHA-256 index.html | `6072de6270c3605431c6f71bc76a0cb1f074b09d32c46f1034f707bab6574d0c` |
-| SHA-256 content-src.html | `9f34c5b5f67bbb139b94c2f6d0d32c21a05e30e5f1fd3e50fb1e779a514a7e61` |
+| SHA-256 index.html | `a5ac3752f15e7d66b212db93ad258e47a1d388f3517503bd870aa6baee4850e6` |
+| SHA-256 content-src.html | `316f15a477c8ab4e4bc4c7d90a9e1d94f4b6bd0351ef7273f89b0e04dc68af8f` |
 
 ## Sapo (kiêm trả lời nhanh)
 
@@ -41,7 +41,7 @@ Các dòng Wuling khác nhau về kích thước hốc đèn gầm, thiết kế
 
 ### Gợi ý chọn bi gầm Wuling theo nhu cầu sử dụng (accordion đóng sẵn, cuối box lưu ý)
 
-Cùng một mẫu bi gầm, mỗi nhóm xe cần ưu tiên khác nhau. Gợi ý dưới đây theo cách dùng xe và các xe đã lắp tại Auto365.
+Cùng một mẫu bi gầm, mỗi nhóm xe cần ưu tiên khác nhau. Gợi ý theo nhu cầu, cần kiểm hốc đèn và phiên bản xe trước khi chọn.
 
 #### Xe điện
 
@@ -79,7 +79,7 @@ Chưa có hồ sơ bi gầm: gửi đời xe để kỹ thuật viên kiểm tra
 
 CTA: — (chưa có bài tư vấn dòng xe)
 
-Xem mẫu đèn và giá thiết bị tại trang bi gầm Auto365. Phụ kiện, số lượng đèn, công lắp và VAT được xác nhận trong báo giá sau khi kiểm tra xe; các hồ sơ bên trên giúp tham khảo cấu hình đã từng thi công.
+Xem mẫu đèn và giá thiết bị tại trang bi gầm Auto365. Phụ kiện, số lượng đèn, công lắp và VAT được xác nhận trong báo giá sau khi kiểm tra xe.
 
 ## Vì sao chọn Auto365 để nâng cấp bi gầm Wuling?
 

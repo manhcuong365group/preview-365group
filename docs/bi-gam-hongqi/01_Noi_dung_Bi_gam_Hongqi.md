@@ -9,10 +9,10 @@
 | Title (65 ký tự) | Bi gầm Hongqi: độ đèn gầm theo dòng xe, giá và cách lắp \| Auto365 |
 | Meta description (169 ký tự) | Độ bi gầm Hongqi theo đời xe: chọn bi gầm 2.0/3.0 inch, 1 màu hay 3 màu thay đèn gầm (đèn sương mù) zin; gửi đời xe để kỹ thuật viên Auto365 kiểm tra hốc đèn và báo giá. |
 | H1 | Lắp bi gầm Hongqi: chọn đèn theo từng dòng xe |
-| dateModified | 2026-12-01 |
+| dateModified | 2026-12-02 |
 | Schema | CollectionPage, BreadcrumbList, Organization, FAQPage |
-| SHA-256 index.html | `10b978cd0c55d1e43a2991e11791944a7daf4ddb1fa9f42ffb37addc93820951` |
-| SHA-256 content-src.html | `f5db41fecfb0d4bdd9193a0b0b88303bf86fa21a67e1ad5e4f156548e14e43a3` |
+| SHA-256 index.html | `4c14446d901deadf3c4558cab92a8337d82295318e97b5f1fc81422236c9f3be` |
+| SHA-256 content-src.html | `fc9223d81215977a0508d2f9c21a4c10ea23d19f729b8dd34d805382a63c7281` |
 
 ## Sapo (kiêm trả lời nhanh)
 
@@ -44,7 +44,7 @@ Các dòng Hongqi khác nhau về kích thước hốc đèn gầm, thiết kế
 
 ### Gợi ý chọn bi gầm Hongqi theo nhu cầu sử dụng (accordion đóng sẵn, cuối box lưu ý)
 
-Cùng một mẫu bi gầm, mỗi nhóm xe cần ưu tiên khác nhau. Gợi ý dưới đây theo cách dùng xe và các xe đã lắp tại Auto365.
+Cùng một mẫu bi gầm, mỗi nhóm xe cần ưu tiên khác nhau. Gợi ý theo nhu cầu, cần kiểm hốc đèn và phiên bản xe trước khi chọn.
 
 #### Xe đi phố, đi tỉnh
 
@@ -82,7 +82,7 @@ Chưa có hồ sơ bi gầm: gửi đời xe để kỹ thuật viên kiểm tra
 
 CTA: — (chưa có bài tư vấn dòng xe)
 
-Xem mẫu đèn và giá thiết bị tại trang bi gầm Auto365. Phụ kiện, số lượng đèn, công lắp và VAT được xác nhận trong báo giá sau khi kiểm tra xe; các hồ sơ bên trên giúp tham khảo cấu hình đã từng thi công.
+Xem mẫu đèn và giá thiết bị tại trang bi gầm Auto365. Phụ kiện, số lượng đèn, công lắp và VAT được xác nhận trong báo giá sau khi kiểm tra xe.
 
 ## Vì sao chọn Auto365 để nâng cấp bi gầm Hongqi?
 
