@@ -121,3 +121,10 @@ Bản kiểm mới: SHA-256 `31540759edf5655adda01e34162eecce0fc7bb511964d753c7c
 | cb-029, cb-034, cb-044, cb-045, cb-195 chưa có căn cứ thị trường VN | Gắn dấu † trên tên dòng (theo chú giải: mã tham khảo, kỹ thuật viên kiểm trên xe trước khi thay). CSV: Phạm vi = "Tham khảo † – chưa khóa thị trường Việt Nam"; cột bổ sung = CX căn cứ thị trường. Bỏ † khi anh Đạo gửi căn cứ |
 | Mẫu tái kiểm | H7/H7: cb-017 (chú giải không suy số bóng); Bi-Xenon và LED OEM: theo hồ sơ CSV, các dòng còn CX đã gắn trạng thái rõ |
 | Ngày | dateModified 2026-12-02T15:00+07:00; lastReviewed giữ 24/11 |
+
+## KẾT QUẢ NGHIỆM THU U3 — 02/12/2026: PASS – ĐÃ DUYỆT – ĐÃ ĐÓNG
+
+- Phiếu: `PHIEU_U3_BANG_TRA_213_DONG_DA_KY_20261202.pdf` (mã hồ sơ U3-BANG-TRA-20261202).
+- Anh Nguyễn Quang Đạo đã ký xác nhận danh sách 213 dòng (`danh-sach-213-dong-can-bo-sung-nguon.csv`); 12/12 tiêu chí PASS/ĐÓNG, CB1–CB7 ĐÃ ĐÓNG, điều kiện còn mở: 0.
+- CB2 giữ giới hạn tra cứu: 5 dòng † (cb-029/034/044/045/195) giữ nguyên trên trang.
+- Bản trang tại thời điểm đóng: SHA-256 `31540759edf5655adda01e34162eecce0fc7bb511964d753c7ca8ce7e0f699e8`. Giá trị mã bóng và các trường nguồn trong CSV giữ nguyên để truy vết.
