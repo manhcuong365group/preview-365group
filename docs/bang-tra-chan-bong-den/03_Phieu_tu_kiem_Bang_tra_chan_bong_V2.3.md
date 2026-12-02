@@ -103,7 +103,7 @@ Ghi chú của phiếu: nghiệm thu nội bộ, không chốt điểm /100; kh�
 
 ## Bổ sung 02/12/2026 — trả lời phiếu reviewer 02/12 (chưa qua)
 
-Bản kiểm mới: SHA-256 `ccf80bf5955a5e358a4011b6becd119f3704637f65278dd50f640d336242f8d5` (cột SHA trong hồ sơ CSV đã cập nhật). Nội dung 331 dòng/mã không đổi. Bản aa0a130b… ở phiếu U3 30/11 được thay bằng bản này.
+Bản kiểm mới: SHA-256 `31540759edf5655adda01e34162eecce0fc7bb511964d753c7ca8ce7e0f699e8` (cột SHA trong hồ sơ CSV đã cập nhật). Nội dung 331 dòng/mã không đổi. Bản aa0a130b… ở phiếu U3 30/11 được thay bằng bản này.
 
 | Yêu cầu | Xử lý |
 |---|---|
@@ -111,3 +111,13 @@ Bản kiểm mới: SHA-256 `ccf80bf5955a5e358a4011b6becd119f3704637f65278dd50f6
 | Thị trường cb-029, cb-034, cb-044, cb-045, cb-195 | Đã thuộc 42 dòng anh Đạo xác nhận áp dụng xe lưu hành tại Việt Nam (24/11). Trong hồ sơ CSV giữ trạng thái theo nhóm; cần anh Đạo ghi căn cứ cụ thể (xe đã làm/HDSD) nếu reviewer yêu cầu |
 | Ngày | dateModified, article:modified_time, "Cập nhật" = 02/12/2026; lastReviewed giữ 24/11 |
 | Chú giải ngay cạnh kết quả (kể cả mobile) | Thêm vào dòng "Cách đọc" phía trên bảng/kết quả: "Cos và Pha ghi cùng mã (ví dụ H7 – H7) có thể là hai bóng riêng hoặc một bóng dùng chung, tùy thiết kế cụm đèn." — người dùng đọc được ngay khi lọc, không cần cuộn xuống chú giải cuối bảng |
+
+## Bổ sung 02/12/2026 (lần 2) — ghi giới hạn 5 dòng thị trường
+
+Bản kiểm mới: SHA-256 `31540759edf5655adda01e34162eecce0fc7bb511964d753c7ca8ce7e0f699e8`. Giá trị mã các ô không đổi.
+
+| Yêu cầu | Xử lý |
+|---|---|
+| cb-029, cb-034, cb-044, cb-045, cb-195 chưa có căn cứ thị trường VN | Gắn dấu † trên tên dòng (theo chú giải: mã tham khảo, kỹ thuật viên kiểm trên xe trước khi thay). CSV: Phạm vi = "Tham khảo † – chưa khóa thị trường Việt Nam"; cột bổ sung = CX căn cứ thị trường. Bỏ † khi anh Đạo gửi căn cứ |
+| Mẫu tái kiểm | H7/H7: cb-017 (chú giải không suy số bóng); Bi-Xenon và LED OEM: theo hồ sơ CSV, các dòng còn CX đã gắn trạng thái rõ |
+| Ngày | dateModified 2026-12-02T15:00+07:00; lastReviewed giữ 24/11 |
