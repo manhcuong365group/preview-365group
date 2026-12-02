@@ -306,7 +306,7 @@ footer a{color:#cfd3da}
     <select id="q-group"><option value="mini">Minicar</option><option value="sedan" selected>Sedan</option><option value="suv">SUV / MPV</option></select></div>
    <div><label for="q-pos">Vị trí dán</label>
     <select id="q-pos"><option value="all">Toàn xe</option><option value="lai">Kính lái</option><option value="suon">Kính sườn (1 cặp)</option><option value="sau">Kính sau</option><option value="troi">Cửa sổ trời nhỏ</option></select></div>
-   <div><label for="q-code">Mã kính lái</label>
+   <div><label for="q-code" id="q-code-lb">Mã kính lái</label>
     <select id="q-code"><option value="60">CR BLK 60</option><option value="50" selected>CR BLK 50</option><option value="40">CR BLK 40</option></select></div>
    <button class="btn btn-red go" type="submit" id="q-go">Xem giá</button>
    <div class="quote-out" id="q-out" aria-live="polite"></div>
@@ -334,6 +334,8 @@ footer a{color:#cfd3da}
   <div class="tech">
    <article><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4-8 4-8-4 8-4zM4 12l8 4 8-4"/></svg></div><div><h3>Hơn 200 lớp quang học trong một tấm phim</h3><p>Cấu trúc đa lớp phản xạ một phần năng lượng mặt trời, giúp kính lái giữ được độ sáng thay vì phải làm tối kính.</p></div></article>
    <article><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.5a10 10 0 0114 0M8.5 16a5 5 0 017 0M12 19.5h.01"/></svg></div><div><h3>Không dùng lớp kim loại</h3><p>Được thiết kế để hạn chế ảnh hưởng tới GPS, VETC và sóng điện thoại; thực tế có thể khác tùy thiết bị và vị trí lắp.</p></div></article>
+   <article><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg></div><div><h3>Cản hồng ngoại 97–98%, UV 99,9%</h3><p>Phần nhiệt hồng ngoại (900–1.000 nm) được cản phần lớn, giảm cảm giác nóng rát trên da khi nắng chiếu trực tiếp; UVR 99,9% ở cả 5 mã.</p></div></article>
+   <article><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M12 3v18"/><rect x="3" y="3" width="18" height="18" rx="3"/></svg></div><div><h3>Phối mã theo từng vị trí kính</h3><p>Kính lái chọn CR BLK 60, 50 hoặc 40; kính sườn, kính lưng, cửa sổ trời dùng CR BLK 35 hoặc 15. Màu đen xám đồng bộ, khoang sau riêng tư hơn.</p></div></article>
   </div>
  </div>
 </section>
@@ -590,15 +592,25 @@ footer a{color:#cfd3da}
  var fmt=function(n){return n.toLocaleString('vi-VN')+'đ'};
  var out=document.getElementById('q-out');
  document.getElementById('quick-quote').addEventListener('submit',function(){
+  calc();});
+ var pro={mini:12900000,sedan:15500000,suv:18300000};
+ var OPT={all:[['std','Gói CR BLK (60/50 + 35/15)'],['pro','Gói CR BLK Pro (40 + 35/15)']],lai:[['60','CR BLK 60'],['50','CR BLK 50'],['40','CR BLK 40']],side:[['35','CR BLK 35'],['15','CR BLK 15']]};
+ var LB={all:'Gói',lai:'Mã kính lái',side:'Mã phim'};
+ function setOpts(){var p=document.getElementById('q-pos').value,k=(p==='all'||p==='lai')?p:'side',sel=document.getElementById('q-code');
+  document.getElementById('q-code-lb').textContent=LB[k];sel.innerHTML=OPT[k].map(function(o){return '<option value="'+o[0]+'">'+o[1]+'</option>'}).join('');if(k==='lai')sel.value='50';}
+ setOpts();
+ document.getElementById('q-pos').addEventListener('change',function(){setOpts();if(out.classList.contains('show'))calc();});
+ ['q-group','q-code'].forEach(function(id){document.getElementById(id).addEventListener('change',function(){if(out.classList.contains('show'))calc();});});
+ function calc(){
   var g=document.getElementById('q-group').value,p=document.getElementById('q-pos').value,c=document.getElementById('q-code').value,t;
-  if(p==='all')t='Toàn xe CR BLK ('+document.getElementById('q-group').selectedOptions[0].text+'): <b>'+fmt(full[g])+'</b>';
+  if(p==='all')t=(c==='pro'?'Toàn xe CR BLK Pro (':'Toàn xe CR BLK (')+document.getElementById('q-group').selectedOptions[0].text+'): <b>'+fmt((c==='pro'?pro:full)[g])+'</b>';
   else if(p==='lai')t='Kính lái CR BLK '+c+': <b>'+fmt(lai[c])+'</b>';
-  else if(p==='suon')t='Kính sườn CR BLK 35 hoặc 15 (1 cặp): <b>'+fmt(2600000)+'</b>';
-  else if(p==='sau')t='Kính sau CR BLK 35 hoặc 15: <b>'+fmt(4100000)+'</b>';
-  else t='Cửa sổ trời nhỏ CR BLK 35 hoặc 15: <b>'+fmt(1300000)+'</b> (panorama tính bằng 1 kính lái)';
+  else if(p==='suon')t='Kính sườn CR BLK '+c+' (1 cặp): <b>'+fmt(2600000)+'</b>';
+  else if(p==='sau')t='Kính sau CR BLK '+c+': <b>'+fmt(4100000)+'</b>';
+  else t='Cửa sổ trời nhỏ CR BLK '+c+': <b>'+fmt(1300000)+'</b> (panorama tính bằng 1 kính lái)';
   out.innerHTML=t+'<br><span style="font-size:12.5px;color:#5d6470">Giá niêm yết; cấu hình cuối chốt sau khi xem mẫu trên xe.</span> <a href="#dat-lich" style="color:#b3121f;font-weight:700">Đặt lịch →</a>';
   out.classList.add('show');
- });
+ }
  var FM={
   balance:{lai:'50',front:'35',back:'35',why:'CR BLK 50 cân bằng độ sáng và giảm chói cho kính lái; CR BLK 35 cho thân xe giữ ngoại hình đồng màu.'},
   bright:{lai:'60',front:'35',back:'35',why:'CR BLK 60 là mã sáng nhất cho kính lái (VLT 57%); thân xe dùng CR BLK 35.'},
