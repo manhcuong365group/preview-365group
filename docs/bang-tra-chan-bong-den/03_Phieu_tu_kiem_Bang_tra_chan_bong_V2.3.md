@@ -103,10 +103,11 @@ Ghi chú của phiếu: nghiệm thu nội bộ, không chốt điểm /100; kh�
 
 ## Bổ sung 02/12/2026 — trả lời phiếu reviewer 02/12 (chưa qua)
 
-Bản kiểm mới: SHA-256 `97dbe4b36f8b617834de3691d1a376bfd9cc36553408867f629b6da51de5469a` (cột SHA trong hồ sơ CSV đã cập nhật). Nội dung 331 dòng/mã không đổi. Bản aa0a130b… ở phiếu U3 30/11 được thay bằng bản này.
+Bản kiểm mới: SHA-256 `ccf80bf5955a5e358a4011b6becd119f3704637f65278dd50f640d336242f8d5` (cột SHA trong hồ sơ CSV đã cập nhật). Nội dung 331 dòng/mã không đổi. Bản aa0a130b… ở phiếu U3 30/11 được thay bằng bản này.
 
 | Yêu cầu | Xử lý |
 |---|---|
 | Chú giải suy số bóng từ mã trùng Cos/Pha | Bỏ câu "cùng một mã ở cả Cos và Pha nghĩa là một bóng đảm nhận cả hai chế độ"; thay bằng câu reviewer đề xuất: Cos và Pha có thể dùng hai bóng cùng mã hoặc dùng chung một bóng, tùy thiết kế cụm; đối chiếu đời/phiên bản/cấu hình cụm để xác định số bóng, đọc riêng từng vị trí. Không đổi giá trị ô nào (17 hàng H7/H7 giữ nguyên) |
 | Thị trường cb-029, cb-034, cb-044, cb-045, cb-195 | Đã thuộc 42 dòng anh Đạo xác nhận áp dụng xe lưu hành tại Việt Nam (24/11). Trong hồ sơ CSV giữ trạng thái theo nhóm; cần anh Đạo ghi căn cứ cụ thể (xe đã làm/HDSD) nếu reviewer yêu cầu |
 | Ngày | dateModified, article:modified_time, "Cập nhật" = 02/12/2026; lastReviewed giữ 24/11 |
+| Chú giải ngay cạnh kết quả (kể cả mobile) | Thêm vào dòng "Cách đọc" phía trên bảng/kết quả: "Cos và Pha ghi cùng mã (ví dụ H7 – H7) có thể là hai bóng riêng hoặc một bóng dùng chung, tùy thiết kế cụm đèn." — người dùng đọc được ngay khi lọc, không cần cuộn xuống chú giải cuối bảng |
