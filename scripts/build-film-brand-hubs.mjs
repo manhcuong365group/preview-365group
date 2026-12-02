@@ -154,6 +154,20 @@ const BR = {
   omoda: { name: 'Omoda', rev: '2026-12-01', def: 'C5', video: [], dia: ['m-s5.webp', 'm-c5.webp'], diaP: [[[46,35],[67,33],[79,35],[62,27],[88,38]],[[46,35],[69,33],[81,35],[62,27],[90,38]]], cars: [
     ['S5', 'S5', 1, 's', 'm-s5.webp', 'bi-gam/omoda/hinh', ['\\bS5\\b']],
     ['C5', 'C5', 2, 'u', 'm-c5.webp', 'bi-gam/omoda/hinh', ['\\bC5\\b']], ['E5', 'E5', 2, 'u', 'm-e5.webp', 'bi-gam/omoda/hinh', ['\\bE5\\b']], ['C7', 'C7', 2, 'u', 'm-c7.webp', 'bi-gam/omoda/hinh', ['\\bC7\\b']]] },
+  haval: { name: 'Haval', rev: '2026-12-02', fill: true, diaDir: '_src-media/film-placeholder', def: 'Jolion', video: [], dia: ['m-dia-sedan.webp', 'm-dia-suv.webp'], diaP: [[[33,42],[49,41],[64,41],[54,32],[78,43]],[[30,37],[47,37],[67,37],[56,25],[85,37]]], cars: [
+    ['H6 / H6 HEV', 'H6', 2, 'u', 'm-haval-h6.webp', '../_src-media/film-placeholder', ['\\bH6\\b']], ['Jolion', 'Jolion', 2, 'u', 'm-haval-jolion.webp', '../_src-media/film-placeholder'], ['M6', 'M6', 2, 'u', 'm-haval-m6.webp', '../_src-media/film-placeholder', ['\\bM6\\b']]] },
+  chery: { name: 'Chery', rev: '2026-12-02', fill: true, diaDir: '_src-media/film-placeholder', def: 'Tiggo7', video: [], dia: ['m-dia-sedan.webp', 'm-dia-suv.webp'], diaP: [[[33,42],[49,41],[64,41],[54,32],[78,43]],[[30,37],[47,37],[67,37],[56,25],[85,37]]], cars: [
+    ['Tiggo 2 Pro', 'Tiggo2', 2, 'u', 'm-chery-tiggo2.webp', '../_src-media/film-placeholder', ['Tiggo ?2']], ['Tiggo 4 Pro', 'Tiggo4', 2, 'u', 'm-chery-tiggo4.webp', '../_src-media/film-placeholder', ['Tiggo ?4']], ['Tiggo 7 Pro', 'Tiggo7', 2, 'u', 'm-chery-tiggo7.webp', '../_src-media/film-placeholder', ['Tiggo ?7']], ['Tiggo 8 Pro', 'Tiggo8', 2, 'u', 'm-chery-tiggo8.webp', '../_src-media/film-placeholder', ['Tiggo ?8']]] },
+  wuling: { name: 'Wuling', rev: '2026-12-02', fill: true, diaDir: '_src-media/film-placeholder', def: 'MiniEV', video: [], dia: ['m-dia-sedan.webp', 'm-dia-suv.webp'], diaP: [[[33,42],[49,41],[64,41],[54,32],[78,43]],[[30,37],[47,37],[67,37],[56,25],[85,37]]], cars: [
+    ['Hongguang MiniEV', 'MiniEV', 0, 's', 'm-wuling-miniev.webp', '../_src-media/film-placeholder', ['Mini ?EV']], ['Bingo', 'Bingo', 1, 's', 'm-wuling-bingo.webp', '../_src-media/film-placeholder'], ['Grango', 'Grango', 2, 'm', 'm-wuling-grango.webp', '../_src-media/film-placeholder']] },
+  hongqi: { name: 'Hongqi', rev: '2026-12-02', fill: true, diaDir: '_src-media/film-placeholder', def: 'H5', video: [], dia: ['m-dia-sedan.webp', 'm-dia-suv.webp'], diaP: [[[33,42],[49,41],[64,41],[54,32],[78,43]],[[30,37],[47,37],[67,37],[56,25],[85,37]]], cars: [
+    ['H5', 'H5', 1, 's', 'm-hongqi-h5.webp', '../_src-media/film-placeholder', ['\\bH5\\b']], ['H6', 'H6', 1, 's', 'm-hongqi-h6.webp', '../_src-media/film-placeholder', ['\\bH6\\b']], ['H9', 'H9', 1, 's', 'm-hongqi-h9.webp', '../_src-media/film-placeholder', ['\\bH9\\b']], ['HS5', 'HS5', 2, 'u', 'm-hongqi-hs5.webp', '../_src-media/film-placeholder', ['\\bHS5\\b']], ['E-HS9', 'EHS9', 2, 'u', 'm-hongqi-ehs9.webp', '../_src-media/film-placeholder', ['E-?HS9']], ['HQ9', 'HQ9', 2, 'm', 'm-hongqi-hq9.webp', '../_src-media/film-placeholder', ['\\bHQ9\\b']]] },
+  zeekr: { name: 'Zeekr', rev: '2026-12-02', fill: true, diaDir: '_src-media/film-placeholder', def: '7X', video: [], dia: ['m-dia-sedan.webp', 'm-dia-suv.webp'], diaP: [[[33,42],[49,41],[64,41],[54,32],[78,43]],[[30,37],[47,37],[67,37],[56,25],[85,37]]], cars: [
+    ['X', 'X', 2, 'u', 'm-zeekr-x.webp', '../_src-media/film-placeholder', ['Zeekr X\\b']], ['7X', '7X', 2, 'u', 'm-zeekr-7x.webp', '../_src-media/film-placeholder', ['\\b7X\\b']], ['9X', '9X', 2, 'u', 'm-zeekr-9x.webp', '../_src-media/film-placeholder', ['\\b9X\\b']], ['009', '009', 2, 'm', 'm-zeekr-009.webp', '../_src-media/film-placeholder', ['\\b009\\b']]] },
+  gac: { name: 'GAC', rev: '2026-12-02', fill: true, diaDir: '_src-media/film-placeholder', def: 'GS8', video: [], dia: ['m-dia-sedan.webp', 'm-dia-suv.webp'], diaP: [[[33,42],[49,41],[64,41],[54,32],[78,43]],[[30,37],[47,37],[67,37],[56,25],[85,37]]], cars: [
+    ['GS8', 'GS8', 2, 'u', 'm-gac-gs8.webp', '../_src-media/film-placeholder', ['\\bGS8\\b']], ['M8', 'M8', 2, 'm', 'm-gac-m8.webp', '../_src-media/film-placeholder', ['\\bM8\\b']]] },
+  baic: { name: 'BAIC', rev: '2026-12-02', fill: true, diaDir: '_src-media/film-placeholder', def: 'X55', video: [], dia: ['m-dia-sedan.webp', 'm-dia-suv.webp'], diaP: [[[33,42],[49,41],[64,41],[54,32],[78,43]],[[30,37],[47,37],[67,37],[56,25],[85,37]]], cars: [
+    ['U5 Plus', 'U5', 1, 's', 'm-baic-u5.webp', '../_src-media/film-placeholder', ['\\bU5\\b']], ['Beijing X55', 'X55', 2, 'u', 'm-baic-x55.webp', '../_src-media/film-placeholder', ['\\bX55\\b']], ['Beijing X7', 'X7', 2, 'u', 'm-baic-x7.webp', '../_src-media/film-placeholder', ['\\bX7\\b']], ['BJ40 Plus', 'BJ40', 2, 'u', 'm-baic-bj40.webp', '../_src-media/film-placeholder', ['BJ ?40']]] },
 };
 
 // 01/12: nội dung kỹ thuật riêng từng hãng (lưu ý kính + FAQ) — chỉ đặc điểm thân xe/kính, không giá, không số liệu chưa duyệt
@@ -210,6 +224,48 @@ const EXTRA = {
     faq: [
       ['Omoda C5 dán phim gói nào?', 'C5 tính theo nhóm SUV/MPV trong bảng giá 3M. Chọn mã kính lái trước theo độ sáng (CR BLK 60/50/40, IR 50 hoặc NR 35), rồi chọn kính sườn/sau theo ngân sách (CR BLK 35/15 hoặc NR 25/15/5).'],
       ['Omoda E5 điện dán phim có ảnh hưởng camera ADAS không?', 'Kỹ thuật viên chừa vùng camera trên kính lái, nên phim không che ống kính. Sau khi dán, xe được kiểm tra không báo lỗi camera trước khi bàn giao.']] },
+  haval: { tips: [
+    ['H6 HEV là xe hybrid', 'Với bản hybrid, phim cách nhiệt giúp giảm nắng chiếu vào cabin khi đỗ ngoài trời nên điều hòa đỡ phải làm việc; mức chênh phụ thuộc mã phim, màu xe và điều kiện sử dụng.'],
+    ['Kính lái có camera hỗ trợ lái', 'Các phiên bản có hỗ trợ lái đặt camera sau gương chiếu hậu trong; kỹ thuật viên chừa đúng vùng camera và kiểm tra cảnh báo trên xe sau khi dán.']],
+    faq: [
+      ['Haval Jolion và H6 dán phim gói nào?', 'Jolion, H6 và M6 tính theo nhóm SUV/MPV trong bảng giá 3M. Chọn mã kính lái trước theo độ sáng (CR BLK 60/50/40, IR 50 hoặc NR 35), rồi chọn kính sườn/sau theo ngân sách (CR BLK 35/15 hoặc NR 25/15/5).'],
+      ['Xe Haval có cửa sổ trời thì tính giá thế nào?', 'Tùy phiên bản. Cửa sổ trời panorama tính bằng giá một kính lái, cửa sổ trời nhỏ tính bằng giá một kính sườn; kỹ thuật viên kiểm tra loại cửa sổ trời của xe trước khi báo giá.']] },
+  chery: { tips: [
+    ['Tiggo 8 Pro ba hàng ghế', 'Tiggo 8 Pro có ba hàng ghế nên kính sườn sau và kính hậu che cho cả hàng ghế cuối; kỹ thuật viên tư vấn mã sườn/sau theo nhu cầu sử dụng, nên xem mẫu phim thực tế trước khi chọn.'],
+    ['Kính lái có camera hỗ trợ lái', 'Các phiên bản có hỗ trợ lái đặt camera sau gương chiếu hậu trong; kỹ thuật viên chừa đúng vùng camera và kiểm tra cảnh báo trên xe sau khi dán.']],
+    faq: [
+      ['Chery Tiggo dán phim gói nào?', 'Tiggo 2 Pro, 4 Pro, 7 Pro và 8 Pro tính theo nhóm SUV/MPV trong bảng giá 3M. Chọn mã kính lái trước theo độ sáng (CR BLK 60/50/40, IR 50 hoặc NR 35), rồi chọn kính sườn/sau theo ngân sách (CR BLK 35/15 hoặc NR 25/15/5).'],
+      ['Chery Tiggo có cửa sổ trời thì tính giá thế nào?', 'Tùy phiên bản. Cửa sổ trời panorama tính bằng giá một kính lái, cửa sổ trời nhỏ tính bằng giá một kính sườn; kỹ thuật viên kiểm tra loại cửa sổ trời của xe trước khi báo giá.']] },
+  wuling: { tips: [
+    ['Hongguang MiniEV tính nhóm Minicar', 'MiniEV cỡ nhỏ, ít ô kính hơn sedan nên tính theo nhóm Minicar trong bảng giá 3M; kỹ thuật viên xác nhận số ô kính theo xe thực tế.'],
+    ['Xe điện, điều hòa chạy bằng pin', 'Các dòng Wuling đang bán đều là xe điện; phim cách nhiệt giúp giảm nắng chiếu vào cabin nên điều hòa đỡ phải làm việc khi đỗ ngoài trời. Mức chênh phụ thuộc mã phim, màu xe và điều kiện sử dụng.']],
+    faq: [
+      ['Wuling MiniEV dán phim trọn xe giá bao nhiêu?', 'MiniEV tính theo nhóm Minicar: giá trọn xe từ 5.900.000đ với gói 3M Ceramic NR, đã gồm VAT, phim và công thi công. Các gói khác xem ở bảng giá trên trang.'],
+      ['Wuling Bingo và Grango dán phim gói nào?', 'Bingo tính theo nhóm Sedan, Grango tính theo nhóm SUV/MPV trong bảng giá 3M. Chọn mã kính lái trước theo độ sáng (CR BLK 60/50/40, IR 50 hoặc NR 35), rồi chọn kính sườn/sau theo ngân sách (CR BLK 35/15 hoặc NR 25/15/5).']] },
+  hongqi: { tips: [
+    ['E-HS9 là SUV điện', 'Với xe điện, phim cách nhiệt giúp giảm nắng chiếu vào cabin khi đỗ ngoài trời nên điều hòa đỡ phải làm việc; mức chênh phụ thuộc mã phim, màu xe và điều kiện sử dụng.'],
+    ['Kính lái có camera hỗ trợ lái', 'Các phiên bản có hỗ trợ lái đặt camera sau gương chiếu hậu trong; kỹ thuật viên chừa đúng vùng camera và kiểm tra cảnh báo trên xe sau khi dán.']],
+    faq: [
+      ['Hongqi H5, H6, H9 dán phim gói nào?', 'Ba mẫu sedan H5, H6 và H9 tính theo nhóm Sedan trong bảng giá 3M. Chọn mã kính lái trước theo độ sáng (CR BLK 60/50/40, IR 50 hoặc NR 35), rồi chọn kính sườn/sau theo ngân sách (CR BLK 35/15 hoặc NR 25/15/5).'],
+      ['Hongqi HS5, E-HS9, HQ9 tính giá thế nào?', 'HS5, E-HS9 và HQ9 tính theo nhóm SUV/MPV. Xe có cửa sổ trời panorama tính thêm bằng giá một kính lái, cửa sổ trời nhỏ bằng giá một kính sườn; kỹ thuật viên kiểm tra trang bị của xe trước khi báo giá.']] },
+  zeekr: { tips: [
+    ['Xe điện, điều hòa chạy bằng pin', 'Các mẫu Zeekr đều là xe điện; phim cách nhiệt giúp giảm nắng chiếu vào cabin nên điều hòa đỡ phải làm việc khi đỗ ngoài trời. Mức chênh phụ thuộc mã phim, màu xe và điều kiện sử dụng.'],
+    ['Mái kính toàn cảnh', 'Một số mẫu Zeekr có mái kính toàn cảnh, tùy phiên bản. Kỹ thuật viên kiểm tra loại và kích thước mái kính, hướng dẫn của hãng xe và mã phim phù hợp; nếu thi công được, chi phí phần mái được báo riêng trước khi làm.']],
+    faq: [
+      ['Zeekr X, 7X, 9X dán phim gói nào?', 'Ba mẫu SUV X, 7X và 9X tính theo nhóm SUV/MPV trong bảng giá 3M. Chọn mã kính lái trước theo độ sáng (CR BLK 60/50/40, IR 50 hoặc NR 35), rồi chọn kính sườn/sau theo ngân sách (CR BLK 35/15 hoặc NR 25/15/5).'],
+      ['Zeekr 009 dán phim tính giá thế nào?', '009 là MPV, tính theo nhóm SUV/MPV. Kính sườn hàng ghế sau và kính hậu tính theo bảng giá dán lẻ; nếu xe có mái kính, kỹ thuật viên kiểm tra và báo riêng phần mái trước khi làm.']] },
+  gac: { tips: [
+    ['M8 là MPV cửa trượt', 'M8 có cửa trượt hai bên và kính hàng ghế sau lớn; kỹ thuật viên kiểm số ô kính thực tế của phiên bản trước khi báo giá.'],
+    ['Kính lái có camera hỗ trợ lái', 'Các phiên bản có hỗ trợ lái đặt camera sau gương chiếu hậu trong; kỹ thuật viên chừa đúng vùng camera và kiểm tra cảnh báo trên xe sau khi dán.']],
+    faq: [
+      ['GAC GS8 và M8 dán phim gói nào?', 'GS8 và M8 tính theo nhóm SUV/MPV trong bảng giá 3M. Chọn mã kính lái trước theo độ sáng (CR BLK 60/50/40, IR 50 hoặc NR 35), rồi chọn kính sườn/sau theo ngân sách (CR BLK 35/15 hoặc NR 25/15/5).'],
+      ['Xe GAC có cửa sổ trời thì tính giá thế nào?', 'Tùy phiên bản. Cửa sổ trời panorama tính bằng giá một kính lái, cửa sổ trời nhỏ tính bằng giá một kính sườn; kỹ thuật viên kiểm tra loại cửa sổ trời của xe trước khi báo giá.']] },
+  baic: { tips: [
+    ['Trang bị khác nhau theo lô nhập', 'BAIC tại Việt Nam có xe từ nhiều đơn vị nhập khẩu, trang bị có thể khác nhau; kỹ thuật viên kiểm cấu hình kính, camera và cảm biến của xe thực tế trước khi báo giá.'],
+    ['BJ40 Plus kính đứng', 'BJ40 Plus có kính lái và kính sườn dạng đứng kiểu xe địa hình; kỹ thuật viên xác nhận phiên bản và số ô kính trước khi chốt gói.']],
+    faq: [
+      ['BAIC X55, X7, BJ40 Plus dán phim gói nào?', 'Ba mẫu SUV tính theo nhóm SUV/MPV trong bảng giá 3M. Chọn mã kính lái trước theo độ sáng (CR BLK 60/50/40, IR 50 hoặc NR 35), rồi chọn kính sườn/sau theo ngân sách (CR BLK 35/15 hoặc NR 25/15/5).'],
+      ['BAIC U5 Plus dán phim gói nào?', 'U5 Plus là sedan, tính theo nhóm Sedan trong bảng giá 3M; giá trọn xe từ 7.900.000đ với gói 3M Ceramic NR, đã gồm VAT, phim và công thi công.']] },
 };
 
 const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
@@ -248,13 +304,14 @@ for (const [slug, B] of Object.entries(BR)) {
   for (const f of fs.readdirSync(path.join(BASE, 'vinfast/hinh/goi'))) fs.copyFileSync(path.join(BASE, 'vinfast/hinh/goi', f), path.join(out, 'hinh/goi', f));
   { const lg = path.join(ROOT, 'auto365/phim-3m-hcm/hinh/logo', slug + '.webp'); if (fs.existsSync(lg)) fs.copyFileSync(lg, path.join(out, 'hinh/logo.webp')); }
   for (const c of B.cars) fs.copyFileSync(path.join(ROOT, c[5] ? 'auto365/' + c[5] : 'auto365/bi-gam/theo-hang-xe/hinh', c[4]), path.join(hm, c[4]));
+  for (const d of B.dia) if (!fs.existsSync(path.join(hm, d)) && B.diaDir) fs.copyFileSync(path.join(ROOT, B.diaDir, d), path.join(hm, d));
   for (const d of B.dia) if (!fs.existsSync(path.join(hm, d))) throw new Error('Thiếu ảnh sơ đồ ' + d);
 
   // ---- case ----
   const list = caseList(slug, B);
   // 01/12: hãng ít/chưa có ca thực tế → bù bằng ca đã thi công của hãng khác (ghi đúng tên xe), mục đổi tên "Xe thực tế đã thi công tại Auto365"
   const nOwnTT = list.filter(o => o.k === 'tt').length;
-  const fill = nOwnTT >= 3 || B.rev !== '2026-12-01' ? [] : Object.entries(BR).filter(([s2]) => s2 !== slug).flatMap(([s2, B2]) => caseList(s2, B2).filter(o => o.k === 'tt')).sort((a, b) => b.d.localeCompare(a.d)).slice(0, 6 - nOwnTT);
+  const fill = nOwnTT >= 3 || (B.rev !== '2026-12-01' && !B.fill) ? [] : Object.entries(BR).filter(([s2]) => s2 !== slug).flatMap(([s2, B2]) => caseList(s2, B2).filter(o => o.k === 'tt')).sort((a, b) => b.d.localeCompare(a.d)).slice(0, 6 - nOwnTT);
   const cardsHtml = (fill.length ? list.filter(o => o.k === 'tt') : list).concat(fill).map(o => {
     const loai = o.f || 'Phim 3M', dd = o.d.split('-').reverse().join('/'), other = o.brand !== N;
     return `  <a class="vf-case"${o.k !== 'tt' ? ' data-tv="1"' : ''} data-m="${other ? 'x-' + o.car[1] : o.car[1]}" data-loai="${loai}" href="${o.u}" target="_blank" rel="noopener"><span class="vf-case__img"><img src="${o.img}" alt="${esc(o.t)}" loading="lazy" width="800" height="450"></span><span class="vf-case__b"><span class="vf-case__xe">${o.brand} ${o.car[0]}</span><span class="vf-case__t">${esc(o.t)}</span><span class="vf-case__f"><time datetime="${o.d}">${dd}</time><strong>Xem chi tiết →</strong></span></span></a>\n`;
