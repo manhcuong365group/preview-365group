@@ -168,6 +168,8 @@ const BR = {
     ['GS8', 'GS8', 2, 'u', 'm-gac-gs8.webp', '../_src-media/film-placeholder', ['\\bGS8\\b']], ['M8', 'M8', 2, 'm', 'm-gac-m8.webp', '../_src-media/film-placeholder', ['\\bM8\\b']]] },
   baic: { name: 'BAIC', rev: '2026-12-02', fill: true, diaDir: '_src-media/film-placeholder', def: 'X55', video: [], dia: ['m-dia-sedan.webp', 'm-dia-suv.webp'], diaP: [[[33,42],[49,41],[64,41],[54,32],[78,43]],[[30,37],[47,37],[67,37],[56,25],[85,37]]], cars: [
     ['U5 Plus', 'U5', 1, 's', 'm-baic-u5.webp', '../_src-media/film-placeholder', ['\\bU5\\b']], ['Beijing X55', 'X55', 2, 'u', 'm-baic-x55.webp', '../_src-media/film-placeholder', ['\\bX55\\b']], ['Beijing X7', 'X7', 2, 'u', 'm-baic-x7.webp', '../_src-media/film-placeholder', ['\\bX7\\b']], ['BJ40 Plus', 'BJ40', 2, 'u', 'm-baic-bj40.webp', '../_src-media/film-placeholder', ['BJ ?40']]] },
+  acura: { name: 'Acura', rev: '2026-12-02', fill: true, diaDir: '_src-media/film-placeholder', def: 'MDX', video: [], dia: ['m-dia-sedan.webp', 'm-dia-suv.webp'], diaP: [[[33,42],[49,41],[64,41],[54,32],[78,43]],[[30,37],[47,37],[67,37],[56,25],[85,37]]], cars: [
+    ['TLX', 'TLX', 1, 's', 'm-acura-tlx.webp', '../_src-media/film-placeholder', ['\\bTLX\\b']], ['RDX', 'RDX', 2, 'u', 'm-acura-rdx.webp', '../_src-media/film-placeholder', ['\\bRDX\\b']], ['MDX', 'MDX', 2, 'u', 'm-acura-mdx.webp', '../_src-media/film-placeholder', ['\\bMDX\\b']], ['ZDX', 'ZDX', 2, 'u', 'm-acura-zdx.webp', '../_src-media/film-placeholder', ['\\bZDX\\b']]] },
 };
 
 // 01/12: nội dung kỹ thuật riêng từng hãng (lưu ý kính + FAQ) — chỉ đặc điểm thân xe/kính, không giá, không số liệu chưa duyệt
@@ -266,6 +268,12 @@ const EXTRA = {
     faq: [
       ['BAIC X55, X7, BJ40 Plus dán phim gói nào?', 'Ba mẫu SUV tính theo nhóm SUV/MPV trong bảng giá 3M. Chọn mã kính lái trước theo độ sáng (CR BLK 60/50/40, IR 50 hoặc NR 35), rồi chọn kính sườn/sau theo ngân sách (CR BLK 35/15 hoặc NR 25/15/5).'],
       ['BAIC U5 Plus dán phim gói nào?', 'U5 Plus là sedan, tính theo nhóm Sedan trong bảng giá 3M; giá trọn xe từ 7.900.000đ với gói 3M Ceramic NR, đã gồm VAT, phim và công thi công.']] },
+  acura: { tips: [
+    ['Xe nhập khẩu, trang bị theo đời xe', 'Acura tại Việt Nam chủ yếu là xe nhập khẩu, trang bị khác nhau theo đời và thị trường; kỹ thuật viên kiểm cấu hình kính, camera và cảm biến của xe thực tế trước khi báo giá.'],
+    ['ZDX là SUV điện', 'Với xe điện, phim cách nhiệt giúp giảm nắng chiếu vào cabin khi đỗ ngoài trời nên điều hòa đỡ phải làm việc; mức chênh phụ thuộc mã phim, màu xe và điều kiện sử dụng.']],
+    faq: [
+      ['Acura MDX, RDX dán phim gói nào?', 'MDX, RDX và ZDX tính theo nhóm SUV/MPV trong bảng giá 3M. Chọn mã kính lái trước theo độ sáng (CR BLK 60/50/40, IR 50 hoặc NR 35), rồi chọn kính sườn/sau theo ngân sách (CR BLK 35/15 hoặc NR 25/15/5).'],
+      ['Acura TLX dán phim giá bao nhiêu?', 'TLX là sedan, tính theo nhóm Sedan trong bảng giá 3M; giá trọn xe từ 7.900.000đ với gói 3M Ceramic NR, đã gồm VAT, phim và công thi công. Xe có cửa sổ trời tính thêm theo bảng giá dán lẻ.']] },
 };
 
 const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
