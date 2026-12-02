@@ -66,3 +66,13 @@
 |---|---|
 | CAM1 – số lượt đánh giá | Gỡ số lượt ở cả hai vị trí (hero + khối Trụ Sở Chính), giữ điểm 5,0 (reviewer đã đọc được trên Maps 30/11 và 02/12) và liên kết "Xem đánh giá trên Google" tới đúng Place ID. Không còn claim số lượt trên trang. |
 | Số nhà 4/4/1/7 vs 4/23A | Việc của Vận hành/người quản lý Google Business, không thuộc nội dung web. |
+
+## Checklist bàn giao IT (production)
+
+| # | Việc | Ghi chú |
+|---|---|---|
+| 1 | Canonical/index | Đổi canonical từ URL GitHub preview sang URL production; bỏ noindex nếu có. |
+| 2 | Lead API/CRM | Nối form với `/api/leads` thật; chỉ báo thành công khi trả `{"success": true}`; giữ model camera, giá, cơ sở Trụ Sở Chính trong lead. Xoá các lead test đã gửi khi kiểm preview. |
+| 3 | Danh sách sản phẩm | Preview đang viết cứng 14 thẻ (giá chốt 27/11/2026). Production nên lấy từ danh mục camera auto365.vn, chia tab 1/2/3 kênh theo thuộc tính số kênh, **render phía server** (có sẵn trong HTML), có cờ ẩn/hiện từng mẫu cho landing Ads. Giá/tên/link đồng bộ tự động với trang sản phẩm. |
+| 4 | Ngày giá | Nếu render động: dòng "Giá niêm yết … (cập nhật dd/mm/yyyy)" lấy theo ngày cập nhật catalog. |
+| 5 | Nghiệm thu | Sau publish: đối chiếu lại giá thẻ = giá PDP, 6 FAQ hiển thị = JSON-LD, mobile 375px không tràn ngang. |
