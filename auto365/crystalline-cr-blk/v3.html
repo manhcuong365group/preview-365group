@@ -83,7 +83,7 @@ section.sec{padding:40px 0}
 h2.h{font-size:clamp(22px,2.8vw,30px);line-height:1.25;margin:6px 0 8px;font-weight:800}
 .sub{color:var(--muted);max-width:760px;margin:0 0 18px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
-.eq{display:grid;gap:14px}.eq .answer{display:grid;grid-template-columns:1.4fr 1fr;gap:6px 28px;align-items:start}.eq .answer p:first-child{grid-row:span 2}.eq .answer .fit{align-self:stretch}.answer .fit{margin:0;padding:12px 14px;background:var(--soft);border-radius:10px;font-size:14px}.answer .fit a{color:var(--red2);font-weight:600}.eq .tech{grid-template-columns:repeat(4,1fr);gap:12px}.eq .tech article{display:block}.eq .tech .ic{margin-bottom:8px}#cr-blk-la-gi .feat{margin-top:14px}@media(max-width:900px){.eq .tech{grid-template-columns:1fr 1fr}.eq .answer{grid-template-columns:1fr}.eq .answer p:first-child{grid-row:auto}}@media(max-width:640px){.eq .tech{grid-template-columns:1fr}}.eq .tech article{padding:14px 16px}
+.grid2.eq{align-items:stretch;gap:20px}.eq-l{display:flex;flex-direction:column}.eq-l .answer{flex:1;display:flex;flex-direction:column;gap:12px}.eq-l .answer p{margin:0}.eq .feat{margin-top:12px}.clinks{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:auto}.clinks span{flex:none;font-size:13px;font-weight:700;color:var(--muted)}.clinks a{white-space:nowrap;flex:none;min-width:44px;text-align:center;line-height:1.3;font-size:13px;font-weight:700;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:99px;padding:5px 12px;background:#fff}.clinks a:hover{border-color:var(--red);color:var(--red)}.answer .fit{margin:0;padding:12px 14px;background:var(--soft);border-radius:10px;font-size:14px}.answer .fit a{color:var(--red2);font-weight:600}.eq .tech{grid-template-rows:repeat(4,1fr);gap:12px}.eq .tech article{align-items:center}.eq .tech article{padding:14px 16px}
 .answer{background:#fff;border:1px solid var(--line);border-left:5px solid #2b333f;border-radius:var(--r);padding:22px 24px}
 .answer p{margin:0 0 10px}.answer p:last-child{margin:0}
 .feat{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:20px}
@@ -250,7 +250,7 @@ footer a{color:#cfd3da}
  .mcta{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;padding:8px 12px;box-shadow:0 -6px 20px rgba(0,0,0,.12)}
  .mcta .btn{min-height:44px}
 }
-.carpic{position:relative;margin:0}.carpic img{width:100%;height:auto;border-radius:16px;display:block}.carpic figcaption{font-size:12.5px;color:var(--muted);margin-top:8px}
+.carpic{position:relative;margin:0}.carpic img,.carpic svg{width:100%;height:auto;border-radius:16px;display:block;background:#fff}.carpic figcaption{font-size:12.5px;color:var(--muted);margin-top:8px}
 .pin{position:absolute;transform:translate(-50%,-50%);width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;font-weight:800;font-size:13px;display:grid;place-items:center;border:2px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.35)}
 .pos-item .no{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--red);color:#fff;font-size:11px;font-weight:800;margin-right:6px;vertical-align:1px}
 .lm{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:16px}.lm[hidden]{display:none}.lm-bg{position:absolute;inset:0;background:rgba(10,12,16,.6)}
@@ -332,12 +332,20 @@ footer a{color:#cfd3da}
  <div class="wrap">
   <h2 class="h">3M Crystalline CR BLK là gì?</h2>
  </div>
- <div class="wrap eq">
+ <div class="wrap grid2 eq">
   <div class="eq-l">
    <div class="answer">
     <p>3M Crystalline CR BLK là dòng phim cách nhiệt ô tô cao cấp của 3M, dùng công nghệ phim quang học đa lớp kết hợp nano gốm, màu đen xám. Dòng phim gồm <b>5 mã</b>: CR BLK 60, 50, 40 cho kính lái và CR BLK 35, 15 cho kính sườn, kính lưng, cửa sổ trời.</p>
     <p>Thông số theo tài liệu hãng: TSER 54–64%, IRR 97–98%, UVR 99,9%, VLT 14–57% tùy mã. Tại Auto365, giá trọn gói từ 12.200.000đ (Minicar).</p>
     <p class="fit"><b>Phù hợp với:</b> chủ xe muốn kính lái giữ độ sáng, giảm nóng và giảm chói, thân xe màu đen xám đồng bộ, khoang sau riêng tư hơn. Xem <a href="https://auto365.vn/nen-dan-phim-cach-nhiet-3m-crystalline-cr-blk-ma-nao-cho-tung-vi-tri-kinh">cách chọn mã cho từng vị trí kính</a>.</p>
+    <div class="clinks"><span>Xem từng mã CR BLK:</span><a href="https://auto365.vn/phim-cach-nhiet-3m-cr-blk-60">60</a><a href="https://auto365.vn/phim-cach-nhiet-3m-cr-blk-50">50</a><a href="https://auto365.vn/phim-cach-nhiet-3m-cr-blk-40">40</a><a href="https://auto365.vn/phim-cach-nhiet-3m-cr-blk-35">35</a><a href="https://auto365.vn/phim-cach-nhiet-3m-cr-blk-15">15</a></div>
+   </div>
+   <div class="feat">
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 4-8 4-8-4 8-4zM4 12l8 4 8-4M4 17l8 4 8-4"/></svg>Quang học đa lớp</div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 14.8V4a2 2 0 10-4 0v10.8a4 4 0 104 0z"/></svg>TSER 54–64%</div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>Kính lái VLT đến 57%</div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 118 0v3"/></svg>Riêng tư khoang sau</div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l7 3v6c0 4.5-3 8-7 9-4-1-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>Bảo hành 10 năm</div>
    </div>
   </div>
   <div class="tech">
@@ -346,15 +354,6 @@ footer a{color:#cfd3da}
    <article><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg></div><div><h3>Cản hồng ngoại 97–98%, UV 99,9%</h3><p>Phần nhiệt hồng ngoại (900–1.000 nm) được cản phần lớn, giảm cảm giác nóng rát trên da khi nắng chiếu trực tiếp; UVR 99,9% ở cả 5 mã.</p></div></article>
    <article><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M12 3v18"/><rect x="3" y="3" width="18" height="18" rx="3"/></svg></div><div><h3>Phối mã theo từng vị trí kính</h3><p>Kính lái chọn CR BLK 60, 50 hoặc 40; kính sườn, kính lưng, cửa sổ trời dùng CR BLK 35 hoặc 15. Màu đen xám đồng bộ, khoang sau riêng tư hơn.</p></div></article>
   </div>
- </div>
- <div class="wrap">
-   <div class="feat">
-    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 4-8 4-8-4 8-4zM4 12l8 4 8-4M4 17l8 4 8-4"/></svg>Quang học đa lớp</div>
-    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 14.8V4a2 2 0 10-4 0v10.8a4 4 0 104 0z"/></svg>TSER 54–64%</div>
-    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>Kính lái VLT đến 57%</div>
-    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 118 0v3"/></svg>Riêng tư khoang sau</div>
-    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l7 3v6c0 4.5-3 8-7 9-4-1-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>Bảo hành 10 năm</div>
-   </div>
  </div>
 </section>
 
@@ -366,11 +365,11 @@ footer a{color:#cfd3da}
    <table>
     <thead><tr><th>Mã phim</th><th>VLT<small>Truyền sáng</small></th><th>TSER<small>Cản tổng năng lượng</small></th><th>IRER<small>780–2.500 nm</small></th><th>IRR<small>900–1.000 nm</small></th><th>UVR<small>Cản tia UV</small></th><th>Giảm chói</th><th>Vị trí dùng</th></tr></thead>
     <tbody>
-     <tr><th><a href="https://auto365.vn/phim-cach-nhiet-3m-cr-blk-60">CR BLK 60</a></th><td>57%</td><td>54%</td><td>67%</td><td>97%</td><td>99,9%</td><td>22%</td><td class="pos"><span class="tag tag-l">Kính lái</span></td></tr>
-     <tr><th><a href="https://auto365.vn/phim-cach-nhiet-3m-cr-blk-50">CR BLK 50</a></th><td>48%</td><td>56%</td><td>68%</td><td>98%</td><td>99,9%</td><td>34%</td><td class="pos"><span class="tag tag-l">Kính lái</span></td></tr>
-     <tr><th><a href="https://auto365.vn/phim-cach-nhiet-3m-cr-blk-40">CR BLK 40</a></th><td>41%</td><td>58%</td><td>67%</td><td>98%</td><td>99,9%</td><td>44%</td><td class="pos"><span class="tag tag-l">Kính lái</span></td></tr>
-     <tr><th><a href="https://auto365.vn/phim-cach-nhiet-3m-cr-blk-35">CR BLK 35</a></th><td>33%</td><td>60%</td><td>67%</td><td>98%</td><td>99,9%</td><td>55%</td><td class="pos"><span class="tag tag-s">Sườn · lưng · cửa sổ trời</span></td></tr>
-     <tr><th><a href="https://auto365.vn/phim-cach-nhiet-3m-cr-blk-15">CR BLK 15</a></th><td>14%</td><td>64%</td><td>66%</td><td>98%</td><td>99,9%</td><td>81%</td><td class="pos"><span class="tag tag-s">Sườn · lưng · cửa sổ trời</span></td></tr>
+     <tr><th><a href="https://auto365.vn/phim-cach-nhiet-3m-cr-blk-60">60</a></th><td>57%</td><td>54%</td><td>67%</td><td>97%</td><td>99,9%</td><td>22%</td><td class="pos"><span class="tag tag-l">Kính lái</span></td></tr>
+     <tr><th><a href="https://auto365.vn/phim-cach-nhiet-3m-cr-blk-50">50</a></th><td>48%</td><td>56%</td><td>68%</td><td>98%</td><td>99,9%</td><td>34%</td><td class="pos"><span class="tag tag-l">Kính lái</span></td></tr>
+     <tr><th><a href="https://auto365.vn/phim-cach-nhiet-3m-cr-blk-40">40</a></th><td>41%</td><td>58%</td><td>67%</td><td>98%</td><td>99,9%</td><td>44%</td><td class="pos"><span class="tag tag-l">Kính lái</span></td></tr>
+     <tr><th><a href="https://auto365.vn/phim-cach-nhiet-3m-cr-blk-35">35</a></th><td>33%</td><td>60%</td><td>67%</td><td>98%</td><td>99,9%</td><td>55%</td><td class="pos"><span class="tag tag-s">Sườn · lưng · cửa sổ trời</span></td></tr>
+     <tr><th><a href="https://auto365.vn/phim-cach-nhiet-3m-cr-blk-15">15</a></th><td>14%</td><td>64%</td><td>66%</td><td>98%</td><td>99,9%</td><td>81%</td><td class="pos"><span class="tag tag-s">Sườn · lưng · cửa sổ trời</span></td></tr>
     </tbody>
    </table>
   </div>
@@ -402,7 +401,7 @@ footer a{color:#cfd3da}
     <div class="pos-item"><b>Cửa sổ trời</b><div><span class="codes-in">CR BLK 35 · 15</span><small>Cửa sổ trời nhỏ tính bằng 1 kính sườn; panorama tính bằng 1 kính lái</small></div></div>
    </div>
    <div class="car-svg" aria-label="Sơ đồ vị trí kính">
-    <figure class="carpic"><img src="hinh/bmw-330i-cau-hinh-cr-blk-40-15.webp" width="800" height="533" loading="lazy" alt="BMW 330i dán 3M Crystalline CR BLK 40 kính lái và CR BLK 15 kính sườn, kính lưng tại Auto365"><figcaption>Xe thực tế tại Auto365: BMW 330i dán CR BLK 40 kính lái, CR BLK 15 kính sườn và kính lưng.</figcaption></figure>
+    <figure class="carpic"><svg viewBox="0 -18 640 418" role="img" aria-label="Sơ đồ phối mã 3M CR BLK theo vị trí kính: kính lái CR BLK 60, 50 hoặc 40; kính sườn, kính nóc và kính lưng CR BLK 35 hoặc 15"><rect x="0" y="-18" width="640" height="418" fill="#f7f8fa"/><image href="hinh/so-do-vi-tri-kinh-suv.webp" x="0" y="0" width="640" height="400"/><line x1="66" y1="89" x2="243" y2="160" stroke="#8a8f98" stroke-width="1.3" stroke-dasharray="4 3"/><line x1="190" y1="29" x2="294" y2="168" stroke="#8a8f98" stroke-width="1.3" stroke-dasharray="4 3"/><line x1="340" y1="29" x2="384" y2="132" stroke="#8a8f98" stroke-width="1.3" stroke-dasharray="4 3"/><line x1="490" y1="53" x2="397" y2="164" stroke="#8a8f98" stroke-width="1.3" stroke-dasharray="4 3"/><line x1="576" y1="109" x2="570" y2="164" stroke="#8a8f98" stroke-width="1.3" stroke-dasharray="4 3"/><circle cx="243" cy="160" r="9" fill="rgba(224,27,43,.25)"/><circle cx="243" cy="160" r="5.5" fill="#e01b2b"/><circle cx="294" cy="168" r="9" fill="rgba(224,27,43,.25)"/><circle cx="294" cy="168" r="5.5" fill="#e01b2b"/><circle cx="384" cy="132" r="9" fill="rgba(224,27,43,.25)"/><circle cx="384" cy="132" r="5.5" fill="#e01b2b"/><circle cx="397" cy="164" r="9" fill="rgba(224,27,43,.25)"/><circle cx="397" cy="164" r="5.5" fill="#e01b2b"/><circle cx="570" cy="164" r="9" fill="rgba(224,27,43,.25)"/><circle cx="570" cy="164" r="5.5" fill="#e01b2b"/><g><rect x="10" y="51" width="112" height="38" rx="9" fill="#fff" stroke="#d5d9e0"/><text x="66" y="67" text-anchor="middle" font-size="12.5" font-weight="700" fill="#15171c">Kính lái</text><text x="66" y="82" text-anchor="middle" font-size="11.5" font-weight="600" fill="#b3121f">CR BLK 60/50/40</text></g><g><rect x="134" y="-9" width="112" height="38" rx="9" fill="#fff" stroke="#d5d9e0"/><text x="190" y="7" text-anchor="middle" font-size="12.5" font-weight="700" fill="#15171c">Sườn trước</text><text x="190" y="22" text-anchor="middle" font-size="11.5" font-weight="600" fill="#b3121f">CR BLK 35/15</text></g><g><rect x="284" y="-9" width="112" height="38" rx="9" fill="#fff" stroke="#d5d9e0"/><text x="340" y="7" text-anchor="middle" font-size="12.5" font-weight="700" fill="#15171c">Kính nóc</text><text x="340" y="22" text-anchor="middle" font-size="11.5" font-weight="600" fill="#b3121f">CR BLK 35/15</text></g><g><rect x="434" y="15" width="112" height="38" rx="9" fill="#fff" stroke="#d5d9e0"/><text x="490" y="31" text-anchor="middle" font-size="12.5" font-weight="700" fill="#15171c">Sườn sau</text><text x="490" y="46" text-anchor="middle" font-size="11.5" font-weight="600" fill="#b3121f">CR BLK 35/15</text></g><g><rect x="520" y="71" width="112" height="38" rx="9" fill="#fff" stroke="#d5d9e0"/><text x="576" y="87" text-anchor="middle" font-size="12.5" font-weight="700" fill="#15171c">Kính lưng</text><text x="576" y="102" text-anchor="middle" font-size="11.5" font-weight="600" fill="#b3121f">CR BLK 35/15</text></g></svg><figcaption>Sơ đồ minh họa vị trí kính. Cấu hình cuối chốt sau khi xem mẫu trên xe.</figcaption></figure>
    </div>
   </div>
 
