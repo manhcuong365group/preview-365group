@@ -662,6 +662,7 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
   padding: .25rem;
 }
 .segment { display: flex; align-items: stretch; gap: .26rem; border-radius: 2px; }
+.studio-modes.segment button { flex: 1 1 0; }
 .segment button {
   flex: 1 1 auto;
   padding: .62rem .8rem;
@@ -3099,6 +3100,25 @@ document.querySelector('#gt-view-catalog')?.addEventListener('click', () => {
 });
 renderStudio();
 
+})();
+
+/* Giữ khối studio cao bằng nhau giữa PPF và cách nhiệt */
+(function(){
+  const grid=document.querySelector('.gt-studio .studio-grid');
+  const ctrl=document.querySelector('.gt-studio .studio-controls');
+  const btns=[...document.querySelectorAll('.studio-modes button[data-mode]')];
+  if(!grid||!ctrl||btns.length<2)return;
+  function lock(){
+    ctrl.style.minHeight='';
+    if(innerWidth<=848){return;}
+    const cur=btns.find(b=>b.getAttribute('aria-pressed')==='true')||btns[0];
+    const y=scrollY;let h=0;
+    for(const b of btns){b.click();h=Math.max(h,ctrl.offsetHeight);}
+    cur.click();scrollTo(0,y);
+    ctrl.style.minHeight=h+'px';
+  }
+  addEventListener('load',lock);
+  let t;addEventListener('resize',()=>{clearTimeout(t);t=setTimeout(lock,150);});
 })();
 </script>
 </body>
