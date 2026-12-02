@@ -179,10 +179,10 @@ body{font-size:15px;line-height:1.65}
  const glasses={front:'kính lái',side:'kính sườn',roof:'kính nóc / panorama',full:'toàn xe'};
  const needs={daily:'sử dụng hằng ngày',night:'lái xe ban đêm',hot:'giảm cảm giác nóng khi đi nắng',privacy:'tăng sự riêng tư'};
  const codes={
-  front:{daily:'NR 35 · IR 50 · CR BLK 50',night:'IR 50 · CR BLK 50',hot:'IR 50 · CR BLK 50',privacy:'IR 50 · CR BLK 50'},
+  front:{daily:'NR 35 · IR 50 · CR BLK 60/50/40',night:'IR 50 · CR BLK 60/50',hot:'IR 50 · CR BLK 60/50/40',privacy:'IR 50 · CR BLK 60/50/40'},
   side:{daily:'Sườn trước: NR 25 / IR 25 · sườn sau: NR 15/5 / IR 15',night:'Sườn trước: IR 25 · sườn sau: IR 15',hot:'Sườn trước: IR 25 · sườn sau: IR 15',privacy:'Sườn trước: NR 25 / CR BLK 35 · sườn sau: NR 15/5 / CR BLK 15'},
   roof:{daily:'Phim sổ trời riêng · xác nhận theo cấu tạo kính',night:'Phim sổ trời riêng · ưu tiên VLT cao',hot:'Phim sổ trời riêng · đối chiếu TSER',privacy:'Phim sổ trời riêng · không chọn quá tối'},
-  full:{daily:'Lái: NR 35 / IR 50 · sườn trước: NR 25 / IR 25 · sườn sau: NR 15/5 / IR 15',night:'Lái: IR 50 · sườn trước: IR 25 · sườn sau: IR 15',hot:'Lái: IR 50 / CR BLK 50 · sườn: IR 25 / IR 15',privacy:'Lái: IR 50 · sườn trước: NR 25 · sườn sau: NR 15/5 / CR BLK 15'}
+  full:{daily:'Lái: NR 35 / IR 50 · sườn trước: NR 25 / IR 25 · sườn sau: NR 15/5 / IR 15',night:'Lái: IR 50 · sườn trước: IR 25 · sườn sau: IR 15',hot:'Lái: IR 50 / CR BLK 60/50/40 · sườn: IR 25/15 / CR BLK 35/15',privacy:'Lái: IR 50 · sườn trước: NR 25 · sườn sau: NR 15/5 / CR BLK 15'}
  };
  function recommendation(){const [g,u]=el.map(x=>x.value);return codes[g][u]||codes[g].daily;}
  function refresh(){const [g,u,v]=el.map(x=>x.value);const code=recommendation();title.textContent='Có thể hỏi mã: '+code;detail.textContent='Gợi ý sơ bộ cho '+glasses[g]+' và nhu cầu '+needs[u]+'. Với '+el[2].options[el[2].selectedIndex].text+', hãy yêu cầu cửa hàng xác nhận VLT, ADAS/HUD, cấu tạo kính và tồn kho trước khi dán.';}
