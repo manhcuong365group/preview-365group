@@ -11,8 +11,8 @@
 | H1 | Lắp bi gầm Chery: chọn đèn theo từng dòng xe |
 | dateModified | 2026-12-02 |
 | Schema | CollectionPage, BreadcrumbList, Organization, FAQPage |
-| SHA-256 index.html | `3d111cf676158466ecac135859168ffe9801cdba546baad83822aed902b0589f` |
-| SHA-256 content-src.html | `4b8344d3c6052447ae6d7c41e28f5a21ba92d184b1cb442426f1b1c1a2200d8b` |
+| SHA-256 index.html | `43ace5329c4528802cb7a6b12d223c4ed98bce6083528d1c1d611b0a1f7c47dd` |
+| SHA-256 content-src.html | `679b1aeb95af587983106d825e586d3f475083ea783c7148655abf54b56b6627` |
 
 ## Sapo (kiêm trả lời nhanh)
 

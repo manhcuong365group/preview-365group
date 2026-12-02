@@ -11,8 +11,8 @@
 | H1 | Lắp bi gầm Haval: chọn đèn theo từng dòng xe |
 | dateModified | 2026-12-02 |
 | Schema | CollectionPage, BreadcrumbList, Organization, FAQPage |
-| SHA-256 index.html | `42d70c001f5af1c2ad10f6e22b793bb706e7352eddade33679363b6c6ff2a143` |
-| SHA-256 content-src.html | `e81c4387c3288dd414a5865df5235a8ef927b496c6e68ca9449b9c9200a860e4` |
+| SHA-256 index.html | `a695ae1aaba6b62dbedd2e8f128c1dcb2fea80fd6913396677fbf0bbc1b710e7` |
+| SHA-256 content-src.html | `cb1003231d5d7fb6eab2480adf41b29e23f2086f31ea18b0083aa640a85fc7c5` |
 
 ## Sapo (kiêm trả lời nhanh)
 

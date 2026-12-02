@@ -11,8 +11,8 @@
 | H1 | Lắp bi gầm Wuling: chọn đèn theo từng dòng xe |
 | dateModified | 2026-12-02 |
 | Schema | CollectionPage, BreadcrumbList, Organization, FAQPage |
-| SHA-256 index.html | `a5ac3752f15e7d66b212db93ad258e47a1d388f3517503bd870aa6baee4850e6` |
-| SHA-256 content-src.html | `316f15a477c8ab4e4bc4c7d90a9e1d94f4b6bd0351ef7273f89b0e04dc68af8f` |
+| SHA-256 index.html | `cc0d9a442634a6d038d2a14965f95391dd7ccc599aa049d72864e78f67dade41` |
+| SHA-256 content-src.html | `e33fd75d1af08af268b8324fa1b836c852e82f102b09b6e5e8e9a83e17aab931` |
 
 ## Sapo (kiêm trả lời nhanh)
 

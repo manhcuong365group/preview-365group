@@ -11,8 +11,8 @@
 | H1 | Lắp bi gầm Maybach: chọn đèn theo từng dòng xe |
 | dateModified | 2026-12-02 |
 | Schema | CollectionPage, BreadcrumbList, Organization, ItemList (1), ItemList (3), FAQPage |
-| SHA-256 index.html | `3b7814b8d75078f55f012c4a851ab94f2f2e5c6a0a35e089c53e5208aee5fc91` |
-| SHA-256 content-src.html | `be824001436091c3e162ec01810d4bfc6ac3de1a0ba8b026e28f168a20fe300f` |
+| SHA-256 index.html | `7769007b3568926371cf6f8594898f53dd37342dedf5041f68aece4ce1479f63` |
+| SHA-256 content-src.html | `4092dc706a3f0dededa34538432c05d30c3158fb01017f81b75c2cf88370bba5` |
 
 ## Sapo (kiêm trả lời nhanh)
 

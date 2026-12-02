@@ -11,8 +11,8 @@
 | H1 | Lắp bi gầm Hongqi: chọn đèn theo từng dòng xe |
 | dateModified | 2026-12-02 |
 | Schema | CollectionPage, BreadcrumbList, Organization, FAQPage |
-| SHA-256 index.html | `4c14446d901deadf3c4558cab92a8337d82295318e97b5f1fc81422236c9f3be` |
-| SHA-256 content-src.html | `fc9223d81215977a0508d2f9c21a4c10ea23d19f729b8dd34d805382a63c7281` |
+| SHA-256 index.html | `48d7016000ee665acf7ef94d864081e714ed36e0251638dd4cf3614d9f3f8e79` |
+| SHA-256 content-src.html | `59751fe1ef7ad916d1e8bfad6863bc7053e1399b4970363b75637fa5076605fc` |
 
 ## Sapo (kiêm trả lời nhanh)
 

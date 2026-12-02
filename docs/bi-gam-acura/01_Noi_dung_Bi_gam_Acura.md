@@ -11,8 +11,8 @@
 | H1 | Lắp bi gầm Acura: chọn đèn theo từng dòng xe |
 | dateModified | 2026-12-02 |
 | Schema | CollectionPage, BreadcrumbList, Organization, ItemList (1), FAQPage |
-| SHA-256 index.html | `ca155f18058527382335ed38341448b7000874457fc3cdf8d1ff99adee53608a` |
-| SHA-256 content-src.html | `5a0b656f79fe0fb409b039c7fe6828af677f62eb19ec52488e673a9b9ff6e08c` |
+| SHA-256 index.html | `8d498e6485f32c6c10e62ef508fccb48aafc5b6a6260d9ed05babadafd68fffb` |
+| SHA-256 content-src.html | `f2eeaa7fa0e708846143e3234fbfbb6d022a049226b12baae893922748275b40` |
 
 ## Sapo (kiêm trả lời nhanh)
 
