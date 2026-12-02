@@ -193,7 +193,7 @@ body{font-size:15px;line-height:1.65}
   full:{daily:'Lái: NR 35 / IR 50 · sườn trước: NR 25 / IR 25 · sườn sau: NR 15/5 / IR 15',night:'Lái: IR 50 · sườn trước: IR 25 · sườn sau: IR 15',hot:'Lái: IR 50 / CR BLK 60/50/40 · sườn: IR 25/15 / CR BLK 35/15',privacy:'Lái: IR 50 · sườn trước: NR 25 · sườn sau: NR 15/5 / CR BLK 15'}
  };
  function recommendation(){const [g,u]=el.map(x=>x.value);return codes[g][u]||codes[g].daily;}
- function refresh(){const [g,u,v]=el.map(x=>x.value);const code=recommendation();title.textContent='Có thể hỏi mã: '+code;detail.textContent='Gợi ý cho '+glasses[g]+', nhu cầu '+needs[u]+' ('+el[2].options[el[2].selectedIndex].text+'). Khi tư vấn, kỹ thuật viên sẽ cho xem mẫu thực tế và kiểm tra kính, thiết bị ADAS/HUD trước khi chốt mã.';}
+ function refresh(){const [g,u,v]=el.map(x=>x.value);const code=recommendation();title.textContent=(g==='roof'?'Kính nóc: ':'Có thể hỏi mã: ')+code;detail.textContent='Gợi ý cho '+glasses[g]+', nhu cầu '+needs[u]+' ('+el[2].options[el[2].selectedIndex].text+'). Khi tư vấn, kỹ thuật viên sẽ cho xem mẫu thực tế và kiểm tra kính, thiết bị ADAS/HUD trước khi chốt mã.';}
  el.forEach(x=>x.addEventListener('change',refresh));
  cta?.addEventListener('click',()=>{const note=document.querySelector('[name="note"]');if(note){const [g,u]=el.map(x=>x.value);note.value=`Mã phim tham khảo: ${recommendation()}. Nhu cầu: ${glasses[g]}, ${needs[u]}, ${el[2].options[el[2].selectedIndex].text}. Nhờ cửa hàng xác nhận mã phù hợp, VLT và báo giá.`;}});
  refresh();
