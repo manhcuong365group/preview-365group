@@ -345,6 +345,15 @@ for (const [slug, B] of Object.entries(BR)) {
   }
   // 01/12: nội dung kỹ thuật riêng hãng
   const X = EXTRA[slug];
+  if (slug === 'subaru') {
+    h = rep(h, '<div class="vf-lc-cols" aria-hidden="true">', '<label class="vf-es" style="display:flex;gap:8px;align-items:flex-start;margin:0 0 10px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px;line-height:1.45;cursor:pointer"><input type="checkbox" id="vf-es" style="width:20px;height:20px;flex:0 0 auto;margin:0"><span><b>Xe thuộc phạm vi giữ nguyên kính lái</b> (Forester có EyeSight theo sổ tay Subaru): bỏ kính lái khỏi tạm tính</span></label>\n   <div class="vf-lc-cols" aria-hidden="true">');
+    h = rep(h, "function drawPz(){var sum=0,parts=[];", "function drawPz(){var sum=0,parts=[];if(ES)ST[0].on=false;");
+    h = rep(h, "var dis=i>=4&&(ST[9-i].on||nsr);", "var dis=(i>=4&&(ST[9-i].on||nsr))||(ES&&i===0);");
+    h = rep(h, "var PZV='',LINE=0,", "var ES=false,PZV='',LINE=0,");
+    h = rep(h, "if(base>pk.p[gi]){", "if(!ES&&base>pk.p[gi]){");
+    h = rep(h, "lc.addEventListener('change',function(e){", "lc.addEventListener('change',function(e){if(e.target.id==='vf-es'){ES=e.target.checked;drawPz();render(last[0],last[1]);return}");
+    h = rep(h, "  last=[g,m];\n }", "  if(ES)grid.insertAdjacentHTML('afterbegin','<p class=\"vf-sub\" role=\"note\" style=\"border-left:3px solid var(--red);padding:8px 12px;background:#fff7f7;color:#333\">Giá gói trọn xe bên dưới đã gồm kính lái nên không áp dụng cho xe giữ nguyên kính lái. Dùng phần <a href=\"#vf-lc\">Tính giá dán lẻ</a> cho các vị trí còn lại; Auto365 xác nhận giá trước khi thi công.</p>');\n  last=[g,m];\n }");
+  }
   if (X && X.note) h = rep(h, '<p class="vf-sub" id="vf-s2sub">', '<p class="vf-sub" style="border-left:3px solid var(--red);padding:8px 12px;background:#fff7f7;color:#333" role="note">' + X.note + '</p>\n <p class="vf-sub" id="vf-s2sub">');
   if (X) {
     const jq = t => JSON.stringify(t).slice(1, -1);
