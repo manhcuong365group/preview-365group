@@ -7,7 +7,7 @@ const ROOT = path.resolve(import.meta.dirname, '..');
 const BASE = path.join(ROOT, 'auto365/phim-cach-nhiet-o-to');
 const TPL = fs.readFileSync(path.join(BASE, 'vinfast/index.html'), 'utf8').split('\r\n').join('\n');
 const IMGSRC = [path.join(ROOT, 'auto365/bi-gam/theo-hang-xe/hinh')];
-const TODAY = '2026-12-01', TODAY_VN = '01/12/2026', REVIEWED = '2026-11-30';
+const TODAY = '2026-12-02', TODAY_VN = '02/12/2026', REVIEWED = '2026-11-30';
 const casesArg = process.argv.indexOf('--cases');
 const CASES = JSON.parse(fs.readFileSync(casesArg > 0 ? process.argv[casesArg + 1] : path.join(ROOT, 'docs/phim-cach-nhiet-hang-xe/cases.json'), 'utf8'));
 const only = process.argv.slice(2).filter(a => !a.startsWith('--') && !a.endsWith('.json'));
@@ -90,7 +90,7 @@ const BR = {
   mercedes: { name: 'Mercedes-Benz', urlRx: 'mercedes|maybach', rev: '2026-11-30', def: 'EClass', video: [], dia: ['m-c-class.webp', 'm-glc.webp'], diaP: [[[40,26],[72,28],[84,30],[55,17],[90,34]],[[40,28],[72,27],[85,27],[60,18],[92,32]]], cars: [
     ['A-Class', 'AClass', 1, 's', 'm-a-class.webp', 'bi-gam/mercedes/hinh', ['A-?Class']], ['C-Class', 'CClass', 1, 's', 'm-c-class.webp', 'bi-gam/mercedes/hinh', ['C-?Class', '\\bC ?\\d{3}\\b']], ['CLA', 'CLA', 1, 's', 'm-cla.webp', 'bi-gam/mercedes/hinh', ['\\bCLA\\b']],
     ['E-Class', 'EClass', 1, 's', 'm-e-class.webp', 'bi-gam/mercedes/hinh', ['E-?Class', '\\bE ?\\d{3}\\b']], ['CLS', 'CLS', 1, 's', 'm-cls.webp', 'bi-gam/mercedes/hinh', ['\\bCLS\\b']], ['S-Class', 'SClass', 1, 's', 'm-s-class.webp', 'bi-gam/mercedes/hinh', ['S-?Class', '\\bS ?\\d{3}\\b']],
-    ['Maybach S-Class', 'Maybach', 1, 's', 'm-maybach.webp', 'bi-gam/mercedes/hinh', ['Maybach(?! GLS)']], ['EQE', 'EQE', 1, 's', 'm-eqe.webp', 'bi-gam/mercedes/hinh', ['EQE(?! SUV)']], ['EQS', 'EQS', 1, 's', 'm-eqs.webp', 'bi-gam/mercedes/hinh', ['EQS(?! SUV)']],
+    ['Maybach S-Class', 'Maybach', 1, 's', 'm-maybach.webp', 'bi-gam/mercedes/hinh', ['Maybach S(?![0-9])(?! GLS)', 'Maybach S-?Class']], ['EQE', 'EQE', 1, 's', 'm-eqe.webp', 'bi-gam/mercedes/hinh', ['EQE(?! SUV)']], ['EQS', 'EQS', 1, 's', 'm-eqs.webp', 'bi-gam/mercedes/hinh', ['EQS(?! SUV)']],
     ['AMG GT', 'AMGGT', 1, 'c', 'm-amg-gt.webp', 'bi-gam/mercedes/hinh', ['AMG GT']], ['SL', 'SL', 1, 'c', 'm-sl.webp', 'bi-gam/mercedes/hinh', ['\\bSL\\b']],
     ['GLA', 'GLA', 2, 'u', 'm-gla.webp', 'bi-gam/mercedes/hinh', ['\\bGLA\\b']], ['GLB', 'GLB', 2, 'u', 'm-glb.webp', 'bi-gam/mercedes/hinh', ['\\bGLB\\b']], ['GLC', 'GLC', 2, 'u', 'm-glc.webp', 'bi-gam/mercedes/hinh', ['\\bGLC\\b(?! Coup)']], ['GLC Coupé', 'GLCC', 2, 'u', 'm-glc-coupe.webp', 'bi-gam/mercedes/hinh', ['GLC Coup']],
     ['GLE', 'GLE', 2, 'u', 'm-gle.webp', 'bi-gam/mercedes/hinh', ['\\bGLE\\b(?! Coup)']], ['GLE Coupé', 'GLEC', 2, 'u', 'm-gle-coupe.webp', 'bi-gam/mercedes/hinh', ['GLE Coup']], ['Maybach GLS', 'MGLS', 2, 'u', 'm-maybach-gls.webp', 'bi-gam/mercedes/hinh', ['Maybach GLS']], ['GLS', 'GLS', 2, 'u', 'm-gls.webp', 'bi-gam/mercedes/hinh', ['\\bGLS\\b']],
@@ -166,40 +166,44 @@ const EXTRA = {
       ['Audi Q7 7 chỗ dán phim khác Q5 thế nào?', 'Q7 có thêm hàng ghế thứ ba nên kính sườn sau dài hơn và nhiều ô kính hơn Q5. Giá tính theo nhóm xe trong bảng giá 3M; cửa sổ trời panorama (nếu có) tính bằng giá một kính lái.']] },
   byd: { tips: [
     ['Xe điện, điều hòa chạy bằng pin', 'Các dòng BYD đều dùng điện; phim cách nhiệt giúp giảm nắng chiếu vào cabin nên điều hòa đỡ phải làm việc khi đỗ ngoài trời. Mức chênh phụ thuộc mã phim, màu xe và điều kiện sử dụng.'],
-    ['Mái kính toàn cảnh', 'Một số dòng như Seal, Sealion 7 có mái kính toàn cảnh, tùy phiên bản. Mái kính lớn tính bằng giá một kính lái; kỹ thuật viên kiểm tra mái kính cố định hay có rèm che trước khi báo giá.']],
+    ['Mái kính toàn cảnh', 'Một số dòng như Seal, Sealion 7 có mái kính toàn cảnh, tùy phiên bản. Kỹ thuật viên kiểm tra loại và kích thước mái kính, hướng dẫn của hãng xe và mã phim phù hợp; nếu thi công được, chi phí phần mái được báo riêng trước khi làm.']],
     faq: [
       ['Xe điện BYD dán phim có ảnh hưởng sóng, cảm biến không?', 'Crystalline CR BLK và Ceramic IR có cấu trúc không kim loại theo tài liệu 3M. Ceramic NR có lớp phủ kim loại, nên với cấu hình có NR kỹ thuật viên kiểm tra điện thoại, GPS, thẻ thu phí và kết nối ứng dụng xe trước khi bàn giao. Vùng camera, cảm biến trên kính lái luôn được chừa.'],
-      ['BYD Seal, Sealion 7 có mái kính toàn cảnh dán phim được không?', 'Được. Mái kính toàn cảnh tính bằng giá một kính lái. Nên chọn mã cản nhiệt cao cho mái kính vì đây là vùng nhận nắng trực tiếp; kỹ thuật viên xem mái kính trên xe thực tế trước khi báo cấu hình.']] },
+      ['BYD Seal, Sealion 7 có mái kính toàn cảnh dán phim được không?', 'Tùy loại mái theo phiên bản. Kỹ thuật viên kiểm tra loại và kích thước mái kính, hướng dẫn của hãng xe và mã phim phù hợp. Nếu thi công được, chi phí phần mái được báo riêng trước khi làm.']] },
   isuzu: { tips: [
-    ['D-Max bán tải cabin kép', 'D-Max chỉ dán kính cabin: kính lái, 4 kính sườn và kính hậu cabin (kính nhỏ sau hàng ghế sau). Thùng hàng không có kính nên không tính.'],
+    ['D-Max: số kính theo kiểu cabin', 'D-Max bản cabin kép bốn cửa dán kính lái, các kính sườn của cabin và kính hậu cabin; thùng hàng không tính. Với bản cabin đơn (như D-CARGO), kỹ thuật viên kiểm số ô kính thực tế và báo phạm vi trước khi chốt gói.'],
     ['mu-X 7 chỗ', 'mu-X có hàng ghế thứ ba, kính sườn sau và kính hông hàng ba cần tính đủ để hàng ghế cuối cũng được che nắng.']],
     faq: [
-      ['Isuzu D-Max dán phim gồm những kính nào?', 'Kính lái, 4 kính sườn và kính hậu cabin. D-Max tính theo nhóm SUV/MPV trong bảng giá 3M; kính lái chỉ dùng CR BLK 60/50/40, IR 50 hoặc NR 35, kính sườn và kính hậu dùng CR BLK 35/15 hoặc NR 25/15/5.'],
+      ['Isuzu D-Max dán phim gồm những kính nào?', 'Bản cabin kép bốn cửa dán kính lái, các kính sườn của cabin và kính hậu cabin. Với bản cabin đơn như D-CARGO, Auto365 kiểm số ô kính thực tế và báo phạm vi trước khi chốt gói. D-Max cabin kép tính theo nhóm SUV/MPV trong bảng giá 3M; kính lái chỉ dùng CR BLK 60/50/40, IR 50 hoặc NR 35, kính sườn và kính hậu dùng CR BLK 35/15 hoặc NR 25/15/5.'],
       ['D-Max chạy công trình, đường bụi có nên dán phim không?', 'Có thể dán. Phim 3M có lớp chống trầy, nhưng nên lau kính bằng khăn mềm, tránh khăn lẫn cát bụi và không dùng dao cạo trên mặt phim. Lỗi kỹ thuật được bảo hành điện tử 3M theo gói đã chọn.']] },
   'land-rover': { tips: [
     ['Kính lái có sưởi', 'Nhiều dòng Land Rover có kính lái sưởi bằng dây mảnh trong kính. Phim dán ở mặt trong không chạm dây sưởi; kỹ thuật viên vẫn kiểm tra chức năng sưởi và vùng camera, cảm biến sau khi dán.'],
-    ['Defender và Range Rover có kính mái', 'Defender có thể có kính trần Alpine (ô kính nhỏ ở mép mái), Range Rover có cửa sổ trời panorama tùy phiên bản. Báo đúng phiên bản để Auto365 tính đủ ô kính mái.']],
+    ['Defender và Range Rover có kính mái', 'Defender có thể có kính trần Alpine (ô kính nhỏ ở mép mái), Range Rover có cửa sổ trời panorama tùy phiên bản. Kính Alpine báo giá riêng theo phiên bản và số ô sau khi kiểm xe.']],
     faq: [
       ['Kính lái sưởi của Land Rover dán phim được không?', 'Được. Phim dán ở mặt trong kính, không chạm vào dây sưởi nằm trong kính. Kỹ thuật viên chọn mã kính lái đủ sáng (CR BLK 60/50/40, IR 50 hoặc NR 35), chừa vùng camera và kiểm tra lại sưởi kính trước khi bàn giao.'],
-      ['Defender có kính trần Alpine tính giá thế nào?', 'Ô kính trần Alpine là kính nhỏ nên tính bằng giá một ô kính sườn; cửa sổ trời panorama tính bằng giá một kính lái. Số ô kính mái khác nhau theo phiên bản Defender 90/110/130.']] },
+      ['Defender có kính trần Alpine tính giá thế nào?', 'Kính Alpine của Defender được báo riêng theo phiên bản, số ô và mã phim sau khi kiểm xe. Nếu xe có cửa sổ trời panorama, hạng mục này báo thêm theo bảng giá áp dụng (panorama tính bằng giá một kính lái).']] },
   nissan: { tips: [
-    ['Navara bán tải', 'Navara chỉ dán kính cabin: kính lái, 4 kính sườn và kính hậu cabin; thùng hàng không tính.'],
+    ['Navara: số kính theo kiểu cabin', 'Navara cabin kép bốn cửa dán kính lái, các kính sườn và kính hậu cabin; thùng hàng không tính. Với cabin đơn, King Cab hoặc xe khác đời/thị trường, kỹ thuật viên xác nhận số ô và báo giá theo xe.'],
     ['Terra 7 chỗ', 'Terra có hàng ghế thứ ba, kính sườn sau và kính hông hàng ba cần tính đủ.']],
     faq: [
       ['Nissan Almera nên dán gói phim nào?', 'Almera thuộc nhóm Sedan trong bảng giá 3M. Chủ xe chọn mã kính lái trước theo độ sáng (CR BLK 60/50/40, IR 50 hoặc NR 35), rồi chọn kính sườn/sau theo ngân sách. Auto365 đã thi công Crystalline Hybrid cho Almera, xem ca trong mục xe thực tế.'],
-      ['Nissan Navara dán phim gồm những kính nào?', 'Kính lái, 4 kính sườn và kính hậu cabin. Navara tính theo nhóm SUV/MPV trong bảng giá 3M.']] },
+      ['Nissan Navara dán phim gồm những kính nào?', 'Navara cabin kép bốn cửa dán kính lái, các kính sườn và kính hậu cabin, tính theo nhóm SUV/MPV trong bảng giá 3M. Với cabin đơn, King Cab hoặc xe khác đời/thị trường, kỹ thuật viên xác nhận số ô kính và báo giá theo xe trước khi thi công.']] },
   chevrolet: { tips: [
     ['Xe đời cũ cần bóc phim cũ', 'Nhiều xe Chevrolet đang lưu hành như Spark, Cruze, Lacetti là đời cũ, thường đã có phim. Kỹ thuật viên bóc phim cũ, làm sạch keo và kiểm tra dây sấy kính hậu trước khi dán phim mới.'],
-    ['Colorado bán tải', 'Colorado chỉ dán kính cabin: kính lái, 4 kính sườn và kính hậu cabin; thùng hàng không tính.']],
+    ['Colorado: số kính theo kiểu cabin', 'Colorado bản cabin kép bốn cửa dán kính lái, bốn kính sườn và kính hậu cabin; thùng hàng không tính. Với bản cabin đơn, cabin mở rộng hoặc xe khác đời, kỹ thuật viên kiểm số ô thực tế trước khi báo giá.']],
     faq: [
       ['Xe Chevrolet đời cũ đã có phim, dán lại có cần bóc phim cũ không?', 'Cần. Phim mới phải dán trên kính sạch, nên kỹ thuật viên bóc phim cũ và làm sạch keo trước. Với kính hậu có dây sấy, thao tác bóc cẩn thận để không làm đứt dây; tình trạng dây sấy được kiểm tra cùng chủ xe trước khi làm.'],
-      ['Chevrolet Colorado dán phim gồm những kính nào?', 'Kính lái, 4 kính sườn và kính hậu cabin. Colorado tính theo nhóm SUV/MPV trong bảng giá 3M.']] },
+      ['Chevrolet Colorado dán phim gồm những kính nào?', 'Colorado bản cabin kép bốn cửa dán kính lái, bốn kính sườn và kính hậu cabin, tính theo nhóm SUV/MPV trong bảng giá 3M. Với bản cabin đơn, cabin mở rộng hoặc xe khác đời, Auto365 kiểm số ô thực tế trước khi báo giá.']] },
   skoda: { tips: [
     ['Octavia cửa hậu kiểu liftback', 'Octavia có cửa hậu mở cả kính (liftback), kính hậu lớn và nghiêng; kỹ thuật viên dán kính hậu và kiểm tra dây sấy sau khi dán.'],
     ['Kodiaq 7 chỗ', 'Kodiaq có hàng ghế thứ ba, một số phiên bản có cửa sổ trời panorama. Báo đúng phiên bản để Auto365 tính đủ ô kính.']],
     faq: [
       ['Skoda Kodiaq có cửa sổ trời panorama dán phim thế nào?', 'Cửa sổ trời panorama tính bằng giá một kính lái. Kodiaq tính theo nhóm SUV/MPV trong bảng giá 3M; kính lái chỉ dùng CR BLK 60/50/40, IR 50 hoặc NR 35.'],
       ['Skoda Octavia dán phim khác sedan thường không?', 'Octavia tính theo nhóm Sedan trong bảng giá 3M. Khác biệt là kính hậu liftback lớn, nghiêng và có dây sấy, nên kỹ thuật viên dán và kiểm tra dây sấy sau khi dán.']] },
+  subaru: { note: 'Với Forester có EyeSight, hãy xác nhận đời xe, phiên bản và tài liệu Subaru áp dụng. Xe thuộc phạm vi sổ tay quy định giữ nguyên kính chắn gió sẽ được tư vấn phim theo các vị trí kính phù hợp còn lại; Auto365 xác nhận giá theo phạm vi đó trước khi thi công.', tips: [
+    ['Forester có EyeSight: kiểm tra kính lái trước', 'Sổ tay EyeSight của Subaru yêu cầu giữ kính chắn gió không phủ thêm phim với xe thuộc phạm vi tài liệu. Kỹ thuật viên đối chiếu đời xe, phiên bản và hướng dẫn áp dụng; nếu thuộc phạm vi hạn chế, kính lái được loại khỏi cấu hình và chỉ báo giá các vị trí còn lại.']],
+    faq: [
+      ['Subaru Forester có EyeSight có dán phim kính lái được không?', 'Tùy đời xe và tài liệu Subaru áp dụng. Sổ tay EyeSight của Subaru Việt Nam yêu cầu xe thuộc phạm vi giữ kính chắn gió không phủ thêm phim; với các xe này Auto365 chỉ tư vấn phim cho các vị trí kính còn lại và báo giá theo phạm vi đó. Một ca Forester SK 2.0i-S EyeSight tại Auto365 đã tháo CR BLK 40 khỏi kính lái sau khi đối chiếu hướng dẫn. Xe chưa rõ phiên bản cần xác nhận trước khi chốt.']] },
   omoda: { tips: [
     ['C5 và E5 bản điện', 'Omoda có C5 bản xăng và E5 bản điện. Với xe điện, phim cách nhiệt giúp giảm nắng vào cabin nên điều hòa đỡ phải làm việc khi đỗ ngoài trời; mức chênh phụ thuộc mã phim và điều kiện sử dụng.'],
     ['Kính lái có camera ADAS', 'Các phiên bản có hỗ trợ lái đặt camera sau gương chiếu hậu trong; kỹ thuật viên chừa đúng vùng camera và kiểm tra cảnh báo trên xe sau khi dán.']],
@@ -250,8 +254,8 @@ for (const [slug, B] of Object.entries(BR)) {
   const list = caseList(slug, B);
   // 01/12: hãng ít/chưa có ca thực tế → bù bằng ca đã thi công của hãng khác (ghi đúng tên xe), mục đổi tên "Xe thực tế đã thi công tại Auto365"
   const nOwnTT = list.filter(o => o.k === 'tt').length;
-  const fill = nOwnTT >= 3 ? [] : Object.entries(BR).filter(([s2]) => s2 !== slug).flatMap(([s2, B2]) => caseList(s2, B2).filter(o => o.k === 'tt')).sort((a, b) => b.d.localeCompare(a.d)).slice(0, 6 - nOwnTT);
-  const cardsHtml = list.concat(fill).map(o => {
+  const fill = nOwnTT >= 3 || B.rev !== '2026-12-01' ? [] : Object.entries(BR).filter(([s2]) => s2 !== slug).flatMap(([s2, B2]) => caseList(s2, B2).filter(o => o.k === 'tt')).sort((a, b) => b.d.localeCompare(a.d)).slice(0, 6 - nOwnTT);
+  const cardsHtml = (fill.length ? list.filter(o => o.k === 'tt') : list).concat(fill).map(o => {
     const loai = o.f || 'Phim 3M', dd = o.d.split('-').reverse().join('/'), other = o.brand !== N;
     return `  <a class="vf-case"${o.k !== 'tt' ? ' data-tv="1"' : ''} data-m="${other ? 'x-' + o.car[1] : o.car[1]}" data-loai="${loai}" href="${o.u}" target="_blank" rel="noopener"><span class="vf-case__img"><img src="${o.img}" alt="${esc(o.t)}" loading="lazy" width="800" height="450"></span><span class="vf-case__b"><span class="vf-case__xe">${o.brand} ${o.car[0]}</span><span class="vf-case__t">${esc(o.t)}</span><span class="vf-case__f"><time datetime="${o.d}">${dd}</time><strong>Xem chi tiết →</strong></span></span></a>\n`;
   }).join('');
@@ -334,13 +338,14 @@ for (const [slug, B] of Object.entries(BR)) {
   // V2.3 P2 30/11: bộ lọc là nhóm nút (aria-pressed), không phải tablist
   h = h.replace('<div class="vf-tabs" role="tablist" aria-label="Lọc dòng xe">', '<div class="vf-tabs" role="group" aria-label="Lọc dòng xe">');
   if (fill.length) {
-    h = h.replace(/<h2 class="vf-h2">Xe <em>[^<]*<\/em> đã dán phim tại Auto365 và tư vấn theo xe<\/h2>/, '<h2 class="vf-h2">Xe thực tế đã thi công tại <em>Auto365</em></h2>');
+    h = h.replace(/<h2 class="vf-h2">Xe <em>[^<]*<\/em> đã dán phim tại Auto365 và tư vấn theo xe<\/h2>/, '<h2 class="vf-h2">Xe thực tế đã thi công tại <em>Auto365</em></h2><p class="vf-sub">' + (nOwnTT ? 'Gồm ca ' + N + ' và ca hãng khác để tham khảo.' : 'Ca hãng khác để tham khảo, chưa có ca ' + N + ' được đăng.') + (list.some(o => o.k !== 'tt') ? ' Bài tư vấn cho xe ' + N + ': ' + list.filter(o => o.k !== 'tt').map(o => '<a href="' + o.u + '" target="_blank" rel="noopener">' + esc(o.t) + '</a>').join(' · ') : '') + '</p>');
     if (!/Xe thực tế đã thi công tại <em>Auto365/.test(h)) console.warn(slug, 'không đổi được tiêu đề mục ca');
     if (!caseCars.length) h = h.replace('<div class="vf-cx-f"><span>Dòng xe:</span>', '<div class="vf-cx-f" hidden><span>Dòng xe:</span>').replace('.vf-cx-f{display:flex;', '.vf-cx-f[hidden]{display:none}\n.vf-cx-f{display:flex;');
     h = rep(h, "' hồ sơ " + N + "'+(F.m?", "' hồ sơ'+(F.m?");
   }
   // 01/12: nội dung kỹ thuật riêng hãng
   const X = EXTRA[slug];
+  if (X && X.note) h = rep(h, '<p class="vf-sub" id="vf-s2sub">', '<p class="vf-sub" style="border-left:3px solid var(--red);padding:8px 12px;background:#fff7f7;color:#333" role="note">' + X.note + '</p>\n <p class="vf-sub" id="vf-s2sub">');
   if (X) {
     const jq = t => JSON.stringify(t).slice(1, -1);
     h = rep(h, '<div><b>Sóng điện thoại, GPS, thẻ thu phí</b>', X.tips.map(t => '<div><b>' + t[0] + '</b><p>' + t[1] + '</p></div>\n  ').join('') + '<div><b>Sóng điện thoại, GPS, thẻ thu phí</b>');
