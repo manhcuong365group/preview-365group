@@ -11,8 +11,8 @@
 | H1 | Lắp bi gầm Daewoo: chọn đèn theo từng dòng xe |
 | dateModified | 2026-12-02 |
 | Schema | CollectionPage, BreadcrumbList, Organization, ItemList (1), ItemList (1), FAQPage |
-| SHA-256 index.html | `db56ec8c11b0e682d7d20734e0d548795eb260b5b49863db9aef4e1fbe5d2710` |
-| SHA-256 content-src.html | `293eaeec15c8ba3df5019fed9313862716f5cf5eb98dac53cd8df4fef62a1e61` |
+| SHA-256 index.html | `d6adc8fae5869bee771799983da97ff169480afe082e1bd1d6ffe2eed2cc7ad1` |
+| SHA-256 content-src.html | `2bdaad5a88137788f9d582d0ce8d5b439848a5c22f9315f3619d86be51884c0a` |
 
 ## Sapo (kiêm trả lời nhanh)
 
