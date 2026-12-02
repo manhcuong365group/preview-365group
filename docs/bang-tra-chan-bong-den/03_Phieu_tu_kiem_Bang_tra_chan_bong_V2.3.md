@@ -124,7 +124,7 @@ Bản kiểm mới: SHA-256 `31540759edf5655adda01e34162eecce0fc7bb511964d753c7c
 
 ## KẾT QUẢ NGHIỆM THU U3 — 02/12/2026: PASS – ĐÃ DUYỆT – ĐÃ ĐÓNG
 
-- Phiếu: `PHIEU_U3_BANG_TRA_213_DONG_DA_KY_20261202.pdf` (mã hồ sơ U3-BANG-TRA-20261202).
+- Phiếu: `PHIEU_U3_BANG_TRA_213_DONG_DA_KY_20261202.pdf` (mã hồ sơ U3-BANG-TRA-20261202); bản xác nhận `PHIEU_U3_BANG_TRA_213_DONG_PASS_XAC_NHAN_20261202.pdf` (trang 4: "Nguyễn Quang Đạo đã ký xác nhận kỹ thuật 213 dòng. Toàn bộ hạng mục đã PASS và được xác nhận hoàn tất theo bộ phận phụ trách.").
 - Anh Nguyễn Quang Đạo đã ký xác nhận danh sách 213 dòng (`danh-sach-213-dong-can-bo-sung-nguon.csv`); 12/12 tiêu chí PASS/ĐÓNG, CB1–CB7 ĐÃ ĐÓNG, điều kiện còn mở: 0.
 - CB2 giữ giới hạn tra cứu: 5 dòng † (cb-029/034/044/045/195) giữ nguyên trên trang.
 - Bản trang tại thời điểm đóng: SHA-256 `31540759edf5655adda01e34162eecce0fc7bb511964d753c7ca8ce7e0f699e8`. Giá trị mã bóng và các trường nguồn trong CSV giữ nguyên để truy vết.
