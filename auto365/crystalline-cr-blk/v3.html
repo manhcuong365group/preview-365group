@@ -83,7 +83,7 @@ section.sec{padding:40px 0}
 h2.h{font-size:clamp(22px,2.8vw,30px);line-height:1.25;margin:6px 0 8px;font-weight:800}
 .sub{color:var(--muted);max-width:760px;margin:0 0 18px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
-.grid2.eq{align-items:stretch;gap:20px}.eq-l{display:flex;flex-direction:column}.eq-l .answer{flex:1;display:flex;flex-direction:column;justify-content:center}.eq .feat{margin-top:12px}.eq .tech{grid-template-rows:repeat(4,1fr);gap:10px}.eq .tech article{padding:14px 16px}
+.eq{display:grid;gap:14px}.eq .answer{display:grid;grid-template-columns:1.4fr 1fr;gap:6px 28px;align-items:start}.eq .answer p:first-child{grid-row:span 2}.eq .answer .fit{align-self:stretch}.answer .fit{margin:0;padding:12px 14px;background:var(--soft);border-radius:10px;font-size:14px}.answer .fit a{color:var(--red2);font-weight:600}.eq .tech{grid-template-columns:repeat(4,1fr);gap:12px}.eq .tech article{display:block}.eq .tech .ic{margin-bottom:8px}#cr-blk-la-gi .feat{margin-top:14px}@media(max-width:900px){.eq .tech{grid-template-columns:1fr 1fr}.eq .answer{grid-template-columns:1fr}.eq .answer p:first-child{grid-row:auto}}@media(max-width:640px){.eq .tech{grid-template-columns:1fr}}.eq .tech article{padding:14px 16px}
 .answer{background:#fff;border:1px solid var(--line);border-left:5px solid #2b333f;border-radius:var(--r);padding:22px 24px}
 .answer p{margin:0 0 10px}.answer p:last-child{margin:0}
 .feat{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:20px}
@@ -330,21 +330,14 @@ footer a{color:#cfd3da}
 
 <section class="sec" id="cr-blk-la-gi">
  <div class="wrap">
-  <span class="kicker">Trả lời nhanh</span>
   <h2 class="h">3M Crystalline CR BLK là gì?</h2>
  </div>
- <div class="wrap grid2 eq">
+ <div class="wrap eq">
   <div class="eq-l">
    <div class="answer">
     <p>3M Crystalline CR BLK là dòng phim cách nhiệt ô tô cao cấp của 3M, dùng công nghệ phim quang học đa lớp kết hợp nano gốm, màu đen xám. Dòng phim gồm <b>5 mã</b>: CR BLK 60, 50, 40 cho kính lái và CR BLK 35, 15 cho kính sườn, kính lưng, cửa sổ trời.</p>
     <p>Thông số theo tài liệu hãng: TSER 54–64%, IRR 97–98%, UVR 99,9%, VLT 14–57% tùy mã. Tại Auto365, giá trọn gói từ 12.200.000đ (Minicar).</p>
-   </div>
-   <div class="feat">
-    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 4-8 4-8-4 8-4zM4 12l8 4 8-4M4 17l8 4 8-4"/></svg>Quang học đa lớp</div>
-    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 14.8V4a2 2 0 10-4 0v10.8a4 4 0 104 0z"/></svg>TSER 54–64%</div>
-    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>Kính lái VLT đến 57%</div>
-    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 118 0v3"/></svg>Riêng tư khoang sau</div>
-    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l7 3v6c0 4.5-3 8-7 9-4-1-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>Bảo hành 10 năm</div>
+    <p class="fit"><b>Phù hợp với:</b> chủ xe muốn kính lái giữ độ sáng, giảm nóng và giảm chói, thân xe màu đen xám đồng bộ, khoang sau riêng tư hơn. Xem <a href="https://auto365.vn/nen-dan-phim-cach-nhiet-3m-crystalline-cr-blk-ma-nao-cho-tung-vi-tri-kinh">cách chọn mã cho từng vị trí kính</a>.</p>
    </div>
   </div>
   <div class="tech">
@@ -354,11 +347,19 @@ footer a{color:#cfd3da}
    <article><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M12 3v18"/><rect x="3" y="3" width="18" height="18" rx="3"/></svg></div><div><h3>Phối mã theo từng vị trí kính</h3><p>Kính lái chọn CR BLK 60, 50 hoặc 40; kính sườn, kính lưng, cửa sổ trời dùng CR BLK 35 hoặc 15. Màu đen xám đồng bộ, khoang sau riêng tư hơn.</p></div></article>
   </div>
  </div>
+ <div class="wrap">
+   <div class="feat">
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 4-8 4-8-4 8-4zM4 12l8 4 8-4M4 17l8 4 8-4"/></svg>Quang học đa lớp</div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 14.8V4a2 2 0 10-4 0v10.8a4 4 0 104 0z"/></svg>TSER 54–64%</div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>Kính lái VLT đến 57%</div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 118 0v3"/></svg>Riêng tư khoang sau</div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l7 3v6c0 4.5-3 8-7 9-4-1-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>Bảo hành 10 năm</div>
+   </div>
+ </div>
 </section>
 
 <section class="sec sec-alt" id="thong-so">
  <div class="wrap">
-  <span class="kicker">Thông số kỹ thuật</span>
   <h2 class="h">Thông số 5 mã phim 3M Crystalline CR BLK</h2>
   <p class="sub">Số liệu theo tài liệu kỹ thuật của 3M. Đọc VLT để biết độ sáng kính, TSER để so khả năng cản tổng năng lượng — giải thích chi tiết từng chỉ số có trong bài <a href="https://auto365.vn/tser-irer-irr-nghia-la-gi-va-chi-so-nao-quyet-dinh-chong-nong-tot-nhat" style="color:var(--red2)">TSER, IRER, IRR nghĩa là gì</a>.</p>
   <div class="tbl-wrap">
@@ -390,7 +391,6 @@ footer a{color:#cfd3da}
 
 <section class="sec" id="vi-tri-kinh">
  <div class="wrap">
-  <span class="kicker">Chọn mã theo vị trí kính</span>
   <h2 class="h">Mã CR BLK nào cho từng vị trí kính?</h2>
   <p class="sub">Quy tắc phối mã tại Auto365: CR BLK 60, 50, 40 chỉ dùng cho kính lái; kính sườn, kính lưng và cửa sổ trời dùng CR BLK 35 hoặc 15. Chủ xe nên xem mẫu phim thực tế trên kính trước khi chốt. Phân tích chi tiết theo nhu cầu sử dụng có trong bài <a href="https://auto365.vn/nen-dan-phim-cach-nhiet-3m-crystalline-cr-blk-ma-nao-cho-tung-vi-tri-kinh" style="color:var(--red2)">nên dán mã CR BLK nào cho từng vị trí kính</a>.</p>
   <div class="posmap">
@@ -407,7 +407,6 @@ footer a{color:#cfd3da}
   </div>
 
   <div class="fm" id="filmmatch" style="margin-top:24px">
-   <span class="kicker">FilmMatch · Gợi ý cấu hình</span>
    <h2>Chọn nhu cầu, xem cấu hình CR BLK phù hợp</h2>
    <p>Gợi ý ban đầu theo nhu cầu bạn chọn; mã cuối cùng chốt sau khi kỹ thuật viên cho xem mẫu trên xe.</p>
    <form class="fm-form" id="fm-form" onsubmit="return false">
@@ -432,7 +431,6 @@ footer a{color:#cfd3da}
 
 <section class="sec sec-alt" id="bang-gia">
  <div class="wrap">
-  <span class="kicker">Bảng giá</span>
   <h2 class="h">Bảng giá phim cách nhiệt 3M Crystalline CR BLK</h2>
   <p class="sub">Giá niêm yết tại hệ thống Auto365. Gói toàn xe phối kính lái CR BLK 50/60 với CR BLK 35/15 cho thân xe theo nhu cầu.</p>
   <div class="pkgs">
@@ -469,7 +467,6 @@ footer a{color:#cfd3da}
 
 <section class="sec dark" id="video">
  <div class="wrap">
-  <span class="kicker">Video</span>
   <h2 class="h">Xem 3M Crystalline CR BLK trên xe thực tế</h2>
   <div class="vid2">
    <button class="yt" type="button" data-id="72Ve3ODOJ7Q" aria-label="Phát video phim cách nhiệt 3M Crystalline CR BLK">
@@ -492,7 +489,6 @@ footer a{color:#cfd3da}
 
 <section class="sec" id="xe-thuc-te">
  <div class="wrap">
-  <span class="kicker">Xe thực tế</span>
   <h2 class="h">Xe thực tế dán 3M Crystalline CR BLK tại Auto365</h2>
   <p class="sub">Hồ sơ thi công đã đăng trên Auto365, mỗi bài ghi rõ mã phim từng vị trí kính.</p>
   <div class="cases cases4">
@@ -511,7 +507,6 @@ footer a{color:#cfd3da}
 
 <section class="sec sec-alt" id="vi-sao-auto365">
  <div class="wrap">
-  <span class="kicker">Chứng nhận &amp; lý do chọn</span>
   <h2 class="h">Vì sao nên dán 3M CR BLK tại Auto365?</h2>
   <p class="sub">Auto365 thuộc 365Group — nhà phân phối chính thức phim cách nhiệt 3M. Trụ sở chính là 3M Pro Shop, kỹ thuật viên được 3M cấp chứng nhận Preferred Installer.</p>
   <div class="certs">
@@ -536,7 +531,6 @@ footer a{color:#cfd3da}
 
 <section class="sec" id="quy-trinh">
  <div class="wrap">
-  <span class="kicker">Quy trình</span>
   <h2 class="h">Quy trình dán phim 3M CR BLK tại Auto365</h2>
   <div class="steps">
    <article class="step"><h3>Kiểm tra &amp; tư vấn</h3><p>Kiểm tra kính nguyên bản, thiết bị trên kính, xem mẫu phim và chốt mã từng vị trí.</p></article>
@@ -550,7 +544,6 @@ footer a{color:#cfd3da}
 <section class="sec sec-alt" id="bao-hanh">
  <div class="wrap wb">
   <div class="card">
-   <span class="kicker">Bảo hành &amp; xác thực</span>
    <h3 style="margin-top:8px">Bảo hành điện tử 3M 10 năm</h3>
    <ul class="check">
     <li>Kích hoạt bảo hành trên hệ thống e-Warranty của 3M sau khi thi công.</li>
@@ -561,7 +554,6 @@ footer a{color:#cfd3da}
    <a class="btn btn-line" href="https://ews2.3m.com/ews/pub/vnaf/searchWarranty" rel="nofollow noopener" target="_blank">Tra cứu e-Warranty 3M</a>
   </div>
   <div class="card">
-   <span class="kicker">Hệ thống chi nhánh</span>
    <h3 style="margin-top:8px">Dán CR BLK tại hệ thống Auto365</h3>
    <img class="branch-photo" src="https://auto365.vn/uploads/images/pages/auto365vn-crystalline-cr-blk-3jpg-img_6a366feac49010.37357552_auto365vn.jpg" alt="Mercedes-Benz tại 3M Pro Shop Auto365" width="800" height="533" loading="lazy">
    <div class="bstats"><div><b>90+</b><span>chi nhánh</span></div><div><b>33</b><span>tỉnh thành</span></div><div><b>3M</b><span>Pro Shop trụ sở chính</span></div></div>
@@ -572,7 +564,6 @@ footer a{color:#cfd3da}
 
 <section class="sec" id="hoi-dap">
  <div class="wrap">
-  <span class="kicker">Hỏi đáp</span>
   <h2 class="h">Câu hỏi thường gặp về 3M Crystalline CR BLK</h2>
   <div class="faq">
    <details open><summary>3M Crystalline CR BLK có mấy mã phim?</summary><p>Auto365 đang giới thiệu 5 mã: CR BLK 60 (VLT 57%), CR BLK 50 (48%), CR BLK 40 (41%) dùng cho kính lái; CR BLK 35 (33%) và CR BLK 15 (14%) dùng cho kính sườn, kính lưng và cửa sổ trời.</p></details>
@@ -591,7 +582,6 @@ footer a{color:#cfd3da}
 
 <section class="sec sec-alt">
  <div class="wrap">
-  <span class="kicker">Đọc thêm</span>
   <h2 class="h">Cẩm nang liên quan</h2>
   <div class="read">
    <a href="https://auto365.vn/so-sanh-3m-ceramic-nr-ceramic-ir-cr-blk"><span>So sánh</span>3M Ceramic NR, Ceramic IR và CR BLK: nên chọn dòng nào?</a>
