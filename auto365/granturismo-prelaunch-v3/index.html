@@ -898,8 +898,8 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
   border-radius: .75rem;
   overflow: hidden;
 }
-.gt-case figure { position: relative; min-height: 22rem; background: #151618; }
-.gt-case figure img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.28); }
+.gt-case figure { position: relative; min-height: 22rem; height: 27rem; overflow: hidden; background: #151618; }
+.gt-case figure img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: saturate(.28); }
 .gt-case figure figcaption { position: absolute; bottom: 0; left: 0; background: #141518ec; padding: .45rem .75rem; color: #d9dde1; font-size: .8rem; }
 .gt-case .case-copy { padding: clamp(1.25rem, 3vw, 2.7rem); }
 .gt-case .eyebrow { font: 600 .78rem/1.4 var(--gt-mono); color: #a9b2bc; letter-spacing: .13em; text-transform: uppercase; }
@@ -945,7 +945,8 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
   .gt-studio .pin-front .pin-label { left: -.1rem; transform: none; }
   .gt-studio .pin-luggage .pin-label { left: auto; right: -.1rem; transform: none; }
   .gt-case { grid-template-columns: minmax(0, 1fr); }
-  .gt-case figure { min-height: auto; aspect-ratio: 1.55; }
+  .gt-case figure { min-height: auto; height: auto; aspect-ratio: 1.55; }
+  .gt-case .case-details { min-height: 15rem; }
   .gt-case .case-details dl > div { grid-template-columns: minmax(0,1fr); gap: .1rem; }
 }
 
