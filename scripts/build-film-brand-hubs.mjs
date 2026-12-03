@@ -170,6 +170,14 @@ const BR = {
     ['U5 Plus', 'U5', 1, 's', 'm-baic-u5.webp', '../_src-media/film-placeholder', ['\\bU5\\b']], ['Beijing X55', 'X55', 2, 'u', 'm-baic-x55.webp', '../_src-media/film-placeholder', ['\\bX55\\b']], ['Beijing X7', 'X7', 2, 'u', 'm-baic-x7.webp', '../_src-media/film-placeholder', ['\\bX7\\b']], ['BJ40 Plus', 'BJ40', 2, 'u', 'm-baic-bj40.webp', '../_src-media/film-placeholder', ['BJ ?40']]] },
   acura: { name: 'Acura', rev: '2026-12-02', fill: true, diaDir: '_src-media/film-placeholder', def: 'MDX', video: [], dia: ['m-dia-sedan.webp', 'm-dia-suv.webp'], diaP: [[[33,42],[49,41],[64,41],[54,32],[78,43]],[[30,37],[47,37],[67,37],[56,25],[85,37]]], cars: [
     ['TLX', 'TLX', 1, 's', 'm-acura-tlx.webp', '../_src-media/film-placeholder', ['\\bTLX\\b']], ['RDX', 'RDX', 2, 'u', 'm-acura-rdx.webp', '../_src-media/film-placeholder', ['\\bRDX\\b']], ['MDX', 'MDX', 2, 'u', 'm-acura-mdx.webp', '../_src-media/film-placeholder', ['\\bMDX\\b']], ['ZDX', 'ZDX', 2, 'u', 'm-acura-zdx.webp', '../_src-media/film-placeholder', ['\\bZDX\\b']]] },
+  daewoo: { name: 'Daewoo', rev: '2026-12-03', fill: true, diaDir: '_src-media/film-placeholder', def: 'Lacetti', video: [], dia: ['m-dia-sedan.webp', 'm-dia-suv.webp'], diaP: [[[33,42],[49,41],[64,41],[54,32],[78,43]],[[30,37],[47,37],[67,37],[56,25],[85,37]]], cars: [
+    ['Matiz', 'Matiz', 1, 's', 'm-daewoo-matiz.webp', '../_src-media/film-placeholder', ['Matiz']], ['Lanos', 'Lanos', 1, 's', 'm-daewoo-lanos.webp', '../_src-media/film-placeholder', ['Lanos']], ['Gentra', 'Gentra', 1, 's', 'm-daewoo-gentra.webp', '../_src-media/film-placeholder', ['Gentra']], ['Lacetti', 'Lacetti', 1, 's', 'm-daewoo-lacetti.webp', '../_src-media/film-placeholder', ['Lacetti']]] },
+  mini: { name: 'MINI', rev: '2026-12-03', fill: true, diaDir: '_src-media/film-placeholder', def: 'Cooper', video: [], dia: ['m-dia-sedan.webp', 'm-dia-suv.webp'], diaP: [[[33,42],[49,41],[64,41],[54,32],[78,43]],[[30,37],[47,37],[67,37],[56,25],[85,37]]], cars: [
+    ['Cooper 3 cửa / 5 cửa', 'Cooper', 1, 's', 'm-mini-cooper.webp', '../_src-media/film-placeholder', ['Cooper']], ['Clubman', 'Clubman', 1, 's', 'm-mini-clubman.webp', '../_src-media/film-placeholder', ['Clubman']], ['Countryman', 'Countryman', 2, 'u', 'm-mini-countryman.webp', '../_src-media/film-placeholder', ['Countryman']]] },
+  ssangyong: { name: 'SsangYong', rev: '2026-12-03', fill: true, diaDir: '_src-media/film-placeholder', def: 'Tivoli', video: [], dia: ['m-dia-sedan.webp', 'm-dia-suv.webp'], diaP: [[[33,42],[49,41],[64,41],[54,32],[78,43]],[[30,37],[47,37],[67,37],[56,25],[85,37]]], cars: [
+    ['Tivoli', 'Tivoli', 2, 'u', 'm-ssangyong-tivoli.webp', '../_src-media/film-placeholder', ['Tivoli']], ['Korando', 'Korando', 2, 'u', 'm-ssangyong-korando.webp', '../_src-media/film-placeholder', ['Korando']], ['Rexton', 'Rexton', 2, 'u', 'm-ssangyong-rexton.webp', '../_src-media/film-placeholder', ['Rexton']]] },
+  infiniti: { name: 'Infiniti', rev: '2026-12-03', fill: true, diaDir: '_src-media/film-placeholder', def: 'QX60', video: [], dia: ['m-dia-sedan.webp', 'm-dia-suv.webp'], diaP: [[[33,42],[49,41],[64,41],[54,32],[78,43]],[[30,37],[47,37],[67,37],[56,25],[85,37]]], cars: [
+    ['Q50', 'Q50', 1, 's', 'm-infiniti-q50.webp', '../_src-media/film-placeholder', ['\\bQ50\\b']], ['QX50', 'QX50', 2, 'u', 'm-infiniti-qx50.webp', '../_src-media/film-placeholder', ['\\bQX50\\b']], ['QX60', 'QX60', 2, 'u', 'm-infiniti-qx60.webp', '../_src-media/film-placeholder', ['\\bQX60\\b']], ['QX80', 'QX80', 2, 'u', 'm-infiniti-qx80.webp', '../_src-media/film-placeholder', ['\\bQX80\\b']]] },
 };
 
 // 01/12: nội dung kỹ thuật riêng từng hãng (lưu ý kính + FAQ) — chỉ đặc điểm thân xe/kính, không giá, không số liệu chưa duyệt
@@ -274,6 +282,30 @@ const EXTRA = {
     faq: [
       ['Acura MDX, RDX dán phim gói nào?', 'MDX, RDX và ZDX tính theo nhóm SUV/MPV trong bảng giá 3M. Chọn mã kính lái trước theo độ sáng (CR BLK 60/50/40, IR 50 hoặc NR 35), rồi chọn kính sườn/sau theo ngân sách (CR BLK 35/15 hoặc NR 25/15/5).'],
       ['Acura TLX dán phim giá bao nhiêu?', 'TLX là sedan, tính theo nhóm Sedan trong bảng giá 3M; giá trọn xe từ 7.900.000đ với gói 3M Ceramic NR, đã gồm VAT, phim và công thi công. Xe có cửa sổ trời tính thêm theo bảng giá dán lẻ.']] },
+  daewoo: { tips: [
+    ['Xe đời cũ, kiểm kính trước khi dán', 'Daewoo đã ngừng bán xe mới tại Việt Nam, xe đang chạy chủ yếu là Matiz, Lanos, Gentra và Lacetti đời cũ. Kỹ thuật viên kiểm tình trạng kính, gioăng và lớp phim cũ trước khi báo giá.'],
+    ['Bóc phim cũ trước khi dán', 'Nhiều xe đời cũ còn lớp phim đã bạc màu hoặc bong mép; phim cũ cần bóc và làm sạch keo trước khi dán phim mới để bề mặt bám đều.']],
+    faq: [
+      ['Daewoo Lacetti, Gentra dán phim giá bao nhiêu?', 'Matiz, Lanos, Gentra và Lacetti tính theo nhóm Sedan trong bảng giá 3M; giá trọn xe từ 7.900.000đ với gói 3M Ceramic NR, đã gồm VAT, phim và công thi công.'],
+      ['Xe Daewoo cũ còn phim cũ thì dán thế nào?', 'Kỹ thuật viên kiểm lớp phim cũ, bóc và làm sạch keo trước, sau đó dán phim mới theo vị trí kính khách chọn. Tình trạng kính được báo lại trước khi thi công.']] },
+  mini: { tips: [
+    ['Kính nhỏ, bo cong nhiều', 'Xe MINI có kính sườn nhỏ và kính lái đứng, nhiều chi tiết bo cong; kỹ thuật viên cắt và co nhiệt phim theo từng ô kính của xe thực tế.'],
+    ['Kiểm cửa sổ trời theo phiên bản', 'Một số phiên bản MINI có cửa sổ trời toàn cảnh; mái kính được tính thêm theo bảng giá dán lẻ sau khi kỹ thuật viên kiểm xe.']],
+    faq: [
+      ['MINI Cooper dán phim giá bao nhiêu?', 'MINI Cooper 3 cửa, 5 cửa và Clubman tính theo nhóm Sedan trong bảng giá 3M; giá trọn xe từ 7.900.000đ với gói 3M Ceramic NR, đã gồm VAT, phim và công thi công. Cửa sổ trời tính thêm theo bảng giá dán lẻ.'],
+      ['MINI Countryman dán phim gói nào?', 'Countryman tính theo nhóm SUV/MPV. Chọn mã kính lái trước theo độ sáng (CR BLK 60/50/40, IR 50 hoặc NR 35), rồi chọn kính sườn/sau theo ngân sách (CR BLK 35/15 hoặc NR 25/15/5).']] },
+  ssangyong: { tips: [
+    ['Xe SUV, kính sườn sau lớn', 'Tivoli, Korando và Rexton đều là SUV, diện tích kính sườn sau và kính lưng lớn; phim cách nhiệt giúp giảm nắng chiếu vào hàng ghế sau.'],
+    ['Kiểm trang bị theo đời xe', 'SsangYong tại Việt Nam có nhiều đời xe nhập khẩu khác nhau; kỹ thuật viên kiểm cảm biến, camera và tình trạng kính của xe thực tế trước khi báo giá.']],
+    faq: [
+      ['SsangYong Tivoli, Korando dán phim giá bao nhiêu?', 'Tivoli, Korando và Rexton tính theo nhóm SUV/MPV trong bảng giá 3M; giá trọn xe từ 9.500.000đ với gói 3M Ceramic NR, đã gồm VAT, phim và công thi công.'],
+      ['SsangYong Rexton nên chọn phim kính lái nào?', 'Chọn mã kính lái theo độ sáng mong muốn: CR BLK 60/50/40, IR 50 hoặc NR 35. Kính sườn và kính sau chọn CR BLK 35/15 hoặc NR 25/15/5 theo ngân sách.']] },
+  infiniti: { tips: [
+    ['Xe nhập khẩu, trang bị theo đời xe', 'Infiniti đã ngừng phân phối chính hãng tại Việt Nam, xe đang chạy là xe nhập khẩu nhiều đời; kỹ thuật viên kiểm cấu hình kính, camera và cảm biến của xe thực tế trước khi báo giá.'],
+    ['Kiểm cửa sổ trời theo phiên bản', 'Nhiều phiên bản QX60, QX80 có cửa sổ trời; mái kính được tính thêm theo bảng giá dán lẻ sau khi kỹ thuật viên kiểm xe.']],
+    faq: [
+      ['Infiniti QX60, QX80 dán phim gói nào?', 'QX50, QX60 và QX80 tính theo nhóm SUV/MPV trong bảng giá 3M. Chọn mã kính lái trước theo độ sáng (CR BLK 60/50/40, IR 50 hoặc NR 35), rồi chọn kính sườn/sau theo ngân sách (CR BLK 35/15 hoặc NR 25/15/5).'],
+      ['Infiniti Q50 dán phim giá bao nhiêu?', 'Q50 là sedan, tính theo nhóm Sedan trong bảng giá 3M; giá trọn xe từ 7.900.000đ với gói 3M Ceramic NR, đã gồm VAT, phim và công thi công. Xe có cửa sổ trời tính thêm theo bảng giá dán lẻ.']] },
 };
 
 const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
