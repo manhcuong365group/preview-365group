@@ -7,7 +7,7 @@ const ROOT = path.resolve(import.meta.dirname, '..');
 const BASE = path.join(ROOT, 'auto365/phim-cach-nhiet-o-to');
 const TPL = fs.readFileSync(path.join(BASE, 'vinfast/index.html'), 'utf8').split('\r\n').join('\n');
 const IMGSRC = [path.join(ROOT, 'auto365/bi-gam/theo-hang-xe/hinh')];
-const TODAY = '2026-12-02', TODAY_VN = '02/12/2026', REVIEWED = '2026-11-30';
+const TODAY = '2026-12-03', TODAY_VN = '03/12/2026', REVIEWED = '2026-11-30';
 const casesArg = process.argv.indexOf('--cases');
 const CASES = JSON.parse(fs.readFileSync(casesArg > 0 ? process.argv[casesArg + 1] : path.join(ROOT, 'docs/phim-cach-nhiet-hang-xe/cases.json'), 'utf8'));
 const only = process.argv.slice(2).filter(a => !a.startsWith('--') && !a.endsWith('.json'));
@@ -251,7 +251,7 @@ const EXTRA = {
       ['Hongqi H5, H6, H9 dán phim gói nào?', 'Ba mẫu sedan H5, H6 và H9 tính theo nhóm Sedan trong bảng giá 3M. Chọn mã kính lái trước theo độ sáng (CR BLK 60/50/40, IR 50 hoặc NR 35), rồi chọn kính sườn/sau theo ngân sách (CR BLK 35/15 hoặc NR 25/15/5).'],
       ['Hongqi HS5, E-HS9, HQ9 tính giá thế nào?', 'HS5, E-HS9 và HQ9 tính theo nhóm SUV/MPV. Xe có cửa sổ trời panorama tính thêm bằng giá một kính lái, cửa sổ trời nhỏ bằng giá một kính sườn; kỹ thuật viên kiểm tra trang bị của xe trước khi báo giá.']] },
   zeekr: { tips: [
-    ['Xe điện, điều hòa chạy bằng pin', 'Các mẫu Zeekr đều là xe điện; phim cách nhiệt giúp giảm nắng chiếu vào cabin nên điều hòa đỡ phải làm việc khi đỗ ngoài trời. Mức chênh phụ thuộc mã phim, màu xe và điều kiện sử dụng.'],
+    ['Xe điện và 9X hybrid sạc ngoài', 'Phạm vi trang gồm các mẫu điện như X, 7X, 009 và mẫu 9X hybrid sạc ngoài (PHEV, theo <a href="https://www.zeekr.eu/en-nl/models/9x" target="_blank" rel="noopener">thông số Zeekr 9X</a>). Kỹ thuật viên kiểm phiên bản, trang bị kính và hướng dẫn của hãng trước khi chọn cấu hình; phim giúp giảm nắng chiếu vào cabin khi đỗ ngoài trời, mức chênh phụ thuộc mã phim và điều kiện sử dụng.'],
     ['Mái kính toàn cảnh', 'Một số mẫu Zeekr có mái kính toàn cảnh, tùy phiên bản. Kỹ thuật viên kiểm tra loại và kích thước mái kính, hướng dẫn của hãng xe và mã phim phù hợp; nếu thi công được, chi phí phần mái được báo riêng trước khi làm.']],
     faq: [
       ['Zeekr X, 7X, 9X dán phim gói nào?', 'Ba mẫu SUV X, 7X và 9X tính theo nhóm SUV/MPV trong bảng giá 3M. Chọn mã kính lái trước theo độ sáng (CR BLK 60/50/40, IR 50 hoặc NR 35), rồi chọn kính sườn/sau theo ngân sách (CR BLK 35/15 hoặc NR 25/15/5).'],
@@ -418,6 +418,10 @@ for (const [slug, B] of Object.entries(BR)) {
     h = rep(h, "if(base>pk.p[gi]){", "if(!ES&&base>pk.p[gi]){");
     h = rep(h, "lc.addEventListener('change',function(e){", "lc.addEventListener('change',function(e){if(e.target.id==='vf-es'){ES=e.target.checked;drawPz();render(last[0],last[1]);return}");
     h = rep(h, "  last=[g,m];\n }", "  if(ES)grid.insertAdjacentHTML('afterbegin','<p class=\"vf-sub\" role=\"note\" style=\"border-left:3px solid var(--red);padding:8px 12px;background:#fff7f7;color:#333\">Giá gói trọn xe bên dưới đã gồm kính lái nên không áp dụng cho xe giữ nguyên kính lái. Dùng phần <a href=\"#vf-lc\">Tính giá dán lẻ</a> cho các vị trí còn lại; Auto365 xác nhận giá trước khi thi công.</p>');\n  last=[g,m];\n }");
+    h = rep(h, '<input type="hidden" name="positions">', '<input type="hidden" name="positions"><input type="hidden" name="windshield">');
+    h = rep(h, "  if(ctx==='pz'&&PZV){", "  var wk=fm.querySelector('[name=windshield]');if(wk)wk.value=ES?'Giữ nguyên kính lái (EyeSight)':'';fpk.disabled=!!ES;[].forEach.call(sc.options,function(o){o.disabled=!!ES&&o.text!=='Theo vị trí đã chọn'&&o.text!=='Kính sườn + kính lưng'&&o.text!=='Cửa sổ trời'});\n  if(ES){fpk.value='';sc.value='Theo vị trí đã chọn';hp.value=(PZV?PZV+' · ':'')+'Giữ nguyên kính lái (EyeSight), báo giá các vị trí kính còn lại'}\n  else if(ctx==='pz'&&PZV){");
+    h = rep(h, "if(ch&&typeof ST!=='undefined'){ST.forEach(function(s){s.on=false});PZV=''}", "if(ch&&typeof ST!=='undefined'){ST.forEach(function(s){s.on=false});PZV='';ES=false;var ec=document.getElementById('vf-es');if(ec)ec.checked=false}");
+    h = rep(h, "{ST.forEach(function(s){s.on=false});pick(b)}", "{ST.forEach(function(s){s.on=false});PZV='';ES=false;var ec=document.getElementById('vf-es');if(ec)ec.checked=false;pick(b);drawPz();syncQ('gen')}");
   }
   if (X && X.note) h = rep(h, '<p class="vf-sub" id="vf-s2sub">', '<p class="vf-sub" style="border-left:3px solid var(--red);padding:8px 12px;background:#fff7f7;color:#333" role="note">' + X.note + '</p>\n <p class="vf-sub" id="vf-s2sub">');
   if (X) {
