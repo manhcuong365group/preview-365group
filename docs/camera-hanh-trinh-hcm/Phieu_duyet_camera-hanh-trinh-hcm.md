@@ -76,3 +76,10 @@
 | 3 | Danh sách sản phẩm | Preview đang viết cứng 14 thẻ (giá chốt 27/11/2026). Production nên lấy từ danh mục camera auto365.vn, chia tab 1/2/3 kênh theo thuộc tính số kênh, **render phía server** (có sẵn trong HTML), có cờ ẩn/hiện từng mẫu cho landing Ads. Giá/tên/link đồng bộ tự động với trang sản phẩm. |
 | 4 | Ngày giá | Nếu render động: dòng "Giá niêm yết … (cập nhật dd/mm/yyyy)" lấy theo ngày cập nhật catalog. |
 | 5 | Nghiệm thu | Sau publish: đối chiếu lại giá thẻ = giá PDP, 6 FAQ hiển thị = JSON-LD, mobile 375px không tràn ngang. |
+
+## Xác nhận địa chỉ và hotline (03/12/2026)
+
+- **Địa chỉ chính thức: 4/4/1/7 Đường Số 3, Hiệp Bình** (chủ quản xác nhận giữ ngày 03/12/2026). Trên Google Maps (Place ID `ChIJidnSDowpdTERwwtQPvQanoo`) đang ghi 4/23A, Số 3, Hiệp Bình. Đây là **cùng một địa điểm**, và số nhà trên Maps không sửa được.
+- Trên trang có dòng ghi chú "Trên Google Maps ghi: 4/23A, Số 3, Hiệp Bình – cùng địa điểm." Bản đồ nhúng, nút Chỉ đường và `geo`/`hasMap` trong schema đều xác định vị trí bằng Place ID và tọa độ 10.8402348, 106.7137664, nên chỉ đường không phụ thuộc vào số nhà.
+- Đóng C1/G3 (phiếu tái kiểm 02/12): đã thống nhất địa chỉ, theo đúng điều kiện "nêu rõ địa chỉ chỉ đường nếu Vận hành đã xác nhận đó là cách ghi tương đương".
+- **Hotline:** số chính của Trụ Sở Chính trong schema là +84 365 365 365, khớp Maps và landing PPF. Số 0365 365 911 là `contactPoint` tư vấn camera hành trình và đèn (đã xác nhận 28/09/2026); nút gọi ở hero ghi "Tư vấn camera 0365 365 911".
