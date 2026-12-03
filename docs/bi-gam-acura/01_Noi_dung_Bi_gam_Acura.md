@@ -9,10 +9,10 @@
 | Title (65 ký tự) | Bi gầm Acura: độ đèn gầm theo dòng xe, giá và xe đã làm \| Auto365 |
 | Meta description (152 ký tự) | Độ bi gầm Acura theo đời xe: chọn bi gầm 2.0/3.0 inch, 1 màu hay 3 màu thay đèn gầm (đèn sương mù) zin; xem xe Acura đã làm tại Auto365 và nhận báo giá. |
 | H1 | Lắp bi gầm Acura: chọn đèn theo từng dòng xe |
-| dateModified | 2026-12-02 |
+| dateModified | 2026-12-03 |
 | Schema | CollectionPage, BreadcrumbList, Organization, ItemList (1), FAQPage |
-| SHA-256 index.html | `8d498e6485f32c6c10e62ef508fccb48aafc5b6a6260d9ed05babadafd68fffb` |
-| SHA-256 content-src.html | `f2eeaa7fa0e708846143e3234fbfbb6d022a049226b12baae893922748275b40` |
+| SHA-256 index.html | `1bf684bc9ec7301f1d821c22f5660ff998e57709a85099bbaf22a2970da11833` |
+| SHA-256 content-src.html | `5651a13ca8c10f2651646856df3e06f722aa362172fcd436491548ace1a673f1` |
 
 ## Sapo (kiêm trả lời nhanh)
 

@@ -9,10 +9,10 @@
 | Title (65 ký tự) | Bi gầm Wuling: độ đèn gầm theo dòng xe, giá và cách lắp \| Auto365 |
 | Meta description (169 ký tự) | Độ bi gầm Wuling theo đời xe: chọn bi gầm 2.0/3.0 inch, 1 màu hay 3 màu thay đèn gầm (đèn sương mù) zin; gửi đời xe để kỹ thuật viên Auto365 kiểm tra hốc đèn và báo giá. |
 | H1 | Lắp bi gầm Wuling: chọn đèn theo từng dòng xe |
-| dateModified | 2026-12-02 |
+| dateModified | 2026-12-03 |
 | Schema | CollectionPage, BreadcrumbList, Organization, FAQPage |
-| SHA-256 index.html | `cc0d9a442634a6d038d2a14965f95391dd7ccc599aa049d72864e78f67dade41` |
-| SHA-256 content-src.html | `e33fd75d1af08af268b8324fa1b836c852e82f102b09b6e5e8e9a83e17aab931` |
+| SHA-256 index.html | `a2f5e6b43e4797a425443a97b914c3aedd08937ffb4c3b165b309cf13c23879a` |
+| SHA-256 content-src.html | `3ae5400e997ec175e6d4ba560dd66af080c593fe0df876043b3f58f3cf46a59d` |
 
 ## Sapo (kiêm trả lời nhanh)
 

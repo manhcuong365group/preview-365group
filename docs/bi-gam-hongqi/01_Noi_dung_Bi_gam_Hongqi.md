@@ -9,10 +9,10 @@
 | Title (65 ký tự) | Bi gầm Hongqi: độ đèn gầm theo dòng xe, giá và cách lắp \| Auto365 |
 | Meta description (169 ký tự) | Độ bi gầm Hongqi theo đời xe: chọn bi gầm 2.0/3.0 inch, 1 màu hay 3 màu thay đèn gầm (đèn sương mù) zin; gửi đời xe để kỹ thuật viên Auto365 kiểm tra hốc đèn và báo giá. |
 | H1 | Lắp bi gầm Hongqi: chọn đèn theo từng dòng xe |
-| dateModified | 2026-12-02 |
+| dateModified | 2026-12-03 |
 | Schema | CollectionPage, BreadcrumbList, Organization, FAQPage |
-| SHA-256 index.html | `48d7016000ee665acf7ef94d864081e714ed36e0251638dd4cf3614d9f3f8e79` |
-| SHA-256 content-src.html | `59751fe1ef7ad916d1e8bfad6863bc7053e1399b4970363b75637fa5076605fc` |
+| SHA-256 index.html | `dec837508668601324d9b281dfbbd8437a670ba885fc27b60b2c938a6c673166` |
+| SHA-256 content-src.html | `a91759719ecad00d2a34973d0ffd9c0454336fa2401640d110c8e5769c98d4b2` |
 
 ## Sapo (kiêm trả lời nhanh)
 

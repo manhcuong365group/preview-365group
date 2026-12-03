@@ -9,10 +9,10 @@
 | Title (64 ký tự) | Bi gầm Chery: độ đèn gầm theo dòng xe, giá và cách lắp \| Auto365 |
 | Meta description (168 ký tự) | Độ bi gầm Chery theo đời xe: chọn bi gầm 2.0/3.0 inch, 1 màu hay 3 màu thay đèn gầm (đèn sương mù) zin; gửi đời xe để kỹ thuật viên Auto365 kiểm tra hốc đèn và báo giá. |
 | H1 | Lắp bi gầm Chery: chọn đèn theo từng dòng xe |
-| dateModified | 2026-12-02 |
+| dateModified | 2026-12-03 |
 | Schema | CollectionPage, BreadcrumbList, Organization, FAQPage |
-| SHA-256 index.html | `43ace5329c4528802cb7a6b12d223c4ed98bce6083528d1c1d611b0a1f7c47dd` |
-| SHA-256 content-src.html | `679b1aeb95af587983106d825e586d3f475083ea783c7148655abf54b56b6627` |
+| SHA-256 index.html | `8b9070aa3af8c80b3da34b6505e9b23feb949cd2352c9f7a7ef68bc3dbf4d63f` |
+| SHA-256 content-src.html | `aeca1bb89d80a46a4b4bdf902d683fa40db1eb1690e609dc8310f593b9c3b2c0` |
 
 ## Sapo (kiêm trả lời nhanh)
 

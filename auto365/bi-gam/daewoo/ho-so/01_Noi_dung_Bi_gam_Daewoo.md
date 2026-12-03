@@ -9,10 +9,10 @@
 | Title (66 ký tự) | Bi gầm Daewoo: độ đèn gầm theo dòng xe, giá và xe đã làm \| Auto365 |
 | Meta description (154 ký tự) | Độ bi gầm Daewoo theo đời xe: chọn bi gầm 2.0/3.0 inch, 1 màu hay 3 màu thay đèn gầm (đèn sương mù) zin; xem xe Daewoo đã làm tại Auto365 và nhận báo giá. |
 | H1 | Lắp bi gầm Daewoo: chọn đèn theo từng dòng xe |
-| dateModified | 2026-12-02 |
+| dateModified | 2026-12-03 |
 | Schema | CollectionPage, BreadcrumbList, Organization, ItemList (1), ItemList (1), FAQPage |
-| SHA-256 index.html | `d6adc8fae5869bee771799983da97ff169480afe082e1bd1d6ffe2eed2cc7ad1` |
-| SHA-256 content-src.html | `2bdaad5a88137788f9d582d0ce8d5b439848a5c22f9315f3619d86be51884c0a` |
+| SHA-256 index.html | `df67332b53997475bbdc00e86caa03c6f1da7855c932db52830f1a358c7b3489` |
+| SHA-256 content-src.html | `6031088f47b146ce22b90895a593d79af6862e6416beffb326604dc111f5a5fc` |
 
 ## Sapo (kiêm trả lời nhanh)
 

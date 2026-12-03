@@ -9,10 +9,10 @@
 | Title (64 ký tự) | Bi gầm Haval: độ đèn gầm theo dòng xe, giá và cách lắp \| Auto365 |
 | Meta description (168 ký tự) | Độ bi gầm Haval theo đời xe: chọn bi gầm 2.0/3.0 inch, 1 màu hay 3 màu thay đèn gầm (đèn sương mù) zin; gửi đời xe để kỹ thuật viên Auto365 kiểm tra hốc đèn và báo giá. |
 | H1 | Lắp bi gầm Haval: chọn đèn theo từng dòng xe |
-| dateModified | 2026-12-02 |
+| dateModified | 2026-12-03 |
 | Schema | CollectionPage, BreadcrumbList, Organization, FAQPage |
-| SHA-256 index.html | `a695ae1aaba6b62dbedd2e8f128c1dcb2fea80fd6913396677fbf0bbc1b710e7` |
-| SHA-256 content-src.html | `cb1003231d5d7fb6eab2480adf41b29e23f2086f31ea18b0083aa640a85fc7c5` |
+| SHA-256 index.html | `0e03ec0c75f0f358f2abe1a1a94f50b7158152d9651d7ee9d6d0c5dcc3f980c2` |
+| SHA-256 content-src.html | `2662af9083c65eef793c1a6e3a492c82a289146c304a1c21ebf2fb87976111a8` |
 
 ## Sapo (kiêm trả lời nhanh)
 

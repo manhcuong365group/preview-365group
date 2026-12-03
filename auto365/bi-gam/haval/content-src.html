@@ -23,7 +23,7 @@
 .bgvf-trust{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,max-content);gap:8px 22px}
 .bgvf-trust li{position:relative;padding-left:24px;font-size:13.5px;color:#2b333b}
 .bgvf-trust li:before{content:"✓";position:absolute;left:0;top:1px;width:17px;height:17px;border-radius:50%;border:1.5px solid var(--r);color:var(--r);font-size:10px;font-weight:700;display:grid;place-items:center}
-.bgvf-art{display:flex;align-items:flex-end}
+.bgvf-art{display:flex;flex-direction:column;justify-content:flex-end;min-width:0}
 .bgvf-art img{width:100%;height:auto;display:block;border-radius:14px;box-shadow:0 14px 30px rgba(15,23,42,.16)}
 /* models */
 .bgvf-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
@@ -193,14 +193,14 @@
   <h1 class="bgvf-h1">Lắp bi gầm <span class="bgvf-hb">Haval</span>: chọn đèn theo từng dòng xe</h1>
   <p class="bgvf-lead">Lắp bi gầm Haval giúp bổ sung vùng sáng gần và hai bên lề đường khi đi đêm, đi mưa; mẫu đèn cần chọn theo hốc đèn gầm của từng đời xe. Auto365 chưa có hồ sơ lắp bi gầm trên xe Haval; kỹ thuật viên kiểm tra hốc đèn, nguồn cấp, hệ thống điều khiển và dây/giắc trước khi đề xuất cấu hình, hạn chế cắt khoét cản.</p>
   <p class="bgvf-jumpw"><a class="bgvf-jump" href="#dong-xe">Chọn dòng xe Haval ↓</a></p>
-  <p class="bgvf-upd">Cập nhật <time class="bgvf-dm" datetime="2026-12-02">02/12/2026</time> · Rà soát kỹ thuật: <a href="https://auto365.vn/tac-gia/nguyen-quang-dao">Nguyễn Quang Đạo</a> (<time class="bgvf-rv" datetime="2026-12-02">02/12/2026</time>)</p>
+  <p class="bgvf-upd">Cập nhật <time class="bgvf-dm" datetime="2026-12-03">03/12/2026</time> · Rà soát kỹ thuật: <a href="https://auto365.vn/tac-gia/nguyen-quang-dao">Nguyễn Quang Đạo</a> (<time class="bgvf-rv" datetime="2026-12-02">02/12/2026</time>)</p>
   <ul class="bgvf-trust">
    <li>Tư vấn theo đúng dòng xe</li><li>Sản phẩm chính hãng</li>
    <li>Thi công tại 90+ chi nhánh</li><li>Kiểm tra tương thích trước khi lắp</li>
   </ul>
  </div>
  <!-- hero-src: hinh/ly-do-tu-van.webp (ảnh chung, hãng chưa có ca) -->
- <div class="bgvf-art"><img src="hinh/hero-haval-bi-gam.webp" alt="Ảnh minh họa: xe Toyota Corolla Cross cạnh bảng tư vấn đèn theo từng xe tại xưởng Auto365" width="1100" height="619" fetchpriority="high"><p class="bgvf-cap">Ảnh minh họa tư vấn tại Auto365</p></div>
+ <div class="bgvf-art"><img src="hinh/hero-haval-bi-gam.webp" alt="Ảnh minh họa: xe Haval tại xưởng Auto365, tư vấn chọn bi gầm theo từng dòng xe" width="1100" height="619" fetchpriority="high"><p class="bgvf-cap">Ảnh minh họa tư vấn bi gầm Haval tại Auto365</p></div>
 </div></section>
 
 <section class="bght-sec" id="dong-xe"><div class="bght-in">
@@ -297,10 +297,10 @@
 (function(){
 var P='https://auto365.vn/',P0='https://auto365.vn/uploads/images/news/';
 // [tên, nhóm, ảnh, link bài tư vấn/hồ sơ trên auto365.vn hoặc '']
-var M=[['H6','suv','',''],
-['H6 HEV','suv','',''],
-['Jolion','suv','',''],
-['M6','suv','','']];
+var M=[['H6','suv','hinh/m-h6.webp',''],
+['H6 HEV','suv','hinh/m-h6-hev.webp',''],
+['Jolion','suv','hinh/m-jolion.webp',''],
+['M6','suv','hinh/m-m6.webp','']];
 var T=[['all','Tất cả'],['suv','SUV']];
 // [dòng xe, tiêu đề bài, slug bài trên auto365.vn, ảnh, ngày đăng, hạng mục] — bài đã đăng trên auto365.vn; ca hạng mục khác ghi rõ nhãn
 var C=[];
