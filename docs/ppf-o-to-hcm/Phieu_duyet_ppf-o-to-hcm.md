@@ -25,3 +25,11 @@
 
 - URL chính thức: https://auto365.vn/dan-ppf-o-to-tphcm. Canonical trên preview đã đổi sang URL này. Lúc kiểm 04/12, URL vẫn trả 404 vì IT chưa đăng.
 - Khi IT đăng: bỏ noindex, kiểm GET 200, canonical tự trỏ đúng, có trong sitemap. Kiểm lead qua QA.
+
+## Tái kiểm 04/12/2026: PPF-01 → PPF-06
+
+- **PPF-01** Hero chỉ còn "Auto365.vn – Trụ Sở Chính · 3M Pro Shop". Bỏ chữ "3M Training Center", vì Training Center là địa điểm 4/4/3/3, khác với cơ sở.
+- **PPF-02** Chứng nhận Preferred Installer ghi đúng chủ thể: "Đội ngũ kỹ thuật viên 3M Pro Shop được ghi nhận chứng nhận 3M Preferred Installer ngày 20/06/2026, trong các hạng mục phim cách nhiệt, PPF và Wrap Film." ALT ảnh sửa theo.
+- **PPF-03** Tab 3M/NKD/AX có `aria-controls`/`id`, panel có `role="tabpanel"` và `aria-labelledby`, dùng roving tabindex. Phím ←/→/Home/End chuyển tab, đã thử bằng bàn phím.
+- **PPF-04** Giữ 3M PPF 200 Gloss từ 102 triệu theo catalog Auto365 cập nhật 02/12. Trang sản phẩm ghi 104 triệu là bản cũ, chờ Thương mại xác nhận, không tự đổi.
+- **PPF-05, PPF-06** Kiểm khi triển khai (tracking `generate_lead` không bắn trùng; URL 200, canonical, robots, sitemap).
