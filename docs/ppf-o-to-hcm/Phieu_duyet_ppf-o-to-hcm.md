@@ -46,3 +46,5 @@
 ## Sau phiếu U3 04/12
 
 - Ô Khu vực trong form vẫn dùng tên quận/huyện cũ để dữ liệu lead giữ nguyên. Nhãn nhóm đã ghi rõ: "TP.HCM – theo quận/huyện cũ (trước 07/2025)" và "Tỉnh lân cận – tên tỉnh cũ" (U2 camera: làm rõ tên khu vực cũ).
+
+- Kiểm duyệt nội dung: **anh Đặng Minh Hoàng** (chủ quản chốt 04/12/2026). Đã thêm `reviewedBy` + `lastReviewed` 2026-12-04 và dòng "Kiểm duyệt" trên hero.
