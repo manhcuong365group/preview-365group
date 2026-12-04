@@ -38,3 +38,7 @@
 
 - Chủ quản xác nhận Trụ Sở Chính mở **T2–T7, 8:30–18:30, Chủ nhật nghỉ**, khớp trang live /tru-so-chinh. Đã sửa khối địa chỉ, FAQ (HTML và JSON-LD) và `openingHours` thành `Mo-Sa 08:30-18:30`.
 - Google Maps đang ghi mở tất cả các ngày: người quản lý Google Business cần sửa.
+
+## Phiếu U3 04/12/2026: R2 FINAL đã duyệt
+
+- [PHIEU_U3_V23_LANDING_PPF_TPHCM_R2_FINAL_DA_DUYET_20261204.pdf](PHIEU_U3_V23_LANDING_PPF_TPHCM_R2_FINAL_DA_DUYET_20261204.pdf)
