@@ -15,3 +15,8 @@
 - Chốt URL production và đổi canonical tự trỏ; bỏ noindex.
 - Nối form với `/api/leads` và kiểm lead qua QA. Xoá các lead test.
 - Nút "xem nguồn giá" cạnh CTA: làm khi CMS hỗ trợ.
+
+## Tái kiểm 03/12/2026 (reviewer V2.3)
+
+- C1, G3 chuyển sang **Đạt phần kiểm**: chú thích 4/23A được chấp nhận, schema tách hotline đúng vai trò.
+- Còn CX, không xử lý được trên preview: S1 (URL production), S3 (canonical), U2 (routing lead), U3 (hồ sơ revision chính thức). Việc của IT/QA khi đưa lên production.
