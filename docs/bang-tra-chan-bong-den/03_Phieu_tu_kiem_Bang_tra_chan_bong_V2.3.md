@@ -139,3 +139,10 @@ Bản kiểm mới: SHA-256 `8fb537c6c6a99f466800d80b3bddd4e174e8586e4602158c928
 |---|---|
 | cb-001→005 (Audi A4/A5/Q5 Bi-Xenon), cb-188→194 (Lexus RX350/IS250/LX570/LX470 Xenon) | Chưa có HDSD/catalog/mã ca → gắn † (mã tham khảo, kiểm trên xe) theo quyết định của người phụ trách 03/12. CSV: Phạm vi = "Tham khảo † – chưa có tài liệu đối chiếu" |
 | Ngày | dateModified + "Cập nhật" = 03/12/2026; lastReviewed giữ 24/11 |
+
+## KẾT QUẢ NGHIỆM THU U3 — 04/12/2026: PASS – ĐÃ DUYỆT – ĐÃ ĐÓNG (preview)
+
+- Phiếu: `PHIEU_U3_BANG_TRA_CHAN_BONG_DEN_V23_G3_U3_PASS_20261204.pdf` (đóng CX G3/U3 của báo cáo tái kiểm 03/12).
+- Revision: SHA-256 `8fb537c6c6a99f466800d80b3bddd4e174e8586e4602158c928e4eb12e53137d` (kiểm live 04/12 khớp) + hồ sơ /ho-so/.
+- Ghi chú đối chiếu: phiếu ghi "ĐÃ XÁC NHẬN" cho cb-029/034/044/045/195 và mẫu Bi-Xenon; trên trang + CSV các hàng này vẫn giữ † (mã tham khảo, kiểm trên xe) — không đổi dữ liệu.
+- Production nghiệm thu riêng.
