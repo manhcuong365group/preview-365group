@@ -93,3 +93,13 @@
 
 - URL chính thức: https://auto365.vn/camera-hanh-trinh-tphcm. Canonical trên preview đã đổi sang URL này. Lúc kiểm 04/12, URL vẫn trả 404 vì IT chưa đăng.
 - Khi IT đăng: bỏ noindex, kiểm GET 200, canonical tự trỏ đúng, có trong sitemap. Kiểm lead qua QA.
+
+## Checklist V11 (04/12/2026): FIX-01 → FIX-05
+
+- **FIX-01** Gộp các khai báo CSS vá chồng vào rule gốc: `.dn-hero` (bỏ ảnh nền và lớp gradient không dùng), `.dn-hero h1`, `.dn-hero__pic` (bỏ order), `.dn-pk`, `.dn-pk[hidden]`, `.dn-hq`, `.dn-hq__img`, `.dn-hq__map`, `.dn-steps`, `.dn-card__img img`, `.dn-trust b`. Số `!important` giảm từ 10 xuống 2 (còn `white-space` của bảng so sánh trên mobile và `html:not(.js)`). Đã so computed style bản cũ và bản mới ở 320/375/414/768/1000/1050/1280/1440 px: giống nhau, trừ quy trình 5 bước trên mobile. Bản cũ ở đó bị lỗi (3 cột 0px, khối cao 546px), bản mới vuốt ngang đúng thiết kế.
+- **FIX-02** ALT ảnh Lynk & Co không còn bị mã hóa hai lần; toàn trang không còn `&amp;amp;`.
+- **FIX-03** Thẻ "Kiểm tra kỹ trước khi bàn giao" và bước 5 quy trình: GPS/Wi-Fi/Parking Mode ghi "theo cấu hình hỗ trợ của từng model".
+- **FIX-04** Câu hướng dẫn tab "3 kênh & gương" thay bằng câu đề xuất trong checklist.
+- **FIX-05** `?loai=` chỉ nhận `1-kenh`/`2-kenh`/`3-kenh`, không phân biệt hoa thường. Giá trị sai hoặc có ký tự đặc biệt thì giữ tab mặc định, không lỗi console.
+- Mục II (CX-01 → CX-06) là dữ liệu đã chốt trước đó, không sửa.
+- Mục III (PROD-01 → PROD-13) là việc lúc lên production.
