@@ -20,3 +20,8 @@
 
 - C1, G3 chuyển sang **Đạt phần kiểm**: chú thích 4/23A được chấp nhận, schema tách hotline đúng vai trò.
 - Còn CX, không xử lý được trên preview: S1 (URL production), S3 (canonical), U2 (routing lead), U3 (hồ sơ revision chính thức). Việc của IT/QA khi đưa lên production.
+
+## Canonical production (04/12/2026)
+
+- URL chính thức: https://auto365.vn/dan-ppf-o-to-tphcm. Canonical trên preview đã đổi sang URL này. Lúc kiểm 04/12, URL vẫn trả 404 vì IT chưa đăng.
+- Khi IT đăng: bỏ noindex, kiểm GET 200, canonical tự trỏ đúng, có trong sitemap. Kiểm lead qua QA.
