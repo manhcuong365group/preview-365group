@@ -316,7 +316,7 @@ tabs.addEventListener('click',function(e){var b=e.target.closest('.dn-tab');if(!
 
 // form selects
 var pv=document.getElementById('dn-province'),Q=['TP. Thủ Đức','Quận 1','Quận 3','Quận 4','Quận 5','Quận 6','Quận 7','Quận 8','Quận 10','Quận 11','Quận 12','Bình Thạnh','Gò Vấp','Phú Nhuận','Tân Bình','Tân Phú','Bình Tân','Hóc Môn','Củ Chi','Bình Chánh','Nhà Bè','Cần Giờ'];
-pv.innerHTML='<optgroup label="TP.HCM"><option value="TP.HCM">TP.HCM – chưa chọn quận</option>'+Q.map(function(q){return '<option value="TP.HCM – '+q+'">'+q+'</option>'}).join('')+'</optgroup><optgroup label="Tỉnh lân cận"><option>Bình Dương</option><option>Đồng Nai</option><option>Long An / Tây Ninh</option><option>Bà Rịa – Vũng Tàu</option><option>Tỉnh/thành khác</option></optgroup>';
+pv.innerHTML='<optgroup label="TP.HCM – theo quận/huyện cũ (trước 07/2025)"><option value="TP.HCM">TP.HCM – chưa chọn khu vực</option>'+Q.map(function(q){return '<option value="TP.HCM – '+q+'">'+q+'</option>'}).join('')+'</optgroup><optgroup label="Tỉnh lân cận – tên tỉnh cũ"><option>Bình Dương</option><option>Đồng Nai</option><option>Long An / Tây Ninh</option><option>Bà Rịa – Vũng Tàu</option><option>Tỉnh/thành khác</option></optgroup>';
 var ps=document.getElementById('dn-product');
 ps.innerHTML='<option value="">Cần tư vấn</option>'+CAT.map(function(c){return '<optgroup label="'+esc(c.n)+'">'+c.items.map(function(k){return '<option>'+esc(k.n)+'</option>'}).join('')+'<option value="'+esc(c.n)+' – nhờ tư vấn dòng phim">'+esc(c.n)+' – nhờ tư vấn dòng phim</option></optgroup>'}).join('')+'<optgroup label="Khác"><option>Dán PPF từng phần (capo, cản, gương…)</option><option>Chưa biết chọn – nhờ tư vấn theo xe</option></optgroup>';
 

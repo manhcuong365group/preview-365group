@@ -112,3 +112,7 @@
 ## Phiếu U3 04/12/2026
 
 - [PHIEU_U3_LANDING_CAMERA_HCM_V23_C1_U1_CAP_NHAT_20261204.pdf](PHIEU_U3_LANDING_CAMERA_HCM_V23_C1_U1_CAP_NHAT_20261204.pdf)
+
+## Sau phiếu U3 04/12
+
+- Ô Khu vực trong form vẫn dùng tên quận/huyện cũ để dữ liệu lead giữ nguyên. Nhãn nhóm đã ghi rõ: "TP.HCM – theo quận/huyện cũ (trước 07/2025)" và "Tỉnh lân cận – tên tỉnh cũ" (U2 camera: làm rõ tên khu vực cũ).

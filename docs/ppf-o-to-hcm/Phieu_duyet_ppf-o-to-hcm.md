@@ -42,3 +42,7 @@
 ## Phiếu U3 04/12/2026: R2 FINAL đã duyệt
 
 - [PHIEU_U3_V23_LANDING_PPF_TPHCM_R2_FINAL_DA_DUYET_20261204.pdf](PHIEU_U3_V23_LANDING_PPF_TPHCM_R2_FINAL_DA_DUYET_20261204.pdf)
+
+## Sau phiếu U3 04/12
+
+- Ô Khu vực trong form vẫn dùng tên quận/huyện cũ để dữ liệu lead giữ nguyên. Nhãn nhóm đã ghi rõ: "TP.HCM – theo quận/huyện cũ (trước 07/2025)" và "Tỉnh lân cận – tên tỉnh cũ" (U2 camera: làm rõ tên khu vực cũ).
