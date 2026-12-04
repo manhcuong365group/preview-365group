@@ -103,3 +103,8 @@
 - **FIX-05** `?loai=` chỉ nhận `1-kenh`/`2-kenh`/`3-kenh`, không phân biệt hoa thường. Giá trị sai hoặc có ký tự đặc biệt thì giữ tab mặc định, không lỗi console.
 - Mục II (CX-01 → CX-06) là dữ liệu đã chốt trước đó, không sửa.
 - Mục III (PROD-01 → PROD-13) là việc lúc lên production.
+
+## Giờ mở cửa (04/12/2026)
+
+- Chủ quản xác nhận Trụ Sở Chính mở **T2–T7, 8:30–18:30, Chủ nhật nghỉ**, khớp trang live /tru-so-chinh. Đã sửa khối địa chỉ, FAQ (HTML và JSON-LD) và `openingHours` thành `Mo-Sa 08:30-18:30`.
+- Google Maps đang ghi mở tất cả các ngày: người quản lý Google Business cần sửa.

@@ -33,3 +33,8 @@
 - **PPF-03** Tab 3M/NKD/AX có `aria-controls`/`id`, panel có `role="tabpanel"` và `aria-labelledby`, dùng roving tabindex. Phím ←/→/Home/End chuyển tab, đã thử bằng bàn phím.
 - **PPF-04** Giữ 3M PPF 200 Gloss từ 102 triệu theo catalog Auto365 cập nhật 02/12. Trang sản phẩm ghi 104 triệu là bản cũ, chờ Thương mại xác nhận, không tự đổi.
 - **PPF-05, PPF-06** Kiểm khi triển khai (tracking `generate_lead` không bắn trùng; URL 200, canonical, robots, sitemap).
+
+## Giờ mở cửa (04/12/2026)
+
+- Chủ quản xác nhận Trụ Sở Chính mở **T2–T7, 8:30–18:30, Chủ nhật nghỉ**, khớp trang live /tru-so-chinh. Đã sửa khối địa chỉ, FAQ (HTML và JSON-LD) và `openingHours` thành `Mo-Sa 08:30-18:30`.
+- Google Maps đang ghi mở tất cả các ngày: người quản lý Google Business cần sửa.
