@@ -338,9 +338,9 @@ h2.h{font-weight:600;letter-spacing:0;font-size:clamp(20px,2.1vw,24px)}h3{font-w
 .cf-f{flex:none;height:36px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:#fff;font:500 13px inherit;color:var(--ink);cursor:pointer}.cf-f.on,.cf-brand .cf-b.on{background:var(--soft);border-color:#c9ced6;font-weight:600}
 .cf-brand .cf-b{flex:none;height:42px;min-width:70px;padding:0 10px;justify-content:center}.cf-brand .cf-b img{width:56px;height:24px;object-fit:contain}
 .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.cc-wrap{position:relative;margin-top:16px}.cc-wrap .cc-rail{grid-template-rows:auto auto;padding-bottom:4px;scrollbar-width:none}.cc-wrap .cc-rail::-webkit-scrollbar{display:none}
+.cc-wrap{position:relative;margin-top:16px}.cc-wrap .cc-rail{grid-template-rows:auto auto;grid-auto-flow:row;padding-bottom:4px;scrollbar-width:none}.cc-wrap .cc-rail::-webkit-scrollbar{display:none}
 .cc-wrap .cc-btn{position:absolute;top:50%;transform:translateY(-50%);z-index:3;box-shadow:0 4px 14px rgba(0,0,0,.15)}.cc-prev{left:-14px}.cc-next{right:-14px}.cc-wrap .cc-btn[hidden]{display:none}
-@media(max-width:640px){#xe-thuc-te .cc-panel{padding:16px 14px;border-radius:14px}.cc-all{margin-top:12px;height:38px;font-size:13px}.cf-l{display:none}.cc-wrap .cc-rail{grid-template-rows:auto}.cc-wrap .cc-btn{display:none}}
+@media(max-width:640px){#xe-thuc-te .cc-panel{padding:16px 14px;border-radius:14px}.cc-all{margin-top:12px;height:38px;font-size:13px}.cf-l{display:none}.cc-wrap .cc-rail{grid-template-rows:auto;grid-auto-flow:column}.cc-wrap .cc-btn{display:none}}
 </style>
 </head>
 <body>
@@ -866,9 +866,10 @@ h2.h{font-weight:600;letter-spacing:0;font-size:clamp(20px,2.1vw,24px)}h3{font-w
   if(note&&!note.value)note.placeholder='FilmMatch: '+carName[c]+', kính lái CR BLK '+x.lai;
   window.__fm='Kính lái CR BLK '+x.lai+', sườn trước '+x.front+', sau/lưng '+x.back+', '+carName[c]+(r!=='no'?', cửa sổ trời: '+r:'');
  });
- var ccB='',ccF='';function ccRun(){var n=0;document.querySelectorAll('#cc-rail .cc').forEach(function(c){var show=(!ccB||c.dataset.brand===ccB)&&(!ccF||(' '+c.dataset.film+' ').indexOf(' '+ccF+' ')>-1);c.hidden=!show;if(show)n++});document.getElementById('cf-n').textContent='Hiển thị '+n+' hồ sơ xe thực tế';document.getElementById('cc-rail').scrollLeft=0;ccArw()}
+ var ccB='',ccF='';function ccRun(){var n=0;document.querySelectorAll('#cc-rail .cc').forEach(function(c){var show=(!ccB||c.dataset.brand===ccB)&&(!ccF||(' '+c.dataset.film+' ').indexOf(' '+ccF+' ')>-1);c.hidden=!show;if(show)n++});document.getElementById('cf-n').textContent='Hiển thị '+n+' hồ sơ xe thực tế';ccLay();document.getElementById('cc-rail').scrollLeft=0;ccArw()}
+ function ccLay(){var per=innerWidth<640?0:innerWidth<=900?2:4,i=0;document.querySelectorAll('#cc-rail .cc').forEach(function(c){if(c.hidden||!per){c.style.gridColumn=c.style.gridRow='';return}var w=i%(per*2);c.style.gridColumn=(Math.floor(i/(per*2))*per+w%per+1);c.style.gridRow=Math.floor(w/per)+1;i++})}
  function ccArw(){var r=document.getElementById('cc-rail');document.querySelector('.cc-prev').hidden=r.scrollLeft<8;document.querySelector('.cc-next').hidden=r.scrollLeft+r.clientWidth>=r.scrollWidth-8}
- document.getElementById('cc-rail').addEventListener('scroll',ccArw,{passive:true});addEventListener('resize',ccArw);ccArw();
+ document.getElementById('cc-rail').addEventListener('scroll',ccArw,{passive:true});addEventListener('resize',function(){ccLay();ccArw()});ccLay();ccArw();
  [['.cf-b','brand'],['.cf-f','film']].forEach(function(p){document.querySelectorAll(p[0]).forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll(p[0]).forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)});if(p[1]==='brand')ccB=b.dataset.brand;else ccF=b.dataset.film;ccRun()})})});
  document.querySelectorAll('.cc-btn').forEach(function(b){b.addEventListener('click',function(){var r=document.getElementById('cc-rail'),c=r.querySelector('.cc:not([hidden])');if(c)r.scrollBy({left:(+b.dataset.dir)*(c.offsetWidth+16)*(innerWidth<640?1:2),behavior:'smooth'})})});
  document.querySelectorAll('.vpl-item').forEach(function(it){it.addEventListener('click',function(){
