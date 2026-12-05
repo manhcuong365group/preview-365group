@@ -58,3 +58,4 @@
 - 05/12: bỏ AX PPF X Series Ver 2 khỏi landing (chủ quản quyết định, vì chưa có hạn bảo hành). Thêm bảng giá dán từng vị trí (8 vị trí × 7 dòng phim), lấy từ bảng giá dán lẻ trên hub /ppf-o-to đã đăng. 3M/NKD chưa gồm VAT, AX đã gồm VAT.
 
 - 05/12/2026: dựng lại mục "Xe thực tế dán PPF ô tô tại TP.HCM" (lọc hãng phim/mã phim/hãng xe, 16 ca từ bài đã đăng, 2 ca đại diện LC300/Audi Q3, nguồn trên từng thẻ).
+- 05/12/2026: sửa nhóm (a): FAQ thêm giá riêng capo, Chủ nhật, Thủ Đức/Hiệp Bình; câu điều kiện sơn dặm trước CTA case; ghi ngày review Google 30/11/2026; schema thêm Organization/Person/BreadcrumbList/ItemList; đồng bộ JSON-LD, kiểm 375/1280/1440.

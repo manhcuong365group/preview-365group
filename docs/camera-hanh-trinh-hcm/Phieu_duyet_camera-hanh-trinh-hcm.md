@@ -126,3 +126,4 @@
 - 05/12: phiên bản kèm camera sau/phụ kiện tùy khách chọn, không chốt theo từng mã. Đã thêm câu chung dưới bảng giá: giá theo phiên bản chủ xe chọn trên trang sản phẩm.
 
 - 05/12/2026: dựng lại mục "Xe thực tế lắp camera hành trình tại TP.HCM" (lọc camera/mẫu/hãng xe, 104 ca từ bài đã đăng, 2 ca đại diện Kona/VF3, nguồn trên từng thẻ).
+- 05/12/2026: sửa nhóm (a): FAQ đưa câu giá/công lên đầu + thêm Chủ nhật, Thủ Đức/Hiệp Bình; 3 dòng trả lời nhanh cạnh CTA; ghi ngày review Google 30/11/2026; schema thêm Organization/Person/BreadcrumbList/ItemList; đồng bộ JSON-LD, kiểm 375/1280/1440.
