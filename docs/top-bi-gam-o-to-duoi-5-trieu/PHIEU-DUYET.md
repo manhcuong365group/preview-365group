@@ -1,0 +1,48 @@
+# PHIẾU DUYỆT — TÁI KIỂM PREVIEW
+
+## 1. Thông tin đối chiếu
+
+- **Trang:** Top bi gầm ô tô dưới 5 triệu đồng đáng mua hiện nay
+- **Preview:** https://preview-365group.pages.dev/top-bi-gam-o-to-duoi-5-trieu/
+- **Nguồn:** `auto365/top-bi-gam-o-to-duoi-5-trieu/index.html`
+- **SHA đã chấm:** `071ff360b5be68ea91da712cbd89f3fff8ff0110` (origin/main, title/H1 đã chứa “đáng mua hiện nay”)
+- **Ngày tái kiểm:** 05/12/2026
+- **Cách kiểm:** đọc HANDOFF, kiểm tra HTML preview thật, mở popup, kiểm tra JSON-LD/meta bằng trình duyệt, đo 1280 px và 375 px; đối chiếu các URL sản phẩm trên `auto365.vn` (đều HTTP 200).
+
+## 2. Kết quả dữ liệu và nội dung
+
+- Các thẻ khớp HANDOFF: Titan 301 3.500.000đ/cặp, lens 3 inch, 35W, 3000/4300/5500K; F10 New 2025 4.300.000đ/cặp, lens 3 inch, 45/55W, 4800K; 301 V2 4.500.000đ/cặp, lens 3 inch, 45/55W, đổi 3 nhiệt màu; F10 2.0 New 4.500.000đ/cặp, lens 2 inch, 40/60W, đổi 3 nhiệt màu. Nhóm nâng cấp hiển thị 5.500.000–6.000.000đ/cặp và các công suất/lens tương ứng trong HANDOFF.
+- Trang sản phẩm Auto365 cho các URL của 8 mẫu đều trả HTTP 200; giá và thông số chính nêu trên có mặt trong title/meta/thông tin sản phẩm dùng để đối chiếu.
+- Preview không còn các claim tuyệt đối đã nêu trong HANDOFF; cụm “đáng mua hiện nay” được giữ đúng theo title owner chốt. Các câu “cao hơn” đều có ngữ cảnh là công suất công bố và có cảnh báo không suy ra độ sáng từ watt.
+- FAQ hiển thị 5 câu; nội dung câu trả lời khớp 5 mục `FAQPage` trong JSON-LD theo bản HTML preview.
+- Giờ mở cửa: T2–T7 08:30–18:30, Chủ nhật nghỉ; hotline 0365 365 911; form popup dùng `form_id` `top_bi_gam_duoi_5tr_popup`.
+
+## 3. Chấm theo bộ tiêu chí V2.3
+
+| Mục | Kết quả | Lý do tái kiểm độc lập |
+|---|---|---|
+| C1 | PASS | Tám thẻ có giá, lens, nhiệt màu, công suất và ghi chú phạm vi/giá theo cặp; nhóm dưới 5 triệu và nhóm nâng cấp khớp HANDOFF và thông tin sản phẩm đối chiếu. |
+| C2 | PASS | Không thấy claim tuyệt đối bị cấm trong nội dung preview; title/H1 là cụm owner cho phép. So sánh công suất đều ghi là thông số công bố, không phải đo độc lập. |
+| C3 | FAIL | Các URL ảnh trả HTTP 200, ảnh đầu và các ảnh đã cuộn tới hiển thị đúng tỉ lệ; tuy nhiên khi ép tải tới cuối trang, hai ảnh sản phẩm F10 Turbo V2 và GTR G1 Turbo V2 vẫn có `naturalWidth=0` trong browser, nên chưa thể xác nhận hoàn toàn ảnh không lỗi/crop logo. Cần media kiểm tra lại việc tải lazy/hotlink trên preview. |
+| S1 | PASS | Có 1 H1; canonical đúng `https://auto365.vn/top-bi-gam-o-to-duoi-5-trieu`; có `og:title`, `og:description`, `og:url`, `og:type`, `og:image`; robots là `noindex,nofollow`. |
+| S2 | PASS | JSON-LD parse được, gồm WebPage/BlogPosting/ItemList/FAQPage; FAQPage có 5 câu khớp phần hiển thị. |
+| S3 | PASS | Title/H1/og/WebPage/BlogPosting headline thống nhất cụm “đáng mua hiện nay”; không phát hiện lỗi parse schema trong preview. |
+| G1 | PASS | Nội dung nêu điều kiện lắp, lens, công suất/nhiệt màu, giá chưa VAT/công lắp, cân chỉnh và giới hạn không suy ra độ sáng từ watt. |
+| G2 | PASS | Có thông tin địa chỉ, giờ T2–T7 08:30–18:30, Chủ nhật nghỉ và hotline 0365 365 911; không chèn openingHours sai vào JSON-LD. |
+| G3 | PASS | Có quy trình kiểm tra hốc đèn/hệ điện, báo giá theo xe, lắp đặt và cân chỉnh; FAQ và thông tin liên hệ nhất quán. |
+| U1 | FAIL | Layout không tràn ngang ở viewport 1280 và 375 (`scrollWidth - clientWidth = 0`), nhưng hai ảnh lazy nêu tại C3 không tải được trong lần kiểm tra browser nên trải nghiệm media chưa đạt đầy đủ. |
+| U2 | PASS | Nút “Tư vấn lắp đặt” mở đúng popup, tự chọn sản phẩm; popup có trường họ tên, điện thoại, dòng xe, sản phẩm, đồng ý chính sách và submit `/api/leads`; JS gửi `top_bi_gam_duoi_5tr_popup`. |
+| U3 | PASS | Khối “Kiểm tra nội bộ” hiển thị trên hostname preview; không có bằng chứng khối này hiển thị trên production URL. Popup và các nút liên hệ có thể truy cập bằng thao tác trình duyệt. |
+
+## 4. Lỗi cần sửa trước khi chốt
+
+1. Kiểm tra và sửa việc tải lazy/hotlink của ảnh F10 Turbo V2 và GTR G1 Turbo V2 trên preview; sau đó tái kiểm `naturalWidth`, ảnh không crop logo và hai viewport.
+2. Không thay đổi nội dung trang trong phạm vi phiếu này. Trước production cần tiếp tục xoá khối “Kiểm tra nội bộ” theo HANDOFF và bỏ `noindex,nofollow` theo quy trình release.
+
+## 5. Xác nhận
+
+- **Người duyệt:** ____________________________________
+
+- **Chữ ký:** _________________________________________
+
+- **Ngày:** ____ / ____ / ______
