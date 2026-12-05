@@ -53,9 +53,7 @@ Mỗi lần sửa: đổi `dateModified` + dòng "Cập nhật dd/mm/yyyy" = ng�
 | — | Chốt hồ sơ U3 theo revision production | Reviewer |
 
 Trạng thái rà 05/12 (chưa đổi nội dung trang):
-- Script tái tạo đúng bản live (SHA bỏ CR trùng `04ad848de7c1db88`). Đã sửa script đọc nguồn bị CRLF trên Windows (`.replace(/
-/g, "
-")`).
+- Script tái tạo đúng bản live (SHA bỏ CR trùng `04ad848de7c1db88`). Đã sửa script đọc nguồn bị CRLF trên Windows (`.replace(/\r\n/g, "\n")`).
 - Kiểm 1280/375 px trên preview: không tràn ngang; VF 3 = 5 ca, VF 7 = báo chưa có ca, EC Van = 1 ca; popup đồng bộ dòng xe; 1 `OfferCatalog`.
 - `auto365.vn/camera-hanh-trinh/vinfast` và ảnh og:image trên host auto365.vn vẫn 404 → chưa chuyển og:image, chưa bỏ noindex.
 - Việc cần IT/Media (route, sitemap, link hub, og:image host auto365.vn, đối soát form production, video VinFast thật, ảnh thật thẻ 4) không làm được trong repo; chờ các bên. Khi route trả 200: đổi og:image trong script sang `https://auto365.vn/camera-hanh-trinh/vinfast/hinh/<ảnh>` rồi build.
