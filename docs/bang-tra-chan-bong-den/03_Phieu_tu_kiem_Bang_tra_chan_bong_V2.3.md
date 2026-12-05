@@ -185,3 +185,6 @@ Việc còn lại: reviewer tái chấm bản `444be13f…`; human sign-off Nguy
 - Owner xác nhận 05/12/2026: anh Nguyễn Quang Đạo (Kỹ thuật) đã ký duyệt bản SHA-256 `9d190e5d6cf5ae8a5500236bbb12ca42a9b737f7dc492ad8a5aabe9b6d29acd7` (phiếu Codex lần 3, commit `e842f54b`, PASS 96,0); Ngọc Trân – SEO. Trạng thái U3: **PASS – ĐÃ DUYỆT**.
 - Khối "Kiểm tra nội bộ" (aside#internal-check) đổi từ CHỜ DUYỆT sang PASS – ĐÃ DUYỆT. Vì khối nằm trong index.html nên SHA trang đổi.
 - SHA bản preview mới (bỏ ``): `f46e1e5ae6a0b7824c1c52eae6e17afa7f70217e432f5bb9f22d18a2de70d1ba`. Khác biệt so với bản đã ký chỉ nằm trong khối preview-only `aside#internal-check` (kiểm bằng diff: phần ngoài khối giống hệt từng byte, bảng 331 dòng + FAQ + JSON-LD không đổi). Khối bị IT xoá khi lên production.
+
+
+**Cập nhật 05/12/2026 (chuyển vị trí trình bày):** theo yêu cầu owner, trên bảng chỉ còn 1 dòng ngắn (Phạm vi · đối chiếu 05/12/2026 · link neo), toàn bộ ghi chú còn lại (dòng tham khảo †, Cách đọc, ngày kỹ thuật rà soát, Nguồn dữ liệu) chuyển xuống ngay dưới bảng trong accordion details/summary “Cách đọc bảng và phạm vi dữ liệu” (mặc định đóng). Thay đổi chỉ là vị trí trình bày, nội dung chữ không đổi, dữ liệu bảng không đổi, không dùng khối Kiểm tra nội bộ. SHA trang (sha256) mới `7878e960…` đã khác bản ký `9d190e5d…` nên owner cần xác nhận lại trước khi gửi IT.
