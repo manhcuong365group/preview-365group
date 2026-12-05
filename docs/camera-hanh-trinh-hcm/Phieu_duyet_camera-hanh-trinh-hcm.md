@@ -135,3 +135,8 @@
 ## Ảnh chứng nhận do owner cung cấp (05/12/2026)
 
 - Owner cung cấp 2 ảnh chứng nhận 05/12/2026 (Vietmap đại lý chính hãng; Auto Châu Á – đại lý lắp đặt chính thức 70mai), thay cho link xác nhận 70mai. Đã webp, bấm xem ảnh lớn, alt/chú thích ghi đơn vị cấp, phạm vi, hiệu lực; không ghi tên người ký. Trang không có hasCredential nên không đổi schema.
+
+
+## Khối kiểm tra nội bộ trên preview (05/12/2026)
+
+- Thêm khối "Kiểm tra nội bộ" (ẩn mặc định, chỉ hiện trên github.io/pages.dev/localhost, không vào JSON-LD) ngay trên footer: điểm Codex bản 7e7046b 9,38 (ngưỡng 9,50), trạng thái CHƯA DUYỆT, danh sách việc IT khi lên production.

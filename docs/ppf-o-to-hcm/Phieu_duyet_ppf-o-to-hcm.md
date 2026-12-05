@@ -67,3 +67,8 @@
 ## Ảnh chứng nhận do owner cung cấp (05/12/2026)
 
 - Owner cung cấp 3 ảnh chứng nhận 3M ngày 05/12/2026: Distributor Certificate (365 Group – nhà phân phối, công ty liên quan của Auto365), 3M Pro Shop Certificate và Preferred Installer (Auto365 Trụ Sở Chính; ảnh Preferred Installer cũ được thay bằng ảnh này, chú thích theo đúng chữ trên ảnh; ảnh Pro Shop cũ thay bằng bản rõ hơn). Không ghi tên người ký. Trang không có hasCredential nên không đổi schema.
+
+
+## Khối kiểm tra nội bộ trên preview (05/12/2026)
+
+- Thêm khối "Kiểm tra nội bộ" (ẩn mặc định, chỉ hiện trên github.io/pages.dev/localhost, không vào JSON-LD) ngay trên footer: điểm Codex bản 7e7046b 9,37 (ngưỡng 9,50), trạng thái CHƯA DUYỆT, danh sách việc IT khi lên production.
