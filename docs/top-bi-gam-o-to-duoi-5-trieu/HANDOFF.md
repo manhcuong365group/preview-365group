@@ -55,4 +55,6 @@ Chưa dùng: ảnh `chung-nhan-x-light` (nền bàn làm việc, nghi ảnh dự
 - **Giờ mở cửa Trụ Sở Chính: T2–T7 08:30–18:30, Chủ nhật nghỉ.**
 - **Nhiệt màu X-Light X3 Ultra và F10 Turbo V2: đổi 3 nhiệt màu** (owner chốt 05/12/2026) — thẻ đã ghi "Đổi 3 nhiệt màu" như các thẻ 3 màu khác; FAQ không nêu nhiệt màu hai mẫu này nên không đổi; JSON-LD không có nhiệt màu.
 - **Còn mở:** 5500K vs 6000K (ảnh so sánh nhiệt màu ghi 6000K) chưa chốt, không động vào.
-- **Cần owner xem lại câu chữ thẻ:** thẻ X3 Ultra còn nhãn "Chọn phiên bản nhiệt màu" và dòng lưu ý "Xác nhận phiên bản nhiệt màu trước khi đặt"; thẻ F10 Turbo V2 còn "Chọn phiên bản màu" — nghe như chọn 1 màu cố định, lệch với "Đổi 3 nhiệt màu". Chưa sửa vì chưa được yêu cầu.
+- **Đã sửa 05/12/2026 (owner chốt) — câu chữ thẻ từng lệch:** thẻ X3 Ultra còn nhãn "Chọn phiên bản nhiệt màu" và dòng lưu ý "Xác nhận phiên bản nhiệt màu trước khi đặt"; thẻ F10 Turbo V2 còn "Chọn phiên bản màu" — nghe như chọn 1 màu cố định, lệch với "Đổi 3 nhiệt màu". Chưa sửa vì chưa được yêu cầu.
+  - X3 Ultra: nhãn "Chọn phiên bản nhiệt màu" → "Linh hoạt nhiệt màu" (như thẻ 301 V2); lưu ý → "Cần xác nhận khả năng lắp và cơ chế đổi màu trên xe." (như thẻ 301 V2).
+  - F10 Turbo V2: lưu ý → "Kiểm tra nguồn điện và cân chỉnh." (bỏ "Chọn phiên bản màu"). Không còn chỗ nào trong bài, FAQ, JSON-LD nói chọn 1 màu cho hai mẫu này.
