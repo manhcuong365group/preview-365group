@@ -5,13 +5,14 @@ Preview hiện tại: https://preview-365group.pages.dev/bang-tra-chan-bong-den/
 
 ## 1. Nguồn nội dung
 - File nguồn: `auto365/bang-tra-chan-bong-den/index.html` (kèm `hinh/`).
-- **Bản nguồn = bản đã ký**: SHA-256 (bỏ ``) `9d190e5d6cf5ae8a5500236bbb12ca42a9b737f7dc492ad8a5aabe9b6d29acd7`, commit `e842f54b`. Bản preview hiện tại có SHA `f46e1e5ae6a0b7824c1c52eae6e17afa7f70217e432f5bb9f22d18a2de70d1ba`: chỉ khác ở khối preview-only `aside#internal-check` (đã đổi sang PASS – ĐÃ DUYỆT); phần còn lại giống hệt bản ký. Sau khi xoá khối này (mục 3.4), nội dung trùng bản đã ký.
+- **Bản nguồn = commit `d7e737af`**, SHA-256 (tính trên nội dung blob git, line ending LF) `7878e9604acbcc410e11ad56d65c5d7d785047289fc0f9b0afda3a23f2479e6f`.
+- So với bản đã ký (`9d190e5d6cf5ae8a5500236bbb12ca42a9b737f7dc492ad8a5aabe9b6d29acd7`, commit `e842f54b`): **chỉ khác ở vị trí ghi chú**. Trên bảng còn 1 dòng "Phạm vi · đối chiếu 05/12/2026 · Xem cách đọc bảng ↓"; các ghi chú còn lại (dòng tham khảo †, Cách đọc, ngày kỹ thuật rà soát, Nguồn dữ liệu) chuyển xuống ngay dưới bảng trong accordion `details#cach-doc-bang` "Cách đọc bảng và phạm vi dữ liệu" (mặc định đóng). Chữ và dữ liệu bảng 331 dòng, FAQ, JSON-LD không đổi. Ngoài ra vẫn có khối preview-only `aside#internal-check` (IT xoá, mục 3.4).
 - Thay toàn bộ nội dung bảng bản cũ trên production bằng bản này.
 
 ## 2. Trạng thái duyệt (đúng sự thật)
-- Bản hiện tại (`33b8e2ed`): **ĐANG CHỜ DUYỆT LẠI**. Chưa có chữ ký/duyệt cho bản này.
-- Bản trước `7014a989`: đã PASS 96,0 và được anh Đạo ký. Bản hiện tại có thêm 4 FAQ GEO và dòng phạm vi/ngày.
-- IT chỉ đưa lên production sau khi có xác nhận duyệt bản hiện tại. Nếu nguồn đổi, cập nhật lại SHA ở mục 1.
+- Bản đưa lên production: commit `d7e737af`. Bản đã ký (anh Nguyễn Quang Đạo – Kỹ thuật, Ngọc Trân – SEO, U3 PASS 05/12/2026) là `9d190e5d`.
+- Owner xác nhận ngày 05/12/2026: dùng bản gọn ghi chú `d7e737af`, **không cần anh Đạo ký lại** vì chỉ đổi vị trí trình bày, chữ và dữ liệu không đổi. Đây là quyết định của owner, không phải chữ ký của anh Đạo trên bản này.
+- Nếu nguồn đổi tiếp, cập nhật lại commit/SHA ở mục 1.
 
 ## 3. Việc IT cần làm
 1. **Canonical:** thẻ `<link rel="canonical">` đã trỏ `https://auto365.vn/bang-tra-chan-bong-den`. Giữ nguyên, đảm bảo og:url và JSON-LD `url` cũng là URL production.
