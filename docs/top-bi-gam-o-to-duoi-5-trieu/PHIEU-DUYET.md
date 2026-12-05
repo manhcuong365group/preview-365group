@@ -45,3 +45,7 @@ Không còn lỗi C3/U1 trong lần tái kiểm này. Không thay đổi nội d
 - **Chữ ký:** _________________________________________
 
 - **Ngày:** ____ / ____ / ______
+
+## 6. Ghi nhận của owner
+
+Owner xác nhận ngày 05/12/2026: anh Nguyễn Quang Đạo đã ký duyệt bài (bản phiếu tái kiểm 12/12 PASS, SHA `071ff360`). Bản PDF phiếu giữ nguyên, các ô chữ ký để trống; xác nhận này ghi theo lời owner.

@@ -77,3 +77,6 @@ Owner chốt GIỮ tiêu đề **"Top bi gầm ô tô dưới 5 triệu đồng 
 ## Phiếu duyệt PDF (05/12/2026) — XOÁ KHI LÊN PRODUCTION
 - Phiếu tái kiểm xuất PDF tại `auto365/top-bi-gam-o-to-duoi-5-trieu/phieu-duyet/PHIEU_U3_TOP_BI_GAM_DUOI_5_TRIEU_TAI_KIEM_20261205.pdf` (nguồn: `docs/top-bi-gam-o-to-duoi-5-trieu/PHIEU-DUYET.md`). 12/12 PASS theo phiếu, ô người duyệt/chữ ký/ngày để trống — chưa ĐÃ DUYỆT.
 - Khối "Kiểm tra nội bộ" cuối bài link tới PDF này. Khi lên production: **xoá thư mục `phieu-duyet/` (PDF) và xoá cả khối `#internal-check` + script `internal-check-js`**.
+
+## Duyệt (05/12/2026)
+Owner xác nhận 05/12/2026: anh Nguyễn Quang Đạo (Kỹ thuật) đã ký duyệt bài, phiếu tái kiểm 12/12 PASS, SHA 071ff360. Khối "Kiểm tra nội bộ" ghi PASS – ĐÃ DUYỆT. JSON-LD không có reviewedBy/lastReviewed nên không thêm schema. PDF phiếu không điền chữ ký, không sửa.
