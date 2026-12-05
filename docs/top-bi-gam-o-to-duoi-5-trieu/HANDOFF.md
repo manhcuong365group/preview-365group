@@ -11,3 +11,10 @@
 
 ## Khi lên production
 Xoá khối `<aside id="internal-check">`, `<script id="internal-check-js">` và CSS `.icChk/.icU3` khỏi index.html.
+
+## Cập nhật 05/12/2026 (owner duyệt sửa)
+- Thêm `canonical` tạm `https://auto365.vn/top-bi-gam-o-to-duoi-5-trieu` — **chờ owner xác nhận URL cuối** (đang trùng URL trong schema). Thêm og:title/description/url/type(article)/image (ảnh Titan 301 trong bài).
+- Giữ `robots noindex,nofollow` trên preview — gỡ khi lên production.
+- Dòng "Cập nhật 05/12/2026" + dateModified 2026-12-05; giữ ngày đối chiếu giá 02/12/2026. `datePublished` tạm 2026-12-02 (chờ owner chốt ngày đăng thật).
+- Thêm FAQPage schema khớp 5 câu FAQ hiển thị; khối "Trả lời nhanh" đầu bài (chỉ dùng thông tin đã có); dòng phạm vi + ngày đối chiếu giá dưới mỗi bảng so sánh.
+- Không đổi giá, nhiệt màu, cụm đi đêm, người duyệt; khối Kiểm tra nội bộ vẫn CHỜ DUYỆT.
