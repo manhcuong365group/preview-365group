@@ -1,6 +1,6 @@
 # Bàn giao · Camera hành trình theo dòng xe VinFast
 
-Cập nhật 05/12/2026. Trang preview đã vá xong phiếu tái kiểm SEO/GEO V2.3 ngày 05/12 (8,50/10 → tự chấm ≈9,5/10). Còn lỗi P0 phía IT/production.
+Cập nhật 05/12/2026 (rà lại trạng thái 05/12, trang không đổi). Trang preview đã vá xong phiếu tái kiểm SEO/GEO V2.3 ngày 05/12 (8,50/10 → tự chấm ≈9,5/10). Còn lỗi P0 phía IT/production.
 
 - Preview: https://preview-365group.pages.dev/camera-hanh-trinh-vinfast/
 - URL production dự kiến (canonical): https://auto365.vn/camera-hanh-trinh/vinfast — **hiện 404**
@@ -51,6 +51,14 @@ Mỗi lần sửa: đổi `dateModified` + dòng "Cập nhật dd/mm/yyyy" = ng�
 | P1 | Video VinFast thật đưa lên đầu khối video khi có | Media |
 | P2 | Thay ảnh render AI thẻ 4 "Vì sao" bằng ảnh chi nhánh thật | Media |
 | — | Chốt hồ sơ U3 theo revision production | Reviewer |
+
+Trạng thái rà 05/12 (chưa đổi nội dung trang):
+- Script tái tạo đúng bản live (SHA bỏ CR trùng `04ad848de7c1db88`). Đã sửa script đọc nguồn bị CRLF trên Windows (`.replace(/
+/g, "
+")`).
+- Kiểm 1280/375 px trên preview: không tràn ngang; VF 3 = 5 ca, VF 7 = báo chưa có ca, EC Van = 1 ca; popup đồng bộ dòng xe; 1 `OfferCatalog`.
+- `auto365.vn/camera-hanh-trinh/vinfast` và ảnh og:image trên host auto365.vn vẫn 404 → chưa chuyển og:image, chưa bỏ noindex.
+- Việc cần IT/Media (route, sitemap, link hub, og:image host auto365.vn, đối soát form production, video VinFast thật, ảnh thật thẻ 4) không làm được trong repo; chờ các bên. Khi route trả 200: đổi og:image trong script sang `https://auto365.vn/camera-hanh-trinh/vinfast/hinh/<ảnh>` rồi build.
 
 ## Kiểm sau mỗi lần sửa
 

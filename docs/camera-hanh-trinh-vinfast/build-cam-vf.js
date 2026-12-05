@@ -1,6 +1,6 @@
 const fs = require("fs");
 const R = require("path").join(__dirname, "../../auto365/").split(String.fromCharCode(92)).join("/");
-const src = fs.readFileSync(R + "phim-cach-nhiet-o-to/vinfast/index.html", "utf8");
+const src = fs.readFileSync(R + "phim-cach-nhiet-o-to/vinfast/index.html", "utf8").replace(/\r\n/g, "\n");
 for (const m of ["vf3","vf5","vf6","vf7","vf8","vf9"]) fs.copyFileSync(R+"phim-cach-nhiet-o-to/vinfast/hinh/m/m-"+m+".webp", R+"camera-hanh-trinh-vinfast/hinh/m-"+m+".webp");
 const css = src.match(/<style>[\s\S]*?<\/style>\n<style id="vf-tap">[\s\S]*?<\/style>/)[0];
 let branch = src.match(/<section class="vf-sec" id="chi-nhanh">[\s\S]*?<\/div><\/section>\n/)[0];
