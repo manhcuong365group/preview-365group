@@ -53,3 +53,6 @@ Chưa dùng: ảnh `chung-nhan-x-light` (nền bàn làm việc, nghi ảnh dự
 ## Dữ kiện đã chốt (owner, 05/12/2026)
 - **Hotline: 0365 365 911** — thống nhất ở mọi chỗ trên trang: nút gọi `tel:0365365911`, 9 link Zalo `zalo.me/0365365911`, khối địa chỉ, FAQ "ở đâu", thông báo popup (thành công/lỗi). Đã rà: không còn số nào khác. JSON-LD không có `telephone`/`contactPoint`/`openingHours` nên không phải sửa.
 - **Giờ mở cửa Trụ Sở Chính: T2–T7 08:30–18:30, Chủ nhật nghỉ.**
+- **Nhiệt màu X-Light X3 Ultra và F10 Turbo V2: đổi 3 nhiệt màu** (owner chốt 05/12/2026) — thẻ đã ghi "Đổi 3 nhiệt màu" như các thẻ 3 màu khác; FAQ không nêu nhiệt màu hai mẫu này nên không đổi; JSON-LD không có nhiệt màu.
+- **Còn mở:** 5500K vs 6000K (ảnh so sánh nhiệt màu ghi 6000K) chưa chốt, không động vào.
+- **Cần owner xem lại câu chữ thẻ:** thẻ X3 Ultra còn nhãn "Chọn phiên bản nhiệt màu" và dòng lưu ý "Xác nhận phiên bản nhiệt màu trước khi đặt"; thẻ F10 Turbo V2 còn "Chọn phiên bản màu" — nghe như chọn 1 màu cố định, lệch với "Đổi 3 nhiệt màu". Chưa sửa vì chưa được yêu cầu.
