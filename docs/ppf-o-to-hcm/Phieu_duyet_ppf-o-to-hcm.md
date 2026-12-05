@@ -60,6 +60,6 @@
 - 05/12/2026: dựng lại mục "Xe thực tế dán PPF ô tô tại TP.HCM" (lọc hãng phim/mã phim/hãng xe, 16 ca từ bài đã đăng, 2 ca đại diện LC300/Audi Q3, nguồn trên từng thẻ).
 - 05/12/2026: sửa nhóm (a): FAQ thêm giá riêng capo, Chủ nhật, Thủ Đức/Hiệp Bình; câu điều kiện sơn dặm trước CTA case; ghi ngày review Google 30/11/2026; schema thêm Organization/Person/BreadcrumbList/ItemList; đồng bộ JSON-LD, kiểm 375/1280/1440.
 
-## Gọn thẻ ca đại diện (05/12/2026)
+## Mục ca thực tế y mẫu 3M (05/12/2026)
 
-- Thẻ "Ca đại diện" dùng cùng kích thước với lưới 4 cột; bảng thông số + dòng Nguồn chuyển vào `<details>` "Xem thông số ca" (đóng mặc định). Dữ liệu, JSON-LD không đổi; lọc vẫn chạy.
+- Owner chốt bỏ yêu cầu "Ca đại diện" vì mỗi thẻ đã link bài gốc. Mục ca thực tế làm y mẫu khối "Xe thực tế dán phim cách nhiệt ô tô 3M tại TP.HCM": lưới 4 cột hiện 8 thẻ, nút Xem thêm xe, link "Xem tất cả case trên auto365.vn →"; bỏ nhãn, bảng thông số, details và dòng Nguồn trên thẻ. ItemList JSON-LD mỗi ca giữ tên, url bài gốc, ảnh. Lọc vẫn chạy, có trạng thái rỗng.

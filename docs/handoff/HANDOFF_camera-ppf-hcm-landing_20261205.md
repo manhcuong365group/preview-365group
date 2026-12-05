@@ -204,3 +204,7 @@ Mục "Xe thực tế" dựng lại từ thư viện https://auto365.vn/tin-tuc/
 | 14 | 24/08/2026 | VinFast VF 8 dán PPF 3M 50 Gloss full xe: Cấu hình thi công thực tế | https://auto365.vn/vinfast-vf-8-dan-ppf-3m-50-gloss |
 | 15 | 31/07/2026 | BMW 530i dán PPF 3M 200 Gloss trọn ngoại thất | https://auto365.vn/bmw-530i-dan-ppf-3m-200-gloss |
 | 16 | 29/07/2026 | Dán AX Film PPF G Series cho Ford Ranger | https://auto365.vn/dan-ax-film-ppf-g-series-cho-ford-ranger |
+
+## Mục ca thực tế y mẫu 3M (05/12/2026)
+
+- Owner chốt bỏ yêu cầu "Ca đại diện" vì mỗi thẻ đã link bài gốc. Mục ca thực tế làm y mẫu khối "Xe thực tế dán phim cách nhiệt ô tô 3M tại TP.HCM": lưới 4 cột hiện 8 thẻ, nút Xem thêm xe, link "Xem tất cả case trên auto365.vn →"; bỏ nhãn, bảng thông số, details và dòng Nguồn trên thẻ. ItemList JSON-LD mỗi ca giữ tên, url bài gốc, ảnh. Lọc vẫn chạy, có trạng thái rỗng.
