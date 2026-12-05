@@ -61,7 +61,7 @@ Chưa dùng: ảnh `chung-nhan-x-light` (nền bàn làm việc, nghi ảnh dự
 
 ## Rà từ ngữ claim (05/12/2026, owner yêu cầu: không ghi cao nhất / không claim)
 Không đổi giá, nhiệt màu, thông số. Cũ → mới:
-1. Title, H1, og:title, WebPage name, BlogPosting headline: "Top bi gầm ô tô dưới 5 triệu đồng đáng mua hiện nay" → "Top 4 bi gầm ô tô dưới 5 triệu đồng để tham khảo".
+1. ~~Title/H1/og:title/WebPage name/headline đổi sang "Top 4 … để tham khảo"~~ — đã hoàn lại, xem mục Dữ kiện đã chốt bên dưới.
 2. FAQ 2 (hiển thị + FAQPage): "Titan 301 giá 3,5 triệu đồng/cặp, thấp nhất nhóm, lens 3 inch." → "Titan 301 giá 3,5 triệu đồng/cặp, lens 3 inch."
 3. Thẻ Titan 301, mô tả: "Mức giá thấp nhất trong nhóm, dành cho người muốn…" → "Giá 3,5 triệu đồng/cặp, dành cho người muốn…".
 4. Thẻ Titan 301, nhãn: "Tiết kiệm chi phí" → "Lens 3 inch".
@@ -70,3 +70,6 @@ Không đổi giá, nhiệt màu, thông số. Cũ → mới:
 7. H2 địa chỉ: "Địa chỉ lắp đèn bi gầm ô tô uy tín, chính hãng tại TP.HCM" → "Địa chỉ lắp đèn bi gầm ô tô tại TP.HCM".
 8. FAQ 5 (hiển thị + FAQPage): "Lắp đèn bi gầm ô tô chính hãng tại TP.HCM ở đâu?" → "Lắp đèn bi gầm ô tô tại TP.HCM ở đâu?".
 Giữ nguyên (so sánh thông số công bố, không tuyệt đối): "công suất công bố cao hơn" (Pro V2, Turbo V2, FAQ 3), "đáng tham khảo/đáng xem/đáng cân nhắc", câu hỏi FAQ 1 "có tốt không?" (là câu hỏi, không phải khẳng định), "công bố chứng nhận đại lý ủy quyền X-Light" và "cửa hàng đầu tiên… từ năm 2016" (dữ kiện đã có trong bài). Không có từ so sánh cực cấp nào còn lại trong meta description, og, SVG.
+
+## Dữ kiện đã chốt — tiêu đề (05/12/2026)
+Owner chốt GIỮ tiêu đề **"Top bi gầm ô tô dưới 5 triệu đồng đáng mua hiện nay"** ở title, H1, og:title, WebPage name, BlogPosting headline. Các sửa claim khác (mục Rà từ ngữ claim, trừ mục 1) giữ nguyên.
