@@ -59,3 +59,7 @@
 
 - 05/12/2026: dựng lại mục "Xe thực tế dán PPF ô tô tại TP.HCM" (lọc hãng phim/mã phim/hãng xe, 16 ca từ bài đã đăng, 2 ca đại diện LC300/Audi Q3, nguồn trên từng thẻ).
 - 05/12/2026: sửa nhóm (a): FAQ thêm giá riêng capo, Chủ nhật, Thủ Đức/Hiệp Bình; câu điều kiện sơn dặm trước CTA case; ghi ngày review Google 30/11/2026; schema thêm Organization/Person/BreadcrumbList/ItemList; đồng bộ JSON-LD, kiểm 375/1280/1440.
+
+## Gọn thẻ ca đại diện (05/12/2026)
+
+- Thẻ "Ca đại diện" dùng cùng kích thước với lưới 4 cột; bảng thông số + dòng Nguồn chuyển vào `<details>` "Xem thông số ca" (đóng mặc định). Dữ liệu, JSON-LD không đổi; lọc vẫn chạy.
