@@ -1,3 +1,3 @@
 # Handoff: Bảng tra chân bóng đèn
 ## Khối "Kiểm tra nội bộ" — bảng tra chân bóng đèn (05/12/2026)
-`auto365/bang-tra-chan-bong-den/index.html` có `<aside id="internal-check">` (chỉ hiện trên *.pages.dev, *.github.io, localhost; ẩn trên auto365.vn). **PHẢI XOÁ khi lên production**: aside + script `internal-check-js` + CSS `.icChk`. Trạng thái: bản hiện tại CHỜ DUYỆT; bản 7014a989 đã PASS 96,0 + anh Đạo ký.
+`auto365/bang-tra-chan-bong-den/index.html` có `<aside id="internal-check">` (chỉ hiện trên *.pages.dev, *.github.io, localhost; ẩn trên auto365.vn). **PHẢI XOÁ khi lên production**: aside + script `internal-check-js` + CSS `.icChk`. Trạng thái (05/12/2026): **U3 PASS – ĐÃ DUYỆT** (anh Nguyễn Quang Đạo – Kỹ thuật, Ngọc Trân – SEO). Bản được ký = SHA `9d190e5d…` (commit `e842f54b`, theo xác nhận owner). SHA preview mới `f46e1e5a…` khác bản ký chỉ ở khối aside#internal-check (diff xác nhận), nội dung bảng/FAQ không đổi.
