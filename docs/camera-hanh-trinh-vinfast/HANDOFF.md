@@ -72,3 +72,7 @@ Push lên `main` (Cloudflare Pages tự build). Repo có nhiều session song so
 ## Trước khi lên production (INTERNAL-REVIEW-ONLY)
 
 Xoá khối "Phiếu duyệt nội bộ" dưới chân bài (đoạn giữa comment `INTERNAL-REVIEW-ONLY` trong `build-cam-vf.js`) và xoá thư mục `auto365/camera-hanh-trinh-vinfast/phieu-duyet/` (PDF phiếu U3 05/12/2026) rồi build lại.
+
+## Khối Kiểm tra nội bộ (chỉ preview)
+
+Cuối trang, ngay trên footer, có khối `#internal-check` (nền vàng nhạt, comment `INTERNAL-REVIEW-ONLY`) ghi kiểm duyệt kỹ thuật + nghiệm thu U3 V2.3 05/12/2026 và link `phieu-duyet/PHIEU_U3_CAMERA_VINFAST_V23_DA_DUYET_20261205.pdf`. Khối chỉ hiện khi hostname là `pages.dev`, `github.io`, `localhost`, `127.0.0.1`; ẩn trên auto365.vn. **Phải xoá khối này (cả `<style>`, `<aside>`, `<script id="internal-check-js">`) trong `build-cam-vf.js` khi lên production**, cùng thư mục `phieu-duyet/`. Khi đổi revision trang thì cập nhật lại trạng thái trong khối, không ký thay ai.
