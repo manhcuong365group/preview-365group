@@ -49,3 +49,7 @@ Chưa dùng: ảnh `chung-nhan-x-light` (nền bàn làm việc, nghi ảnh dự
 - **Giờ mở cửa** theo chốt: T2–T7 08:30–18:30, Chủ nhật nghỉ (thẻ cơ sở + FAQ). Không có openingHours trong JSON-LD.
 - **FAQ viết lại** 5 câu (65–87 chữ), FAQPage JSON-LD khớp từng chữ; cụm "đi đêm" đã bỏ khỏi FAQ (giữ trung tính, vẫn chờ owner chốt).
 - Ảnh hiển thị đúng tỉ lệ gốc, tối đa 720px, không crop.
+
+## Dữ kiện đã chốt (owner, 05/12/2026)
+- **Hotline: 0365 365 911** — thống nhất ở mọi chỗ trên trang: nút gọi `tel:0365365911`, 9 link Zalo `zalo.me/0365365911`, khối địa chỉ, FAQ "ở đâu", thông báo popup (thành công/lỗi). Đã rà: không còn số nào khác. JSON-LD không có `telephone`/`contactPoint`/`openingHours` nên không phải sửa.
+- **Giờ mở cửa Trụ Sở Chính: T2–T7 08:30–18:30, Chủ nhật nghỉ.**
