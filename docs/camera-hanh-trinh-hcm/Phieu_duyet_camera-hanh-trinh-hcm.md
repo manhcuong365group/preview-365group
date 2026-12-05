@@ -122,3 +122,4 @@
 - Meta description dùng bản đề xuất. Giá trên thẻ có thêm nhãn "Giá thiết bị, đã gồm VAT". Bỏ claim "lùi đỗ" ở tab 2 kênh.
 - Dòng 5,0 ghi "đánh giá cơ sở trên Google (30/11/2026)". Khối địa chỉ có link tới /tru-so-chinh. Thêm node `Service` (provider = @id Trụ Sở Chính).
 - Ngoài web, chờ: URL production và form/lead (IT, Ads); SKU chi tiết trước/sau và phụ kiện (Commercial); link xác nhận đại lý 70mai và 2 case đại diện (Content, reviewer); OG ảnh trên host chính.
+- Đã đổi đoạn mở đầu hero theo bản "Trả lời nhanh" trong SEO Pack (05/12).
