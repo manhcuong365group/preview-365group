@@ -24,10 +24,10 @@ Thêm 4 ảnh webp thật (sau khi owner bỏ cụm ảnh nhỏ dưới thẻ 30
 
 | Ảnh | Vị trí | Nguồn |
 |---|---|---|
-| hero-mat-tien | Hero đầu bài | Mặt tiền Trụ Sở Chính, dùng chung landing `den-o-to-hcm` (anh Đạo xác nhận 24/11/2026) |
+| hero-mat-tien | Hero đầu bài | Bản đủ logo `bi-gam-x-light/hinh/auto365vn-mat-tien-he-thong-nang-cap-xe-toan-quoc.webp` (cùng ảnh mặt tiền Trụ Sở Chính với landing `den-o-to-hcm`, anh Đạo xác nhận 24/11/2026; bản trong den-o-to-hcm bị cắt logo) |
 | ts-test-cos | Mục Chọn theo nhu cầu | Landing `den-o-to-hcm` |
 | ktv-lap-den | Mục Chi phí lắp | Landing `den-o-to-hcm` (Outlander 2022) |
-| xe-da-lap-bi-gam | Mục địa chỉ | Landing `den-o-to-hcm` |
+| xe-da-lap-bi-gam | Mục địa chỉ | Bản đủ logo `bi-gam-x-light/hinh/auto365vn-xe-da-lap-bi-gam-x-light-tai-auto365.webp` (bản trong den-o-to-hcm bị cắt logo góc trên trái) |
 
 Chưa dùng: ảnh `chung-nhan-x-light` (nền bàn làm việc, nghi ảnh dựng), `ts-nhiet-mau` (ghi 6000K, lệch 5500K của bài), `case-vinfast-vf6-gtr-g1-turbo-v2` và `case-media-3-honda-black` (chưa rõ bài nguồn/SKU).
 
@@ -41,3 +41,11 @@ Chưa dùng: ảnh `chung-nhan-x-light` (nền bàn làm việc, nghi ảnh dự
 
 ### Cập nhật 05/12/2026 (owner bỏ ảnh dưới thẻ sản phẩm)
 Đã xoá cụm ảnh + chú thích dưới nút "Chi tiết sản phẩm" ở X-Light 301 V2 và F10 Turbo V2, xoá CSS `.cases`, xoá 4 file ảnh không còn dùng (ts-3000k, case-kia-carnival-2004-x-light-301-v2, ts-ranger, ts-cayenne). Còn lại: hero, Chọn theo nhu cầu, Chi phí, Địa chỉ, sơ đồ SVG. Các ảnh đã xoá vẫn nằm ở landing `den-o-to-hcm` và bài case Kia Carnival 2004 nếu cần dùng lại.
+
+### Cập nhật 05/12/2026 (gộp nhiều yêu cầu owner)
+- **Bỏ 2 bảng "So sánh nhanh"**; thẻ sản phẩm giữ cùng thứ tự hàng (Kích thước/Lens, Công suất, Nhiệt màu, Bảo hành, giá/cặp ở trên) và căn thẳng hàng giữa các thẻ (đã đo bằng Playwright 1280 + 375). Giữ dòng phạm vi/ngày đối chiếu giá ngay dưới khối thẻ. Không đổi giá trị nào.
+- **CHỜ OWNER CHỐT nhiệt màu X3 Ultra và F10 Turbo V2**: thẻ ghi "Chọn 1 nhiệt màu", bảng đã bỏ từng ghi 3000/4300/5500K. Hiện theo thẻ; FAQ viết trung tính, không nêu nhiệt màu hai mẫu này.
+- **Popup form** `#qf` (mẫu Nhận báo giá của trang Camera VinFast): POST `/api/leads`, chỉ báo thành công khi `{success:true}`, form_id `top_bi_gam_duoi_5tr_popup`, có thêm ô đồng ý chính sách bảo mật (theo mẫu camera). 8 nút "Tư vấn lắp đặt" + "Tư vấn qua Zalo" mở popup (tự điền sản phẩm; href Zalo giữ làm dự phòng khi tắt JS). Test Playwright dùng mock /api/leads, không gửi lead thật; preview không có handler /api/leads.
+- **Giờ mở cửa** theo chốt: T2–T7 08:30–18:30, Chủ nhật nghỉ (thẻ cơ sở + FAQ). Không có openingHours trong JSON-LD.
+- **FAQ viết lại** 5 câu (65–87 chữ), FAQPage JSON-LD khớp từng chữ; cụm "đi đêm" đã bỏ khỏi FAQ (giữ trung tính, vẫn chờ owner chốt).
+- Ảnh hiển thị đúng tỉ lệ gốc, tối đa 720px, không crop.
