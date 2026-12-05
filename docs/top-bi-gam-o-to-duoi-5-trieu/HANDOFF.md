@@ -18,3 +18,26 @@ Xoá khối `<aside id="internal-check">`, `<script id="internal-check-js">` và
 - Dòng "Cập nhật 05/12/2026" + dateModified 2026-12-05; giữ ngày đối chiếu giá 02/12/2026. `datePublished` tạm 2026-12-02 (chờ owner chốt ngày đăng thật).
 - Thêm FAQPage schema khớp 5 câu FAQ hiển thị; khối "Trả lời nhanh" đầu bài (chỉ dùng thông tin đã có); dòng phạm vi + ngày đối chiếu giá dưới mỗi bảng so sánh.
 - Không đổi giá, nhiệt màu, cụm đi đêm, người duyệt; khối Kiểm tra nội bộ vẫn CHỜ DUYỆT.
+
+## Hình ảnh (05/12/2026)
+Thêm 8 ảnh webp thật (copy vào `auto365/top-bi-gam-o-to-duoi-5-trieu/hinh/`, tổng ≈ 0,6 MB) + 1 sơ đồ SVG giá/lens dựng từ 2 bảng trong bài (không thêm thông số mới). Không dùng ảnh AI/đối thủ.
+
+| Ảnh | Vị trí | Nguồn |
+|---|---|---|
+| hero-mat-tien | Hero đầu bài | Mặt tiền Trụ Sở Chính, dùng chung landing `den-o-to-hcm` (anh Đạo xác nhận 24/11/2026) |
+| ts-3000k | Thẻ X-Light 301 V2 | Landing `den-o-to-hcm` (Hyundai Custin, Cos 3000K) |
+| case-kia-carnival-2004-x-light-301-v2 | Thẻ X-Light 301 V2 | Bài case "Kia Carnival 2004 lắp bi gầm X-Light 301 V2: Giá và cấu hình" (auto365.vn/kia-carnival-2004-lap-bi-gam-x-light-301-v2-gia-va-cau-hinh) |
+| ts-ranger, ts-cayenne | Thẻ X-Light F10 Turbo V2 | Landing `den-o-to-hcm` (Ranger Wildtrak 2026; Cayenne S 2014, 4300K) |
+| ts-test-cos | Mục Chọn theo nhu cầu | Landing `den-o-to-hcm` |
+| ktv-lap-den | Mục Chi phí lắp | Landing `den-o-to-hcm` (Outlander 2022) |
+| xe-da-lap-bi-gam | Mục địa chỉ | Landing `den-o-to-hcm` |
+
+Chưa dùng: ảnh `chung-nhan-x-light` (nền bàn làm việc, nghi ảnh dựng), `ts-nhiet-mau` (ghi 6000K, lệch 5500K của bài), `case-vinfast-vf6-gtr-g1-turbo-v2` và `case-media-3-honda-black` (chưa rõ bài nguồn/SKU).
+
+### Ảnh còn thiếu — nhờ Media chụp
+- **Titan 301**: xe thật đã lắp (chính diện + đèn bật), 1 ảnh vùng sáng ban đêm.
+- **X-Light F10 New 2025**: xe đã lắp (case Honda City/CR-V 2018) góc chính diện + cận đèn gầm; ảnh vùng sáng 4800K.
+- **X-Light F10 2.0 New**: xe có hốc nhỏ đã lắp, cận hốc đèn (lens 2 inch).
+- **GTR G1 Turbo V2**: xe đã lắp + bảng test Cos 4800K / Pha 4300K (cần bài case nguồn rõ SKU).
+- **F10 Pro V2, X3 Ultra**: xe đã lắp, cận đèn.
+- Ảnh trước/sau cùng góc, cùng điều kiện (không dựng, không AI).
