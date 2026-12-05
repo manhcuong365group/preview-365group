@@ -48,3 +48,9 @@
 - Ô Khu vực trong form vẫn dùng tên quận/huyện cũ để dữ liệu lead giữ nguyên. Nhãn nhóm đã ghi rõ: "TP.HCM – theo quận/huyện cũ (trước 07/2025)" và "Tỉnh lân cận – tên tỉnh cũ" (U2 camera: làm rõ tên khu vực cũ).
 
 - Kiểm duyệt nội dung: **anh Đặng Minh Hoàng** (chủ quản chốt 04/12/2026). Đã thêm `reviewedBy` + `lastReviewed` 2026-12-04 và dòng "Kiểm duyệt" trên hero.
+
+## Phiếu ADS v9 (05/12/2026): phần sửa trên web
+
+- Meta description dùng bản đề xuất. FAQ bóc PPF ghi rõ phụ thuộc tình trạng sơn, loại phim và kỹ thuật bóc (sửa cả HTML lẫn JSON-LD).
+- Khối địa chỉ ghi "Điểm nhận xe dán PPF: Auto365.vn – Trụ Sở Chính (3M Pro Shop)" và có link /tru-so-chinh. Dòng 5,0 ghi đánh giá cơ sở. Thêm node `Service`.
+- Ngoài web, chờ: URL production và form/lead; bảo hành AX X Series Ver 2 (Commercial, không tự ghi); bảng giá theo vị trí; link hoặc ảnh chứng nhận và 2 case đại diện.

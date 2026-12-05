@@ -116,3 +116,9 @@
 ## Sau phiếu U3 04/12
 
 - Ô Khu vực trong form vẫn dùng tên quận/huyện cũ để dữ liệu lead giữ nguyên. Nhãn nhóm đã ghi rõ: "TP.HCM – theo quận/huyện cũ (trước 07/2025)" và "Tỉnh lân cận – tên tỉnh cũ" (U2 camera: làm rõ tên khu vực cũ).
+
+## Phiếu ADS v13 (05/12/2026): phần sửa trên web
+
+- Meta description dùng bản đề xuất. Giá trên thẻ có thêm nhãn "Giá thiết bị, đã gồm VAT". Bỏ claim "lùi đỗ" ở tab 2 kênh.
+- Dòng 5,0 ghi "đánh giá cơ sở trên Google (30/11/2026)". Khối địa chỉ có link tới /tru-so-chinh. Thêm node `Service` (provider = @id Trụ Sở Chính).
+- Ngoài web, chờ: URL production và form/lead (IT, Ads); SKU chi tiết trước/sau và phụ kiện (Commercial); link xác nhận đại lý 70mai và 2 case đại diện (Content, reviewer); OG ảnh trên host chính.
