@@ -20,14 +20,11 @@ Xoá khối `<aside id="internal-check">`, `<script id="internal-check-js">` và
 - Không đổi giá, nhiệt màu, cụm đi đêm, người duyệt; khối Kiểm tra nội bộ vẫn CHỜ DUYỆT.
 
 ## Hình ảnh (05/12/2026)
-Thêm 8 ảnh webp thật (copy vào `auto365/top-bi-gam-o-to-duoi-5-trieu/hinh/`, tổng ≈ 0,6 MB) + 1 sơ đồ SVG giá/lens dựng từ 2 bảng trong bài (không thêm thông số mới). Không dùng ảnh AI/đối thủ.
+Thêm 4 ảnh webp thật (sau khi owner bỏ cụm ảnh nhỏ dưới thẻ 301 V2 và F10 Turbo V2, 05/12) (copy vào `auto365/top-bi-gam-o-to-duoi-5-trieu/hinh/`, tổng ≈ 0,6 MB) + 1 sơ đồ SVG giá/lens dựng từ 2 bảng trong bài (không thêm thông số mới). Không dùng ảnh AI/đối thủ.
 
 | Ảnh | Vị trí | Nguồn |
 |---|---|---|
 | hero-mat-tien | Hero đầu bài | Mặt tiền Trụ Sở Chính, dùng chung landing `den-o-to-hcm` (anh Đạo xác nhận 24/11/2026) |
-| ts-3000k | Thẻ X-Light 301 V2 | Landing `den-o-to-hcm` (Hyundai Custin, Cos 3000K) |
-| case-kia-carnival-2004-x-light-301-v2 | Thẻ X-Light 301 V2 | Bài case "Kia Carnival 2004 lắp bi gầm X-Light 301 V2: Giá và cấu hình" (auto365.vn/kia-carnival-2004-lap-bi-gam-x-light-301-v2-gia-va-cau-hinh) |
-| ts-ranger, ts-cayenne | Thẻ X-Light F10 Turbo V2 | Landing `den-o-to-hcm` (Ranger Wildtrak 2026; Cayenne S 2014, 4300K) |
 | ts-test-cos | Mục Chọn theo nhu cầu | Landing `den-o-to-hcm` |
 | ktv-lap-den | Mục Chi phí lắp | Landing `den-o-to-hcm` (Outlander 2022) |
 | xe-da-lap-bi-gam | Mục địa chỉ | Landing `den-o-to-hcm` |
@@ -41,3 +38,6 @@ Chưa dùng: ảnh `chung-nhan-x-light` (nền bàn làm việc, nghi ảnh dự
 - **GTR G1 Turbo V2**: xe đã lắp + bảng test Cos 4800K / Pha 4300K (cần bài case nguồn rõ SKU).
 - **F10 Pro V2, X3 Ultra**: xe đã lắp, cận đèn.
 - Ảnh trước/sau cùng góc, cùng điều kiện (không dựng, không AI).
+
+### Cập nhật 05/12/2026 (owner bỏ ảnh dưới thẻ sản phẩm)
+Đã xoá cụm ảnh + chú thích dưới nút "Chi tiết sản phẩm" ở X-Light 301 V2 và F10 Turbo V2, xoá CSS `.cases`, xoá 4 file ảnh không còn dùng (ts-3000k, case-kia-carnival-2004-x-light-301-v2, ts-ranger, ts-cayenne). Còn lại: hero, Chọn theo nhu cầu, Chi phí, Địa chỉ, sơ đồ SVG. Các ảnh đã xoá vẫn nằm ở landing `den-o-to-hcm` và bài case Kia Carnival 2004 nếu cần dùng lại.
