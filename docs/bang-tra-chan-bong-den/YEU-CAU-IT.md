@@ -5,13 +5,13 @@ Preview hiện tại: https://preview-365group.pages.dev/bang-tra-chan-bong-den/
 
 ## 1. Nguồn nội dung
 - File nguồn: `auto365/bang-tra-chan-bong-den/index.html` (kèm `hinh/`).
-- **Bản nguồn = commit `d7e737af`**, SHA-256 (tính trên nội dung blob git, line ending LF) `7878e9604acbcc410e11ad56d65c5d7d785047289fc0f9b0afda3a23f2479e6f`.
-- So với bản đã ký (`9d190e5d6cf5ae8a5500236bbb12ca42a9b737f7dc492ad8a5aabe9b6d29acd7`, commit `e842f54b`): **chỉ khác ở vị trí ghi chú**. Trên bảng còn 1 dòng "Phạm vi · đối chiếu 05/12/2026 · Xem cách đọc bảng ↓"; các ghi chú còn lại (dòng tham khảo †, Cách đọc, ngày kỹ thuật rà soát, Nguồn dữ liệu) chuyển xuống ngay dưới bảng trong accordion `details#cach-doc-bang` "Cách đọc bảng và phạm vi dữ liệu" (mặc định đóng). Chữ và dữ liệu bảng 331 dòng, FAQ, JSON-LD không đổi. Ngoài ra vẫn có khối preview-only `aside#internal-check` (IT xoá, mục 3.4).
+- **Nguồn = bản đã duyệt**: commit `d7e737af`, SHA-256 (bỏ ``) `7878e9604acbcc410e11ad56d65c5d7d785047289fc0f9b0afda3a23f2479e6f` (viết tắt `7878e960…`). Anh Nguyễn Quang Đạo đã duyệt bản này, theo xác nhận của owner ngày 05/12/2026.
+- Bản preview hiện tại (sau khi cập nhật khối Kiểm tra nội bộ) có SHA-256 (bỏ ``) `6f24b642ec51a06e192f987832d2734c8dc45e46467100ebe59d121f2263d3ba`: **chỉ khác bản đã duyệt `7878e960…` ở khối preview-only `aside#internal-check`**; bảng 331 dòng, FAQ, JSON-LD, accordion ghi chú không đổi. Sau khi xoá khối này (mục 3.4), nội dung trùng bản đã duyệt.
+- So với bản ký trước đó `9d190e5d…` (commit `e842f54b`), bản đã duyệt chỉ khác ở vị trí ghi chú: trên bảng còn 1 dòng "Phạm vi · đối chiếu 05/12/2026 · Xem cách đọc bảng ↓", các ghi chú còn lại chuyển xuống accordion `details#cach-doc-bang` dưới bảng (mặc định đóng); chữ và dữ liệu không đổi.
 - Thay toàn bộ nội dung bảng bản cũ trên production bằng bản này.
 
 ## 2. Trạng thái duyệt (đúng sự thật)
-- Bản đưa lên production: commit `d7e737af`. Bản đã ký (anh Nguyễn Quang Đạo – Kỹ thuật, Ngọc Trân – SEO, U3 PASS 05/12/2026) là `9d190e5d`.
-- Owner xác nhận ngày 05/12/2026: dùng bản gọn ghi chú `d7e737af`, **không cần anh Đạo ký lại** vì chỉ đổi vị trí trình bày, chữ và dữ liệu không đổi. Đây là quyết định của owner, không phải chữ ký của anh Đạo trên bản này.
+- Bản đưa lên production = bản đã duyệt `d7e737af` (anh Nguyễn Quang Đạo duyệt, theo xác nhận của owner 05/12/2026), trừ khối preview-only `aside#internal-check` phải xoá (mục 3.4).
 - Nếu nguồn đổi tiếp, cập nhật lại commit/SHA ở mục 1.
 
 ## 3. Việc IT cần làm
