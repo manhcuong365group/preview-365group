@@ -146,3 +146,37 @@ Bản kiểm mới: SHA-256 `8fb537c6c6a99f466800d80b3bddd4e174e8586e4602158c928
 - Revision: SHA-256 `8fb537c6c6a99f466800d80b3bddd4e174e8586e4602158c928e4eb12e53137d` (kiểm live 04/12 khớp) + hồ sơ /ho-so/.
 - Ghi chú đối chiếu: phiếu ghi "ĐÃ XÁC NHẬN" cho cb-029/034/044/045/195 và mẫu Bi-Xenon; trên trang + CSV các hàng này vẫn giữ † (mã tham khảo, kiểm trên xe) — không đổi dữ liệu.
 - Production nghiệm thu riêng.
+
+## Bổ sung 05/12/2026 — rà soát dấu † trên bản trang mới (cần reviewer tái kiểm)
+
+Bản kiểm mới: SHA-256 `2490f6464b9c5c681111401d54cf90edbb2272d4a786f1bbaa0713ef8a5f47fc` (live https://preview-365group.pages.dev/bang-tra-chan-bong-den/ khớp file). Cột SHA trong hồ sơ CSV (331 hàng) và trang /ho-so/ đã cập nhật theo bản này. Phiếu U3 PASS 04/12 áp dụng cho bản `8fb537c6…`, **không còn áp dụng cho bản này**.
+
+| Hạng mục | Nội dung |
+|---|---|
+| Ngày | dateModified 2026-12-05T09:00+07:00; lastReviewed giữ 24/11 |
+| Mã bóng | Không đổi — giá trị Cos/Pha/Gầm của 331 hàng giữ nguyên |
+| Số hàng † | Trang hiện đánh † **153 hàng** (04/12 ghi nhận 17: cb-001→005, cb-188→194, cb-029/034/044/045/195); **thêm 136 hàng †** so với 04/12 |
+| Chú thích trạng thái | 80 hàng có Cos/Pha gộp hiển thị "Mã tham khảo · Chưa rõ vị trí Cos/Pha"; các hàng † còn lại ghi † ngay tên dòng (mã tham khảo, kiểm trên xe) |
+| CSV hồ sơ | Với 136 hàng mới †, cột "Phạm vi áp dụng" ghi "Tham khảo † – mã tham khảo, kiểm trên xe (trang hiển thị † từ 05/12/2026)" kèm phạm vi cũ ("Xe đang lưu hành tại Việt Nam"); không thêm nguồn mới, cấp bằng chứng và cột CX giữ nguyên |
+| Danh sách đối chiếu | `danh-sach-dong-dao-05-12.csv` (153 hàng: id, tên, hãng, Cos/Pha/Gầm, lý do †, đã † 04/12 hay chưa) |
+
+136 hàng † mới: cb-057, cb-058, cb-059, cb-060, cb-061, cb-062, cb-063, cb-064, cb-065, cb-066, cb-067, cb-068, cb-069, cb-070, cb-071, cb-072, cb-073, cb-074, cb-075, cb-078, cb-079, cb-080, cb-081, cb-082, cb-086, cb-087, cb-088, cb-090, cb-094, cb-096, cb-097, cb-098, cb-099, cb-100, cb-101, cb-102, cb-103, cb-104, cb-107, cb-109, cb-114, cb-118, cb-123, cb-124, cb-125, cb-126, cb-127, cb-131, cb-132, cb-133, cb-135, cb-136, cb-137, cb-139, cb-140, cb-141, cb-143, cb-145, cb-146, cb-147, cb-148, cb-149, cb-150, cb-151, cb-152, cb-153, cb-156, cb-158, cb-159, cb-160, cb-161, cb-163, cb-164, cb-165, cb-169, cb-170, cb-171, cb-172, cb-173, cb-174, cb-177, cb-178, cb-179, cb-180, cb-197, cb-200, cb-201, cb-204, cb-206, cb-207, cb-208, cb-211, cb-212, cb-233, cb-234, cb-235, cb-236, cb-237, cb-238, cb-239, cb-240, cb-241, cb-242, cb-243, cb-244, cb-248, cb-262, cb-263, cb-264, cb-265, cb-266, cb-267, cb-269, cb-270, cb-271, cb-275, cb-278, cb-279, cb-280, cb-281, cb-283, cb-285, cb-286, cb-289, cb-291, cb-292, cb-293, cb-294, cb-295, cb-298, cb-299, cb-301, cb-302, cb-305, cb-306, cb-307
+
+Việc còn lại: reviewer tái kiểm bản `2490f646…` (phiếu U3 04/12 trên bản `8fb537c6…`); xác nhận 136 hàng † mới có đúng ý đồ không.
+
+
+## Bổ sung 05/12/2026 (lần 2) — trả lời phiếu tái kiểm Codex
+
+Bản kiểm mới: SHA-256 `444be13f71f5cda76688e4ab5a413769e9c33129f369a79fab1699b2cbc56f0f` (index.html). Giá trị mã/ID hàng không đổi (331 hàng). dateModified/article:modified_time = 2026-12-05T16:30:00+07:00, "Cập nhật" 05/12/2026; lastReviewed giữ 24/11/2026. Cột SHA ở hai bản `ho-so-doi-chieu-331-dong.csv` (auto365/.../ho-so/ và docs/) giống hệt nhau và đã cập nhật; trang `ho-so/` cũng đã cập nhật.
+
+| Phát hiện | Xử lý |
+|---|---|
+| P1 — block `#bt-internal-check` | Đã xoá hẳn block, script hiện theo hostname và CSS `.bt-ic-*`; không còn trạng thái nội bộ trên bất kỳ host nào. |
+| P2 — 153/331 dòng † | Thêm bộ lọc "Mức xác minh": **"Chỉ dòng đã xác minh" là mặc định**, chuyển được sang "Tất cả dòng (gồm tham khảo †)". Cạnh bộ lọc hiển thị "178 dòng đã xác minh · 153 dòng tham khảo †" (tính từ dữ liệu bảng bằng JS, không ghi cứng), kèm dòng giải thích mặc định. Tìm kiếm, lọc hãng/chip, "Xóa bộ lọc" (về mặc định) hoạt động cùng bộ lọc. Dòng † giữ legend. JSON-LD không đổi cấu trúc, vẫn hợp lệ. |
+| P3 — render đa kích thước | Chạy Playwright (Chromium headless) tại 320/390/768/1440: xem bảng dưới; ảnh + log ở `docs/bang-tra-chan-bong-den/kiem-thu-viewport-05-12/`. |
+
+Kết quả kiểm thử viewport (mỗi mức 320/390/768/1440 đều đạt): không tràn ngang (0px); mặc định 178 dòng hiển thị, 0 dòng † ; tìm "VF3" → 1 dòng; lọc hãng Toyota (mặc định) → 15 dòng; "Xóa bộ lọc" → về 178 dòng + bộ lọc xác minh mặc định; trạng thái rỗng hiện đúng; chuyển "Tất cả dòng" → 331 dòng, 153 dòng † hiển thị; không có lỗi JS.
+
+Việc còn lại: reviewer tái chấm bản `444be13f…`; human sign-off Nguyễn Quang Đạo vẫn PENDING; chưa deploy preview (xem báo cáo giao việc).
+
+- 05/12/2026: người phụ trách xác nhận anh Nguyễn Quang Đạo đã ký duyệt bản SHA-256 `444be13f71f5cda76688e4ab5a413769e9c33129f369a79fab1699b2cbc56f0f` (phiếu Codex lần 2 PASS 96,0). Preview chưa deploy bản này.
