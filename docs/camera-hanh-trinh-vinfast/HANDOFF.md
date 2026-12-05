@@ -68,3 +68,7 @@ Trạng thái rà 05/12 (chưa đổi nội dung trang):
 ## Deploy
 
 Push lên `main` (Cloudflare Pages tự build). Repo có nhiều session song song: chỉ commit thư mục `auto365/camera-hanh-trinh-vinfast/` (và `docs/camera-hanh-trinh-vinfast/`), ghim base = `origin/main` mới fetch, không stash/checkout file người khác. Commit message tiếng Anh (`Fix …` / `Update …`).
+
+## Trước khi lên production (INTERNAL-REVIEW-ONLY)
+
+Xoá khối "Phiếu duyệt nội bộ" dưới chân bài (đoạn giữa comment `INTERNAL-REVIEW-ONLY` trong `build-cam-vf.js`) và xoá thư mục `auto365/camera-hanh-trinh-vinfast/phieu-duyet/` (PDF phiếu U3 05/12/2026) rồi build lại.
