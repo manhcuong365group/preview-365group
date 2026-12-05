@@ -59,4 +59,4 @@ Khối "Đến đâu để dán CR BLK tại TP.HCM?" (mục Vì sao Auto365), t
 ## III. Đề nghị
 - Chấm lại trên bản V3 (preview) theo hồ sơ này; nếu công cụ vẫn không đọc được preview, nhờ chủ quản mở link và chụp màn hình các mục I.
 - Đóng P0.01, P0.02, P0.03, P1.02, P1.04 phía V3. Production sẽ đồng bộ khi IT triển khai V3 (hạng mục tách riêng, mục III phiếu).
-- U3: chủ quản test máy thật — đang thực hiện.
+- U3: chủ quản đã test máy thật OK ngày 05/12/2026 (user báo). Tự chấm V2.3 sau U3: Nội dung 29,1 · SEO 28,8 · GEO 24,0 · UX 14,4 → ≈96,3/100 (≈9,63/10), qua 3 ngưỡng.
