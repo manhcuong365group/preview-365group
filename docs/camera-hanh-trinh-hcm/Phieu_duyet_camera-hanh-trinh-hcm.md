@@ -123,3 +123,4 @@
 - Dòng 5,0 ghi "đánh giá cơ sở trên Google (30/11/2026)". Khối địa chỉ có link tới /tru-so-chinh. Thêm node `Service` (provider = @id Trụ Sở Chính).
 - Ngoài web, chờ: URL production và form/lead (IT, Ads); SKU chi tiết trước/sau và phụ kiện (Commercial); link xác nhận đại lý 70mai và 2 case đại diện (Content, reviewer); OG ảnh trên host chính.
 - Đã đổi đoạn mở đầu hero theo bản "Trả lời nhanh" trong SEO Pack (05/12).
+- 05/12: phiên bản kèm camera sau/phụ kiện tùy khách chọn, không chốt theo từng mã. Đã thêm câu chung dưới bảng giá: giá theo phiên bản chủ xe chọn trên trang sản phẩm.
