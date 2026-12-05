@@ -63,3 +63,7 @@
 ## Mục ca thực tế y mẫu 3M (05/12/2026)
 
 - Owner chốt bỏ yêu cầu "Ca đại diện" vì mỗi thẻ đã link bài gốc. Mục ca thực tế làm y mẫu khối "Xe thực tế dán phim cách nhiệt ô tô 3M tại TP.HCM": lưới 4 cột hiện 8 thẻ, nút Xem thêm xe, link "Xem tất cả case trên auto365.vn →"; bỏ nhãn, bảng thông số, details và dòng Nguồn trên thẻ. ItemList JSON-LD mỗi ca giữ tên, url bài gốc, ảnh. Lọc vẫn chạy, có trạng thái rỗng.
+
+## Ảnh chứng nhận do owner cung cấp (05/12/2026)
+
+- Owner cung cấp 3 ảnh chứng nhận 3M ngày 05/12/2026: Distributor Certificate (365 Group – nhà phân phối, công ty liên quan của Auto365), 3M Pro Shop Certificate và Preferred Installer (Auto365 Trụ Sở Chính; ảnh Preferred Installer cũ được thay bằng ảnh này, chú thích theo đúng chữ trên ảnh; ảnh Pro Shop cũ thay bằng bản rõ hơn). Không ghi tên người ký. Trang không có hasCredential nên không đổi schema.

@@ -131,3 +131,7 @@
 ## Mục ca thực tế y mẫu 3M (05/12/2026)
 
 - Owner chốt bỏ yêu cầu "Ca đại diện" vì mỗi thẻ đã link bài gốc. Mục ca thực tế làm y mẫu khối "Xe thực tế dán phim cách nhiệt ô tô 3M tại TP.HCM": lưới 4 cột hiện 8 thẻ, nút Xem thêm xe, link "Xem tất cả case trên auto365.vn →"; bỏ nhãn, bảng thông số, details và dòng Nguồn trên thẻ. ItemList JSON-LD mỗi ca giữ tên, url bài gốc, ảnh. Lọc vẫn chạy, có trạng thái rỗng.
+
+## Ảnh chứng nhận do owner cung cấp (05/12/2026)
+
+- Owner cung cấp 2 ảnh chứng nhận 05/12/2026 (Vietmap đại lý chính hãng; Auto Châu Á – đại lý lắp đặt chính thức 70mai), thay cho link xác nhận 70mai. Đã webp, bấm xem ảnh lớn, alt/chú thích ghi đơn vị cấp, phạm vi, hiệu lực; không ghi tên người ký. Trang không có hasCredential nên không đổi schema.
