@@ -62,4 +62,7 @@
 | Test máy thật | Đạt — 05/12/2026 |
 | Còn khi lên production (không tính điểm demo) | Bỏ `noindex`, canonical tự trỏ, lead test CRM, tracking, header/tài nguyên OG + TDS; khối đánh giá chuyển CMS động |
 
-**Kết luận tự nghiệm thu:** PASS bản preview V3 (≈96,3/100). Chờ reviewer chấm lại trên preview và ký phiếu.
+**Kết luận tự nghiệm thu:** PASS bản preview V3 (≈96,3/100).
+
+## Phiếu đã duyệt
+[PHIEU_U3_CR_BLK_V3_V23_FINAL_20261205.pdf](PHIEU_U3_CR_BLK_V3_V23_FINAL_20261205.pdf) — **PASS · ĐÃ ĐÓNG CHECKLIST PREVIEW 05/12/2026**, 12/12 tiêu chí PASS, 7/7 lỗi phiếu 05/12 đóng; anh Đặng Minh Hoàng duyệt kỹ thuật. Còn nghiệm thu production (IT): HTTP 200/canonical/robots/sitemap/OG, form–API–CRM, tracking + GSC.
