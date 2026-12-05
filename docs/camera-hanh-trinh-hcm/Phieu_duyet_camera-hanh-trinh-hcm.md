@@ -124,3 +124,5 @@
 - Ngoài web, chờ: URL production và form/lead (IT, Ads); SKU chi tiết trước/sau và phụ kiện (Commercial); link xác nhận đại lý 70mai và 2 case đại diện (Content, reviewer); OG ảnh trên host chính.
 - Đã đổi đoạn mở đầu hero theo bản "Trả lời nhanh" trong SEO Pack (05/12).
 - 05/12: phiên bản kèm camera sau/phụ kiện tùy khách chọn, không chốt theo từng mã. Đã thêm câu chung dưới bảng giá: giá theo phiên bản chủ xe chọn trên trang sản phẩm.
+
+- 05/12/2026: dựng lại mục "Xe thực tế lắp camera hành trình tại TP.HCM" (lọc camera/mẫu/hãng xe, 104 ca từ bài đã đăng, 2 ca đại diện Kona/VF3, nguồn trên từng thẻ).

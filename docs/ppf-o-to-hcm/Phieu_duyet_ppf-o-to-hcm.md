@@ -56,3 +56,5 @@
 - Ngoài web, chờ: URL production và form/lead; bảo hành AX X Series Ver 2 (Commercial, không tự ghi); bảng giá theo vị trí; link hoặc ảnh chứng nhận và 2 case đại diện.
 - Chủ quản xác nhận 05/12/2026: **điểm nhận xe dán PPF là Trụ Sở Chính 4/4/1/7**, không phải 4/4/3/3 (Training Center). Đã đổi đoạn mở đầu hero theo bản "Trả lời nhanh"; ảnh chứng nhận Preferred Installer bấm được để xem ảnh gốc.
 - 05/12: bỏ AX PPF X Series Ver 2 khỏi landing (chủ quản quyết định, vì chưa có hạn bảo hành). Thêm bảng giá dán từng vị trí (8 vị trí × 7 dòng phim), lấy từ bảng giá dán lẻ trên hub /ppf-o-to đã đăng. 3M/NKD chưa gồm VAT, AX đã gồm VAT.
+
+- 05/12/2026: dựng lại mục "Xe thực tế dán PPF ô tô tại TP.HCM" (lọc hãng phim/mã phim/hãng xe, 16 ca từ bài đã đăng, 2 ca đại diện LC300/Audi Q3, nguồn trên từng thẻ).
