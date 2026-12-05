@@ -401,7 +401,7 @@ section[id]{scroll-margin-top:64px}.vf-ptbl{margin-top:10px;border:1px solid var
   <h2 class="vf-h2">Vị trí dán phim trên xe <em id="vf-s3car">Acura</em></h2>
   
   <div class="vf-dtabs" role="group" aria-label="Kiểu xe"><button type="button" data-d="0" hidden>Minicar</button><button type="button" data-d="1">Sedan</button><button type="button" data-d="2">SUV/MPV</button></div>
-  <div class="vf-dia" id="vf-dia" role="img" aria-label="Sơ đồ các vị trí dán phim cách nhiệt: kính lái, kính sườn, kính nóc, kính lưng"><!--pre--><img src="hinh/m/m-dia-suv.webp" alt="" width="640" height="400" style="aspect-ratio:16/10;object-fit:fill"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M8 18 L30 37 M27 4 L47 37 M76 10 L67 37 M52 4 L56 25 M93 22 L85 37"></path></svg><i class="vf-dot" style="left:30%;top:37%"></i><i class="vf-dot" style="left:47%;top:37%"></i><i class="vf-dot" style="left:67%;top:37%"></i><i class="vf-dot" style="left:56%;top:25%"></i><i class="vf-dot" style="left:85%;top:37%"></i><span class="vf-pin" style="left:8%;top:18%"><b>Kính lái</b></span><span class="vf-pin" style="left:27%;top:4%"><b>Sườn trước</b></span><span class="vf-pin" style="left:76%;top:10%"><b>Sườn sau</b></span><span class="vf-pin" style="left:52%;top:4%"><b>Kính nóc</b></span><span class="vf-pin" style="left:93%;top:22%"><b>Kính lưng</b></span><!--/pre--></div>
+  <div class="vf-dia" id="vf-dia" role="img" aria-label="Sơ đồ các vị trí dán phim cách nhiệt: kính lái, kính sườn, kính nóc, kính lưng"><!--pre--><img src="hinh/m/m-acura-mdx.webp" alt="" width="640" height="400" style="aspect-ratio:16/10;object-fit:fill"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M8 18 L45 22 M27 4 L70 25 M76 10 L84 27 M52 4 L55 15 M93 22 L91 30"></path></svg><i class="vf-dot" style="left:45%;top:22%"></i><i class="vf-dot" style="left:70%;top:25%"></i><i class="vf-dot" style="left:84%;top:27%"></i><i class="vf-dot" style="left:55%;top:15%"></i><i class="vf-dot" style="left:91%;top:30%"></i><span class="vf-pin" style="left:8%;top:18%"><b>Kính lái</b></span><span class="vf-pin" style="left:27%;top:4%"><b>Sườn trước</b></span><span class="vf-pin" style="left:76%;top:10%"><b>Sườn sau</b></span><span class="vf-pin" style="left:52%;top:4%"><b>Kính nóc</b></span><span class="vf-pin" style="left:93%;top:22%"><b>Kính lưng</b></span><!--/pre--></div>
 
  </div>
  <aside class="vf-calcw">
@@ -594,7 +594,7 @@ section[id]{scroll-margin-top:64px}.vf-ptbl{margin-top:10px;border:1px solid var
  tabs.forEach(function(t){t.addEventListener('click',function(){tab=t.dataset.t;tabs.forEach(function(x){x.setAttribute('aria-pressed',x===t)});filt()})});
  if(qi)qi.addEventListener('input',filt);
  var models=document.querySelectorAll('.vf-model'),cases=document.querySelectorAll('.vf-case'),grp=document.getElementById('vf-grp'),sub=document.getElementById('vf-case-sub');
- var DP={},DIAP=[[[33,42],[49,41],[64,41],[54,32],[78,43]],[[30,37],[47,37],[67,37],[56,25],[85,37]]],CURF='',CURG=-1,CURN='',DTXT=['Minicar','Sedan','SUV/MPV'],DGN=['Minicar','Sedan','SUV'];
+ var DP={},DIAP=[[[40,37],[64,36],[76,36],[52,28],[86,42]],[[45,22],[70,25],[84,27],[55,15],[91,30]]],CURF='',CURG=-1,CURN='',DTXT=['Minicar','Sedan','SUV/MPV'],DGN=['Minicar','Sedan','SUV'];
  function pick(b){
   models.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});var mL=b.offsetLeft-mw.offsetLeft;if(mL<mw.scrollLeft)mw.scrollLeft=Math.max(0,mL-8);else if(mL+b.offsetWidth>mw.scrollLeft+mw.clientWidth)mw.scrollLeft=mL+b.offsetWidth-mw.clientWidth+8;
   var m=b.dataset.m,g=+b.dataset.g,nm=b.dataset.name;CURF=b.querySelector('img').getAttribute('src').split('/').pop();
@@ -608,7 +608,7 @@ section[id]{scroll-margin-top:64px}.vf-ptbl{margin-top:10px;border:1px solid var
  grid.addEventListener('click',function(e){var b=e.target.closest('[data-pk]');if(!b)return;openQ('pkg',b.dataset.pk)});
  document.querySelectorAll('.vf-vid').forEach(function(v){v.addEventListener('click',function(){if(v.querySelector('iframe'))return;v.innerHTML='<iframe src="https://www.youtube.com/embed/'+v.dataset.yt+'?autoplay=1&rel=0" title="Video phim cách nhiệt 3M" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>'})});
  // Sơ đồ vị trí kính: toạ độ % trên ảnh 640x400 (đầu xe bên trái)
- var DIMG=['m-dia-sedan.webp','m-dia-sedan.webp','m-dia-suv.webp'];
+ var DIMG=['m-acura-tlx.webp','m-acura-tlx.webp','m-acura-mdx.webp'];
  var DIA=[DIAP[0],DIAP[0],DIAP[1]];
  var LAB=[[8,18,'Kính lái'],[27,4,'Sườn trước'],[76,10,'Sườn sau'],[52,4,'Kính nóc'],[93,22,'Kính lưng']];
  var dbt=document.querySelectorAll('.vf-dtabs button'),dia=document.getElementById('vf-dia');

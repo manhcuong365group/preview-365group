@@ -594,7 +594,7 @@ section[id]{scroll-margin-top:64px}.vf-ptbl{margin-top:10px;border:1px solid var
  tabs.forEach(function(t){t.addEventListener('click',function(){tab=t.dataset.t;tabs.forEach(function(x){x.setAttribute('aria-pressed',x===t)});filt()})});
  if(qi)qi.addEventListener('input',filt);
  var models=document.querySelectorAll('.vf-model'),cases=document.querySelectorAll('.vf-case'),grp=document.getElementById('vf-grp'),sub=document.getElementById('vf-case-sub');
- var DP={},DIAP=[[[33,42],[49,41],[64,41],[54,32],[78,43]],[[30,37],[47,37],[67,37],[56,25],[85,37]]],CURF='',CURG=-1,CURN='',DTXT=['Minicar','Sedan','SUV/MPV'],DGN=['Minicar','Sedan','SUV'];
+ var DP={},DIAP=[[[35,25],[65,25],[80,25],[50,9],[88,30]],[[40,23],[67,25],[80,25],[55,16],[88,28]]],CURF='',CURG=-1,CURN='',DTXT=['Minicar','Sedan','SUV/MPV'],DGN=['Minicar','Sedan','SUV'];
  function pick(b){
   models.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});var mL=b.offsetLeft-mw.offsetLeft;if(mL<mw.scrollLeft)mw.scrollLeft=Math.max(0,mL-8);else if(mL+b.offsetWidth>mw.scrollLeft+mw.clientWidth)mw.scrollLeft=mL+b.offsetWidth-mw.clientWidth+8;
   var m=b.dataset.m,g=+b.dataset.g,nm=b.dataset.name;CURF=b.querySelector('img').getAttribute('src').split('/').pop();
@@ -608,7 +608,7 @@ section[id]{scroll-margin-top:64px}.vf-ptbl{margin-top:10px;border:1px solid var
  grid.addEventListener('click',function(e){var b=e.target.closest('[data-pk]');if(!b)return;openQ('pkg',b.dataset.pk)});
  document.querySelectorAll('.vf-vid').forEach(function(v){v.addEventListener('click',function(){if(v.querySelector('iframe'))return;v.innerHTML='<iframe src="https://www.youtube.com/embed/'+v.dataset.yt+'?autoplay=1&rel=0" title="Video phim cách nhiệt 3M" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>'})});
  // Sơ đồ vị trí kính: toạ độ % trên ảnh 640x400 (đầu xe bên trái)
- var DIMG=['m-dia-sedan.webp','m-dia-sedan.webp','m-dia-suv.webp'];
+ var DIMG=['m-chery-tiggo4.webp','m-chery-tiggo4.webp','m-chery-tiggo8.webp'];
  var DIA=[DIAP[0],DIAP[0],DIAP[1]];
  var LAB=[[8,18,'Kính lái'],[27,4,'Sườn trước'],[76,10,'Sườn sau'],[52,4,'Kính nóc'],[93,22,'Kính lưng']];
  var dbt=document.querySelectorAll('.vf-dtabs button'),dia=document.getElementById('vf-dia');
