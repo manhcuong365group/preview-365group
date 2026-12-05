@@ -968,6 +968,8 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
 </head>
 
 <body id="top" class="bg-gtBg text-gtSilver selection:bg-gtTitanium selection:text-gtBg">
+  <a href="#main-content" class="gt-skip">Bỏ qua tới nội dung chính</a>
+  <style>.gt-skip{position:absolute;left:12px;top:-60px;z-index:200;padding:10px 16px;border-radius:8px;background:#fff;color:#121212;font-size:14px;font-weight:600}.gt-skip:focus{top:12px}</style>
 
   <!-- Accessible Skip Link -->
   <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:bg-white focus:text-[#121212] focus:px-4 focus:py-2.5 focus:rounded-lg focus:font-semibold focus:text-sm shadow-lg">
@@ -1061,7 +1063,7 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
       <div class="gt-hero-media pointer-events-none" aria-hidden="true">
         <picture>
           <source media="(max-width: 40rem)" srcset="hinh/hero-mobile.webp">
-          <img class="gt-hero-photo" src="hinh/hero-photo.webp" alt="" fetchpriority="high">
+          <img class="gt-hero-photo" src="hinh/hero-photo.webp" width="1920" height="818" alt="" fetchpriority="high">
         </picture>
         <div class="gt-hero-scrim"></div>
       </div>
@@ -1127,7 +1129,7 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
             <div class="relative h-56 sm:h-64 bg-gtElevated overflow-hidden border-b border-gtBorder">
               <!-- Offline Studio Vector Layer -->
               <div class="absolute inset-0 bg-[radial-gradient(circle_at_70%_35%,rgba(255,255,255,0.12),transparent_65%)]"></div>
-              <img id="gt-ppf-image" class="gt-pillar-photo" src="hinh/ppf-image.webp" alt="Cận cảnh nắp ca-pô xe GT Coupé trong ảnh minh họa" loading="lazy">
+              <img id="gt-ppf-image" class="gt-pillar-photo" src="hinh/ppf-image.webp" width="884" height="887" alt="Cận cảnh nắp ca-pô xe GT Coupé trong ảnh minh họa" loading="lazy">
               <div class="absolute inset-0 bg-gradient-to-t from-[#18191B] via-[#18191B]/35 to-transparent"></div>
               <div class="absolute top-4 left-5 right-5 flex items-center justify-between gap-2">
                 <span class="font-mono text-[11px] uppercase tracking-[0.14em] px-2.5 py-1 rounded-md bg-[#121212]/90 border border-gtBorder text-white">
@@ -1179,7 +1181,7 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
             <!-- Visual Studio Header -->
             <div class="relative h-56 sm:h-64 bg-gtElevated overflow-hidden border-b border-gtBorder">
               <div class="absolute inset-0 bg-[radial-gradient(circle_at_30%_35%,rgba(255,255,255,0.10),transparent_65%)]"></div>
-              <img id="gt-tint-image" class="gt-pillar-photo" src="hinh/tint-image.webp" alt="Kính lái và kính cửa xe GT Coupé trong ảnh minh họa" loading="lazy">
+              <img id="gt-tint-image" class="gt-pillar-photo" src="hinh/tint-image.webp" width="887" height="887" alt="Kính lái và kính cửa xe GT Coupé trong ảnh minh họa" loading="lazy">
               <div class="absolute inset-0 bg-gradient-to-t from-[#18191B] via-[#18191B]/35 to-transparent"></div>
               <div class="absolute top-4 left-5 right-5 flex items-center justify-between gap-2">
                 <span class="font-mono text-[11px] uppercase tracking-[0.14em] px-2.5 py-1 rounded-md bg-[#121212]/90 border border-gtBorder text-white">
@@ -1421,7 +1423,7 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
         </div>
         <div id="ho-so-mau" class="gt-case titanium-card titanium-brackets" aria-labelledby="case-heading">
         <figure class="case-photo">
-          <img id="case-image" src="hinh/case-image.webp" alt="GT Coupé minh họa trong studio chăm sóc xe" loading="lazy">
+          <img id="case-image" src="hinh/case-image.webp" width="1460" height="821" alt="GT Coupé minh họa trong studio chăm sóc xe" loading="lazy">
           <figcaption>Ảnh minh họa</figcaption>
         </figure>
         <div class="case-copy">
@@ -1581,9 +1583,9 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
 
         <!-- Technical FAQ Accordion (<details>) -->
         <div class="max-w-4xl">
-          <h3 class="font-mono text-xs uppercase tracking-[0.18em] text-gtTitanium mb-4">
+          <h2 class="font-mono text-xs uppercase tracking-[0.18em] text-gtTitanium mb-4">
             CÂU HỎI KỸ THUẬT THƯỜNG GẶP (FAQ)
-          </h3>
+          </h2>
 
           <div class="divide-y divide-gtBorder border-y border-gtBorder">
 
@@ -2067,43 +2069,6 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
     </div>
   </dialog>
 
-  <!-- ===================================================================== -->
-  <!-- MODAL 4: DEVELOPER SEO / GEO & /LLMS.TXT INSPECTOR (<dialog>)         -->
-  <!-- ===================================================================== -->
-  <dialog id="seo-geo-modal" aria-labelledby="seo-geo-title" class="w-full max-w-3xl p-4">
-    <div class="titanium-card titanium-brackets rounded-2xl bg-gtSurface border border-gtTitanium/60 p-6 sm:p-8 text-gtSilver shadow-2xl max-h-[90vh] flex flex-col">
-      <div class="flex items-start justify-between gap-4 pb-4 border-b border-gtBorder shrink-0">
-        <div>
-          <span class="font-mono text-[11px] uppercase tracking-[0.16em] text-gtTitanium block">
-            ENTITY DISAMBIGUATION &amp; AI SEARCH READY
-          </span>
-          <h2 id="seo-geo-title" class="text-xl sm:text-2xl font-bold text-white mt-1">
-            Cấu hình Schema.org JSON-LD &amp; /llms.txt
-          </h2>
-        </div>
-        <button type="button" onclick="closeDialog('seo-geo-modal')" class="p-2 rounded-lg bg-gtElevated hover:bg-[#2A2D32] text-white border border-gtBorder" aria-label="Đóng cửa sổ">
-          ✕
-        </button>
-      </div>
-
-      <div class="mt-4 flex flex-wrap items-center justify-between gap-2 shrink-0">
-        <div class="inline-flex p-1 rounded-lg bg-[#121212] border border-gtBorder">
-          <button type="button" id="geo-btn-jsonld" onclick="switchSeoInspectorTab('jsonld')" class="px-3.5 py-1.5 rounded-md font-mono text-xs font-semibold bg-white text-[#121212]">
-            Schema JSON-LD (bản nháp)
-          </button>
-          <button type="button" id="geo-btn-llms" onclick="switchSeoInspectorTab('llms')" class="px-3.5 py-1.5 rounded-md font-mono text-xs text-gtMuted hover:text-white">
-            /llms.txt (.vn &amp; .com)
-          </button>
-        </div>
-
-        <button type="button" id="copy-seo-btn" onclick="copyInspectorContent()" class="px-3.5 py-1.5 rounded-lg bg-gtElevated hover:bg-white hover:text-[#121212] border border-gtBorder font-mono text-xs text-white transition-colors">
-          Sao chép nội dung
-        </button>
-      </div>
-
-      <pre id="seo-inspector-pre" class="mt-4 p-4 rounded-xl bg-[#121212] border border-gtBorder font-mono text-[11.5px] text-gtSilver overflow-auto flex-1 leading-relaxed"></pre>
-    </div>
-  </dialog>
 
   <!-- ===================================================================== -->
   <!-- INTERACTIVE APPLICATION LOGIC                                         -->
@@ -3130,6 +3095,9 @@ renderStudio();
   addEventListener('load',lock);
   let t;addEventListener('resize',()=>{clearTimeout(t);t=setTimeout(lock,150);});
 })();
-</script>
+
+    // Giảm chuyển động: dừng video reel nếu người dùng bật prefers-reduced-motion
+    (function(){var v=document.querySelector("#gt-reel video");if(!v||!window.matchMedia)return;var m=matchMedia("(prefers-reduced-motion: reduce)");function s(){if(m.matches){v.removeAttribute("autoplay");v.pause();v.controls=true;}}s();m.addEventListener&&m.addEventListener("change",s);})();
+  </script>
 </body>
 </html>
