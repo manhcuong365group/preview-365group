@@ -851,7 +851,7 @@ h2.h{font-weight:600;letter-spacing:0;font-size:clamp(20px,2.1vw,24px)}h3{font-w
  document.getElementById('fm-form').addEventListener('submit',function(){
   var n=document.getElementById('fm-need').value,c=document.getElementById('fm-car').value,r=document.getElementById('fm-roof').value,x=FM[n];
   var price=x.pro?pro[c]:full[c],pkg=x.pro?'Gói CR BLK Pro':'Gói toàn xe CR BLK';
-  var roof=r==='small'?'<p>Cửa sổ trời nhỏ: CR BLK 35 hoặc 15, '+fmt(1300000)+' (tính bằng 1 kính sườn, chưa gồm trong giá gói). Tổng dự kiến: <b>'+fmt(price+1300000)+'</b>, đã gồm VAT và công dán.</p>':r==='pano'?'<p>Panorama: CR BLK 35 hoặc 15, tính bằng giá 1 kính lái, chưa gồm trong giá gói. Kỹ thuật viên xem kính và báo giá chính xác trước khi thi công.</p>':'';
+  var roof=r==='small'?'<p>Cửa sổ trời nhỏ: CR BLK 35 hoặc 15, '+fmt(1300000)+' (tính bằng 1 kính sườn, chưa gồm trong giá gói). Tổng dự kiến: <b>'+fmt(price+1300000)+'</b>, đã gồm VAT và công dán.</p>':r==='pano'?'<p>Panorama: CR BLK 35 hoặc 15, tính bằng giá 1 kính lái theo bảng giá (kính lái CR BLK '+x.lai+': '+fmt(lai[x.lai])+'), chưa gồm trong giá gói. Tổng dự kiến: <b>'+fmt(price+lai[x.lai])+'</b>, đã gồm VAT và công dán.</p>':'';
   var res=document.getElementById('fm-res');
   res.innerHTML='<h3>Gợi ý: kính lái CR BLK '+x.lai+' · sườn trước CR BLK '+x.front+' · sườn sau &amp; kính lưng CR BLK '+x.back+'</h3>'+
    '<div class="fm-out"><div>Kính lái<b>CR BLK '+x.lai+'</b></div><div>Thân xe<b>CR BLK '+x.front+' / '+x.back+'</b></div><div>'+pkg+' · '+carName[c]+'<b>'+fmt(price)+'</b></div></div>'+
