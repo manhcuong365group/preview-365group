@@ -75,7 +75,7 @@ Giữ nguyên (so sánh thông số công bố, không tuyệt đối): "công s
 Owner chốt GIỮ tiêu đề **"Top bi gầm ô tô dưới 5 triệu đồng đáng mua hiện nay"** ở title, H1, og:title, WebPage name, BlogPosting headline. Các sửa claim khác (mục Rà từ ngữ claim, trừ mục 1) giữ nguyên.
 
 ## Phiếu duyệt PDF (05/12/2026) — XOÁ KHI LÊN PRODUCTION
-- Phiếu tái kiểm xuất PDF tại `auto365/top-bi-gam-o-to-duoi-5-trieu/phieu-duyet/PHIEU_U3_TOP_BI_GAM_DUOI_5_TRIEU_TAI_KIEM_20261205.pdf` (nguồn: `docs/top-bi-gam-o-to-duoi-5-trieu/PHIEU-DUYET.md`). 12/12 PASS theo phiếu, ô người duyệt/chữ ký/ngày để trống — chưa ĐÃ DUYỆT.
+- Phiếu tái kiểm xuất PDF tại `auto365/top-bi-gam-o-to-duoi-5-trieu/phieu-duyet/PHIEU_U3_TOP_BI_GAM_DUOI_5_TRIEU_V23_DA_DUYET_20261205.pdf` (nguồn: `docs/top-bi-gam-o-to-duoi-5-trieu/PHIEU-DUYET.md`). 12/12 PASS theo phiếu, ô người duyệt/chữ ký/ngày để trống — chưa ĐÃ DUYỆT.
 - Khối "Kiểm tra nội bộ" cuối bài link tới PDF này. Khi lên production: **xoá thư mục `phieu-duyet/` (PDF) và xoá cả khối `#internal-check` + script `internal-check-js`**.
 
 ## Duyệt (05/12/2026)

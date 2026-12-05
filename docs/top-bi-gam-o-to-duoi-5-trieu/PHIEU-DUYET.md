@@ -49,3 +49,7 @@ Không còn lỗi C3/U1 trong lần tái kiểm này. Không thay đổi nội d
 ## 6. Ghi nhận của owner
 
 Owner xác nhận ngày 05/12/2026: anh Nguyễn Quang Đạo đã ký duyệt bài (bản phiếu tái kiểm 12/12 PASS, SHA `071ff360`). Bản PDF phiếu giữ nguyên, các ô chữ ký để trống; xác nhận này ghi theo lời owner.
+
+## 7. Bản PDF phiếu U3 V2.3 (05/12/2026)
+
+PDF `auto365/top-bi-gam-o-to-duoi-5-trieu/phieu-duyet/PHIEU_U3_TOP_BI_GAM_DUOI_5_TRIEU_V23_DA_DUYET_20261205.pdf` (3 trang, mẫu phiếu U3 Camera VinFast) thay bản PDF tái kiểm cũ. Nội dung: thông tin hồ sơ, đối chiếu dữ liệu build, 12 tiêu chí PASS – ĐÃ ĐÓNG, bàn giao IT production, kết luận PASS – ĐÃ DUYỆT – ĐÃ ĐÓNG PREVIEW. Mục xác nhận ghi Nguyễn Quang Đạo – Kỹ thuật: ĐÃ DUYỆT theo xác nhận của owner ngày 05/12/2026; không chèn ảnh chữ ký. Ngọc Trân – SEO: ĐÃ KIỂM TRA VÀ XÁC NHẬN PASS.
