@@ -72,3 +72,8 @@
 ## Khối kiểm tra nội bộ trên preview (05/12/2026)
 
 - Thêm khối "Kiểm tra nội bộ" (ẩn mặc định, chỉ hiện trên github.io/pages.dev/localhost, không vào JSON-LD) ngay trên footer: điểm Codex bản 7e7046b 9,37 (ngưỡng 9,50), trạng thái CHƯA DUYỆT, danh sách việc IT khi lên production.
+
+
+## Duyệt (05/12/2026)
+
+- Owner xác nhận 05/12/2026: Đặng Minh Hoàng đã duyệt landing. Khối kiểm tra nội bộ và lastReviewed đổi thành 2026-12-05; điểm Codex và việc IT giữ nguyên.

@@ -21,8 +21,8 @@ Trang preview Trụ Sở Chính: `auto365/auto365-tru-so-chinh/index.html` (gi�
 - **Giờ mở cửa:** T2–T7 8:30–18:30, **Chủ nhật nghỉ**. Schema ghi `Mo-Sa 08:30-18:30`. Maps vẫn ghi mở tất cả các ngày: việc của người quản lý Google Business.
 - **Hotline:** số Trụ Sở Chính 0365 365 365 (`AutoRepair.telephone`). Trang camera có thêm `contactPoint` 0365 365 911 là số tư vấn camera; trang PPF dùng 0365 365 365.
 - **Kiểm duyệt:**
-  - Camera: anh Nguyễn Quang Đạo (lastReviewed 2026-11-27).
-  - PPF: anh **Đặng Minh Hoàng** (lastReviewed 2026-12-04). Phiếu PDF ghi anh Đạo là sai, chỉ báo reviewer sửa.
+  - Camera: anh Nguyễn Quang Đạo (lastReviewed 2026-12-05; owner xác nhận đã duyệt 05/12/2026).
+  - PPF: anh **Đặng Minh Hoàng** (lastReviewed 2026-12-05; owner xác nhận đã duyệt 05/12/2026). Phiếu PDF ghi anh Đạo là sai, chỉ báo reviewer sửa.
 - **Điểm nhận xe PPF:** Trụ Sở Chính 4/4/1/7, không phải 4/4/3/3 (Training Center).
 - **Chứng nhận Preferred Installer** (20/06/2026) cấp cho đội ngũ kỹ thuật viên 3M Pro Shop, không phải cấp cho cơ sở.
 - **Giá:**
