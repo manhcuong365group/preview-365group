@@ -70,9 +70,9 @@ const FAQ = [
 ];
 
 const ld = {"@context":"https://schema.org","@graph":[
- {"@type":"WebPage","name":"Lắp camera hành trình cho xe VinFast","url":"https://auto365.vn/camera-hanh-trinh/vinfast","inLanguage":"vi","datePublished":"2026-12-03","dateModified":"2026-12-05","lastReviewed":"2026-12-05","reviewedBy":{"@type":"Person","@id":"https://auto365.vn/tac-gia/nguyen-quang-dao#person","name":"Nguyễn Quang Đạo","url":"https://auto365.vn/tac-gia/nguyen-quang-dao","jobTitle":"Giám đốc điều hành Auto365.vn – Trụ sở chính"},"publisher":{"@type":"Organization","name":"Auto365","url":"https://auto365.vn/"}},
+ {"@type":"WebPage","name":"Lắp camera hành trình cho xe VinFast","url":"https://auto365.vn/camera-hanh-trinh/vinfast","inLanguage":"vi","datePublished":"2026-12-03","dateModified":"2026-12-07","lastReviewed":"2026-12-05","reviewedBy":{"@type":"Person","@id":"https://auto365.vn/tac-gia/nguyen-quang-dao#person","name":"Nguyễn Quang Đạo","url":"https://auto365.vn/tac-gia/nguyen-quang-dao","jobTitle":"Giám đốc điều hành Auto365.vn – Trụ sở chính"},"publisher":{"@type":"Organization","@id":"https://auto365.vn/#organization","name":"Auto365","url":"https://auto365.vn/"}},
  {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://auto365.vn/"},{"@type":"ListItem","position":2,"name":"Camera hành trình ô tô","item":"https://auto365.vn/camera-hanh-trinh"},{"@type":"ListItem","position":3,"name":"VinFast","item":"https://auto365.vn/camera-hanh-trinh/vinfast"}]},
- {"@type":"Service","name":"Lắp camera hành trình cho xe VinFast","serviceType":"Lắp đặt camera hành trình ô tô","areaServed":"VN","provider":{"@type":"AutoRepair","name":"Auto365","url":"https://auto365.vn/","telephone":"+84365365911"},
+ {"@type":"Service","@id":"https://auto365.vn/camera-hanh-trinh/vinfast#service","url":"https://auto365.vn/camera-hanh-trinh/vinfast","mainEntityOfPage":{"@id":"https://auto365.vn/camera-hanh-trinh/vinfast"},"name":"Lắp camera hành trình cho xe VinFast","serviceType":"Lắp đặt camera hành trình ô tô","areaServed":"VN","provider":{"@type":["AutoRepair","Organization"],"@id":"https://auto365.vn/#organization","name":"Auto365","url":"https://auto365.vn/","telephone":"+84365365911"},
   "hasOfferCatalog":{"@type":"OfferCatalog","name":"Camera hành trình cho VinFast","itemListElement":PV.filter(p=>C.some(c=>p[0]===c[2]||p[0].startsWith(c[2]+" "))).map(p=>({"@type":"Offer","price":p[1].replace(/\./g,""),"priceCurrency":"VND","url":"https://auto365.vn/"+p[2],"itemOffered":{"@type":"Product","name":"Camera hành trình "+p[0],"image":T+p[3]}}))}},
  {"@type":"FAQPage","mainEntity":FAQ.map(([q,a])=>({"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}}))}
 ]};
@@ -166,7 +166,7 @@ ${extraCss}
  <nav class="vf-bc" aria-label="Breadcrumb"><a href="https://auto365.vn">Trang chủ</a> › <a href="https://auto365.vn/camera-hanh-trinh">Camera hành trình</a> › <span>VinFast</span></nav>
  <h1>Camera hành trình cho xe <em>VinFast</em></h1>
  <p>Auto365 tư vấn camera 1–3 kênh cho xe VinFast, giá thiết bị từ 1.690.000đ theo model. Kỹ thuật viên kiểm tra đời xe, cảm biến và phương án cấp nguồn trước khi báo giá lắp cùng phụ kiện theo cấu hình.</p>
- <p class="vf-upd">Cập nhật 05/12/2026 · Kiểm duyệt kỹ thuật: <a href="https://auto365.vn/tac-gia/nguyen-quang-dao" rel="noopener">anh Nguyễn Quang Đạo</a> · Giá thiết bị theo niêm yết trên auto365.vn</p>
+ <p class="vf-upd">Cập nhật 07/12/2026 · Kiểm duyệt kỹ thuật: <a href="https://auto365.vn/tac-gia/nguyen-quang-dao" rel="noopener">anh Nguyễn Quang Đạo</a> · Giá thiết bị theo niêm yết trên auto365.vn</p>
  <ul class="vf-ico">
   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg><span>Ghi hình<br>2K – 4K</span></li>
   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M8 8l-4 4 4 4M16 8l4 4-4 4"/></svg><span>Ghi trước<br>và sau</span></li>
@@ -226,7 +226,7 @@ ${extraCss}
  </div>
  <button type="button" class="vf-btn vf-btn--ghost vf-cx-more" id="vf-cx-more" hidden></button>
  <p class="vf-cx-note">Giá thiết bị niêm yết trên auto365.vn. Công lắp và phụ kiện (kit nguồn Parking Mode, thẻ nhớ) báo theo xe khi tư vấn. <a href="https://auto365.vn/camera-hanh-trinh" target="_blank" rel="noopener">Xem bảng giá đầy đủ các mẫu camera →</a></p>
- <p class="vf-cx-empty" id="vf-cx-empty" hidden>Chưa có ca đã đăng cho dòng xe này. <a href="#theo-dong-xe" onclick="document.getElementById('vf-gdw').open=true">Xem điểm cần kiểm tra cho nhóm xe ↓</a> · <button type="button" id="vf-cx-reset">Xem tất cả ca</button></p>
+ <p class="vf-cx-empty" id="vf-cx-empty" hidden>Chưa có ca đã đăng cho dòng xe này. <span id="vf-cx-hint"></span> <a href="#theo-dong-xe" onclick="document.getElementById('vf-gdw').open=true;var d=document.querySelector('.vf-gd.is-on');if(d)d.open=true">Xem điểm cần kiểm tra cho nhóm xe ↓</a> · <button type="button" id="vf-cx-reset">Xem tất cả ca</button></p>
 </div></section>
 
 <section class="vf-sec" id="theo-dong-xe"><div class="vf-wrap">
@@ -302,19 +302,19 @@ ${FAQ.map(([q,a]) => `  <details><summary>${q}</summary><p>${a}</p></details>`).
 </form></div></div>
 <!-- INTERNAL-REVIEW-ONLY: xoá khối này khi lên live (cùng file auto365/camera-hanh-trinh-vinfast/phieu-duyet/) -->
 <style>.icChk{padding:18px 0;background:#fffbea;border-top:2px dashed #d9a400;font-size:13.5px;color:#333;overflow-wrap:anywhere}.icChk p{margin:6px 0 0}.icChk a{color:var(--red,#d71920);font-weight:700}.icU3{margin:8px 0 0!important}</style>
-<aside id="internal-check" class="icChk" hidden aria-label="Kiểm tra nội bộ (chỉ preview)"><div class="vf-wrap"><b>Kiểm tra nội bộ — chỉ hiện trên preview, xoá khi lên production</b><p>Kiểm duyệt kỹ thuật: Nguyễn Quang Đạo (lastReviewed 05/12/2026).</p><p>Hồ sơ: <a href="phieu-duyet/PHIEU_U3_CAMERA_VINFAST_V23_DA_DUYET_20261205.pdf" target="_blank" rel="noopener">Phiếu duyệt U3 V2.3 (PDF)</a></p><p class="icU3"><b>Nghiệm thu U3 V2.3 (05/12/2026): PASS – ĐÃ DUYỆT</b> · Nguyễn Quang Đạo – Kỹ thuật · Ngọc Trân – SEO · <a href="phieu-duyet/PHIEU_U3_CAMERA_VINFAST_V23_DA_DUYET_20261205.pdf" target="_blank" rel="noopener">Xem phiếu duyệt</a></p></div></aside>
+<aside id="internal-check" class="icChk" hidden aria-label="Kiểm tra nội bộ (chỉ preview)"><div class="vf-wrap"><b>Kiểm tra nội bộ — chỉ hiện trên preview, xoá khi lên production</b><p>Kiểm duyệt kỹ thuật: Nguyễn Quang Đạo (lastReviewed 05/12/2026).</p><p>Hồ sơ: <a href="phieu-duyet/PHIEU_U3_CAMERA_VINFAST_V23_DA_DUYET_20261205.pdf" target="_blank" rel="noopener">Phiếu duyệt U3 V2.3 (PDF)</a></p><p class="icU3"><b>Nghiệm thu U3 V2.3 (05/12/2026): PASS – ĐÃ DUYỆT</b> · Nguyễn Quang Đạo – Kỹ thuật · Ngọc Trân – SEO · <a href="phieu-duyet/PHIEU_U3_CAMERA_VINFAST_V23_DA_DUYET_20261205.pdf" target="_blank" rel="noopener">Xem phiếu duyệt</a></p><p class="icU3"><b>Tái kiểm Codex 07/12: 9,35/10 (từ 8,50).</b> Đã sửa: câu hướng dẫn + mở nhóm xe khi dòng xe chưa có ca; Service schema thêm url, @id và liên kết Organization Auto365. Chờ IT: route production /camera-hanh-trinh/vinfast (404), canonical/sitemap/link hub, ảnh og:image trên host auto365.vn, thử lead UAT 2 form, bỏ noindex (xem HANDOFF).</p></div></aside>
 <script id="internal-check-js">(function(){if(/(pages.dev|github.io)$|^(localhost|127.0.0.1)$/.test(location.hostname)){var x=document.getElementById("internal-check");if(x)x.hidden=false}})();</script>
 <!-- /INTERNAL-REVIEW-ONLY -->
 <footer class="vf-foot"><div class="vf-wrap"><b>Auto365 – thuộc 365Group</b> · Hotline camera <a href="tel:0365365911">0365 365 911</a> · <a href="https://auto365.vn/camera-hanh-trinh">Tất cả camera hành trình</a></div></footer>
 <nav class="vf-float" aria-label="Liên hệ nhanh"><a href="tel:0365365911">☎ Gọi ngay</a><a href="https://zalo.me/0365365911" target="_blank" rel="noopener">Zalo</a></nav>
 
 <script>
-var VF_MG=${JSON.stringify(MG)},VF_CASES=${JSON.stringify(C.map(c=>[c[0],c[2],c[3]]))},VF_IMG=${JSON.stringify(Object.fromEntries(MODELS.map(m=>[m[1],m[2]])))},VF_PR=${JSON.stringify(PV.map(x=>[x[0],x[1],x[2],T+x[3]]))};
+var VF_GC=${JSON.stringify(Object.fromEntries(GR.map(g=>[g[0],g[3]])))},VF_MG=${JSON.stringify(MG)},VF_CASES=${JSON.stringify(C.map(c=>[c[0],c[2],c[3]]))},VF_IMG=${JSON.stringify(Object.fromEntries(MODELS.map(m=>[m[1],m[2]])))},VF_PR=${JSON.stringify(PV.map(x=>[x[0],x[1],x[2],T+x[3]]))};
 (function(){
 var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
 var car=$('#f-car'),cases=$$('#vf-cases .vf-case'),chips=$$('#vf-chips button'),empty=$('#vf-cx-empty');
 var cxAll=false,cxMore=$('#vf-cx-more');function cxCap(){return innerWidth<=900?99:8}
-function filterCases(k){chips.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v===k)});var n=0,cap=cxCap();cases.forEach(function(c){var on=!k||c.dataset.m===k;if(on)n++;c.hidden=!on||(!cxAll&&n>cap)});empty.hidden=n>0;cxMore.hidden=cxAll||n<=cap;cxMore.textContent='Xem thêm '+(n-cap)+' ca thực tế ↓';cxMore.dataset.k=k||''}
+function filterCases(k){chips.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v===k)});var n=0,cap=cxCap();cases.forEach(function(c){var on=!k||c.dataset.m===k;if(on)n++;c.hidden=!on||(!cxAll&&n>cap)});empty.hidden=n>0;var hh=$('#vf-cx-hint');if(hh){var gg=VF_GC[VF_MG[k]];hh.textContent=gg?'Điểm kỹ thuật viên kiểm tra theo nhóm xe: '+gg:''}if(n===0){var gw=$('#vf-gdw');if(gw)gw.open=true}cxMore.hidden=cxAll||n<=cap;cxMore.textContent='Xem thêm '+(n-cap)+' ca thực tế ↓';cxMore.dataset.k=k||''}
 chips.forEach(function(b){b.addEventListener('click',function(){cxAll=false;filterCases(b.dataset.v)})});
 cxMore.addEventListener('click',function(){cxAll=true;filterCases(cxMore.dataset.k)});
 $('#vf-cx-reset').addEventListener('click',function(){filterCases('')});
@@ -335,7 +335,7 @@ function selCar(k,name){
   if(cams.length)h+='<h3>Camera đã lắp trên xe này</h3>'+cams.map(function(p){return '<a class="vf-sel__pr" href="https://auto365.vn/'+p[2]+'" target="_blank" rel="noopener"><img src="'+p[3]+'" alt="" width="48" height="48" loading="lazy"><span>'+p[0]+'</span><strong>'+p[1]+'đ</strong></a>'}).join('');
   h+='<h3>'+cs.length+' ca thực tế tại Auto365</h3><ul>'+cs.slice(0,2).map(function(c){return '<li><a href="https://auto365.vn/'+c[2]+'" target="_blank" rel="noopener">'+name+' lắp '+c[1]+' →</a></li>'}).join('')+'</ul>'+(cs.length>2?'<a class="vf-sel__a" href="#xe-thuc-te">Xem tất cả '+cs.length+' ca ↓</a>':'');
   h+='<p class="vf-sel__note">Giá thiết bị niêm yết trên auto365.vn; công lắp và phụ kiện báo theo xe.</p>';
- } else h+='<p>Chưa có ca công khai trên dòng xe này. Gửi thông tin bên dưới, kỹ thuật viên kiểm tra vị trí gương, đường đi dây và nguồn trên xe rồi tư vấn mẫu phù hợp.</p>';
+ } else h+=(VF_GC[VF_MG[k]]?'<p><strong>Điểm kiểm tra theo nhóm xe:</strong> '+VF_GC[VF_MG[k]]+' <a href="#theo-dong-xe" onclick="document.getElementById(\\'vf-gdw\\').open=true">Xem nhóm xe ↓</a></p>':'')+'<p>Chưa có ca công khai trên dòng xe này. Gửi thông tin bên dưới, kỹ thuật viên kiểm tra vị trí gương, đường đi dây và nguồn trên xe rồi tư vấn mẫu phù hợp.</p>';
  var e=$('#vf-sel');if(e)e.innerHTML=h}
 selCar('VF8','VF 8');
 $$('.vf-vid').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title=b.textContent.replace('▶','').trim();f.className='vf-vid vf-vid--on';f.style.cssText='width:100%;aspect-ratio:16/9;border:0;border-radius:12px';b.replaceWith(f)})});

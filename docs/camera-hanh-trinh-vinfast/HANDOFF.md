@@ -76,3 +76,21 @@ Xoá khối "Phiếu duyệt nội bộ" dưới chân bài (đoạn giữa comm
 ## Khối Kiểm tra nội bộ (chỉ preview)
 
 Cuối trang, ngay trên footer, có khối `#internal-check` (nền vàng nhạt, comment `INTERNAL-REVIEW-ONLY`) ghi kiểm duyệt kỹ thuật + nghiệm thu U3 V2.3 05/12/2026 và link `phieu-duyet/PHIEU_U3_CAMERA_VINFAST_V23_DA_DUYET_20261205.pdf`. Khối chỉ hiện khi hostname là `pages.dev`, `github.io`, `localhost`, `127.0.0.1`; ẩn trên auto365.vn. **Phải xoá khối này (cả `<style>`, `<aside>`, `<script id="internal-check-js">`) trong `build-cam-vf.js` khi lên production**, cùng thư mục `phieu-duyet/`. Khi đổi revision trang thì cập nhật lại trạng thái trong khối, không ký thay ai.
+
+## Tái kiểm Codex 07/12/2026 (9,35/10, từ 8,50)
+
+**Đã sửa trên preview (dateModified 07/12):**
+- Trạng thái dòng xe chưa có ca (VF 7…): ô "Xe đang chọn" và dòng "Chưa có ca đã đăng" nay hiện câu "Điểm kiểm tra theo nhóm xe" (nguyên văn nhóm đã duyệt 05/12, lấy từ `GR`), link mở sẵn khối "Chọn camera theo nhóm xe".
+- `Service` schema: thêm `@id`, `url`, `mainEntityOfPage`; `provider` có `@id` = `https://auto365.vn/#organization` (entity Auto365 dùng chung trên các trang khác); `publisher` WebPage cũng có `@id`.
+- `og:url` đã là `https://auto365.vn/camera-hanh-trinh/vinfast` (giữ nguyên).
+- Đối chiếu: link EC Van × R440 trên auto365.vn trả 200, bài ghi R440; giá R440 3.990.000đ khớp trang SKU.
+- Khối Duyệt nội bộ: giữ "PASS – ĐÃ DUYỆT", thêm dòng Tái kiểm Codex 07/12.
+
+**Tin yêu cầu IT/SEO (không làm trong repo):**
+1. P0: tạo route `https://auto365.vn/camera-hanh-trinh/vinfast` trả 200 (đang 404 và redirect về trang chủ); đồng bộ canonical, breadcrumb, `og:url`, `WebPage.url`, sitemap, link từ hub camera/case; bỏ `noindex,nofollow`.
+2. P1: phục vụ `og:image` trên host auto365.vn (hiện host preview); sau đó đổi trong script rồi build.
+3. P1: thử lead UAT cho 2 form (`camera_vinfast`, `camera_vinfast_popup`): lưu model xe, loại camera, khu vực; event thành công ứng với hồ sơ đã lưu.
+
+**Câu hỏi owner / chưa xác minh được:**
+- Ảnh Offer trong `OfferCatalog` và hai ca VF 3/VF 8 → hub cha: chưa tự kiểm hết link ngược từ bài auto365.vn về hub (hub chưa có route production), chờ IT khi route lên.
+- Chưa sửa câu chữ nhóm xe, giá, bảo hành (không có căn cứ mới).
