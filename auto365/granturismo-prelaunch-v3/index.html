@@ -1922,7 +1922,7 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
         <!-- Technical Roll Metadata -->
         <div class="grid grid-cols-2 gap-x-3 gap-y-1 text-[10px] text-[#121212] border-b border-[#121212]/25 pb-2.5">
           <div>ROLL: <strong>1.52m × 15m</strong></div>
-          <div>THICKNESS: <strong id="label-sku-mil">8.5 mil</strong></div>
+          <div>THICKNESS: <strong id="label-sku-mil">Theo TDS</strong></div>
           <div>ADHESIVE: <strong>Acrylic PSA</strong></div>
           <div>LOT: <strong id="label-sku-lot">GT2703-U85</strong></div>
         </div>
@@ -2273,7 +2273,7 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
         finishLabel: 'Entry-Premium Clear Gloss',
         waterBadge: 'Tự phục hồi xước dăm bằng nhiệt',
         topcoat: 'Elastomer Topcoat phục hồi nhiệt ổn định',
-        core: 'Aliphatic TPU trong suốt kháng ố vàng',
+        core: 'Lõi TPU (thông số theo TDS)',
         coreMil: '~5.8 mil',
         psa: 'Keo Acrylic PSA định vị linh hoạt',
         psaMil: '~1.2 mil',
@@ -2294,7 +2294,7 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
         finishLabel: 'Hydrophobic Wet-Look Gloss',
         waterBadge: 'Kháng nước lá sen Hydrophobic',
         topcoat: 'Phủ tự phục hồi nhiệt nhanh & kháng nước lá sen',
-        core: 'High-Clarity Aliphatic TPU độ trong quang học cao',
+        core: 'Lõi TPU (thông số theo TDS)',
         coreMil: '~6.7 mil',
         psa: 'Keo Acrylic PSA ổn định mép gấp, an toàn sơn zin',
         psaMil: '~1.3 mil',
@@ -2315,7 +2315,7 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
         finishLabel: 'High-Depth Ceramic Gloss',
         waterBadge: 'Màng dày 10 mil',
         topcoat: 'Topcoat mật độ liên kết chéo cao kháng hóa chất',
-        core: 'High-Density Aliphatic TPU chịu va đập đường trường',
+        core: 'Lõi TPU (thông số theo TDS)',
         coreMil: '~8.1 mil',
         psa: 'Keo Acrylic PSA bám giữ mép bo tăng cường',
         psaMil: '~1.4 mil',
@@ -2336,7 +2336,7 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
         finishLabel: 'Ultra-Thick Armor Gloss',
         waterBadge: 'Giáp 12.0 mil · Sấy khóa mép chuyên sâu',
         topcoat: 'Dual-Crosslink Topcoat chống trầy & kháng bẩn',
-        core: 'Soft-Grade Aliphatic TPU siêu dẻo giảm lực hồi màng',
+        core: 'Lõi TPU (thông số theo TDS)',
         coreMil: '~9.9 mil',
         psa: 'Keo Acrylic PSA dày tăng cường khóa góc bo hẹp',
         psaMil: '~1.5 mil',
@@ -2617,15 +2617,15 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
         status: 'HỒ SƠ MÔ PHỎNG · PPF TOÀN THÂN',
         vehicle: 'Mercedes-Benz GLC 300 4MATIC · Biển số/VIN: 51K-XXX.01 (W1N254...)',
         zones: 'Phủ toàn thân ngoại thất (Cắt rập Pre-cut CNC · Gập mép khóa nhiệt)',
-        skuAndLot: 'GT-ULTRA 85 (8.5 mil) · Số Lot cuộn: LOT-DE2701-U85-04',
+        skuAndLot: 'Mã PPF mô phỏng (tên mã, độ dày chốt theo TDS) · Lot mẫu: LOT-DEMO-04',
         masterTech: 'Mẫu biên bản kiểm tra bề mặt, đường mép và vùng cảm biến',
         day7Check: 'Mục tái kiểm mẫu: mép cản, hõm tay nắm và dấu ẩm còn lại'
       },
       'GT120-DEMO-911': {
         status: 'HỒ SƠ MÔ PHỎNG · PPF CỤM ĐẦU',
         vehicle: 'Porsche 911 Carrera Coupé · Biển số/VIN: 51K-XXX.11 (WP0ZZZ99...)',
-        zones: 'Cụm đầu xe Autobahn Front Pack (GT-EXTREME 120) + Thân sau (GT-ULTRA 85)',
-        skuAndLot: 'GT-EXTREME 120 (12.0 mil) · Số Lot cuộn: LOT-DE2701-X120-02',
+        zones: 'Cụm đầu xe + thân sau (cấu hình mô phỏng)',
+        skuAndLot: 'Mã PPF mô phỏng (tên mã, độ dày chốt theo TDS) · Lot mẫu: LOT-DEMO-02',
         masterTech: 'Mẫu ghi nhận hạng mục cần rà soát theo tài liệu kỹ thuật',
         day7Check: 'Mục lịch hẹn tái kiểm trong hồ sơ mẫu'
       }
@@ -2716,8 +2716,8 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
       const sku = PPF_SKUS.find((s) => s.id === skuId);
       if (!sku) return;
       document.getElementById('label-sku-code').textContent = sku.code;
-      document.getElementById('label-sku-sub').textContent = `${sku.mil.toUpperCase()} · ${sku.finishLabel.toUpperCase()}`;
-      document.getElementById('label-sku-mil').textContent = sku.mil;
+      document.getElementById('label-sku-sub').textContent = `CẤU HÌNH DỰ KIẾN · ${sku.finishLabel.toUpperCase()}`;
+      document.getElementById('label-sku-mil').textContent = 'Theo TDS';
       document.getElementById('label-sku-lot').textContent = sku.lotCode;
     }
 
@@ -2751,7 +2751,7 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
       } else {
         entityLabel.innerHTML = 'Tên Trung tâm / Xưởng Detailing <span class="text-gtTitanium">*</span>';
         entityInput.placeholder = 'VD: Prestige Detailing Center (2 khoang sạch)';
-        interestInput.value = 'Đăng ký nhận Sample Kit 5 mã PPF & Chính sách Đại lý B2B';
+        interestInput.value = 'Xem thử: Sample Kit PPF & chính sách đại lý B2B (mô phỏng)';
         submitBtn.textContent = 'Xem kết quả mẫu B2B';
       }
 
