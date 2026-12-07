@@ -5,7 +5,7 @@
   - Quan hệ VOLTRONIC GmbH-Gruppe (Đức), chứng nhận Nice 17/37
   - Pháp nhân, MST, địa chỉ (dòng pháp lý footer đang ẩn)
   - Lộ trình/danh sách đại lý ủy quyền, chương trình đại lý
-  - Form nhận thông báo / đăng ký đại lý (chưa nối backend)
+  - Form đã nối POST /api/leads (07/12) — chỉ chạy khi trang được host trên domain có /api/leads (auto365.vn); trên pages.dev sẽ báo lỗi gửi
   - Video giới thiệu (ghép từ ảnh, tạm)
   Go-live: gỡ comment này + dòng "Bản xem trước nội bộ" ở footer, đổi canonical/og sang granturismo.vn, gỡ noindex.
 -->
@@ -1078,7 +1078,7 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
       </nav>
       <div class="mt-4 pt-3 border-t border-gtBorder flex flex-wrap gap-2.5">
         <button type="button" onclick="closeMobileMenu(); openLeadModal('b2b');" class="flex-1 py-2.5 px-4 rounded-lg bg-gtElevated border border-gtBorder text-xs font-medium text-white">
-          Xem thử form đại lý (Sample Kit)
+          Nhận Sample Kit đại lý
         </button>
       </div>
     </div>
@@ -1518,7 +1518,7 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
             <p class="gt-join-title">Đưa chuẩn GRANTURISMO về xưởng của bạn.</p>
             <p class="gt-join-sub">Chương trình Đại lý Ủy quyền dành cho xưởng dán phim, PPF và detailing: đào tạo kỹ thuật bài bản, bộ mẫu B2B Sample Kit và E-Warranty truy xuất theo lô cho từng chiếc xe bàn giao.</p>
           </div>
-          <button type="button" onclick="openLeadModal('b2b')" class="gt-join-btn inline-flex items-center justify-center px-6 py-3 rounded-lg bg-white hover:bg-gtSilver text-[#121212] font-semibold text-sm transition-colors">Sắp mở đăng ký · Xem thử →</button>
+          <button type="button" onclick="openLeadModal('b2b')" class="gt-join-btn inline-flex items-center justify-center px-6 py-3 rounded-lg bg-white hover:bg-gtSilver text-[#121212] font-semibold text-sm transition-colors">Đăng ký đối tác →</button>
         </div>
       </div>
     </aside>
@@ -1567,10 +1567,10 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
 
             <div class="mt-7 pt-5 border-t border-gtBorder flex flex-col sm:flex-row lg:flex-col xl:flex-row gap-3">
               <button type="button" onclick="openLeadModal('owner')" class="flex-1 py-3 px-4 rounded-lg bg-white hover:bg-gtSilver text-[#121212] text-xs font-semibold transition-colors text-center">
-                Xem thử form nhận thông báo (Chủ xe)
+                Nhận thông báo ra mắt (Chủ xe)
               </button>
               <button type="button" onclick="openLeadModal('b2b')" class="flex-1 py-3 px-4 rounded-lg bg-gtElevated hover:bg-[#272A2E] border border-gtBorder hover:border-gtTitanium text-white text-xs font-medium transition-colors text-center">
-                Xem thử form Sample Kit (B2B)
+                Nhận Sample Kit (B2B)
               </button>
             </div>
           </article>
@@ -1718,8 +1718,8 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
           </div>
         </div>
         <div class="gt-dealer-cta">
-          <button type="button" onclick="openLeadModal('owner')" class="inline-flex items-center justify-center px-6 py-3.5 rounded-lg bg-white hover:bg-gtSilver text-[#121212] font-semibold text-sm transition-colors">Xem thử form nhận thông báo</button>
-          <button type="button" onclick="openLeadModal('b2b')" class="inline-flex items-center justify-center px-6 py-3.5 rounded-lg bg-gtSurface/90 hover:bg-gtElevated text-white border border-gtBorder hover:border-gtTitanium font-medium text-sm transition-colors">Xem thử form đăng ký đại lý</button>
+          <button type="button" onclick="openLeadModal('owner')" class="inline-flex items-center justify-center px-6 py-3.5 rounded-lg bg-white hover:bg-gtSilver text-[#121212] font-semibold text-sm transition-colors">Nhận thông báo ra mắt</button>
+          <button type="button" onclick="openLeadModal('b2b')" class="inline-flex items-center justify-center px-6 py-3.5 rounded-lg bg-gtSurface/90 hover:bg-gtElevated text-white border border-gtBorder hover:border-gtTitanium font-medium text-sm transition-colors">Đăng ký đối tác đại lý</button>
         </div>
       </div>
     </section>
@@ -1965,7 +1965,7 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
             GRANTURISMO AUTOFILM VIETNAM
           </span>
           <h2 id="lead-modal-title" class="text-xl sm:text-2xl font-bold text-white mt-1">
-            Xem thử biểu mẫu tư vấn
+            Nhận tư vấn &amp; thông báo ra mắt
           </h2>
         </div>
         <button type="button" onclick="closeDialog('lead-modal')" class="p-2 rounded-lg bg-gtElevated hover:bg-[#2A2D32] text-white border border-gtBorder" aria-label="Đóng biểu mẫu">
@@ -1993,11 +1993,12 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
         </button>
       </div>
 
-      <p class="gt-demo-hint">Dùng thông tin mẫu để xem trước quy trình tư vấn. Kết quả chỉ hiển thị trong phiên xem này.</p>
+      <p class="gt-demo-hint">Thông tin được gửi tới bộ phận tư vấn Auto365 để liên hệ khi GRANTURISMO mở bán hoặc mở chương trình đối tác.</p>
 
       <!-- Lead Capture Form -->
-      <form id="lead-capture-form" novalidate class="mt-5 space-y-4">
+      <form id="lead-capture-form" novalidate method="post" action="/api/leads" class="mt-5 space-y-4">
         <input type="hidden" id="lead-audience-type" name="audienceType" value="owner">
+        <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
@@ -2082,7 +2083,7 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
               class="mt-0.5 w-4 h-4 rounded accent-white shrink-0"
             >
             <span class="text-xs text-gtMuted leading-relaxed">
-              Tôi xác nhận đang dùng thông tin mẫu để thử biểu mẫu.
+              Tôi đồng ý để Auto365 liên hệ tư vấn theo <a href="https://auto365.vn/chinh-sach-bao-mat-tai-auto365" target="_blank" rel="noopener noreferrer" class="underline text-gtSilver">Chính sách bảo mật</a>.
             </span>
           </label>
         </div>
@@ -2095,7 +2096,7 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
             Hủy
           </button>
           <button type="submit" id="lead-submit-btn" class="px-6 py-2.5 rounded-lg bg-white hover:bg-gtSilver text-[#121212] text-xs sm:text-sm font-semibold transition-colors">
-            Xem kết quả mẫu
+            Gửi thông tin
           </button>
         </div>
       </form>
@@ -2104,9 +2105,9 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
       <div id="lead-success-state" hidden class="mt-6 p-5 rounded-xl bg-[#121212] border border-gtTitanium space-y-3">
         <div class="flex items-center justify-between">
           <span class="font-mono text-xs uppercase tracking-wider text-white font-semibold">
-            ĐÃ HOÀN TẤT XEM THỬ
+            ĐÃ GỬI THÔNG TIN
           </span>
-          <span id="lead-ref-code" class="font-mono text-xs text-gtTitanium">REF: GT-2027</span>
+          
         </div>
         <p id="lead-success-desc" class="text-sm text-gtSilver leading-relaxed"></p>
         <div class="pt-2">
@@ -2747,12 +2748,12 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
         if (interestInput.value.includes('Sample Kit')) {
           interestInput.value = 'Tư vấn cấu hình PPF GT-Protect (Đợt mở bán 03/2027)';
         }
-        submitBtn.textContent = 'Xem kết quả mẫu';
+        submitBtn.textContent = 'Gửi thông tin';
       } else {
         entityLabel.innerHTML = 'Tên Trung tâm / Xưởng Detailing <span class="text-gtTitanium">*</span>';
         entityInput.placeholder = 'VD: Prestige Detailing Center (2 khoang sạch)';
-        interestInput.value = 'Xem thử: Sample Kit PPF & chính sách đại lý B2B (mô phỏng)';
-        submitBtn.textContent = 'Xem kết quả mẫu B2B';
+        interestInput.value = 'Sample Kit PPF & chính sách đại lý B2B';
+        submitBtn.textContent = 'Gửi đăng ký đối tác';
       }
 
       document.getElementById('lead-error-msg').hidden = true;
@@ -2777,35 +2778,74 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
       }
     }
 
-    document.getElementById('lead-capture-form').addEventListener('submit', (e) => {
+    document.getElementById('lead-capture-form').addEventListener('submit', async (e) => {
       e.preventDefault();
+      const form = e.currentTarget;
+      if (form.elements.website && form.elements.website.value) return;
       const name = document.getElementById('lead-name').value.trim();
       const phone = document.getElementById('lead-phone').value.trim();
       const entity = document.getElementById('lead-entity').value.trim();
       const consent = document.getElementById('lead-pdpa-consent').checked;
       const errEl = document.getElementById('lead-error-msg');
+      const submitBtn = document.getElementById('lead-submit-btn');
 
       if (!name || !phone || !entity) {
         errEl.textContent = 'Vui lòng điền đầy đủ Họ tên, Số điện thoại và Thông tin dòng xe / Tên xưởng.';
         errEl.hidden = false;
         return;
       }
-
+      if (!/^(\+?84|0)\d{8,10}$/.test(phone.replace(/[\s.-]/g, ''))) {
+        errEl.textContent = 'Số điện thoại chưa đúng định dạng, vui lòng kiểm tra lại.';
+        errEl.hidden = false;
+        return;
+      }
       if (!consent) {
-        errEl.textContent = 'Vui lòng xác nhận đang dùng thông tin mẫu.';
+        errEl.textContent = 'Vui lòng đồng ý để Auto365 liên hệ tư vấn.';
         errEl.hidden = false;
         return;
       }
 
       errEl.hidden = true;
       const audience = document.getElementById('lead-audience-type').value;
-      const refNum = 'DEMO-GT-' + (audience === 'b2b' ? 'B2B-' : 'CAR-') + Math.floor(1000 + Math.random() * 9000);
+      const params = new URLSearchParams(window.location.search);
+      const fd = new FormData();
+      fd.append('fullname', name);
+      fd.append('phone', phone);
+      fd.append('service', audience === 'b2b' ? 'GRANTURISMO – Đối tác đại lý / Sample Kit' : 'GRANTURISMO – Tư vấn & thông báo ra mắt');
+      fd.append('source_page', 'GRANTURISMO AutoFilm pre-launch');
+      fd.append('source_url', window.location.href);
+      fd.append('referrer', document.referrer || '');
+      ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'].forEach(k => fd.append(k, params.get(k) || ''));
+      fd.append('customer_type', audience === 'b2b' ? 'b2b' : 'owner');
+      fd.append(audience === 'b2b' ? 'company' : 'car_model', entity);
+      fd.append('city', document.getElementById('lead-region').value || '');
+      fd.append('note', document.getElementById('lead-interest').value || '');
+      fd.append('consent', '1');
 
-      document.getElementById('lead-ref-code').textContent = refNum;
+      const label = submitBtn.textContent;
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Đang gửi...';
+      let ok = false, message = '';
+      try {
+        const response = await fetch('/api/leads', { method: 'POST', body: fd });
+        const result = await response.json().catch(() => ({}));
+        ok = response.ok && result.success === true;
+        message = result.message || '';
+      } catch (error) {
+        console.error('Lead submit error:', error);
+      }
+      submitBtn.disabled = false;
+      submitBtn.textContent = label;
+
+      if (!ok) {
+        errEl.textContent = (message || 'Chưa gửi được thông tin.') + ' Thông tin bạn nhập vẫn được giữ, vui lòng bấm gửi lại sau ít phút.';
+        errEl.hidden = false;
+        return;
+      }
+
       document.getElementById('lead-success-desc').textContent = audience === 'b2b'
-        ? 'Dữ liệu mẫu đã qua bước kiểm tra. Mã thử dùng để minh họa luồng đăng ký đối tác.'
-        : 'Dữ liệu mẫu đã qua bước kiểm tra. Mã thử dùng để minh họa luồng tư vấn theo xe.';
-
+        ? 'Auto365 đã nhận thông tin đối tác. Bộ phận phát triển đại lý sẽ liên hệ khi chương trình Sample Kit mở.'
+        : 'Auto365 đã nhận thông tin. Bộ phận tư vấn sẽ liên hệ khi GRANTURISMO mở bán tại khu vực của bạn.';
       document.getElementById('lead-capture-form').hidden = true;
       document.getElementById('lead-success-state').hidden = false;
     });
