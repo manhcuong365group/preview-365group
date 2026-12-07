@@ -91,6 +91,6 @@
 - Chờ IT: URL production 404, canonical/og:url/sitemap, /api/leads + generate_lead, OG ảnh host chính, bỏ khối nội bộ.
 
 
-## Bỏ AX X Series (07/12/2026)
+## Rà AX X Series (07/12/2026)
 
-- [ppf] Owner chốt 07/12/2026: bỏ hẳn AX X Series (Ver 2) khỏi /ppf-o-to-hcm vì chưa có hạn bảo hành. Đã gỡ: thẻ tab AX, cột bảng giá từng vị trí, mục CAT (JS), FAQ HTML + JSON-LD "giá bao nhiêu" (FAQ còn 9, đồng bộ), câu nội dung giá/bảo hành nhắc K Series Ver 2, ghi chú nội bộ. Mục hỏi owner (1) về hạn bảo hành đã đóng. Không đổi giá khác. dateModified/Cập nhật = 07/12/2026; JSON-LD parse OK; Puppeteer scrollWidth 1280/375 đạt.
+- [ppf] Đã rà /ppf-o-to-hcm ngày 07/12/2026 theo chốt của owner (bỏ AX X Series Ver 2): trang không còn X Series. AX PPF K Series Ver 2 (26.900.000đ toàn xe) là sản phẩm khác, giữ nguyên (thẻ, cột bảng giá từng vị trí, CAT, FAQ HTML + JSON-LD, câu giá và bảo hành). Không đổi giá. JSON-LD parse OK; Puppeteer scrollWidth 1280/375 đạt.
