@@ -80,3 +80,24 @@ Owner chốt GIỮ tiêu đề **"Top bi gầm ô tô dưới 5 triệu đồng 
 
 ## Duyệt (05/12/2026)
 Owner xác nhận 05/12/2026: anh Nguyễn Quang Đạo (Kỹ thuật) đã ký duyệt bài, phiếu tái kiểm 12/12 PASS, SHA 071ff360. Khối "Kiểm tra nội bộ" ghi PASS – ĐÃ DUYỆT. JSON-LD không có reviewedBy/lastReviewed nên không thêm schema. PDF phiếu không điền chữ ký, không sửa.
+
+## Tái kiểm Codex 07/12/2026 (phiếu 8,95/10, chưa qua) — đã sửa
+Nguồn phiếu: `Top_Bi_Gam_5_Trieu_20261207.md`. Đã mở và đối chiếu lại trang SKU công khai auto365.vn trước khi sửa. Phiếu PDF 05/12 giữ nguyên.
+- **P0 X3 Ultra:** SKU ghi "3 phiên bản nhiệt màu" (3000K/4300K/5500K), ca thật ghi từng bản 4300K/5500K → thẻ đổi thành "Chọn phiên bản 3000K / 4300K / 5500K", tag "3 phiên bản nhiệt màu". **Thay chốt cũ "Đổi 3 nhiệt màu" của owner 05/12 theo SKU công khai.** Cùng cách cho **F10 Turbo V2** vì SKU cũng ghi "3 phiên bản nhiệt màu" (phiếu chỉ nêu X3 Ultra — owner xác nhận mở rộng). Titan 301, 301 V2, F10 2.0 New, F10 Pro V2: SKU ghi tích hợp/chuyển đổi 3 nhiệt màu nên giữ "Đổi 3 nhiệt màu".
+- **P1 công suất:** nhãn "Công suất Cos / Pha (W/đèn)", giá trị theo SKU (dấu ~ theo SKU): Titan 301 Cos 35 / Pha 40; F10 New 2025 ~45/~55; 301 V2 ~45/~55; F10 2.0 New ~40/~60; F10 Pro V2 ~45/~65; X3 Ultra 45/70; F10 Turbo V2 ~45/~75; GTR G1 Turbo V2 ~45/~75 (SKU "khoảng"). FAQ nâng ngân sách viết lại theo Cos/Pha. Tag Turbo "Pha công bố 75W".
+- **P1 tuyến chọn:** thêm mục 3 bước hốc 2/3 inch → cố định/đổi nhiệt màu → chi phí hoàn thiện; thêm 2 ca thật (nguồn auto365.vn: Honda CR-V 1.5L L 2018 + F10 New 2025 bản 12V, đăng 14/09/2026; Honda BR-V 1.5L 2024 + 301 V2, đăng 09/11/2026). Không ghi giá trong ca.
+- **P1 JSON-LD:** ItemList tách 4 mẫu chính (`#list`) và nhóm 5,5–6 triệu (`#list-nang-cap`); BlogPosting `reviewedBy` Person Nguyễn Quang Đạo (url `/tac-gia/nguyen-quang-dao`), cũng gắn ở WebPage; `author` = Organization Auto365 (không có tên tác giả cá nhân trong phiếu/HANDOFF nên không bịa); BreadcrumbList + breadcrumb HTML có link (Trang chủ / Bi gầm / bài); dateModified 2026-12-07 (không thêm lastReviewed vì nội dung 07/12 chưa được người duyệt xác nhận lại).
+- **SEO Pack:** meta description + og:description và "Trả lời nhanh" theo phiếu. **Title/H1/og:title/headline GIỮ "…đáng mua hiện nay"** (owner chốt 05/12) — phiếu đề xuất "Top 4 bi gầm ô tô dưới 5 triệu – Giá và cách chọn | Auto365" / H1 "Top 4 bi gầm ô tô dưới 5 triệu đồng": xem danh sách hỏi owner.
+- **FAQ:** 5 → 7 câu (thêm "bi gầm 2 inch dưới 5 triệu là mẫu nào?", "X3 Ultra có phiên bản nhiệt màu nào?"; câu địa chỉ đổi thành "tại Hiệp Bình, TP.HCM"); FAQPage JSON-LD sinh từ chính HTML nên khớp từng chữ.
+- **Mobile 375:** lưới thẻ sản phẩm và lưới ca chuyển thành 1 hàng cuộn ngang (trước đó 2 cột xuống dòng).
+- Khối Duyệt nội bộ: thêm dòng "Tái kiểm Codex 07/12".
+
+## Chờ IT (không làm ở preview)
+URL production `https://auto365.vn/top-bi-gam-o-to-duoi-5-trieu` đang giao diện 404 nhưng HTTP 200 (soft 404); canonical tự trỏ, `og:url`, `WebPage.url`, sitemap, link từ hub Bi gầm; bỏ `noindex`; endpoint/lead `/api/leads` (lưu lead + model) khi bật form; AdsBot/OG host chính. Yêu cầu IT: phát hành bài thật tại slug, trả 200 đúng nội dung, đường dẫn không tồn tại trả 404/410; xoá khối `#internal-check`, thư mục `phieu-duyet/`.
+
+## Danh sách hỏi owner
+1. Title/H1: giữ "đáng mua hiện nay" (đã chốt 05/12) hay đổi theo SEO Pack "Top 4 bi gầm ô tô dưới 5 triệu – Giá và cách chọn | Auto365" (bỏ cụm đáng mua)? Nếu giữ cụm, đề xuất "Top 4 bi gầm ô tô dưới 5 triệu đồng đáng mua hiện nay".
+2. Tên tác giả cá nhân của bài (hiện author = Organization Auto365).
+3. Xác nhận mở rộng "Chọn phiên bản nhiệt màu" sang F10 Turbo V2 (theo SKU); anh Đạo xác nhận lại phần sửa 07/12.
+4. Ca thật Honda BR-V 2024 chưa nêu loại pát/giắc; bài GTR đối thủ không đụng tới.
+5. Dấu "~" công suất theo SKU; các SKU không ghi "/đèn" (301 V2, F10 2.0 New, F10 Pro V2, New 2025) — nhãn "W/đèn" theo yêu cầu phiếu, cần Product xác nhận.
