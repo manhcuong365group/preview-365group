@@ -21,5 +21,5 @@ Preview: https://preview-365group.pages.dev/crystalline-cr-blk/v3 · dateModifie
 ## Còn mở – ngoài phạm vi preview
 
 1. **P0 (IT/SEO):** đồng bộ bản live auto365.vn sang V3 (5 mã) – đóng khi IT publish.
-2. **P1 (Vận hành + QA):** xác nhận điểm nhận xe theo từng CTA, pin Maps, chứng từ điểm thi công trước khi gắn địa chỉ vào ca.
+2. ~~P1 (Vận hành)~~ **ĐÃ ĐÓNG:** Auto365 nhận xe dán CR BLK trên toàn hệ thống (90+ chi nhánh, 33 tỉnh thành), không giới hạn 2 điểm TP.HCM; CTA/hotline hẹn tại chi nhánh gần nhất. Trang đã ghi rõ dưới khối địa điểm (07/12).
 3. ~~P1 (Kinh doanh)~~ **ĐÃ ĐÓNG:** Kinh doanh đã xác nhận quy tắc báo giá panorama (= đơn giá 1 kính lái của cấu hình gói; cửa sổ trời nhỏ = 1 kính sườn).
