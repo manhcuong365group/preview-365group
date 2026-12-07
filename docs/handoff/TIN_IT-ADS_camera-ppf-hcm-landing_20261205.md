@@ -60,3 +60,22 @@ Lúc kiểm 04/12, cả hai URL production đều trả 404. Canonical trong fil
 Sau khi IT báo đã đăng, bên em kiểm lại canonical và gửi reviewer chấm lần cuối (S1/S3/U2/U3).
 
 Tài liệu tham chiếu: `docs/handoff/HANDOFF_camera-ppf-hcm-landing_20261205.md`, `docs/camera-hanh-trinh-hcm/Phieu_duyet_camera-hanh-trinh-hcm.md`, `docs/ppf-o-to-hcm/Phieu_duyet_ppf-o-to-hcm.md`.
+
+---
+
+## Bổ sung sau tái kiểm Codex 07/12/2026 (camera 9,25/10, PPF 9,35/10, ngưỡng 9,50, chưa duyệt bật Ads)
+
+**URL đích:** camera https://auto365.vn/camera-hanh-trinh-tphcm · PPF https://auto365.vn/dan-ppf-o-to-tphcm. Ngày 07/12 cả hai vẫn trả giao diện "404 – Không tìm thấy trang". Preview chỉ dùng để duyệt, không deploy production từ phía web.
+
+### P0 theo phiếu
+1. **URL production 404:** xuất bản đúng landing tại 2 URL trên; kiểm 200, H1, CTA đúng dịch vụ; đường dẫn không tồn tại vẫn trả mã lỗi phù hợp.
+2. **Canonical:** canonical, `WebPage.url`, `og:url` (đã thêm trong file, bằng canonical), URL chia sẻ, link điều hướng và final URL của campaign thống nhất một URL; thêm sitemap nếu chạy organic.
+3. **Lead / endpoint:** `POST /api/leads` dùng cùng origin trang. UAT trên host đưa Ads vào: lead lưu đúng model/sản phẩm, loại PPF, xe, phạm vi, khu vực, UTM/GCLID khi có, đồng ý liên hệ. Kiểm thành công, lỗi mạng, gửi lại, trùng. `generate_lead` ghi một lần theo kết quả thật. Xoá lead test sau nghiệm thu.
+4. **AdsBot-Google:** truy cập được 2 URL (robots.txt không chặn, không đăng nhập, không chặn UA/IP, không redirect vòng). Chưa kiểm AdsBot, mobile, lead thật.
+5. **OG host chính:** `og:image` hiện trỏ host GitHub Pages; đưa ảnh về auto365.vn (camera: hinh/everest-a510.webp; PPF: hinh/hero-bmw-530i.webp), mở được công khai.
+6. **noindex:** preview đang `noindex, follow`. Chạy organic thì bỏ noindex và tự canonical; chỉ chạy Ads thì báo lại để thống nhất lựa chọn index.
+7. **Khối "Kiểm tra nội bộ"** (aside#internal-check + script) xoá khỏi template live.
+
+### P1
+- Camera: thẻ sản phẩm hiện đã ghi cấu hình bộ cạnh từng giá (07/12). Production lấy từ danh mục auto365.vn nên cần giữ trường phiên bản (camera trước / trước + sau / kèm bộ nguồn) cùng giá từng phiên bản; ưu tiên tải ảnh hero và gallery trên thiết bị chạy Ads.
+- PPF: bảng giá từng vị trí đã có nhãn VAT trên tiêu đề cột (3M/NKD chưa VAT, AX đã VAT); giữ nguyên khi chuyển sang template live. Hai địa chỉ: điểm nhận xe 4/4/1/7 và 3M Pro Shop & 3M Training Center 4/4/3/3, mỗi địa chỉ một dòng có link Maps; kiểm lại menu, giá, CTA, chỉ đường và hai case đại diện.

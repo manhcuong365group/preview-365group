@@ -145,3 +145,21 @@
 ## Duyệt (05/12/2026)
 
 - Owner xác nhận 05/12/2026: Nguyễn Quang Đạo đã duyệt landing. Khối kiểm tra nội bộ và lastReviewed đổi thành 2026-12-05; điểm Codex và việc IT giữ nguyên.
+
+
+## Tái kiểm Codex 07/12/2026 (9,25/10, ngưỡng 9,50, chưa qua triển khai)
+
+- Phạm vi sửa trên web: cấu hình bộ cạnh từng giá, FAQ, og:url, JSON-LD. Giữ ĐÃ DUYỆT (anh Nguyễn Quang Đạo, lastReviewed 2026-12-05); dateModified/Cập nhật = 07/12/2026.
+- Đối chiếu 14 trang sản phẩm auto365.vn ngày 07/12/2026, thêm dòng cấu hình dưới giá mỗi thẻ:
+  - A210: 1.690.000đ = bản camera trước; A210-1 trước + sau 2.100.000đ.
+  - A510: 2.690.000đ = camera trước; trước + sau 2.990.000đ.
+  - A810 Lite: từ 2.790.000đ = camera trước; trước + sau 3.190.000đ.
+  - A800SE: 3.190.000đ = camera trước; trước + sau 3.590.000đ.
+  - A810S: 4.690.000đ = camera trước (thẻ nằm tab 2 kênh); trước + sau 5.290.000đ.
+  - T400: 3.890.000đ = trước + sau + cabin; kèm bộ nguồn UP06 4.550.000đ.
+  - Một giá: C61 Pro 1 kênh trước; VM350 2 kênh trước + cabin; DDPAI X3 Pro, TS-5K, R440, S500 2 kênh trước + sau; Yuemi Q5 3 kênh trước + cabin + sau.
+  - A800S: trang sản phẩm chỉ ghi "1–2 kênh", không nêu cấu hình của giá 3.600.000đ. Bỏ chữ "(trước + sau)" khỏi tên thẻ, ghi "xác nhận bản khi báo giá". Giá giữ nguyên.
+- Thêm 2 FAQ (A210 đã gồm công chưa; 2 kênh ghi những gì), đổi tiêu đề FAQ địa điểm có "Hiệp Bình". FAQ hiển thị 10 = JSON-LD 10. Thêm og:url = canonical.
+- Kiểm Puppeteer 1280 và 375: scrollWidth 1280 / 375, JSON-LD parse đủ, thẻ camera vẫn cuộn ngang trên mobile.
+- Danh sách hỏi owner: (1) A800S: giá 3.600.000đ ứng với cấu hình nào; (2) A810S 4.690.000đ là bản camera trước nhưng đang ở tab "2 kênh (trước + sau)": giữ, chuyển tab hay hiển thị giá trước + sau; (3) VM350 là trước + cabin: giữ ở tab 2 kênh?
+- Chờ IT: URL production 404, canonical, /api/leads + generate_lead, AdsBot, OG ảnh host chính, noindex, bỏ khối nội bộ (xem docs/handoff/TIN_IT-ADS_camera-ppf-hcm-landing_20261205.md).
