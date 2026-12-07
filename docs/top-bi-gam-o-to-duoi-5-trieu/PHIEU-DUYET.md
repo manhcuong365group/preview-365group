@@ -53,3 +53,6 @@ Owner xác nhận ngày 05/12/2026: anh Nguyễn Quang Đạo đã ký duyệt b
 ## 7. Bản PDF phiếu U3 V2.3 (05/12/2026)
 
 PDF `auto365/top-bi-gam-o-to-duoi-5-trieu/phieu-duyet/PHIEU_U3_TOP_BI_GAM_DUOI_5_TRIEU_V23_DA_DUYET_20261205.pdf` (3 trang, mẫu phiếu U3 Camera VinFast) thay bản PDF tái kiểm cũ. Nội dung: thông tin hồ sơ, đối chiếu dữ liệu build, 12 tiêu chí PASS – ĐÃ ĐÓNG, bàn giao IT production, kết luận PASS – ĐÃ DUYỆT – ĐÃ ĐÓNG PREVIEW. Mục xác nhận ghi Nguyễn Quang Đạo – Kỹ thuật: ĐÃ DUYỆT theo xác nhận của owner ngày 05/12/2026; không chèn ảnh chữ ký. Ngọc Trân – SEO: ĐÃ KIỂM TRA VÀ XÁC NHẬN PASS.
+
+## Duyệt bản sửa 07/12/2026
+Owner xác nhận 07/12/2026: anh Nguyễn Quang Đạo (Kỹ thuật) đã duyệt phần sửa 07/12 (nhiệt màu X3 Ultra/F10 Turbo V2 theo phiên bản SKU, Cos/Pha từng mẫu). Ghi theo lời owner, không chèn chữ ký; PDF phiếu 05/12 giữ nguyên. Tác giả bài: Auto365 (Organization), owner chốt 07/12/2026.

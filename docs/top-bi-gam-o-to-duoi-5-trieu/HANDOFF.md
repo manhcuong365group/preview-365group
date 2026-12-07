@@ -101,3 +101,8 @@ URL production `https://auto365.vn/top-bi-gam-o-to-duoi-5-trieu` đang giao di�
 3. Xác nhận mở rộng "Chọn phiên bản nhiệt màu" sang F10 Turbo V2 (theo SKU); anh Đạo xác nhận lại phần sửa 07/12.
 4. Ca thật Honda BR-V 2024 chưa nêu loại pát/giắc; bài GTR đối thủ không đụng tới.
 5. Dấu "~" công suất theo SKU; các SKU không ghi "/đèn" (301 V2, F10 2.0 New, F10 Pro V2, New 2025) — nhãn "W/đèn" theo yêu cầu phiếu, cần Product xác nhận.
+
+## Owner chốt 07/12/2026
+- **Tác giả bài = Auto365 (Organization)**: hiển thị byline "Tác giả: Auto365" và `BlogPosting.author` trỏ Organization. Đã đóng mục hỏi owner số 2 (tên tác giả cá nhân).
+- **Anh Nguyễn Quang Đạo đã duyệt phần sửa 07/12** (nhiệt màu, Cos/Pha) theo xác nhận của owner: byline kiểm duyệt 07/12/2026, khối Duyệt nội bộ ĐÃ DUYỆT bản sửa 07/12 (không chèn chữ ký), JSON-LD WebPage `lastReviewed` 2026-12-07, dateModified 2026-12-07. Đã đóng mục hỏi owner số 3 (xác nhận F10 Turbo V2 và anh Đạo xác nhận lại).
+- **Còn mở:** số 1 (title/H1 giữ "đáng mua hiện nay" theo chốt 05/12 — chưa có thay đổi), số 4–5 (Product xác nhận lần cuối nhãn W/đèn, ca BR-V); toàn bộ mục chờ IT ở trên.
