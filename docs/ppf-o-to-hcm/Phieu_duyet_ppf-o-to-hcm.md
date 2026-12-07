@@ -89,3 +89,8 @@
 - Kiểm Puppeteer 1280 và 375: scrollWidth 1280 / 375, JSON-LD parse đủ.
 - Danh sách hỏi owner: (1) AX X Series Ver 2: hạn bảo hành để thêm lại thẻ; (2) chốt VAT bảng từng vị trí 3M/NKD trước khi báo giá so AX.
 - Chờ IT: URL production 404, canonical/og:url/sitemap, /api/leads + generate_lead, OG ảnh host chính, bỏ khối nội bộ.
+
+
+## Bỏ AX X Series (07/12/2026)
+
+- [ppf] Owner chốt 07/12/2026: bỏ hẳn AX X Series (Ver 2) khỏi /ppf-o-to-hcm vì chưa có hạn bảo hành. Đã gỡ: thẻ tab AX, cột bảng giá từng vị trí, mục CAT (JS), FAQ HTML + JSON-LD "giá bao nhiêu" (FAQ còn 9, đồng bộ), câu nội dung giá/bảo hành nhắc K Series Ver 2, ghi chú nội bộ. Mục hỏi owner (1) về hạn bảo hành đã đóng. Không đổi giá khác. dateModified/Cập nhật = 07/12/2026; JSON-LD parse OK; Puppeteer scrollWidth 1280/375 đạt.

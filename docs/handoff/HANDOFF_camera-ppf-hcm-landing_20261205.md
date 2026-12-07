@@ -216,3 +216,8 @@ Mục "Xe thực tế" dựng lại từ thư viện https://auto365.vn/tin-tuc/
 ## Ảnh chứng nhận do owner cung cấp (05/12/2026)
 
 - [ppf] Owner cung cấp 3 ảnh chứng nhận 3M ngày 05/12/2026: Distributor Certificate (365 Group – nhà phân phối, công ty liên quan của Auto365), 3M Pro Shop Certificate và Preferred Installer (Auto365 Trụ Sở Chính; ảnh Preferred Installer cũ được thay bằng ảnh này, chú thích theo đúng chữ trên ảnh; ảnh Pro Shop cũ thay bằng bản rõ hơn). Không ghi tên người ký. Trang không có hasCredential nên không đổi schema.
+
+
+## Bỏ AX X Series (07/12/2026)
+
+- [ppf] Owner chốt 07/12/2026: bỏ hẳn AX X Series (Ver 2) khỏi /ppf-o-to-hcm vì chưa có hạn bảo hành. Đã gỡ: thẻ tab AX, cột bảng giá từng vị trí, mục CAT (JS), FAQ HTML + JSON-LD "giá bao nhiêu" (FAQ còn 9, đồng bộ), câu nội dung giá/bảo hành nhắc K Series Ver 2, ghi chú nội bộ. Mục hỏi owner (1) về hạn bảo hành đã đóng. Không đổi giá khác. dateModified/Cập nhật = 07/12/2026; JSON-LD parse OK; Puppeteer scrollWidth 1280/375 đạt.
