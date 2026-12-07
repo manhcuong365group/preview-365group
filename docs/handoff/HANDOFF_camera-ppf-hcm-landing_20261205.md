@@ -221,3 +221,8 @@ Mục "Xe thực tế" dựng lại từ thư viện https://auto365.vn/tin-tuc/
 ## Rà AX X Series (07/12/2026)
 
 - [ppf] Đã rà /ppf-o-to-hcm ngày 07/12/2026 theo chốt của owner (bỏ AX X Series Ver 2): trang không còn X Series. AX PPF K Series Ver 2 (26.900.000đ toàn xe) là sản phẩm khác, giữ nguyên (thẻ, cột bảng giá từng vị trí, CAT, FAQ HTML + JSON-LD, câu giá và bảo hành). Không đổi giá. JSON-LD parse OK; Puppeteer scrollWidth 1280/375 đạt.
+
+
+## Chỉnh danh mục camera (07/12/2026)
+
+- [camera] Owner chốt 07/12/2026: (1) chuyển thẻ 70mai 4K A810S (4.690.000đ, bản camera trước; giữ giá và dòng cấu hình bộ) từ tab 2 kênh sang tab 1 kênh (thẻ + mục CAT trong JS; JSON-LD/FAQ không liệt kê theo kênh nên không đổi); (2) bỏ 70mai A800S (3.600.000đ) và Vietmap VM350 (4.790.000đ) khỏi thẻ, mục CAT; câu FAQ nhắc VM350 viết lại trung tính ("Cấu hình 2 kênh có thể khác nhau theo từng mẫu"), đồng bộ JSON-LD. Không đụng A800SE, A810 Lite hay mẫu khác. Cập nhật 07/12/2026; JSON-LD parse OK; Puppeteer scrollWidth 1280/375 đạt.

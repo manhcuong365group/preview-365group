@@ -163,3 +163,8 @@
 - Kiểm Puppeteer 1280 và 375: scrollWidth 1280 / 375, JSON-LD parse đủ, thẻ camera vẫn cuộn ngang trên mobile.
 - Danh sách hỏi owner: (1) A800S: giá 3.600.000đ ứng với cấu hình nào; (2) A810S 4.690.000đ là bản camera trước nhưng đang ở tab "2 kênh (trước + sau)": giữ, chuyển tab hay hiển thị giá trước + sau; (3) VM350 là trước + cabin: giữ ở tab 2 kênh?
 - Chờ IT: URL production 404, canonical, /api/leads + generate_lead, AdsBot, OG ảnh host chính, noindex, bỏ khối nội bộ (xem docs/handoff/TIN_IT-ADS_camera-ppf-hcm-landing_20261205.md).
+
+
+## Chỉnh danh mục camera (07/12/2026)
+
+- [camera] Owner chốt 07/12/2026: (1) chuyển thẻ 70mai 4K A810S (4.690.000đ, bản camera trước; giữ giá và dòng cấu hình bộ) từ tab 2 kênh sang tab 1 kênh (thẻ + mục CAT trong JS; JSON-LD/FAQ không liệt kê theo kênh nên không đổi); (2) bỏ 70mai A800S (3.600.000đ) và Vietmap VM350 (4.790.000đ) khỏi thẻ, mục CAT; câu FAQ nhắc VM350 viết lại trung tính ("Cấu hình 2 kênh có thể khác nhau theo từng mẫu"), đồng bộ JSON-LD. Không đụng A800SE, A810 Lite hay mẫu khác. Cập nhật 07/12/2026; JSON-LD parse OK; Puppeteer scrollWidth 1280/375 đạt.
