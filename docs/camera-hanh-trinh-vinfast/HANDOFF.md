@@ -94,3 +94,10 @@ Cuối trang, ngay trên footer, có khối `#internal-check` (nền vàng nhạ
 **Câu hỏi owner / chưa xác minh được:**
 - Ảnh Offer trong `OfferCatalog` và hai ca VF 3/VF 8 → hub cha: chưa tự kiểm hết link ngược từ bài auto365.vn về hub (hub chưa có route production), chờ IT khi route lên.
 - Chưa sửa câu chữ nhóm xe, giá, bảo hành (không có căn cứ mới).
+
+## Bổ sung hồ sơ KD-27 (08/12/2026)
+
+- Trang: thêm ma trận dòng xe × mẫu camera × bộ nguồn (`SK`, `mxInst`, `mxSug`, `matrix` trong script); khối "Chọn camera theo nhóm xe" (mở sẵn) và "Chọn camera theo nhu cầu" (cũ `#luu-y`) chuyển lên trước "Xe đã lắp".
+- Phiếu nộp lại: [HO-SO-NOP-LAI-KD-27-20261208.md](HO-SO-NOP-LAI-KD-27-20261208.md), PDF `auto365/camera-hanh-trinh-vinfast/phieu-duyet/HO-SO-NOP-LAI-KD-27-20261208.pdf`, ảnh trong `bang-chung-kd27/`. Phần sửa 08/12 chờ anh Đạo xác nhận.
+- Hỏi owner: mã kit T400 (trang SKU ghi UP03/UP04 và UP03/UP06 lẫn nhau); mã kit cho A810 Lite, TS-2K Lite, R440, M2, Q5 (trang SKU không nêu); SKU A500S dùng slug `camera-hanh-trinh-xiaomi-70mai-a500s`.
+- Chờ IT/SEO: URL thật của trang dòng xe VinFast (hiện mọi thử nghiệm đều 404) để liên kết; route production như mục P0.
