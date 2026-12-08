@@ -3,7 +3,7 @@
 - URL preview: https://preview-365group.pages.dev/camera-hanh-trinh-vinfast/
 - Slug: camera-hanh-trinh-vinfast · Phiếu: KD-27 (Bổ sung hồ sơ V2.3, rà 07/12/2026)
 - Ngày nộp lại: 08/12/2026
-- Phiên bản đã kiểm: commit `f0bae77e28d1f6f8129102335e5248c55c7ddf38` (nhánh preview-365group, trang sinh từ `docs/camera-hanh-trinh-vinfast/build-cam-vf.js`; `dateModified` 2026-12-08)
+- Phiên bản đã kiểm: commit `024f3b310890d40427babb3ea53bd28ee677e9a7` (nhánh preview-365group, trang sinh từ `docs/camera-hanh-trinh-vinfast/build-cam-vf.js`; `dateModified` 2026-12-08)
 - Phạm vi: bản preview, chưa nghiệm thu production
 
 ## Người duyệt
