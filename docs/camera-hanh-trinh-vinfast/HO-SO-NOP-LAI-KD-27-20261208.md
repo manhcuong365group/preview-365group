@@ -5,6 +5,7 @@
 - Ngày nộp lại: 08/12/2026
 - Phiên bản đã kiểm: commit `ba24e26a704eaac8a1221654fd76542bb851d103` (nhánh preview-365group, trang sinh từ `docs/camera-hanh-trinh-vinfast/build-cam-vf.js`; `dateModified` 2026-12-08, lastReviewed 2026-12-08)
 - Sau duyệt: 63235eb6 chỉ đổi hiển thị mục Chọn camera theo nhóm xe sang accordion (theo yêu cầu owner 08/12), không đổi nội dung/dữ liệu.
+- Sau duyệt: aec80a42 gộp ma trận dòng xe × camera × bộ nguồn vào accordion nhóm xe theo yêu cầu owner 08/12 (bỏ bảng ma trận; dòng chú thích bộ nguồn theo mẫu camera đặt trong khối) và đổi mục Chọn camera theo nhóm xe thành accordion cả block (mặc định thu gọn, nút Xem chi tiết / Thu gọn), không đổi dữ liệu.
 - Phạm vi: bản preview, chưa nghiệm thu production
 
 ## Người duyệt

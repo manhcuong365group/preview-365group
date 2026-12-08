@@ -101,7 +101,7 @@ def cam():
       ['Kiểm duyệt kỹ thuật', 'Nguyễn Quang Đạo; lastReviewed: 2026-12-08'],
       ['Revision', 'dateModified: 2026-12-08'],
       ['SHA bản trang', 'ba24e26a704eaac8a1221654fd76542bb851d103'],
-      ['Ghi chú sau duyệt', 'Sau duyệt: 63235eb6 chỉ đổi hiển thị mục Chọn camera theo nhóm xe sang accordion (theo yêu cầu owner 08/12), không đổi nội dung/dữ liệu.']],
+      ['Ghi chú sau duyệt', 'Sau duyệt: 63235eb6 chỉ đổi hiển thị mục Chọn camera theo nhóm xe sang accordion (theo yêu cầu owner 08/12), không đổi nội dung/dữ liệu. aec80a42 gộp ma trận dòng xe × camera × bộ nguồn vào accordion nhóm xe theo yêu cầu owner 08/12 (bỏ bảng ma trận; dòng chú thích bộ nguồn theo mẫu camera đặt trong khối) và đổi mục Chọn camera theo nhóm xe thành accordion cả block (mặc định thu gọn, nút Xem chi tiết / Thu gọn), không đổi dữ liệu.']],
      [['Dòng xe / ca thực tế', '14 dòng xe / 12 ca; VF 3: 5, VF 7: 0, EC Van: 1'],
       ['Ma trận dòng xe × camera × bộ nguồn', '19 hàng: 12 Đã lắp (có link ca và link trang SKU), 7 Gợi ý (chưa có ca); đặt trước danh sách ca'],
       ['Kit nguồn / Parking Mode', 'Chép từ trang SKU auto365.vn; T400 ghi xác nhận theo xe (SKU mâu thuẫn); mọi hàng ghi Parking Mode cần xác nhận theo xe'],
