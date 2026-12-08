@@ -7,7 +7,7 @@
 | Ngày rà | 08/12/2026 |
 | Phạm vi | Bản preview tiền ra mắt, **chưa nghiệm thu production** |
 | Vai trò trang | Trang giới thiệu thương hiệu **trước ra mắt**. Mọi mốc thời gian là **dự kiến**, không phải cam kết |
-| Người xác nhận | Người lập phiếu: ………… · Brand: ………… · Ban Kỹ thuật: ………… (chưa ký) |
+| Người xác nhận | **Nguyễn Ngọc Trân — đã duyệt bản preview ngày 08/12/2026** · Brand: chưa ký · Ban Kỹ thuật: chưa ký |
 
 ## 1. Nội dung và ý định tìm kiếm
 
@@ -66,4 +66,4 @@ Phần sửa trên web đã xong ở bản `29d64a52`. Các mục **chưa đóng
 - chính sách bảo hành;
 - lead UAT.
 
-Không đề nghị kết luận đạt cho tới khi các mục này có bằng chứng.
+Nguyễn Ngọc Trân đã duyệt phần web của bản preview ngày 08/12/2026. Việc duyệt này chưa bao gồm nghiệm thu production: các mục trên vẫn mở cho tới khi có bằng chứng.
