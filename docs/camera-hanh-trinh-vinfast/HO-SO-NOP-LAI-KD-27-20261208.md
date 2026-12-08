@@ -3,7 +3,7 @@
 - URL preview: https://preview-365group.pages.dev/camera-hanh-trinh-vinfast/
 - Slug: camera-hanh-trinh-vinfast · Phiếu: KD-27 (Bổ sung hồ sơ V2.3, rà 07/12/2026)
 - Ngày nộp lại: 08/12/2026
-- Phiên bản đã kiểm: commit `024f3b310890d40427babb3ea53bd28ee677e9a7` (nhánh preview-365group, trang sinh từ `docs/camera-hanh-trinh-vinfast/build-cam-vf.js`; `dateModified` 2026-12-08)
+- Phiên bản đã kiểm: commit `4b707185b76b8f1383017e46df1a8e7e79f6b34e` (nhánh preview-365group, trang sinh từ `docs/camera-hanh-trinh-vinfast/build-cam-vf.js`; `dateModified` 2026-12-08)
 - Phạm vi: bản preview, chưa nghiệm thu production
 
 ## Người duyệt
@@ -12,6 +12,11 @@
 |---|---|
 | Nội dung trang bản 05/12 và 07/12 (kiểm duyệt kỹ thuật) | Đã duyệt theo xác nhận owner: anh Nguyễn Quang Đạo (lastReviewed 05/12/2026) |
 | Phần sửa mới 08/12 (ma trận, đổi thứ tự khối, nhãn Đã lắp / Gợi ý) | Chờ xác nhận của anh Nguyễn Quang Đạo. Không ký thay |
+
+## Cập nhật theo rà soát Codex 08/12
+
+- T400 CHƯA ĐẠT ở bản trước (ô kit ghi UP03/UP04/UP06 trong khi trang SKU mâu thuẫn). Đã sửa: ô T400 ghi "kit nguồn tương thích, xác nhận theo xe", không điền mã. Commit sửa: SHA ở mục Phiên bản đã kiểm.
+- Ảnh bằng chứng 1280/375 đã chụp lại trên bản này.
 
 ## Bảng từng mục trong phiếu KD-27
 
@@ -35,7 +40,7 @@
 | 70mai 4K A810 Lite | /camera-hanh-trinh-70mai-4k-a810-lite | Hardwire Kit 70mai (mua riêng), không nêu mã |
 | Vietmap TS-2K Lite | /camera-hanh-trinh-vietmap-ts-2k-lite | Nguồn trực tiếp phù hợp |
 | 70mai A210 | /camera-hanh-trinh-70mai-a210 | Hardwire Kit 70mai UP03 |
-| 70mai T400 | /camera-hanh-trinh-70mai-t400 | Hardwire Kit tương thích; trang SKU nêu UP03/UP04 ở chỗ này, UP03/UP06 ở chỗ khác |
+| 70mai T400 | /camera-hanh-trinh-70mai-t400 | Không điền mã: ô ghi "xác nhận theo xe" vì trang SKU mâu thuẫn (UP03/UP04 ở đoạn này, UP03/UP06 ở đoạn khác); chờ owner/KD chốt |
 | Vietmap R440 | /camera-hanh-trinh-vietmap-r440 | Mua thêm bộ nguồn trực tiếp |
 | Vietmap SpeedMap M2 | /vietmap-speedmap-m2 | Nguồn trực tiếp (mua thêm) |
 | Yuemi Q5 | /camera-hanh-trinh-yuemi-q5 | Bộ nguồn bảo vệ điện áp |
@@ -59,5 +64,5 @@ Giá thiết bị trên trang không đổi (không có căn cứ mới).
 | Trang dòng xe VinFast trên auto365.vn để liên kết | Không có URL thật (đã thử camera-hanh-trinh/vinfast, camera-hanh-trinh-vinfast, phim-cach-nhiet-o-to/vinfast, bi-gam/vinfast: đều 404). Không đặt link giả. Chờ IT/SEO cho URL |
 | Route production `/camera-hanh-trinh/vinfast` (canonical, og:url, sitemap, bỏ noindex) | Chờ IT: đang 404 |
 | `og:image` host auto365.vn; đối soát 2 form với endpoint production | Chờ IT |
-| Mã kit T400 (UP03/UP04/UP06) và mã kit cho A810 Lite, TS-2K Lite, R440, M2, Q5 | Trang SKU không thống nhất hoặc không nêu: hỏi owner/KD, trang đang ghi chung, không đoán |
+| Mã kit T400 (đã bỏ khỏi ô, ghi xác nhận theo xe, theo rà soát Codex 08/12) và mã kit cho A810 Lite, TS-2K Lite, R440, M2, Q5 | Trang SKU không thống nhất hoặc không nêu: hỏi owner/KD, trang đang ghi chung, không đoán |
 | Chữ ký xác nhận bản 08/12 | Chờ anh Nguyễn Quang Đạo, không ký thay |
