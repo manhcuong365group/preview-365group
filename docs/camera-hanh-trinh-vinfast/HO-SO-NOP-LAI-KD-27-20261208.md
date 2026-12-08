@@ -4,6 +4,7 @@
 - Slug: camera-hanh-trinh-vinfast · Phiếu: KD-27 (Bổ sung hồ sơ V2.3, rà 07/12/2026)
 - Ngày nộp lại: 08/12/2026
 - Phiên bản đã kiểm: commit `ba24e26a704eaac8a1221654fd76542bb851d103` (nhánh preview-365group, trang sinh từ `docs/camera-hanh-trinh-vinfast/build-cam-vf.js`; `dateModified` 2026-12-08, lastReviewed 2026-12-08)
+- Sau duyệt: 63235eb6 chỉ đổi hiển thị mục Chọn camera theo nhóm xe sang accordion (theo yêu cầu owner 08/12), không đổi nội dung/dữ liệu.
 - Phạm vi: bản preview, chưa nghiệm thu production
 
 ## Người duyệt

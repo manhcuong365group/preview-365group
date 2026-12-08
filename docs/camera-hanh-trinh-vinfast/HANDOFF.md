@@ -103,3 +103,5 @@ Cuối trang, ngay trên footer, có khối `#internal-check` (nền vàng nhạ
 - Chờ IT/SEO: URL thật của trang dòng xe VinFast (hiện mọi thử nghiệm đều 404) để liên kết; route production như mục P0.
 - Rà lại Codex 08/12: ô kit T400 trong ma trận đổi thành "xác nhận theo xe", không điền mã UP03/UP04/UP06 vì trang SKU mâu thuẫn (UP03/UP04 ở một đoạn, UP03/UP06 ở đoạn khác). Chờ owner/KD chốt mã trước khi điền lại.
 - 08/12/2026: owner xác nhận anh Nguyễn Quang Đạo đã duyệt phần sửa 08/12. `lastReviewed`/`dateModified` = 2026-12-08; khối Duyệt nội bộ ghi ĐÃ DUYỆT bản 08/12 (link phiếu cũ 05/12 giữ, ghi rõ là bản trước). Phiếu U3 bản 08/12: `auto365/camera-hanh-trinh-vinfast/phieu-duyet/PHIEU_U3_CAMERA_VINFAST_V23_DA_DUYET_20261208.pdf` (không ảnh chữ ký). Vẫn chờ: mã kit T400 (SKU mâu thuẫn), URL trang dòng xe VinFast thật, IT production.
+
+- Sau duyệt: 63235eb6 chỉ đổi hiển thị mục Chọn camera theo nhóm xe sang accordion (theo yêu cầu owner 08/12), không đổi nội dung/dữ liệu.
