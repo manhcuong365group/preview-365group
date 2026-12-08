@@ -97,3 +97,14 @@ Phần web (nội dung, bảng giá, mobile, form mở/đóng, href tel) đã n�
 - Camera: dòng "Giá niêm yết … đối chiếu 08/12/2026" lấy theo ngày cập nhật catalog; cấu hình bộ dưới mỗi giá (camera trước / trước + sau / kèm bộ nguồn).
 - PPF: khối "Gói, phạm vi dán và phụ phí" (bảng giá toàn xe Sedan/SUV/MPV theo hãng + điều kiện bảo hành + phụ phí) và nhãn VAT trên tiêu đề cột bảng từng vị trí.
 - Cả hai: URL production, canonical, `noindex`, sitemap, OG host chính, AdsBot, `/api/leads` + `generate_lead` đúng 1 lần, xoá khối "Kiểm tra nội bộ" — như các mục P0 phía trên.
+
+---
+
+## Chốt của owner 08/12/2026 — noindex và AdsBot (cả 2 trang)
+
+Hai trang là **landing Ads khu vực**. Owner chốt giữ `noindex, follow` trên cả hai. Việc của IT:
+1. Giữ `noindex, follow` khi đăng production; **cho AdsBot-Google truy cập** 2 URL (robots.txt không chặn, không đăng nhập, không chặn UA/IP, không redirect vòng). `noindex` không chặn AdsBot lấy trang để chấm chất lượng landing.
+2. Nếu sau này chạy **organic**, IT bỏ `noindex` (và thêm sitemap); canonical đã trỏ sẵn về URL production.
+3. Mục "Index/noindex" ở P0 phía trên và mục 6 của bổ sung 07/12 được thay bằng chốt này; không cần hỏi lại.
+
+Các chốt khác cùng ngày (không việc IT): giá, bảo hành lấy theo trang SKU công khai auto365.vn, không thêm link ngoài; phụ phí xử lý bề mặt sơn PPF giữ "báo sau khi kiểm xe", không ghi mức.

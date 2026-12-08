@@ -6,8 +6,8 @@ Giao tiếp với user bằng **tiếng Việt**. Repo: `D:\project\preview-365g
 
 | Trang | File | Preview | URL production |
 |---|---|---|---|
-| Camera hành trình TP.HCM | `auto365/camera-hanh-trinh-hcm/index.html` | https://manhcuong365group.github.io/preview-365group/camera-hanh-trinh-hcm/?v=16 | https://auto365.vn/camera-hanh-trinh-tphcm (chưa đăng, 404) |
-| Dán PPF ô tô TP.HCM | `auto365/ppf-o-to-hcm/index.html` | https://manhcuong365group.github.io/preview-365group/ppf-o-to-hcm/?v=12 | https://auto365.vn/dan-ppf-o-to-tphcm (chưa đăng, 404) |
+| Camera hành trình TP.HCM | `auto365/camera-hanh-trinh-hcm/index.html` | https://manhcuong365group.github.io/preview-365group/camera-hanh-trinh-hcm/?v=27 | https://auto365.vn/camera-hanh-trinh-tphcm (chưa đăng, 404) |
+| Dán PPF ô tô TP.HCM | `auto365/ppf-o-to-hcm/index.html` | https://manhcuong365group.github.io/preview-365group/ppf-o-to-hcm/?v=25 | https://auto365.vn/dan-ppf-o-to-tphcm (chưa đăng, 404) |
 
 Phiếu nội bộ (ghi lịch sử từng lần sửa, nối thêm vào cuối file):
 - `docs/camera-hanh-trinh-hcm/Phieu_duyet_camera-hanh-trinh-hcm.md` + PDF U3 04/12
@@ -21,8 +21,8 @@ Trang preview Trụ Sở Chính: `auto365/auto365-tru-so-chinh/index.html` (gi�
 - **Giờ mở cửa:** T2–T7 8:30–18:30, **Chủ nhật nghỉ**. Schema ghi `Mo-Sa 08:30-18:30`. Maps vẫn ghi mở tất cả các ngày: việc của người quản lý Google Business.
 - **Hotline:** số Trụ Sở Chính 0365 365 365 (`AutoRepair.telephone`). Trang camera có thêm `contactPoint` 0365 365 911 là số tư vấn camera; trang PPF dùng 0365 365 365.
 - **Kiểm duyệt:**
-  - Camera: anh Nguyễn Quang Đạo (lastReviewed 2026-12-05; owner xác nhận đã duyệt 05/12/2026).
-  - PPF: anh **Đặng Minh Hoàng** (lastReviewed 2026-12-05; owner xác nhận đã duyệt 05/12/2026). Phiếu PDF ghi anh Đạo là sai, chỉ báo reviewer sửa.
+  - Camera: anh Nguyễn Quang Đạo (lastReviewed 2026-12-08; duyệt 05/12 và duyệt bản sửa 08/12/2026 theo xác nhận của owner, không chữ ký).
+  - PPF: anh **Đặng Minh Hoàng** (lastReviewed 2026-12-05; duyệt 05/12/2026; **bản 08/12 chờ anh Hoàng xác nhận**, chưa ghi đã duyệt). Phiếu PDF ghi anh Đạo là sai, chỉ báo reviewer sửa.
 - **Điểm nhận xe PPF:** Trụ Sở Chính 4/4/1/7, không phải 4/4/3/3 (Training Center).
 - **Chứng nhận Preferred Installer** (20/06/2026) cấp cho đội ngũ kỹ thuật viên 3M Pro Shop, không phải cấp cho cơ sở.
 - **Giá:**
@@ -30,7 +30,7 @@ Trang preview Trụ Sở Chính: `auto365/auto365-tru-so-chinh/index.html` (gi�
   - **AX PPF X Series Ver 2 đã bỏ** khỏi landing (chưa có hạn bảo hành).
   - Bảng giá dán từng vị trí lấy từ bảng giá dán lẻ trên hub auto365.vn/ppf-o-to: 3M/NKD chưa gồm VAT, AX đã gồm VAT.
 - **Camera:** phiên bản kèm camera sau hoặc phụ kiện tùy khách chọn, không chốt theo từng mã; trang đã có câu chung về việc này.
-- **Canonical** đã trỏ về URL production; preview vẫn để `noindex, follow`.
+- **Canonical** đã trỏ về URL production; giữ `noindex, follow` (landing Ads khu vực, owner chốt 08/12; IT cho AdsBot truy cập, chạy organic mới bỏ noindex).
 - Ô Khu vực trong form dùng tên quận/huyện cũ và nhãn nhóm đã ghi "(trước 07/2025)".
 
 ## 3. Trạng thái review
@@ -226,3 +226,12 @@ Mục "Xe thực tế" dựng lại từ thư viện https://auto365.vn/tin-tuc/
 ## Chỉnh danh mục camera (07/12/2026)
 
 - [camera] Owner chốt 07/12/2026: (1) chuyển thẻ 70mai 4K A810S (4.690.000đ, bản camera trước; giữ giá và dòng cấu hình bộ) từ tab 2 kênh sang tab 1 kênh (thẻ + mục CAT trong JS; JSON-LD/FAQ không liệt kê theo kênh nên không đổi); (2) bỏ 70mai A800S (3.600.000đ) và Vietmap VM350 (4.790.000đ) khỏi thẻ, mục CAT; câu FAQ nhắc VM350 viết lại trung tính ("Cấu hình 2 kênh có thể khác nhau theo từng mẫu"), đồng bộ JSON-LD. Không đụng A800SE, A810 Lite hay mẫu khác. Cập nhật 07/12/2026; JSON-LD parse OK; Puppeteer scrollWidth 1280/375 đạt.
+
+
+## Chốt của owner 08/12/2026
+
+- [cả 2] Hai trang là landing Ads khu vực: giữ `noindex, follow`; IT cho AdsBot truy cập; nếu sau này chạy organic thì IT bỏ noindex (đã ghi trong tin IT).
+- [ppf] Phụ phí xử lý bề mặt sơn: giữ "báo phí sau khi kiểm xe", không ghi mức. Bảo hành AX K Series Ver 2 và 3M: giữ theo trang SKU công khai auto365.vn, không thêm link ngoài. AX Film PPF G Series (kể cả gói ố vàng 1 năm): SKU https://auto365.vn/ax-film-ppf-g-series còn hàng (08/12), giá 20/22/25 triệu, 2,5 năm, gói ố vàng 1 năm khi phim ố vàng đến cấp độ 3; landing ghi đúng như SKU nên giữ.
+- [camera] Anh Nguyễn Quang Đạo đã duyệt bản sửa 08/12 (KD-26) theo xác nhận của owner: lastReviewed 2026-12-08, khối nội bộ ghi ĐÃ DUYỆT bản 08/12. Phiếu U3 V2.3 08/12: `docs/camera-hanh-trinh-hcm/PHIEU_U3_LANDING_CAMERA_HCM_V23_20261208.md` + PDF `auto365/camera-hanh-trinh-hcm/phieu-duyet/PHIEU_U3_LANDING_CAMERA_HCM_V23_20261208.pdf`.
+- [ppf] Chưa có xác nhận của anh Hoàng cho bản 08/12: giữ trạng thái duyệt 05/12, lastReviewed 2026-12-05, khối nội bộ ghi "bản 08/12 chờ anh Hoàng xác nhận". Không làm phiếu U3 08/12 cho PPF.
+- Preview mới: camera ?v=27, PPF ?v=25. Phiếu KD-26/KD-30 đã đồng bộ.

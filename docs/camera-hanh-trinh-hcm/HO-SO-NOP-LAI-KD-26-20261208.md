@@ -3,11 +3,11 @@
 | Mục | Nội dung |
 |---|---|
 | Phiếu gốc | KD-26 – Bổ sung hồ sơ V2.3, rà ngày 07/12/2026 (điểm đối chiếu sơ bộ 5/10) |
-| URL preview | https://preview-365group.pages.dev/camera-hanh-trinh-hcm/ (bản đối chiếu cùng nội dung: https://manhcuong365group.github.io/preview-365group/camera-hanh-trinh-hcm/?v=26) |
+| URL preview | https://preview-365group.pages.dev/camera-hanh-trinh-hcm/ (bản đối chiếu cùng nội dung: https://manhcuong365group.github.io/preview-365group/camera-hanh-trinh-hcm/?v=27) |
 | URL production dự kiến | https://auto365.vn/camera-hanh-trinh-tphcm (chưa đăng, canonical đã trỏ sẵn; URL không đổi) |
-| Phiên bản / commit trang | Commit trang cuối: `18827519` (file `auto365/camera-hanh-trinh-hcm/index.html`). Commit thêm cho chính phiếu và PDF: ghi ở cuối phiếu, không đổi nội dung trang. |
-| Ngày nộp lại | 08/12/2026 (dateModified và dòng "Cập nhật" trên trang = 08/12/2026; lastReviewed giữ 05/12/2026) |
-| Người duyệt | Anh Nguyễn Quang Đạo, đã duyệt theo xác nhận của owner (không chữ ký) |
+| Phiên bản / commit trang | Nội dung trang bản 08/12/2026 cuối cùng: xem `git log -- auto365/camera-hanh-trinh-hcm/index.html` (commit `18827519` là bản trước khi chốt duyệt/ghi chú của owner 08/12). Phiếu và PDF đi cùng commit đó. |
+| Ngày nộp lại | 08/12/2026 (dateModified, dòng "Cập nhật" và lastReviewed trên trang = 08/12/2026) |
+| Người duyệt | Anh Nguyễn Quang Đạo, ĐÃ DUYỆT bản 08/12/2026 (KD-26) theo xác nhận của owner, không chữ ký. Phiếu U3 V2.3 bản 08/12: `docs/camera-hanh-trinh-hcm/PHIEU_U3_LANDING_CAMERA_HCM_V23_20261208.md` và PDF `auto365/camera-hanh-trinh-hcm/phieu-duyet/PHIEU_U3_LANDING_CAMERA_HCM_V23_20261208.pdf` |
 | Người nộp | Nguyễn Ngọc Trân |
 | Phạm vi | Bản preview, chưa nghiệm thu production. Không phải điểm nghiệm thu V2.3, không tự chấm điểm tổng. |
 
@@ -66,7 +66,7 @@ Yêu cầu: bảng giá/gói có hiệu lực; tên địa điểm và hotline �
 |---|---|---|
 | U1 – đúng bản, URL, phiên bản, ngày, người xác nhận | Có | Đầu phiếu; commit `18827519`; ngày 08/12/2026; người duyệt theo xác nhận của owner |
 | U2 – bằng chứng theo từng mục | Có (phần web) | Bảng mục 1–3 trên; ảnh 1280/375 lưu trong `docs/camera-hanh-trinh-hcm/anh-nop-lai-20261208/` |
-| U3 – nghiệm thu | Chưa áp dụng cho production | Preview chưa đăng; các mục chờ IT ở bảng dưới. U3 04/12 (PASS 5/5 lỗi preview, phiếu `PHIEU_U3_LANDING_CAMERA_HCM_V23_C1_U1_CAP_NHAT_20261204.pdf`) là bản trước, không suy ra đạt cho bản này. |
+| U3 – nghiệm thu | PASS phần preview bản 08/12/2026; chưa áp dụng cho production | Phiếu `PHIEU_U3_LANDING_CAMERA_HCM_V23_20261208` (md + PDF). Các mục chờ IT ở bảng dưới. U3 04/12 là bản trước. |
 
 ## 2. Kiểm kỹ thuật ngày 08/12/2026 (Puppeteer, trang chạy local từ commit `18827519`)
 
@@ -82,7 +82,7 @@ Yêu cầu: bảng giá/gói có hiệu lực; tên địa điểm và hotline �
 
 Trích HTML (vai trò trang): `<p class="dn-role" …>Đây là trang tư vấn lắp camera dành cho khách tại khu vực TP.HCM, nhận xe tại Trụ Sở Chính (Hiệp Bình)…`
 
-Trích JSON-LD: `"dateModified":"2026-12-08"`, `"lastReviewed":"2026-12-05"`, `"url":"https://auto365.vn/camera-hanh-trinh-tphcm"`.
+Trích JSON-LD: `"dateModified":"2026-12-08"`, `"lastReviewed":"2026-12-08"`, `"url":"https://auto365.vn/camera-hanh-trinh-tphcm"`.
 
 ## 3. Mục chờ IT / production (không làm được trên preview)
 
@@ -91,15 +91,15 @@ Trích JSON-LD: `"dateModified":"2026-12-08"`, `"lastReviewed":"2026-12-05"`, `"
 - `/api/leads` nhận lead thật; `generate_lead` đúng 1 lần; AdsBot truy cập được; xoá khối "Kiểm tra nội bộ".
 - Chi tiết: `docs/handoff/TIN_IT-ADS_camera-ppf-hcm-landing_20261205.md`.
 
-## 4. Danh sách hỏi owner
+## 4. Chốt của owner ngày 08/12/2026
 
-1. Chạy organic hay chỉ Ads cho https://auto365.vn/camera-hanh-trinh-tphcm (quyết định bỏ `noindex`)?
-2. Ảnh hộp 70mai A510 (`hop-70mai-a510.webp`) thuộc ca nào, hay là ảnh minh họa? Nếu có ca, gửi link để gắn nguồn.
-3. 4 link "Xem ca thực tế" gắn theo tên xe/model trong alt ảnh; nhờ anh Đạo xác nhận đúng ca.
-4. Có cần ảnh/video nghiệm thu thật của Trụ Sở Chính cho hero (đang dùng ảnh Ford Everest A510) không?
+1. Landing Ads khu vực: giữ `noindex, follow`; cho AdsBot truy cập; nếu sau này chạy organic thì IT bỏ noindex (đã ghi trong tin IT). Trả lời câu hỏi tổng về organic/Ads.
+2. Giá, mô tả, bảo hành theo trang SKU công khai auto365.vn; không thêm link ngoài. Không đổi giá.
+3. Anh Nguyễn Quang Đạo đã duyệt bản sửa 08/12 (KD-26) theo xác nhận của owner: khối Kiểm tra nội bộ ghi ĐÃ DUYỆT bản 08/12/2026, lastReviewed = 2026-12-08.
+4. Còn mở (không chặn bản này): ảnh hộp 70mai A510 thuộc ca nào hay minh họa; ảnh nghiệm thu thật Trụ Sở Chính cho hero; anh Đạo đã xác nhận cả bản sửa nên 4 link "Xem ca thực tế" nằm trong phạm vi duyệt.
 
 ## 5. Ghi chú
 
-Người duyệt: anh Nguyễn Quang Đạo, đã duyệt theo xác nhận của owner (ghi nhận từ 05/12/2026; không chữ ký). Hồ sơ này không kết luận điểm V2.3, chỉ nộp bằng chứng bổ sung.
+Người duyệt: anh Nguyễn Quang Đạo, ĐÃ DUYỆT bản 08/12/2026 theo xác nhận của owner (lần trước 05/12/2026; không chữ ký). Hồ sơ này không kết luận điểm V2.3, chỉ nộp bằng chứng bổ sung.
 
-Commit thêm: phiếu (.md), PDF và ảnh được commit riêng ngay sau commit trang `18827519`; commit này chỉ thêm hồ sơ, không đổi nội dung trang (xem `git log -- docs/camera-hanh-trinh-hcm/HO-SO-NOP-LAI-KD-26-20261208.md`).
+Commit 08/12 (chốt duyệt): sửa khối Kiểm tra nội bộ, dòng Kiểm duyệt, `lastReviewed`; thêm phiếu U3 08/12 (md + PDF); đồng bộ hồ sơ này, HANDOFF và tin IT (xem `git log -- docs/camera-hanh-trinh-hcm/`).

@@ -94,3 +94,10 @@
 ## Rà AX X Series (07/12/2026)
 
 - [ppf] Đã rà /ppf-o-to-hcm ngày 07/12/2026 theo chốt của owner (bỏ AX X Series Ver 2): trang không còn X Series. AX PPF K Series Ver 2 (26.900.000đ toàn xe) là sản phẩm khác, giữ nguyên (thẻ, cột bảng giá từng vị trí, CAT, FAQ HTML + JSON-LD, câu giá và bảo hành). Không đổi giá. JSON-LD parse OK; Puppeteer scrollWidth 1280/375 đạt.
+
+
+## Chốt owner 08/12/2026 (bản 08/12 chờ anh Hoàng xác nhận)
+
+- Owner chốt 08/12: phụ phí xử lý bề mặt sơn giữ "báo phí sau khi kiểm xe", không ghi mức; bảo hành AX K Series Ver 2 và 3M theo trang SKU công khai, không thêm link ngoài; giữ `noindex, follow` (landing Ads khu vực, AdsBot truy cập, chạy organic mới bỏ noindex).
+- AX Film PPF G Series (kể cả gói ố vàng 1 năm): mở SKU auto365.vn/ax-film-ppf-g-series ngày 08/12: còn hàng, 20/22/25 triệu, 2,5 năm, ố vàng cấp độ 3 thêm 1 năm. Landing đã ghi đúng như SKU, giữ nguyên.
+- Chưa có xác nhận của anh Đặng Minh Hoàng cho bản 08/12: giữ trạng thái duyệt 05/12/2026, lastReviewed 2026-12-05; khối nội bộ ghi "bản 08/12 chờ anh Hoàng xác nhận". Không ghi đã duyệt bản 08/12. dateModified/Cập nhật = 08/12/2026. Kiểm Puppeteer: scrollWidth 1280/375, JSON-LD parse OK, FAQ 11/11 khớp, 0 lỗi JS.
