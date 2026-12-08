@@ -109,15 +109,15 @@ URL production `https://auto365.vn/top-bi-gam-o-to-duoi-5-trieu` đang giao di�
 
 ## Bổ sung hồ sơ KD-31 (08/12/2026)
 - Đối chiếu lại 8 SKU 08/12; thêm khối `#bang-gia-don-vi` (đồng/cặp, tiền thiết bị, VAT/công tách riêng), nhãn "Vượt ngân sách 5 triệu" cho nhóm 5,5–6 triệu. Title/H1 giữ. Phiếu: `HO-SO-NOP-LAI-KD-31-20261208.md` + PDF trong `phieu-duyet/`.
-- **Bài GTR cùng chủ đề:** https://gtrvietnam.com/top-bi-gam-gia-re-duoi-5-trieu (site GTR, owner cung cấp). Phân vai: bài Auto365 đi tuyến hốc 2/3 inch → nhiệt màu → chi phí hoàn thiện, có ca thật, không nhân bản bảng của bài GTR. **Chưa đặt link ra GTR trên trang — chờ owner đồng ý (URL/phân vai GTR đã đủ, commit `30eac3c9`).**
+- **Bài GTR cùng chủ đề:** https://gtrvietnam.com/top-bi-gam-gia-re-duoi-5-trieu (site GTR, owner cung cấp). Phân vai: bài Auto365 đi tuyến hốc 2/3 inch → nhiệt màu → chi phí hoàn thiện, có ca thật, không nhân bản bảng của bài GTR. **Không đặt link ra GTR trên trang — owner chốt 08/12/2026 (URL/phân vai GTR đã đủ, commit `30eac3c9`).**
 - (Đã đóng, xem mục "Đóng 2 mục hồ sơ KD-31" cuối file) Phần sửa 08/12 anh Đạo đã duyệt; URL/phân vai GTR đã ghi.
 
 ## Duyệt bản sửa 08/12/2026
 - Owner xác nhận 08/12/2026: anh Nguyễn Quang Đạo đã duyệt phần sửa 08/12 (KD-31). Khối Duyệt nội bộ ghi ĐÃ DUYỆT bản 08/12 theo xác nhận owner, không chèn chữ ký; byline kiểm duyệt 08/12/2026; JSON-LD `lastReviewed` và `dateModified` = 2026-12-08. SHA bản trang: `348f9d355666f4c207d5939d79e6dfaaec96feb5`.
 - Phiếu U3 V2.3 bản 08/12: `auto365/top-bi-gam-o-to-duoi-5-trieu/phieu-duyet/PHIEU_U3_TOP_BI_GAM_DUOI_5_TRIEU_V23_DA_DUYET_20261208.pdf` (3 trang, mẫu phiếu U3 trước; Ngọc Trân – SEO: ĐÃ KIỂM TRA VÀ XÁC NHẬN PASS). Phiếu 05/12 giữ nguyên. **Xoá thư mục `phieu-duyet/` khi lên production.**
-- Còn mở: link ra bài GTR chờ owner đồng ý; nhãn W/đèn, dấu "~" (Product); toàn bộ mục chờ IT.
+- Link ra bài GTR: ĐÃ CHỐT KHÔNG LINK (owner 08/12). Còn mở: nhãn W/đèn, dấu "~" (Product); toàn bộ mục chờ IT.
 
 ## Đóng 2 mục hồ sơ KD-31 (08/12/2026)
-- **URL + phân vai GTR: ĐÃ ĐÓNG.** https://gtrvietnam.com/top-bi-gam-gia-re-duoi-5-trieu, ghi ở commit `30eac3c9`. Link ra GTR trên trang vẫn chờ owner đồng ý.
+- **URL + phân vai GTR: ĐÃ ĐÓNG.** https://gtrvietnam.com/top-bi-gam-gia-re-duoi-5-trieu, ghi ở commit `30eac3c9`. Link ra GTR: **ĐÃ CHỐT KHÔNG LINK, giữ trang như hiện tại** (owner 08/12/2026).
 - **Phiếu U3 V2.3 bản 08/12: ĐÃ CÓ, anh Đạo ĐÃ DUYỆT** (xác nhận owner 08/12, không chèn chữ ký). PDF preview: https://preview-365group.pages.dev/top-bi-gam-o-to-duoi-5-trieu/phieu-duyet/PHIEU_U3_TOP_BI_GAM_DUOI_5_TRIEU_V23_DA_DUYET_20261208.pdf (commit `b92a1f85`, dàn lại `cffdfd7e`). Hồ sơ nộp lại PDF cập nhật cùng ngày.
 - **Meta robots:** trang giữ `<meta name="robots" content="noindex,nofollow">`. **IT gỡ noindex khi lên production** (cùng canonical/sitemap/xoá `#internal-check`, `phieu-duyet/`).
