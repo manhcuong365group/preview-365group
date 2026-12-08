@@ -27,3 +27,6 @@
 
 ## Câu hỏi owner
 Xem báo cáo gửi Home Chat 08/12/2026.
+
+## Meta robots (08/12/2026)
+- Preview giữ `<meta name="robots" content="noindex,nofollow">` (kiểm lại 08/12, không thiếu). **IT gỡ noindex khi lên production** (cùng canonical/sitemap, xoá khối kiểm tra nội bộ).

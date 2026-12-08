@@ -59,3 +59,6 @@ Owner xác nhận 07/12/2026: anh Nguyễn Quang Đạo (Kỹ thuật) đã duy�
 
 ## Duyệt bản sửa 08/12/2026
 Owner xác nhận 08/12/2026: anh Nguyễn Quang Đạo (Kỹ thuật) đã duyệt phần sửa 08/12 (KD-31: bảng đơn vị/VAT/công, nhãn vượt ngân sách, đối chiếu SKU 08/12). Ghi theo lời owner, không chèn chữ ký. Phiếu PDF bản 08/12: `PHIEU_U3_TOP_BI_GAM_DUOI_5_TRIEU_V23_DA_DUYET_20261208.pdf` (SHA trang `348f9d355666f4c207d5939d79e6dfaaec96feb5`); phiếu 05/12 giữ nguyên.
+
+## Đóng mục hồ sơ KD-31 (08/12/2026)
+Hồ sơ `HO-SO-NOP-LAI-KD-31-20261208.md` mục 5 (URL/phân vai GTR, commit `30eac3c9`) và mục 8 (phiếu U3 V2.3 08/12, anh Đạo đã duyệt theo xác nhận owner) đã đóng. PDF phiếu: https://preview-365group.pages.dev/top-bi-gam-o-to-duoi-5-trieu/phieu-duyet/PHIEU_U3_TOP_BI_GAM_DUOI_5_TRIEU_V23_DA_DUYET_20261208.pdf
