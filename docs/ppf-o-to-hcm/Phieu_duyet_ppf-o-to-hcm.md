@@ -101,3 +101,9 @@
 - Owner chốt 08/12: phụ phí xử lý bề mặt sơn giữ "báo phí sau khi kiểm xe", không ghi mức; bảo hành AX K Series Ver 2 và 3M theo trang SKU công khai, không thêm link ngoài; giữ `noindex, follow` (landing Ads khu vực, AdsBot truy cập, chạy organic mới bỏ noindex).
 - AX Film PPF G Series (kể cả gói ố vàng 1 năm): mở SKU auto365.vn/ax-film-ppf-g-series ngày 08/12: còn hàng, 20/22/25 triệu, 2,5 năm, ố vàng cấp độ 3 thêm 1 năm. Landing đã ghi đúng như SKU, giữ nguyên.
 - Chưa có xác nhận của anh Đặng Minh Hoàng cho bản 08/12: giữ trạng thái duyệt 05/12/2026, lastReviewed 2026-12-05; khối nội bộ ghi "bản 08/12 chờ anh Hoàng xác nhận". Không ghi đã duyệt bản 08/12. dateModified/Cập nhật = 08/12/2026. Kiểm Puppeteer: scrollWidth 1280/375, JSON-LD parse OK, FAQ 11/11 khớp, 0 lỗi JS.
+
+
+## Duyệt bản 08/12/2026
+
+- Owner xác nhận 08/12/2026: anh Đặng Minh Hoàng đã duyệt bản 08/12 (theo xác nhận của owner, không chữ ký). Khối Kiểm tra nội bộ ghi ĐÃ DUYỆT bản 08/12/2026; `lastReviewed` và dòng Kiểm duyệt = 2026-12-08. Không đổi giá, nội dung.
+- Phiếu U3 V2.3 bản 08/12: `PHIEU_U3_LANDING_PPF_HCM_V23_20261208.md` và PDF trong `auto365/ppf-o-to-hcm/phieu-duyet/`, link từ khối nội bộ. Kiểm Puppeteer 1280/375 và JSON-LD xem phiếu.

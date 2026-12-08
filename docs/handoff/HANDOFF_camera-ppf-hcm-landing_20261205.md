@@ -7,7 +7,7 @@ Giao tiếp với user bằng **tiếng Việt**. Repo: `D:\project\preview-365g
 | Trang | File | Preview | URL production |
 |---|---|---|---|
 | Camera hành trình TP.HCM | `auto365/camera-hanh-trinh-hcm/index.html` | https://manhcuong365group.github.io/preview-365group/camera-hanh-trinh-hcm/?v=27 | https://auto365.vn/camera-hanh-trinh-tphcm (chưa đăng, 404) |
-| Dán PPF ô tô TP.HCM | `auto365/ppf-o-to-hcm/index.html` | https://manhcuong365group.github.io/preview-365group/ppf-o-to-hcm/?v=25 | https://auto365.vn/dan-ppf-o-to-tphcm (chưa đăng, 404) |
+| Dán PPF ô tô TP.HCM | `auto365/ppf-o-to-hcm/index.html` | https://manhcuong365group.github.io/preview-365group/ppf-o-to-hcm/?v=26 | https://auto365.vn/dan-ppf-o-to-tphcm (chưa đăng, 404) |
 
 Phiếu nội bộ (ghi lịch sử từng lần sửa, nối thêm vào cuối file):
 - `docs/camera-hanh-trinh-hcm/Phieu_duyet_camera-hanh-trinh-hcm.md` + PDF U3 04/12
@@ -22,7 +22,7 @@ Trang preview Trụ Sở Chính: `auto365/auto365-tru-so-chinh/index.html` (gi�
 - **Hotline:** số Trụ Sở Chính 0365 365 365 (`AutoRepair.telephone`). Trang camera có thêm `contactPoint` 0365 365 911 là số tư vấn camera; trang PPF dùng 0365 365 365.
 - **Kiểm duyệt:**
   - Camera: anh Nguyễn Quang Đạo (lastReviewed 2026-12-08; duyệt 05/12 và duyệt bản sửa 08/12/2026 theo xác nhận của owner, không chữ ký).
-  - PPF: anh **Đặng Minh Hoàng** (lastReviewed 2026-12-05; duyệt 05/12/2026; **bản 08/12 chờ anh Hoàng xác nhận**, chưa ghi đã duyệt). Phiếu PDF ghi anh Đạo là sai, chỉ báo reviewer sửa.
+  - PPF: anh **Đặng Minh Hoàng** (lastReviewed 2026-12-08; duyệt 05/12 và duyệt bản 08/12/2026 theo xác nhận của owner, không chữ ký). Phiếu PDF ghi anh Đạo là sai, chỉ báo reviewer sửa.
 - **Điểm nhận xe PPF:** Trụ Sở Chính 4/4/1/7, không phải 4/4/3/3 (Training Center).
 - **Chứng nhận Preferred Installer** (20/06/2026) cấp cho đội ngũ kỹ thuật viên 3M Pro Shop, không phải cấp cho cơ sở.
 - **Giá:**
@@ -233,5 +233,5 @@ Mục "Xe thực tế" dựng lại từ thư viện https://auto365.vn/tin-tuc/
 - [cả 2] Hai trang là landing Ads khu vực: giữ `noindex, follow`; IT cho AdsBot truy cập; nếu sau này chạy organic thì IT bỏ noindex (đã ghi trong tin IT).
 - [ppf] Phụ phí xử lý bề mặt sơn: giữ "báo phí sau khi kiểm xe", không ghi mức. Bảo hành AX K Series Ver 2 và 3M: giữ theo trang SKU công khai auto365.vn, không thêm link ngoài. AX Film PPF G Series (kể cả gói ố vàng 1 năm): SKU https://auto365.vn/ax-film-ppf-g-series còn hàng (08/12), giá 20/22/25 triệu, 2,5 năm, gói ố vàng 1 năm khi phim ố vàng đến cấp độ 3; landing ghi đúng như SKU nên giữ.
 - [camera] Anh Nguyễn Quang Đạo đã duyệt bản sửa 08/12 (KD-26) theo xác nhận của owner: lastReviewed 2026-12-08, khối nội bộ ghi ĐÃ DUYỆT bản 08/12. Phiếu U3 V2.3 08/12: `docs/camera-hanh-trinh-hcm/PHIEU_U3_LANDING_CAMERA_HCM_V23_20261208.md` + PDF `auto365/camera-hanh-trinh-hcm/phieu-duyet/PHIEU_U3_LANDING_CAMERA_HCM_V23_20261208.pdf`.
-- [ppf] Chưa có xác nhận của anh Hoàng cho bản 08/12: giữ trạng thái duyệt 05/12, lastReviewed 2026-12-05, khối nội bộ ghi "bản 08/12 chờ anh Hoàng xác nhận". Không làm phiếu U3 08/12 cho PPF.
-- Preview mới: camera ?v=27, PPF ?v=25. Phiếu KD-26/KD-30 đã đồng bộ.
+- [ppf] Owner xác nhận 08/12: anh Đặng Minh Hoàng đã duyệt bản 08/12. lastReviewed 2026-12-08, khối nội bộ ghi ĐÃ DUYỆT bản 08/12 (không chữ ký). Phiếu U3 V2.3 08/12: `docs/ppf-o-to-hcm/PHIEU_U3_LANDING_PPF_HCM_V23_20261208.md` + PDF `auto365/ppf-o-to-hcm/phieu-duyet/PHIEU_U3_LANDING_PPF_HCM_V23_20261208.pdf`.
+- Preview mới: camera ?v=27, PPF ?v=26. Phiếu KD-26/KD-30 đã đồng bộ.
