@@ -5,7 +5,7 @@
 | Phiếu gốc | KD-30 – Bổ sung hồ sơ V2.3, rà ngày 07/12/2026 (điểm đối chiếu sơ bộ 5/10) |
 | URL preview | https://preview-365group.pages.dev/ppf-o-to-hcm/ (bản đối chiếu cùng nội dung: https://manhcuong365group.github.io/preview-365group/ppf-o-to-hcm/?v=24) |
 | URL production dự kiến | https://auto365.vn/dan-ppf-o-to-tphcm (chưa đăng, canonical đã trỏ sẵn; URL không đổi) |
-| Phiên bản / commit trang | Commit trang cuối: `84ec66e4` (file `auto365/ppf-o-to-hcm/index.html`). Commit thêm cho chính phiếu và PDF: ghi ở cuối phiếu, không đổi nội dung trang. |
+| Phiên bản / commit trang | Commit trang cuối: `18827519` (file `auto365/ppf-o-to-hcm/index.html`). Commit thêm cho chính phiếu và PDF: ghi ở cuối phiếu, không đổi nội dung trang. |
 | Ngày nộp lại | 08/12/2026 (dateModified và dòng "Cập nhật" trên trang = 08/12/2026; lastReviewed giữ 05/12/2026) |
 | Người duyệt | Anh Đặng Minh Hoàng, đã duyệt theo xác nhận của owner (không chữ ký) |
 | Người nộp | Nguyễn Ngọc Trân |
@@ -73,11 +73,11 @@ Nguồn: trang sản phẩm công khai auto365.vn (3M 50/100/150/200 Gloss, NKD 
 
 | Mục | Trạng thái | Bằng chứng / lý do |
 |---|---|---|
-| U1 – đúng bản, URL, phiên bản, ngày, người xác nhận | Có | Đầu phiếu; commit `84ec66e4`; 08/12/2026; người duyệt theo xác nhận của owner |
+| U1 – đúng bản, URL, phiên bản, ngày, người xác nhận | Có | Đầu phiếu; commit `18827519`; 08/12/2026; người duyệt theo xác nhận của owner |
 | U2 – bằng chứng theo từng mục | Có (phần web) | Bảng mục 1–3; ảnh 1280/375 trong `docs/ppf-o-to-hcm/anh-nop-lai-20261208/` |
 | U3 – nghiệm thu | Chưa áp dụng cho production | Preview chưa đăng; mục chờ IT bên dưới. U3 R2 FINAL 04/12 (`PHIEU_U3_V23_LANDING_PPF_TPHCM_R2_FINAL_DA_DUYET_20261204.pdf`) là bản trước, không suy ra đạt cho bản này. |
 
-## 2. Kiểm kỹ thuật ngày 08/12/2026 (Puppeteer, trang chạy local từ commit `84ec66e4`)
+## 2. Kiểm kỹ thuật ngày 08/12/2026 (Puppeteer, trang chạy local từ commit `18827519`)
 
 | Kiểm | 1280 | 375 |
 |---|---|---|
@@ -110,4 +110,4 @@ Trích JSON-LD: `"dateModified":"2026-12-08"`, `"lastReviewed":"2026-12-05"`, FA
 
 Người duyệt: anh Đặng Minh Hoàng, đã duyệt theo xác nhận của owner (ghi nhận từ 05/12/2026; không chữ ký). Hồ sơ này không kết luận điểm V2.3, chỉ nộp bằng chứng bổ sung.
 
-Commit thêm: phiếu (.md), PDF và ảnh được commit riêng ngay sau commit trang `84ec66e4`; commit này chỉ thêm hồ sơ, không đổi nội dung trang (xem `git log -- docs/ppf-o-to-hcm/HO-SO-NOP-LAI-KD-30-20261208.md`).
+Commit thêm: phiếu (.md), PDF và ảnh được commit riêng ngay sau commit trang `18827519`; commit này chỉ thêm hồ sơ, không đổi nội dung trang (xem `git log -- docs/ppf-o-to-hcm/HO-SO-NOP-LAI-KD-30-20261208.md`).
