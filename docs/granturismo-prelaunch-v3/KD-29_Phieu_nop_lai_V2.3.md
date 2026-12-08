@@ -3,7 +3,7 @@
 | Mục | Giá trị |
 |---|---|
 | URL đối chiếu | https://preview-365group.pages.dev/granturismo-prelaunch-v3/ |
-| Phiên bản | commit `2da4dbb1` (origin/main) · SHA-256 index.html `686c47db011b78cd…` |
+| Phiên bản | commit `5f2e656c` (origin/main) · SHA-256 index.html `1f360fdd07bfee73…` |
 | Ngày rà | 08/12/2026 |
 | Phạm vi | Bản preview tiền ra mắt, **chưa nghiệm thu production** |
 | Vai trò trang | Trang giới thiệu thương hiệu **trước ra mắt**. Mọi mốc thời gian là **dự kiến**, không phải cam kết |
@@ -54,12 +54,12 @@
 |---|---|---|
 | U1 desktop | Chủ quản test máy thật OK ngày 05/12 | — |
 | U2 mobile 375 | 08/12: không tràn ngang (scrollWidth 375), 0 ảnh lỗi | — |
-| U3 máy thật | 05/12 OK (trước bản vá 07–08/12) | Cần test lại trên bản `2da4dbb1` |
+| U3 máy thật | 05/12 OK (trước bản vá 07–08/12) | Cần test lại trên bản `5f2e656c` |
 | Luồng gửi thật | — | Không áp dụng trên preview (không có `/api/leads`) |
 
 ## Kết luận
 
-Phần sửa trên web đã xong ở bản `2da4dbb1`. Các mục **chưa đóng** đều cần hồ sơ ngoài web:
+Phần sửa trên web đã xong ở bản `5f2e656c`. Các mục **chưa đóng** đều cần hồ sơ ngoài web:
 - domain production và ngày mở index;
 - hồ sơ pháp nhân và thương hiệu;
 - TDS;
