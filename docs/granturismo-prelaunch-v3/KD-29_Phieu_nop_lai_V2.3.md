@@ -1,0 +1,69 @@
+# KD-29 — Phiếu nộp lại: GRANTURISMO prelaunch v3 (V2.3)
+
+| Mục | Giá trị |
+|---|---|
+| URL đối chiếu | https://preview-365group.pages.dev/granturismo-prelaunch-v3/ |
+| Phiên bản | commit `2da4dbb1` (origin/main) · SHA-256 index.html `686c47db011b78cd…` |
+| Ngày rà | 08/12/2026 |
+| Phạm vi | Bản preview tiền ra mắt, **chưa nghiệm thu production** |
+| Vai trò trang | Trang giới thiệu thương hiệu **trước ra mắt**. Mọi mốc thời gian là **dự kiến**, không phải cam kết |
+| Người xác nhận | Người lập phiếu: ………… · Brand: ………… · Ban Kỹ thuật: ………… (chưa ký) |
+
+## 1. Nội dung và ý định tìm kiếm
+
+| Kiểm | Bằng chứng (preview 08/12) | Trạng thái |
+|---|---|---|
+| Mốc ra mắt ghi là dự kiến | Hero "PPF Dự kiến 03/2027 · Phim cách nhiệt Dự kiến 06/2027". Đoạn trả lời nhanh, thẻ 2 dòng phim, bảng thông số, pillar modal ("GIAI ĐOẠN 1 · DỰ KIẾN 03/2027"), footer "Lộ trình dự kiến" (03/2027, 06/2027, Q1/2027) và FAQ đều ghi "dự kiến". Đã bỏ hết chữ "mở bán tháng …" | Đạt |
+| Quyền lợi đại lý không ghi như cam kết | "Chương trình Đại lý Ủy quyền **dự kiến** … Nội dung đang chuẩn bị gồm …" | Đạt |
+| Thông số chưa có TDS | Bảng "Thông số kỹ thuật sẽ công bố". FAQ, tem và hồ sơ mẫu ghi "theo TDS". Hồ sơ bảo hành có nhãn "HỒ SƠ MÔ PHỎNG" | Đạt ở phần trình bày. TDS thật đang chờ |
+| Thông tin thương hiệu (VOLTRONIC, Nice 17/37) | Vẫn hiển thị theo quyết định giữ nguyên (07/12). Schema đã bỏ `parentOrganization` | **Chờ hồ sơ Brand** |
+
+## 2. SEO kỹ thuật và phân vai URL — log 08/12/2026
+
+| Kiểm | Kết quả thực tế | Ghi chú |
+|---|---|---|
+| HTTP | `200 OK` | — |
+| Header robots | `x-robots-tag: noindex, follow` | Do Cloudflare Pages tự thêm trên `*.pages.dev` |
+| Meta robots | `noindex, nofollow` | **Giữ noindex ở preview.** Không bật index chỉ để đạt checklist |
+| Canonical | `https://preview-365group.pages.dev/granturismo-prelaunch-v3/` (tự trỏ) | Đổi sang domain chính lúc phát hành |
+| og:url / og:image | Host preview, `hinh/og-image.jpg` 1200×630 | Như trên |
+| Sitemap | Preview không có mục granturismo | Đúng giai đoạn. Domain chính sẽ có sitemap riêng |
+| Domain `granturismo.vn` | `curl`: **Could not resolve host** (08/12). Lượt 07/12 gặp `ERR_HTTP2_PROTOCOL_ERROR` | **Chưa đạt. Chờ IT/Brand** |
+| Luồng bảo hành | eWarranty trên trang là **mô phỏng**, mã mẫu GT85-LOT2027A-001 và GT120-DEMO-911 | Chưa có endpoint thật. Chốt khi phát hành |
+| Form lead | POST `/api/leads`, chỉ báo thành công khi nhận `{"success": true}`, lỗi thì giữ dữ liệu. Đã thử bằng phản hồi giả lập | Preview không có `/api/leads`. Cần IT gửi 1 lead UAT trên domain chính |
+
+**Kế hoạch phát hành theo giai đoạn** (chưa thực hiện, chờ domain và ngày mở index):
+1. Chốt origin production và **ngày được phép mở index** (Brand + IT).
+2. Đổi canonical, og:url, og:image, `WebSite`, `WebPage`, logo, `VideoObject` sang origin đó. Thêm sitemap.
+3. Gỡ `noindex`, comment demo và dòng "Bản xem trước nội bộ" ở footer.
+4. Kiểm lại trên domain chính: TLS, status, canonical, robots, sitemap, một URL lỗi, gửi form và bảo hành.
+
+## 3. GEO, thực thể và nguồn kiểm chứng
+
+| Thực thể / claim | Nguồn chính thức | Trạng thái |
+|---|---|---|
+| Đặc tính PPF và phim (độ dày, cấu tạo, tự phục hồi) | TDS từng SKU | Chưa có. Trên trang ghi "sẽ công bố cùng TDS" |
+| Chính sách và hạn bảo hành | Văn bản chính sách bảo hành | Chưa có. Trang không nêu số năm bảo hành |
+| Chủ sở hữu thương hiệu, pháp nhân VN, Nice 17/37 | Hồ sơ đăng ký và giấy ủy quyền | Chưa có. Brand cần ký |
+| Điểm thi công TP.HCM | Hồ sơ tiếp nhận đại lý | Chưa có. Trang ghi "dự kiến Q1/2027, chờ xác nhận" |
+| Video `gt-reel.mp4` | Ghép từ ảnh của trang | Brand cần xác nhận quyền dùng ở production |
+
+## 4. Phạm vi xác nhận U1/U2/U3
+
+| Hạng mục | Đã kiểm | Chưa kiểm / không áp dụng |
+|---|---|---|
+| U1 desktop | Chủ quản test máy thật OK ngày 05/12 | — |
+| U2 mobile 375 | 08/12: không tràn ngang (scrollWidth 375), 0 ảnh lỗi | — |
+| U3 máy thật | 05/12 OK (trước bản vá 07–08/12) | Cần test lại trên bản `2da4dbb1` |
+| Luồng gửi thật | — | Không áp dụng trên preview (không có `/api/leads`) |
+
+## Kết luận
+
+Phần sửa trên web đã xong ở bản `2da4dbb1`. Các mục **chưa đóng** đều cần hồ sơ ngoài web:
+- domain production và ngày mở index;
+- hồ sơ pháp nhân và thương hiệu;
+- TDS;
+- chính sách bảo hành;
+- lead UAT.
+
+Không đề nghị kết luận đạt cho tới khi các mục này có bằng chứng.
