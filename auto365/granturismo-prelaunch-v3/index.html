@@ -2257,358 +2257,15 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
     }
 
     // -----------------------------------------------------------------------
-    // 3. INTERACTIVE GT-PROTECT SKU MATRIX & 4-LAYER PREVIEW
+    // 3. TÊN MÃ DỰ KIẾN (dùng cho tem mô phỏng; thông số chốt theo TDS)
     // -----------------------------------------------------------------------
     const PPF_SKUS = [
-      {
-        id: 'evo75',
-        code: 'GT-EVO 75',
-        mil: '7.5 mil',
-        microns: '~190 µm (7.5 mil)',
-        barWidth: '62%',
-        specLine: 'Aliphatic TPU · Entry-Premium Gloss',
-        summary: 'Bảo vệ tiêu chuẩn cho xe đô thị & C-SUV trước va quẹt nhẹ, đá dăm và tác nhân ăn mòn bề mặt.',
-        tierBadge: 'TIÊU CHUẨN HÃNG',
-        isFlagship: false,
-        finishType: 'gloss',
-        finishLabel: 'Entry-Premium Clear Gloss',
-        waterBadge: 'Tự phục hồi xước dăm bằng nhiệt',
-        topcoat: 'Elastomer Topcoat phục hồi nhiệt ổn định',
-        core: 'Lõi TPU (thông số theo TDS)',
-        coreMil: '~5.8 mil',
-        psa: 'Keo Acrylic PSA định vị linh hoạt',
-        psaMil: '~1.2 mil',
-        lotCode: 'GT2703-E75',
-        appNote: 'Phù hợp cho xe di chuyển nội đô hằng ngày (Sedan, Hatchback, C-SUV) cần lớp bảo vệ sơn zin chuẩn mực, dễ thi công bo mép.'
-      },
-      {
-        id: 'ultra85',
-        code: 'GT-ULTRA 85',
-        mil: '8.5 mil',
-        microns: '~216 µm (8.5 mil)',
-        barWidth: '71%',
-        specLine: 'High-Clarity Aliphatic TPU · Hydrophobic Wet-Look',
-        summary: 'Độ bóng sâu như gương & hiệu ứng lá sen chống bám bẩn chủ lực dành cho phân khúc xe sang.',
-        tierBadge: 'CHỦ LỰC · FLAGSHIP',
-        isFlagship: true,
-        finishType: 'gloss',
-        finishLabel: 'Hydrophobic Wet-Look Gloss',
-        waterBadge: 'Kháng nước lá sen Hydrophobic',
-        topcoat: 'Phủ tự phục hồi nhiệt nhanh & kháng nước lá sen',
-        core: 'Lõi TPU (thông số theo TDS)',
-        coreMil: '~6.7 mil',
-        psa: 'Keo Acrylic PSA ổn định mép gấp, an toàn sơn zin',
-        psaMil: '~1.3 mil',
-        lotCode: 'GT2703-U85',
-        appNote: 'Dòng sản phẩm chủ lực cho xe sang (Mercedes, BMW, Porsche, Lexus) ưu tiên chiều sâu nước sơn Wet-Look và dễ vệ sinh mùa mưa.'
-      },
-      {
-        id: 'supreme100',
-        code: 'GT-SUPREME 100',
-        mil: '10.0 mil',
-        microns: '~254 µm (10.0 mil)',
-        barWidth: '83%',
-        specLine: 'High-Density Aliphatic TPU · Heavy Protection',
-        summary: 'Màng dày hơn, hỗ trợ giảm tác động va quẹt và đá dăm khi đi đường trường thường xuyên.',
-        tierBadge: 'PHÂN KHÚC CAO CẤP',
-        isFlagship: false,
-        finishType: 'gloss',
-        finishLabel: 'High-Depth Ceramic Gloss',
-        waterBadge: 'Màng dày 10 mil',
-        topcoat: 'Topcoat mật độ liên kết chéo cao kháng hóa chất',
-        core: 'Lõi TPU (thông số theo TDS)',
-        coreMil: '~8.1 mil',
-        psa: 'Keo Acrylic PSA bám giữ mép bo tăng cường',
-        psaMil: '~1.4 mil',
-        lotCode: 'GT2703-S100',
-        appNote: 'Khuyên dùng cho SUV cỡ lớn, xe gầm cao hoặc chủ xe thường xuyên đi tỉnh cần lớp đệm cơ học dày hơn mức 8.5 mil tiêu chuẩn.'
-      },
-      {
-        id: 'extreme120',
-        code: 'GT-EXTREME 120',
-        mil: '12.0 mil',
-        microns: '~305 µm (12.0 mil)',
-        barWidth: '100%',
-        specLine: 'Soft-Grade Heavy Duty TPU · Keo PSA tăng cường',
-        summary: 'Hỗ trợ giảm tác động đá văng cho siêu xe & cụm cản trước/ca-pô.',
-        tierBadge: 'AUTOBAHN SPEC · ĐỈNH CÔNG NGHỆ',
-        isFlagship: true,
-        finishType: 'gloss',
-        finishLabel: 'Ultra-Thick Armor Gloss',
-        waterBadge: 'Giáp 12.0 mil · Sấy khóa mép chuyên sâu',
-        topcoat: 'Dual-Crosslink Topcoat chống trầy & kháng bẩn',
-        core: 'Lõi TPU (thông số theo TDS)',
-        coreMil: '~9.9 mil',
-        psa: 'Keo Acrylic PSA dày tăng cường khóa góc bo hẹp',
-        psaMil: '~1.5 mil',
-        lotCode: 'GT2703-X120',
-        appNote: 'Định vị đỉnh công nghệ cho siêu xe, G63, 911 hoặc cấu hình gói Autobahn Front Pack bảo vệ cụm đầu xe trước đá sỏi cao tốc.'
-      },
-      {
-        id: 'matte80',
-        code: 'GT-MATTE 80',
-        mil: '8.0 mil',
-        microns: '~203 µm (8.0 mil)',
-        barWidth: '67%',
-        specLine: 'Satin Matte Aliphatic TPU · Anti-Fingerprint',
-        summary: 'Giữ trọn chất sơn nhám zin (Magno / Frozen) hoặc chuyển đổi bề mặt sơn bóng sang mờ lì Satin.',
-        tierBadge: 'CHUYÊN BIỆT SƠN NHÁM',
-        isFlagship: false,
-        finishType: 'matte',
-        finishLabel: 'Satin Stealth Matte Finish',
-        waterBadge: 'Bề mặt Satin mịn · Hạn chế bám vân tay',
-        topcoat: 'Satin Micro-Texture Topcoat tự phục hồi nhiệt',
-        core: 'Aliphatic TPU tán xạ ánh sáng đồng nhất',
-        coreMil: '~6.2 mil',
-        psa: 'Keo Acrylic PSA không để lại vệt loang dưới nền mờ',
-        psaMil: '~1.3 mil',
-        lotCode: 'GT2703-M80',
-        appNote: 'Giải pháp bắt buộc cho các màu sơn nhám nguyên bản (AMG Magno, BMW Individual Frozen) vốn không thể đánh bóng xóa xước thông thường.'
-      }
+      { id: 'evo75', code: 'GT-EVO 75', finishLabel: 'Entry-Premium Clear Gloss', lotCode: 'GT2703-E75' },
+      { id: 'ultra85', code: 'GT-ULTRA 85', finishLabel: 'Hydrophobic Wet-Look Gloss', lotCode: 'GT2703-U85' },
+      { id: 'supreme100', code: 'GT-SUPREME 100', finishLabel: 'High-Depth Ceramic Gloss', lotCode: 'GT2703-S100' },
+      { id: 'extreme120', code: 'GT-EXTREME 120', finishLabel: 'Ultra-Thick Armor Gloss', lotCode: 'GT2703-X120' },
+      { id: 'matte80', code: 'GT-MATTE 80', finishLabel: 'Satin Stealth Matte Finish', lotCode: 'GT2703-M80' }
     ];
-
-    let activePpfSkuId = 'ultra85';
-
-    function switchCatalogTab(tab) {
-      const isPpf = tab === 'ppf';
-      const btnPpf = document.getElementById('tab-btn-ppf');
-      const btnTint = document.getElementById('tab-btn-tint');
-      const panelPpf = document.getElementById('tabpanel-ppf');
-      const panelTint = document.getElementById('tabpanel-tint');
-
-      btnPpf.setAttribute('aria-selected', String(isPpf));
-      btnTint.setAttribute('aria-selected', String(!isPpf));
-
-      btnPpf.className = isPpf
-        ? 'px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold transition-colors bg-white text-[#121212]'
-        : 'px-4 py-2.5 rounded-lg text-xs sm:text-sm font-medium transition-colors text-gtMuted hover:text-white';
-
-      btnTint.className = !isPpf
-        ? 'px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold transition-colors bg-white text-[#121212]'
-        : 'px-4 py-2.5 rounded-lg text-xs sm:text-sm font-medium transition-colors text-gtMuted hover:text-white';
-
-      panelPpf.hidden = !isPpf;
-      panelTint.hidden = isPpf;
-    }
-
-    function renderPpfSkuList() {
-      const container = document.getElementById('ppf-sku-list');
-      container.innerHTML = PPF_SKUS.map((sku) => {
-        const isSelected = sku.id === activePpfSkuId;
-        const cardBorder = isSelected
-          ? 'border-white bg-gtElevated shadow-lg'
-          : 'border-gtBorder bg-[#121212] hover:border-gtTitanium';
-
-        const badgeClass = isSelected
-          ? 'bg-white text-[#121212] font-semibold'
-          : (sku.isFlagship ? 'bg-gtElevated border border-gtTitanium text-white' : 'bg-gtSurface border border-gtBorder text-gtMuted');
-
-        return `
-          <div
-            role="button"
-            tabindex="0"
-            aria-pressed="${isSelected}"
-            onclick="selectPpfSku('${sku.id}')"
-            onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectPpfSku('${sku.id}');}"
-            class="rounded-xl border p-5 transition-all cursor-pointer text-left ${cardBorder}"
-          >
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <div class="flex items-center gap-3">
-                <span class="font-mono text-lg sm:text-xl font-bold text-white">${sku.code}</span>
-                <span class="font-mono text-xs px-2 py-0.5 rounded bg-[#18191B] border border-gtBorder text-gtSilver">${sku.mil}</span>
-              </div>
-              <span class="font-mono text-[10.5px] px-2.5 py-1 rounded ${badgeClass}">
-                ${sku.tierBadge}
-              </span>
-            </div>
-            <p class="font-mono text-xs text-gtTitanium mt-2">${sku.specLine}</p>
-            <p class="mt-2 text-xs sm:text-sm text-gtSilver/90 leading-relaxed">${sku.summary}</p>
-          </div>
-        `;
-      }).join('');
-    }
-
-    function selectPpfSku(skuId) {
-      activePpfSkuId = skuId;
-      const sku = PPF_SKUS.find((s) => s.id === skuId);
-      if (!sku) return;
-
-      renderPpfSkuList();
-
-      document.getElementById('preview-sku-name').textContent = sku.code;
-      document.getElementById('preview-sku-tier').textContent = sku.tierBadge;
-      document.getElementById('preview-sku-mil').textContent = `Tổng độ dày: ${sku.mil}`;
-      document.getElementById('preview-finish-label').textContent = sku.finishLabel;
-      document.getElementById('preview-water-badge').textContent = sku.waterBadge;
-      document.getElementById('preview-micron-text').textContent = sku.microns;
-      document.getElementById('preview-thickness-bar').style.width = sku.barWidth;
-
-      document.getElementById('layer-topcoat-text').textContent = sku.topcoat;
-      document.getElementById('layer-core-text').textContent = sku.core;
-      document.getElementById('layer-core-mil').textContent = sku.coreMil;
-      document.getElementById('layer-psa-text').textContent = sku.psa;
-      document.getElementById('layer-psa-mil').textContent = sku.psaMil;
-      document.getElementById('preview-app-note').textContent = sku.appNote;
-
-      // Update Hood Surface Finish Visual (Gloss vs Matte)
-      const hoodShape = document.getElementById('preview-hood-shape');
-      const hoodSpecular = document.getElementById('preview-hood-specular');
-      if (sku.finishType === 'matte') {
-        hoodShape.setAttribute('fill', 'url(#hoodMatteGrad)');
-        hoodSpecular.setAttribute('fill-opacity', '0.05');
-      } else {
-        hoodShape.setAttribute('fill', 'url(#hoodGlossGrad)');
-        hoodSpecular.setAttribute('fill-opacity', sku.id === 'extreme120' ? '0.40' : '0.32');
-      }
-
-      const quoteBtn = document.getElementById('preview-quote-btn');
-      quoteBtn.onclick = () => requestSkuQuote(`${sku.code} (${sku.mil} — ${sku.specLine})`);
-    }
-
-    function requestSkuQuote(solutionText) {
-      openLeadModal('owner', solutionText);
-    }
-
-    // -----------------------------------------------------------------------
-    // 4. INTERACTIVE VEHICLE & DRIVING HABIT SELECTOR
-    // -----------------------------------------------------------------------
-    const CAR_SIZE_META = {
-      sizeM: {
-        name: 'Sedan / Coupé (Size M)',
-        ppfNote: 'Kiểm tra kỹ biên độ gập mép ở nắp cốp sau, khu vực cản trước thấp và mép cửa kính không khung (frameless doors) trên các dòng Coupé.',
-        glassNote: 'Lưu ý độ nghiêng lớn của kính hậu Coupé/Sedan và dải sấy kính hậu khi chọn cấu hình phim cách nhiệt.'
-      },
-      sizeL: {
-        name: 'SUV / Crossover (Size L)',
-        ppfNote: 'Chú ý phần sơn bóng quanh vòm bánh xe, bậc lên xuống, tay nắm cửa và vùng khoét cảm biến radar/camera ADAS phía trước.',
-        glassNote: 'Xác nhận loại kính nóc Panorama và kính sườn sau tối màu nguyên bản (Privacy Glass) để cân chỉnh độ truyền sáng VLT phù hợp.'
-      },
-      sizeXL: {
-        name: 'Full-size SUV / MPV (Size XL)',
-        ppfNote: 'Diện tích bề mặt nắp ca-pô và hông xe rất lớn; cần kiểm tra khổ cuộn, ray cửa trượt điện (trên MPV) và bệ bước chân thường xuyên chịu ma sát.',
-        glassNote: 'Khoang cabin thể tích lớn cần ưu tiên chỉ số tổng cản năng lượng mặt trời (TSER) cao cho toàn bộ các ô kính khoang thương gia phía sau.'
-      }
-    };
-
-    function updateVehicleRecommendation() {
-      const sizeKey = document.getElementById('sel-car-size').value;
-      const paintType = document.getElementById('sel-paint-type').value;
-      const need = document.getElementById('sel-driving-need').value;
-      const carMeta = CAR_SIZE_META[sizeKey];
-      let recCode = '';
-      let recSubtitle = '';
-      let recReason = '';
-      let techQuestions = [];
-
-      if (need === 'windowtint') {
-        recCode = 'GT-ULTRA Ceramic (Kính lái) + GT-SUPREME Sputter / Ceramic (Thân xe)';
-        recSubtitle = 'Cấu hình Phim cách nhiệt phân tách theo vị trí kính · Dự kiến 06/2027';
-        recReason = 'Ưu tiên tầm nhìn ở kính lái. Với kính thân, cân nhắc độ sáng, riêng tư và kiểm tra khả năng tương thích thiết bị của từng mã phim.';
-        techQuestions = [
-          'Đo kiểm độ truyền sáng thực tế (VLT) của tổ hợp Kính zin + Phim trên xe mẫu trước khi chốt mã.',
-          'Kiểm tra kính chắn gió xe có lớp phủ kim loại cản nhiệt sẵn từ nhà máy hay không để chọn dòng Ceramic hoặc Sputter tương thích.',
-          'Đối chiếu thông số VLT, IRR và TSER trực tiếp trên tài liệu kỹ thuật (TDS) của mã phim.'
-        ];
-      } else if (paintType === 'matte') {
-        if (need === 'autobahn') {
-          recCode = 'GT-MATTE 80 (8.0 mil) · Cụm đầu xe';
-          recSubtitle = 'Bảo vệ chuyên biệt cho bề mặt sơn nhám hoặc đổi sang hiệu ứng mờ Satin';
-          recReason = 'Đối chiếu độ mờ trên mẫu sơn thực tế, nhất là ở ranh giới giữa cụm đầu và các tấm thân xe.';
-        } else if (need === 'urban') {
-          recCode = 'GT-MATTE 80 (8.0 mil) · Dán điểm';
-          recSubtitle = 'Tham khảo cho các vị trí sơn nhám hay tiếp xúc';
-          recReason = 'Xem độ mờ trên màu sơn thực tế. Nếu dán điểm trên lớp sơn bóng, kiểm tra độ chênh bề mặt ở mép phim.';
-        } else {
-          recCode = 'GT-MATTE 80 (8.0 mil Satin Matte Aliphatic TPU)';
-          recSubtitle = 'Phủ đồng bộ bề mặt mờ lì Satin · Chống bám vân tay & tự phục hồi nhiệt';
-          recReason = 'Giữ trọn kết cấu ánh kim mờ nguyên bản (Magno / Frozen) hoặc chuyển đổi lớp sơn bóng hiện hữu sang diện mạo Satin sang trọng mà vẫn bảo toàn sơn zin bên dưới.';
-        }
-        techQuestions = [
-          'Kiểm tra rập cắt Pre-cut CNC mở rộng gập kín toàn bộ mép tấm (wrapped edges) để không lộ đường viền bóng ở khe cửa.',
-          'Xác nhận dung dịch vệ sinh định kỳ dành riêng cho bề mặt PPF Matte (không dùng sáp đánh bóng chứa carnauba).',
-          'Kiểm tra thời gian nghỉ ổn định keo tại phòng sạch và lịch hẹn tái kiểm mép theo SOP.'
-        ];
-      } else {
-        // Gloss Paint Logic
-        if (need === 'urban') {
-          recCode = 'GT-EVO 75 (7.5 mil) hoặc GT-ULTRA 85 (8.5 mil)';
-          recSubtitle = 'Gói dán điểm tiếp xúc thường xuyên · Dự kiến 03/2027';
-          recReason = 'Ưu tiên mép cửa, hõm tay nắm, bậc cửa và mép cốp theo các vị trí xe thường xuyên tiếp xúc.';
-        } else if (need === 'autobahn') {
-          recCode = 'GT-SUPREME 100 (10.0 mil) hoặc GT-EXTREME 120 (12.0 mil) · Cụm đầu xe';
-          recSubtitle = 'Tham khảo cấu hình PPF riêng cho cụm đầu xe · Dự kiến 03/2027';
-          recReason = 'Ưu tiên nắp ca-pô, cản trước và vè trước. Xác nhận phạm vi phủ, độ dày và khả năng xử lý góc bo theo xe.';
-        } else {
-          recCode = sizeKey === 'sizeXL'
-            ? 'GT-ULTRA 85 (8.5 mil) hoặc GT-SUPREME 100 (10.0 mil) — Full Body'
-            : 'GT-ULTRA 85 (8.5 mil Hydrophobic Wet-Look) — Full Body';
-          recSubtitle = 'Phủ toàn thân xe giữ giá trị sơn nguyên bản · Dự kiến 03/2027';
-          recReason = 'Tạo lớp màng bảo vệ liền mạch độ bóng sâu Wet-Look kèm hiệu ứng lá sen chống bám nước bẩn, giữ nguyên giá trị thẩm mỹ của lớp sơn xuất xưởng.';
-        }
-        techQuestions = [
-          'Đối chiếu bản vẽ cắt rập Pre-cut CNC của đúng đời xe để hạn chế tối đa thao tác tháo lắp chi tiết và không phạm dao lên sơn.',
-          'Trao đổi thông số nhiệt độ sấy khóa mép (post-heating) tương ứng với độ dày màng (đặc biệt với mã 10.0 mil và 12.0 mil).',
-          'Xác nhận thời gian lưu xe nghỉ keo tại xưởng trước khi gặp mưa và lịch hẹn tái kiểm theo SOP.'
-        ];
-      }
-
-      const specificCarNote = need === 'windowtint' ? carMeta.glassNote : carMeta.ppfNote;
-      const prefillSummary = `${carMeta.name} · ${paintType === 'matte' ? 'Sơn Nhám/Satin' : 'Sơn Bóng'} → ${recCode}`;
-
-      const outputEl = document.getElementById('selector-output-card');
-      outputEl.innerHTML = `
-        <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-gtBorder">
-          <span class="font-mono text-[11px] uppercase tracking-[0.15em] text-gtTitanium">
-            GỢI Ý CẤU HÌNH · BẢN DEMO
-          </span>
-          <span class="font-mono text-[11px] px-2.5 py-1 rounded bg-[#121212] border border-gtBorder text-gtSilver">
-            ${carMeta.name}
-          </span>
-        </div>
-
-        <div class="mt-5">
-          <span class="text-xs text-gtMuted block">Mã giải pháp đề xuất:</span>
-          <h3 class="text-xl sm:text-2xl font-bold text-white mt-1 tracking-tight">${recCode}</h3>
-          <p class="font-mono text-xs text-gtTitanium mt-1">${recSubtitle}</p>
-          <p class="mt-3 text-sm text-gtSilver/90 leading-relaxed">${recReason}</p>
-        </div>
-
-        <div class="mt-5 p-4 rounded-lg bg-[#121212] border border-gtBorder">
-          <span class="font-mono text-[11px] uppercase tracking-[0.12em] text-white block mb-1">
-            Lưu ý riêng cho ${carMeta.name}:
-          </span>
-          <p class="text-xs sm:text-[13px] text-gtMuted leading-relaxed">${specificCarNote}</p>
-        </div>
-
-        <div class="mt-5">
-          <span class="font-mono text-[11px] uppercase tracking-[0.12em] text-gtTitanium block mb-2.5">
-            Danh mục cần đối chiếu với Kỹ thuật viên:
-          </span>
-          <ul class="space-y-2 text-xs sm:text-[13px] text-gtSilver/90">
-            ${techQuestions.map((q) => `
-              <li class="flex items-start gap-2.5">
-                <span class="text-gtTitanium font-mono mt-0.5">▪</span>
-                <span>${q}</span>
-              </li>
-            `).join('')}
-          </ul>
-        </div>
-
-        <div class="mt-7 pt-5 border-t border-gtBorder flex flex-wrap items-center justify-between gap-4">
-          <button
-            type="button"
-            onclick="openLeadModalWithConfig('${prefillSummary.replace(/'/g, "\\'")}', '${carMeta.name.replace(/'/g, "\\'")}')"
-            class="w-full sm:w-auto px-6 py-3.5 rounded-lg bg-white hover:bg-gtSilver text-[#121212] text-xs sm:text-sm font-semibold transition-colors inline-flex items-center justify-center gap-2"
-          >
-            <span>Xem biểu mẫu với cấu hình này</span>
-            
-          </button>
-          <span class="font-mono text-[11px] text-gtMuted">Tự động điền cấu hình đã chọn</span>
-        </div>
-      `;
-    }
-
-    document.getElementById('vehicle-selector-form')?.addEventListener('change', updateVehicleRecommendation);
 
     // -----------------------------------------------------------------------
     // 5. E-WARRANTY LOT TRACEABILITY LOOKUP & END-CAP LABEL MODAL
@@ -2770,14 +2427,6 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
       openDialogById('lead-modal');
     }
 
-    function openLeadModalWithConfig(prefillInterest, carTypeHint) {
-      openLeadModal('owner', prefillInterest);
-      const entityInput = document.getElementById('lead-entity');
-      if (!entityInput.value.trim()) {
-        entityInput.placeholder = `Nhập mẫu xe thuộc nhóm ${carTypeHint}`;
-      }
-    }
-
     document.getElementById('lead-capture-form').addEventListener('submit', async (e) => {
       e.preventDefault();
       const form = e.currentTarget;
@@ -2857,60 +2506,9 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
     }
 
     // -----------------------------------------------------------------------
-    // 7. DEVELOPER SEO / GEO & /LLMS.TXT INSPECTOR
-    // -----------------------------------------------------------------------
-    const LLMS_TXT_CONTENT = '';
-
-    let activeInspectorTab = 'jsonld';
-
-    function openSeoInspectorModal() {
-      switchSeoInspectorTab('jsonld');
-      openDialogById('seo-geo-modal');
-    }
-
-    function switchSeoInspectorTab(tab) {
-      activeInspectorTab = tab;
-      const pre = document.getElementById('seo-inspector-pre');
-      const btnJson = document.getElementById('geo-btn-jsonld');
-      const btnLlms = document.getElementById('geo-btn-llms');
-
-      if (tab === 'jsonld') {
-        const rawJson = document.getElementById('gt-schema-jsonld').textContent.trim();
-        pre.textContent = rawJson;
-        btnJson.className = 'px-3.5 py-1.5 rounded-md font-mono text-xs font-semibold bg-white text-[#121212]';
-        btnLlms.className = 'px-3.5 py-1.5 rounded-md font-mono text-xs text-gtMuted hover:text-white';
-      } else {
-        pre.textContent = LLMS_TXT_CONTENT;
-        btnLlms.className = 'px-3.5 py-1.5 rounded-md font-mono text-xs font-semibold bg-white text-[#121212]';
-        btnJson.className = 'px-3.5 py-1.5 rounded-md font-mono text-xs text-gtMuted hover:text-white';
-      }
-    }
-
-    function copyInspectorContent() {
-      const text = document.getElementById('seo-inspector-pre').textContent;
-      const tempArea = document.createElement('textarea');
-      tempArea.value = text;
-      tempArea.style.position = 'fixed';
-      tempArea.style.opacity = '0';
-      document.body.appendChild(tempArea);
-      tempArea.select();
-      const copyBtn = document.getElementById('copy-seo-btn');
-      try {
-        document.execCommand('copy');
-        copyBtn.textContent = '✓ Đã sao chép';
-        setTimeout(() => { copyBtn.textContent = 'Sao chép nội dung'; }, 2200);
-      } catch (err) {
-        copyBtn.textContent = 'Hãy bôi đen để chép';
-      }
-      document.body.removeChild(tempArea);
-    }
-
-    // -----------------------------------------------------------------------
     // INITIALIZE APPLICATION STATE ON LOAD
     // -----------------------------------------------------------------------
     window.addEventListener('DOMContentLoaded', () => {
-      if (document.getElementById('ppf-sku-list')) selectPpfSku('ultra85');
-      if (document.getElementById('vehicle-selector-form')) updateVehicleRecommendation();
       renderWarrantyResult('GT85-LOT2027A-001');
     });
   </script>
@@ -3012,7 +2610,6 @@ function renderStudio() {
   const needed = isPpf ? needForCoverage[state.coverage] : 'windowtint';
   if (recommendationNeed && recommendationNeed.value !== needed) {
     recommendationNeed.value = needed;
-    updateVehicleRecommendation();
   }
   ppfOptions.hidden = !isPpf;
   ppfPins.hidden = !isPpf;
@@ -3133,9 +2730,6 @@ recommendationNeed?.addEventListener('change', () => {
     state.showPaintNote = false;
   }
   renderStudio();
-});
-document.querySelector('#gt-view-catalog')?.addEventListener('click', () => {
-  switchCatalogTab(state.mode);
 });
 renderStudio();
 
