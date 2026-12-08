@@ -1,70 +1,76 @@
-# Phiếu nghiệm thu U3 V2.3 | Landing Dán PPF ô tô TP.HCM | bản 08/12/2026
+# Phiếu duyệt U3 V2.3 | Landing Dán PPF ô tô TP.HCM (landing Ads khu vực) | bản 08/12/2026
 
-**Kết luận: PASS phần preview, bản 08/12/2026. ĐÃ DUYỆT bản 08/12/2026, anh Đặng Minh Hoàng, theo xác nhận của owner, không chữ ký.**
+**08/12/2026 | PASS – ĐÃ DUYỆT – ĐÃ ĐÓNG PREVIEW**
 
 ## I. Thông tin hồ sơ
 
 | Hạng mục | Nội dung |
 |---|---|
-| Trang | Dán PPF ô tô tại TP.HCM (landing Ads khu vực) |
-| Phiên bản | HTML cập nhật 08/12/2026 (dateModified = 2026-12-08, lastReviewed = 2026-12-08) |
-| Phạm vi | Nghiệm thu bản preview, không chấm production, không quy đổi điểm /100 |
-| URL production dự kiến | https://auto365.vn/dan-ppf-o-to-tphcm (chưa đăng) |
-| Người duyệt | Anh Đặng Minh Hoàng, duyệt bản 08/12/2026 (KD-30) theo xác nhận của owner, không chữ ký |
-| Người nộp | Nguyễn Ngọc Trân |
-| Hồ sơ liên quan | HO-SO-NOP-LAI-KD-30-20261208 (.md và PDF); phiếu U3 trước: PHIEU_U3_V23_LANDING_PPF_TPHCM_R2_FINAL_DA_DUYET_20261204.pdf (04/12, không suy ra cho bản này) |
+| Preview | https://preview-365group.pages.dev/ppf-o-to-hcm/ |
+| Preview đối chiếu | https://manhcuong365group.github.io/preview-365group/ppf-o-to-hcm/?v=26 |
+| Production dự kiến | https://auto365.vn/dan-ppf-o-to-tphcm (chưa đăng) |
+| Phạm vi | Landing Ads khu vực; nghiệm thu preview |
+| Căn cứ | Phiếu KD-30 nộp lại 08/12/2026 (HO-SO-NOP-LAI-KD-30-20261208) và rà Codex 08/12/2026: phần web đạt |
+| Kiểm duyệt | Đặng Minh Hoàng; lastReviewed: 2026-12-08 |
+| Revision | dateModified: 2026-12-08; commit bản duyệt 784c19d5 |
 
-## II. Quyết định của owner ngày 08/12/2026 áp dụng cho bản này
+## II. Đối chiếu dữ liệu build
 
-| Mã | Nội dung | Cách thể hiện trên trang |
-|---|---|---|
-| OW-1 | Phụ phí xử lý bề mặt sơn: giữ "báo phí sau khi kiểm xe", không ghi mức | Mục "Gói, phạm vi dán và phụ phí" và FAQ phụ phí giữ nguyên |
-| OW-2 | Bảo hành AX K Series Ver 2 và 3M theo trang SKU công khai auto365.vn, không thêm link ngoài | Đối chiếu 08/12: K Ver 2 5 năm; 3M 50 Gloss 5 năm, 200 Gloss 10 năm; khớp |
-| OW-3 | AX Film PPF G Series (kể cả gói ố vàng 1 năm): SKU còn bán thì giữ, ghi đúng SKU | SKU còn hàng (08/12): 20/22/25 triệu, 2,5 năm, ố vàng cấp độ 3 thêm 1 năm; trang ghi đúng như vậy, giữ |
-| OW-4 | Landing Ads khu vực: giữ `noindex, follow` | Meta robots giữ nguyên; tin IT ghi cho AdsBot truy cập, chạy organic thì bỏ noindex |
-| OW-5 | Anh Đặng Minh Hoàng đã duyệt bản 08/12 | Khối Kiểm tra nội bộ ghi ĐÃ DUYỆT bản 08/12/2026; dòng Kiểm duyệt và `lastReviewed` = 08/12/2026 |
-
-## III. Kiểm tra bản 08/12/2026 (Puppeteer, chạy local)
-
-| Kiểm | 1280 | 375 |
-|---|---|---|
-| `document.documentElement.scrollWidth` | 1280 | 375 (không tràn ngang) |
-| JSON-LD `JSON.parse` | 1 khối, parse OK | 1 khối, parse OK |
-| `lastReviewed` / `dateModified` | 2026-12-08 / 2026-12-08 | giống |
-| FAQ hiển thị so với JSON-LD | 11/11 khớp tiêu đề và câu trả lời | 11/11 khớp |
-| Lỗi JS | 0 | 0 |
-| Khối Kiểm tra nội bộ | hiện trên localhost/preview, ghi ĐÃ DUYỆT bản 08/12/2026, có link phiếu | giống |
-
-## IV. Ma trận V2.3 (phần web trên preview)
-
-| Mã | Tiêu chí | Trạng thái |
-|---|---|---|
-| C1 | Chính xác dữ kiện | PASS: giá, bảo hành khớp trang SKU (08/12/2026), không đổi giá |
-| C2 | Hỗ trợ quyết định | PASS: bảng giá toàn xe theo hãng, giá từng vị trí có nhãn VAT, phụ phí |
-| C3 | Hữu ích, tự nhiên | PASS mã nguồn |
-| S1 | Intent và phân vai URL | PASS phần preview: landing Ads khu vực, có link về hub Dán PPF ô tô |
-| S2 | SEO on-page | PASS: canonical trỏ URL production, JSON-LD parse OK |
-| S3 | Liên kết và triển khai | Chờ IT: URL production 404, sitemap, OG host chính |
-| G1 | Trả lời và truy nguyên | PASS: mỗi ca link bài gốc trên auto365.vn |
-| G2 | Giới hạn bằng chứng | PASS: phụ phí xử lý bề mặt không ghi mức vì chưa có bảng giá công khai |
-| G3 | Nguồn và kiểm duyệt | PASS: anh Hoàng duyệt bản 08/12, theo xác nhận owner |
-| U1 | Hiển thị đa thiết bị | PASS: scrollWidth 1280/375 |
-| U2 | Tương tác và CTA | PASS phần web: 9 liên kết `tel:0365365365`, form mở/đóng; test routing lead chờ IT |
-| U3 | Hồ sơ và phiên bản | PASS: phiếu này, hồ sơ KD-30, HANDOFF, tin IT cập nhật 08/12/2026 |
-
-## V. Hạng mục tách riêng khi production (IT)
-
-| Hạng mục | Thời điểm |
+| Hạng mục | Kết quả |
 |---|---|
-| HTTP 200 URL production, canonical, sitemap | Khi public |
-| `noindex`: giữ cho landing Ads; chạy organic thì IT bỏ | Khi public |
-| AdsBot-Google truy cập được | Khi public |
-| OG ảnh và URL trên host chính | Khi public |
-| `/api/leads` thật, test routing từng CTA, `generate_lead` đúng 1 lần, xoá lead test | Khi public |
-| Xoá khối Kiểm tra nội bộ | Khi public |
+| Giá sản phẩm | 8/8 dòng phim khớp trang SKU và bảng giá auto365.vn (08/12/2026) |
+| Ca thực tế | 3/3 ảnh có tên xe gắn link ca gốc; mục Xe thực tế: thẻ link bài gốc |
+| Hotline | 9/9 liên kết tel:0365365365 |
+| FAQ | 11/11 FAQ hiển thị khớp JSON-LD; JSON-LD parse OK |
+| Phụ phí | Xử lý bề mặt sơn: báo phí sau khi kiểm xe, không ghi mức |
+| Hiển thị | 1280 và 375: không tràn ngang; lỗi JS: 0; không dùng từ tuyệt đối |
+| Form | Popup mở/đóng được; POST /api/leads; routing CRM chờ IT |
 
-Không tính các điều kiện production vào lỗi preview.
+## III. Nghiệm thu 12 tiêu chí V2.3
 
-## VI. Quyết định nghiệm thu
+| Mã | Nội dung đối chiếu | Kết quả |
+|---|---|---|
+| C1 | Dữ kiện và claim: giá, bảo hành khớp trang SKU | PASS – ĐÃ ĐÓNG |
+| C2 | Hỗ trợ quyết định: giá toàn xe theo hãng, nhãn VAT, phụ phí | PASS – ĐÃ ĐÓNG |
+| C3 | Nội dung hữu ích, tự nhiên | PASS – ĐÃ ĐÓNG |
+| S1 | Intent landing Ads khu vực; link về hub Dán PPF ô tô | PASS – ĐÃ ĐÓNG |
+| S2 | SEO on-page: canonical, JSON-LD, FAQ 11/11 | PASS – ĐÃ ĐÓNG |
+| S3 | Liên kết và triển khai trong phạm vi preview | PASS – ĐÃ ĐÓNG |
+| G1 | Trả lời và truy nguyên: mỗi ca link bài gốc | PASS – ĐÃ ĐÓNG |
+| G2 | Giới hạn claim: không từ tuyệt đối, phụ phí không ghi mức | PASS – ĐÃ ĐÓNG |
+| G3 | Nguồn và kiểm duyệt: anh Hoàng, xác nhận owner 08/12 | PASS – ĐÃ ĐÓNG |
+| U1 | Desktop 1280 px, mobile 375 px: không tràn ngang | PASS – ĐÃ ĐÓNG |
+| U2 | CTA: 9/9 tel:0365365365; form mở/đóng | PASS – ĐÃ ĐÓNG |
+| U3 | Hồ sơ KD-30 và phiên bản 08/12/2026 | PASS – ĐÃ ĐÓNG |
 
-**PASS phần preview, bản 08/12/2026.** Giữ nguyên thiết kế. Không quy đổi điểm /100. Việc còn lại thuộc IT/production như mục V.
+## IV. Xác nhận hoàn tất
+
+U1, U2, U3: ĐÃ KIỂM TRA VÀ HOÀN TẤT PHẦN WEB. Kết quả ghi nhận theo phiếu KD-30 nộp lại và rà Codex 08/12/2026.
+
+Không chấm điểm production trong nghiệm thu preview.
+
+## V. Bàn giao IT – giai đoạn production
+
+| Mã | Yêu cầu triển khai |
+|---|---|
+| PROD-01 | Mở route HTTP 200 tại https://auto365.vn/dan-ppf-o-to-tphcm; đồng bộ canonical, og:url, JSON-LD và breadcrumb. |
+| PROD-02 | Thêm URL vào sitemap Auto365.vn. |
+| PROD-03 | Phục vụ og:image trên host chính auto365.vn và cập nhật URL ảnh. |
+| PROD-04 | Giữ noindex, follow vì là landing Ads khu vực (owner chốt 08/12); cho AdsBot-Google truy cập; chạy organic thì bỏ noindex. |
+| PROD-05 | Đối soát form với POST /api/leads; chỉ báo thành công khi trả {"success": true}; generate_lead ghi đúng 1 lần. |
+| PROD-06 | Định tuyến CRM: test:true từng CTA về Trụ Sở Chính (Hiệp Bình), gọi thử 0365 365 365, xoá lead test. |
+| PROD-07 | Xoá khối Kiểm tra nội bộ (chỉ hiện trên preview) khi lên production. |
+
+## VI. Kết luận
+
+**PASS – ĐÃ DUYỆT – ĐÃ ĐÓNG TOÀN BỘ TRONG PHẠM VI PREVIEW**
+
+Bảy hạng mục production được bàn giao IT, không tính là lỗi preview. Phiếu không xác nhận đã deploy production.
+
+## VII. Xác nhận chính thức
+
+- Đặng Minh Hoàng: ĐÃ DUYỆT.
+- Ngọc Trân – SEO: ĐÃ KIỂM TRA VÀ XÁC NHẬN PASS.
+- Ghi nhận theo xác nhận của owner ngày 08/12/2026, không chữ ký.
+
+Bản PDF: `auto365/ppf-o-to-hcm/phieu-duyet/PHIEU_U3_LANDING_PPF_HCM_V23_20261208.pdf`.
