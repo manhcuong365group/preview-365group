@@ -79,3 +79,21 @@ Tài liệu tham chiếu: `docs/handoff/HANDOFF_camera-ppf-hcm-landing_20261205.
 ### P1
 - Camera: thẻ sản phẩm hiện đã ghi cấu hình bộ cạnh từng giá (07/12). Production lấy từ danh mục auto365.vn nên cần giữ trường phiên bản (camera trước / trước + sau / kèm bộ nguồn) cùng giá từng phiên bản; ưu tiên tải ảnh hero và gallery trên thiết bị chạy Ads.
 - PPF: bảng giá từng vị trí đã có nhãn VAT trên tiêu đề cột (3M/NKD chưa VAT, AX đã VAT); giữ nguyên khi chuyển sang template live. Hai địa chỉ: điểm nhận xe 4/4/1/7 và 3M Pro Shop & 3M Training Center 4/4/3/3, mỗi địa chỉ một dòng có link Maps; kiểm lại menu, giá, CTA, chỉ đường và hai case đại diện.
+
+
+---
+
+## Bổ sung theo phiếu KD-26 (camera) và KD-30 (PPF), 08/12/2026 — việc của IT
+
+Phần web (nội dung, bảng giá, mobile, form mở/đóng, href tel) đã nộp lại trong `docs/camera-hanh-trinh-hcm/HO-SO-NOP-LAI-KD-26-20261208.md` và `docs/ppf-o-to-hcm/HO-SO-NOP-LAI-KD-30-20261208.md`. Các mục dưới đây không làm được trên preview, cần IT xác nhận và gửi log/ảnh để hoàn tất hồ sơ.
+
+### Chi nhánh nhận lead và test routing (cả 2 trang)
+1. Chốt chi nhánh/nhóm nhận lead của từng form. Trên trang: hidden `branch` = "Auto365.vn – Trụ Sở Chính (Hiệp Bình)"; trang camera thêm `package_name` (mẫu camera quan tâm), `province` (khu vực), `car_model`, `note`, `consent`.
+2. Test routing bằng quy trình test đã duyệt: mỗi CTA (hero, thẻ sản phẩm, band, khối địa chỉ, nút nổi "Đặt lịch", form popup) gửi 1 lead test có `test:true`, chụp CRM thấy lead nằm đúng chi nhánh/nhóm nhận, đúng `branch`, đúng model (camera) hoặc đúng dòng phim (PPF). Gửi lại log định tuyến (thời gian, ID lead, chi nhánh nhận) để đính vào hồ sơ KD-26/KD-30.
+3. Click-to-call: số đổ chuông đúng người trực. Camera: 0365 365 911 (tư vấn camera). PPF: 0365 365 365 (Trụ Sở Chính). Gọi thử 1 lần từ điện thoại thật, ghi lại người nhận máy và giờ.
+4. Xoá toàn bộ lead test sau nghiệm thu.
+
+### Giữ nguyên khi chuyển sang template live
+- Camera: dòng "Giá niêm yết … đối chiếu 08/12/2026" lấy theo ngày cập nhật catalog; cấu hình bộ dưới mỗi giá (camera trước / trước + sau / kèm bộ nguồn).
+- PPF: khối "Gói, phạm vi dán và phụ phí" (bảng giá toàn xe Sedan/SUV/MPV theo hãng + điều kiện bảo hành + phụ phí) và nhãn VAT trên tiêu đề cột bảng từng vị trí.
+- Cả hai: URL production, canonical, `noindex`, sitemap, OG host chính, AdsBot, `/api/leads` + `generate_lead` đúng 1 lần, xoá khối "Kiểm tra nội bộ" — như các mục P0 phía trên.
