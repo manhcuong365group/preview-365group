@@ -107,3 +107,7 @@
 
 - Owner xác nhận 08/12/2026: anh Đặng Minh Hoàng đã duyệt bản 08/12 (theo xác nhận của owner, không chữ ký). Khối Kiểm tra nội bộ ghi ĐÃ DUYỆT bản 08/12/2026; `lastReviewed` và dòng Kiểm duyệt = 2026-12-08. Không đổi giá, nội dung.
 - Phiếu U3 V2.3 bản 08/12: `PHIEU_U3_LANDING_PPF_HCM_V23_20261208.md` và PDF trong `auto365/ppf-o-to-hcm/phieu-duyet/`, link từ khối nội bộ. Kiểm Puppeteer 1280/375 và JSON-LD xem phiếu.
+
+## Cập nhật 08/12/2026 (owner chốt)
+
+[camera+ppf] Owner chốt 08/12/2026: ảnh khối địa chỉ (xe Hyundai trước Auto365) tỉ lệ 1:1 (aspect-ratio 1/1, object-fit cover, căn giữa dọc, cột ảnh 300px), không kéo theo chiều cao cột phải; mobile 375 ảnh 1:1 rộng hết khung. Áp dụng cả camera-hanh-trinh-hcm và ppf-o-to-hcm. Ảnh: docs/<slug>/anh/khoi-dia-chi-1280-20261208.png.

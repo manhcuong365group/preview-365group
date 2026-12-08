@@ -7,7 +7,7 @@
 | Hạng mục | Nội dung |
 |---|---|
 | Preview | https://preview-365group.pages.dev/camera-hanh-trinh-hcm/ |
-| Preview đối chiếu | https://manhcuong365group.github.io/preview-365group/camera-hanh-trinh-hcm/?v=27 |
+| Preview đối chiếu | https://manhcuong365group.github.io/preview-365group/camera-hanh-trinh-hcm/?v=28 |
 | Production dự kiến | https://auto365.vn/camera-hanh-trinh-tphcm (chưa đăng) |
 | Phạm vi | Landing Ads khu vực; nghiệm thu preview |
 | Căn cứ | Phiếu KD-26 nộp lại 08/12/2026 (HO-SO-NOP-LAI-KD-26-20261208) và rà Codex 08/12/2026: phần web đạt |

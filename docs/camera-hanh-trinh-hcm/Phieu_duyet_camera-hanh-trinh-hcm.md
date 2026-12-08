@@ -175,3 +175,9 @@
 - Owner chốt 08/12: giữ `noindex, follow` (landing Ads khu vực, IT cho AdsBot truy cập, chạy organic mới bỏ noindex); giá/bảo hành theo trang SKU công khai, không thêm link ngoài.
 - Anh Nguyễn Quang Đạo đã duyệt bản sửa 08/12 (KD-26) theo xác nhận của owner, không chữ ký. Khối Kiểm tra nội bộ ghi ĐÃ DUYỆT bản 08/12/2026; `lastReviewed` và dòng Kiểm duyệt = 08/12/2026; dateModified/Cập nhật = 08/12/2026. Không đổi giá, nội dung.
 - Phiếu U3 V2.3 bản 08/12: `PHIEU_U3_LANDING_CAMERA_HCM_V23_20261208.md` (docs) và PDF trong `auto365/camera-hanh-trinh-hcm/phieu-duyet/`, link từ khối nội bộ. Kiểm Puppeteer: scrollWidth 1280/375, JSON-LD parse OK, FAQ 10/10 khớp, 0 lỗi JS.
+
+## Cập nhật 08/12/2026 (owner chốt)
+
+[camera] Owner chốt 08/12/2026: mỗi tab sản phẩm chỉ 1 hàng (lưới desktop 5 thẻ). Tab 1 kênh bỏ thẻ 70mai 4K A810S (4.690.000đ), còn 5 thẻ; tab 2 kênh 2 thẻ, tab 3 kênh & gương 4 thẻ, không tab nào quá 5. Danh mục JS (CAT) đồng bộ; JSON-LD không có Offer A810S, giữ nguyên tên ca A810S trong ItemList ca thực tế; không đụng A810 Lite, A800SE. Khối "Vì sao nên lắp" bỏ thẻ cuối "90+ chi nhánh tại 33 tỉnh thành" (còn 6 thẻ, lưới 3 cột 2 hàng; schema/FAQ không nhắc thẻ này). Mobile 375 vẫn dải cuộn ngang. dateModified/Cập nhật 08/12/2026. Preview mới ?v=28. Ảnh: docs/camera-hanh-trinh-hcm/anh/.
+
+- [camera+ppf] Owner chốt 08/12/2026: ảnh khối địa chỉ (xe Hyundai trước Auto365) tỉ lệ 1:1 (aspect-ratio 1/1, object-fit cover, căn giữa dọc, cột ảnh 300px), không kéo theo chiều cao cột phải; mobile 375 ảnh 1:1 rộng hết khung. Áp dụng cả camera-hanh-trinh-hcm và ppf-o-to-hcm. Ảnh: docs/<slug>/anh/khoi-dia-chi-1280-20261208.png.

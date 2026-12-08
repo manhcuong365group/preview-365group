@@ -6,7 +6,7 @@ Giao tiếp với user bằng **tiếng Việt**. Repo: `D:\project\preview-365g
 
 | Trang | File | Preview | URL production |
 |---|---|---|---|
-| Camera hành trình TP.HCM | `auto365/camera-hanh-trinh-hcm/index.html` | https://manhcuong365group.github.io/preview-365group/camera-hanh-trinh-hcm/?v=27 | https://auto365.vn/camera-hanh-trinh-tphcm (chưa đăng, 404) |
+| Camera hành trình TP.HCM | `auto365/camera-hanh-trinh-hcm/index.html` | https://manhcuong365group.github.io/preview-365group/camera-hanh-trinh-hcm/?v=28 | https://auto365.vn/camera-hanh-trinh-tphcm (chưa đăng, 404) |
 | Dán PPF ô tô TP.HCM | `auto365/ppf-o-to-hcm/index.html` | https://manhcuong365group.github.io/preview-365group/ppf-o-to-hcm/?v=26 | https://auto365.vn/dan-ppf-o-to-tphcm (chưa đăng, 404) |
 
 Phiếu nội bộ (ghi lịch sử từng lần sửa, nối thêm vào cuối file):
@@ -234,4 +234,7 @@ Mục "Xe thực tế" dựng lại từ thư viện https://auto365.vn/tin-tuc/
 - [ppf] Phụ phí xử lý bề mặt sơn: giữ "báo phí sau khi kiểm xe", không ghi mức. Bảo hành AX K Series Ver 2 và 3M: giữ theo trang SKU công khai auto365.vn, không thêm link ngoài. AX Film PPF G Series (kể cả gói ố vàng 1 năm): SKU https://auto365.vn/ax-film-ppf-g-series còn hàng (08/12), giá 20/22/25 triệu, 2,5 năm, gói ố vàng 1 năm khi phim ố vàng đến cấp độ 3; landing ghi đúng như SKU nên giữ.
 - [camera] Anh Nguyễn Quang Đạo đã duyệt bản sửa 08/12 (KD-26) theo xác nhận của owner: lastReviewed 2026-12-08, khối nội bộ ghi ĐÃ DUYỆT bản 08/12. Phiếu U3 V2.3 08/12: `docs/camera-hanh-trinh-hcm/PHIEU_U3_LANDING_CAMERA_HCM_V23_20261208.md` + PDF `auto365/camera-hanh-trinh-hcm/phieu-duyet/PHIEU_U3_LANDING_CAMERA_HCM_V23_20261208.pdf`.
 - [ppf] Owner xác nhận 08/12: anh Đặng Minh Hoàng đã duyệt bản 08/12. lastReviewed 2026-12-08, khối nội bộ ghi ĐÃ DUYỆT bản 08/12 (không chữ ký). Phiếu U3 V2.3 08/12: `docs/ppf-o-to-hcm/PHIEU_U3_LANDING_PPF_HCM_V23_20261208.md` + PDF `auto365/ppf-o-to-hcm/phieu-duyet/PHIEU_U3_LANDING_PPF_HCM_V23_20261208.pdf`.
-- Preview mới: camera ?v=27, PPF ?v=26. Phiếu KD-26/KD-30 đã đồng bộ.
+- Preview mới: camera ?v=28, PPF ?v=26. Phiếu KD-26/KD-30 đã đồng bộ.
+
+- [camera] Owner chốt 08/12/2026: mỗi tab sản phẩm chỉ 1 hàng (lưới desktop 5 thẻ). Tab 1 kênh bỏ thẻ 70mai 4K A810S (4.690.000đ), còn 5 thẻ; tab 2 kênh 2 thẻ, tab 3 kênh & gương 4 thẻ, không tab nào quá 5. Danh mục JS (CAT) đồng bộ; JSON-LD không có Offer A810S, giữ nguyên tên ca A810S trong ItemList ca thực tế; không đụng A810 Lite, A800SE. Khối "Vì sao nên lắp" bỏ thẻ cuối "90+ chi nhánh tại 33 tỉnh thành" (còn 6 thẻ, lưới 3 cột 2 hàng; schema/FAQ không nhắc thẻ này). Mobile 375 vẫn dải cuộn ngang. dateModified/Cập nhật 08/12/2026. Preview mới ?v=28. Ảnh: docs/camera-hanh-trinh-hcm/anh/.
+- [camera+ppf] Owner chốt 08/12/2026: ảnh khối địa chỉ (xe Hyundai trước Auto365) tỉ lệ 1:1 (aspect-ratio 1/1, object-fit cover, căn giữa dọc, cột ảnh 300px), không kéo theo chiều cao cột phải; mobile 375 ảnh 1:1 rộng hết khung. Áp dụng cả camera-hanh-trinh-hcm và ppf-o-to-hcm. Ảnh: docs/<slug>/anh/khoi-dia-chi-1280-20261208.png.

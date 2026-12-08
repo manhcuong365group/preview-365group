@@ -3,7 +3,7 @@
 | Mục | Nội dung |
 |---|---|
 | Phiếu gốc | KD-26 – Bổ sung hồ sơ V2.3, rà ngày 07/12/2026 (điểm đối chiếu sơ bộ 5/10) |
-| URL preview | https://preview-365group.pages.dev/camera-hanh-trinh-hcm/ (bản đối chiếu cùng nội dung: https://manhcuong365group.github.io/preview-365group/camera-hanh-trinh-hcm/?v=27) |
+| URL preview | https://preview-365group.pages.dev/camera-hanh-trinh-hcm/ (bản đối chiếu cùng nội dung: https://manhcuong365group.github.io/preview-365group/camera-hanh-trinh-hcm/?v=28) |
 | URL production dự kiến | https://auto365.vn/camera-hanh-trinh-tphcm (chưa đăng, canonical đã trỏ sẵn; URL không đổi) |
 | Phiên bản / commit trang | Nội dung trang bản 08/12/2026 cuối cùng: xem `git log -- auto365/camera-hanh-trinh-hcm/index.html` (commit `18827519` là bản trước khi chốt duyệt/ghi chú của owner 08/12). Phiếu và PDF đi cùng commit đó. |
 | Ngày nộp lại | 08/12/2026 (dateModified, dòng "Cập nhật" và lastReviewed trên trang = 08/12/2026) |
