@@ -1,7 +1,7 @@
 # Hồ sơ nộp lại KD-31 | Top bi gầm ô tô dưới 5 triệu
 
 - URL preview: https://preview-365group.pages.dev/top-bi-gam-o-to-duoi-5-trieu/
-- Phiên bản đã kiểm: commit `8394b653f1e15034f67ed9260a8f19a4ee90b096` (8394b653) trên main; nội dung trang sửa ở `3c7c71ed`, `8394b653` chỉ thêm link phiếu vào khối Duyệt nội bộ.
+- Phiên bản đã kiểm: commit `9cfd595373d8f16b689cad8e809a5f0222e0c076` (9cfd5953) trên main; nội dung trang sửa ở `f1e6374a`, `9cfd5953` chỉ thêm link phiếu vào khối Duyệt nội bộ.
 - Ngày: 08/12/2026
 - Người duyệt (theo xác nhận owner): anh Nguyễn Quang Đạo đã duyệt bản 05/12 và bản sửa 07/12 (theo xác nhận của owner). **Phần sửa mới ngày 08/12 (mục 1–4 bên dưới): CHỜ XÁC NHẬN**; không ký thay.
 - Phạm vi: preview, chưa nghiệm thu production.
@@ -17,7 +17,7 @@
 | 5. Vai trò khác bài GTR; không nhân bản bảng | Thêm câu phân vai: bài này là danh sách nhiều thương hiệu dưới 5 triệu; GTR G1 Turbo V2 (6 triệu) chỉ ở nhóm vượt ngân sách, link trang SKU, không lặp bảng. **Chưa tìm thấy bài GTR "dưới 5 triệu" trên auto365.vn** (tìm site, mục cẩm nang, web search); bài GTR gần nhất là ca Outlander 2018 (01/12/2026, 6 triệu). Chưa link bài cụ thể. | Khối `#bang-gia-don-vi` dòng cuối; xem Hỏi owner |
 | 6. Link hub bi gầm và SKU | Link hub `https://auto365.vn/nang-cap-anh-sang-bi-gam` ở khối phân vai, lead, breadcrumb; 8 link SKU. | HTML |
 | 7. Title/H1 giữ "đáng mua hiện nay" | Giữ nguyên (owner chốt 05/12). | `<title>`, `<h1>` |
-| 8. U1 / U2 / U3 V2.3 | U3: phiếu PDF 05/12 (12/12 PASS, SHA 071ff360, theo xác nhận owner) và tái kiểm 07/12 giữ nguyên, **chưa chấm lại cho phần 08/12**. U1/U2: chưa có phiếu chấm riêng cho bản 8394b653 — chờ reviewer/owner, không suy ra đã đạt. | PDF `PHIEU_U3_…_20261205.pdf` |
+| 8. U1 / U2 / U3 V2.3 | U3: phiếu PDF 05/12 (12/12 PASS, SHA 071ff360, theo xác nhận owner) và tái kiểm 07/12 giữ nguyên, **chưa chấm lại cho phần 08/12**. U1/U2: chưa có phiếu chấm riêng cho bản 9cfd5953 — chờ reviewer/owner, không suy ra đã đạt. | PDF `PHIEU_U3_…_20261205.pdf` |
 | 9. Mobile 375 | Playwright 375px: không tràn ngang (overflowX = 0); bảng đơn vị cuộn ngang trong khung (520/299). 1280: không tràn. | `toan-trang-375.png`, `toan-trang-1280.png` |
 | Không áp dụng | Sửa URL / canonical: không đổi URL đang có. JSON-LD giá: bài không có Offer, không phải sửa. | — |
 
