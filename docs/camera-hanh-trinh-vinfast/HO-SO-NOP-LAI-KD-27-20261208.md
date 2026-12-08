@@ -3,7 +3,7 @@
 - URL preview: https://preview-365group.pages.dev/camera-hanh-trinh-vinfast/
 - Slug: camera-hanh-trinh-vinfast · Phiếu: KD-27 (Bổ sung hồ sơ V2.3, rà 07/12/2026)
 - Ngày nộp lại: 08/12/2026
-- Phiên bản đã kiểm: commit `4b707185b76b8f1383017e46df1a8e7e79f6b34e` (nhánh preview-365group, trang sinh từ `docs/camera-hanh-trinh-vinfast/build-cam-vf.js`; `dateModified` 2026-12-08)
+- Phiên bản đã kiểm: commit `ba24e26a704eaac8a1221654fd76542bb851d103` (nhánh preview-365group, trang sinh từ `docs/camera-hanh-trinh-vinfast/build-cam-vf.js`; `dateModified` 2026-12-08, lastReviewed 2026-12-08)
 - Phạm vi: bản preview, chưa nghiệm thu production
 
 ## Người duyệt
@@ -11,7 +11,7 @@
 | Phần | Trạng thái |
 |---|---|
 | Nội dung trang bản 05/12 và 07/12 (kiểm duyệt kỹ thuật) | Đã duyệt theo xác nhận owner: anh Nguyễn Quang Đạo (lastReviewed 05/12/2026) |
-| Phần sửa mới 08/12 (ma trận, đổi thứ tự khối, nhãn Đã lắp / Gợi ý) | Chờ xác nhận của anh Nguyễn Quang Đạo. Không ký thay |
+| Phần sửa 08/12 (ma trận, đổi thứ tự khối, nhãn Đã lắp / Gợi ý, ô T400 xác nhận theo xe) | ĐÃ DUYỆT theo xác nhận owner ngày 08/12/2026: anh Nguyễn Quang Đạo (lastReviewed 2026-12-08). Không chèn chữ ký. Phiếu U3 bản 08/12: auto365/camera-hanh-trinh-vinfast/phieu-duyet/PHIEU_U3_CAMERA_VINFAST_V23_DA_DUYET_20261208.pdf; SEO Ngọc Trân: đã kiểm tra và xác nhận PASS |
 
 ## Cập nhật theo rà soát Codex 08/12
 
@@ -54,7 +54,7 @@ Giá thiết bị trên trang không đổi (không có căn cứ mới).
 |---|---|---|
 | U1 (nội dung, nguồn, entity) | Làm: ma trận chỉ dùng ca đã đăng và trang SKU; Gợi ý tách riêng; không từ claim tuyệt đối/so sánh nhất | Ma trận; cột Nguồn dữ liệu |
 | U2 (kỹ thuật: schema, mobile, link) | Làm: JSON-LD hợp lệ (parse được), 22 link auto365.vn đều 200, không lỗi JS; 1280 và 375 `scrollWidth` = viewport (1280 / 375), ma trận cuộn ngang trong khung (780/341 px ở 375) | Playwright 08/12; `bang-chung-kd27/*.png` |
-| U3 (nghiệm thu đúng bản) | Chờ: phiếu U3 05/12 là của bản trước (PASS – ĐÃ DUYỆT, theo xác nhận owner). Bản 08/12 chưa có chữ ký, chờ anh Nguyễn Quang Đạo (kỹ thuật) và SEO xác nhận | Khối Duyệt nội bộ cuối trang |
+| U3 (nghiệm thu đúng bản) | ĐẠT: phiếu U3 V2.3 bản 08/12/2026 (PDF) gắn SHA bản trang; anh Nguyễn Quang Đạo đã duyệt theo xác nhận owner 08/12, SEO PASS | phieu-duyet/PHIEU_U3_..._20261208.pdf; khối Duyệt nội bộ |
 | Không áp dụng | Bảng giá riêng: trang không đặt bảng giá, giá nằm trên thẻ ca và link hub (quy ước đã chốt 05/12). Ảnh og:image: không đổi vì host auto365.vn chưa phục vụ | HANDOFF.md |
 
 ## Mục chưa làm
@@ -65,4 +65,4 @@ Giá thiết bị trên trang không đổi (không có căn cứ mới).
 | Route production `/camera-hanh-trinh/vinfast` (canonical, og:url, sitemap, bỏ noindex) | Chờ IT: đang 404 |
 | `og:image` host auto365.vn; đối soát 2 form với endpoint production | Chờ IT |
 | Mã kit T400 (đã bỏ khỏi ô, ghi xác nhận theo xe, theo rà soát Codex 08/12) và mã kit cho A810 Lite, TS-2K Lite, R440, M2, Q5 | Trang SKU không thống nhất hoặc không nêu: hỏi owner/KD, trang đang ghi chung, không đoán |
-| Chữ ký xác nhận bản 08/12 | Chờ anh Nguyễn Quang Đạo, không ký thay |
+| Mã kit T400 | Chờ owner/KD chốt; đến lúc đó giữ ghi xác nhận theo xe |
