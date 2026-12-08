@@ -1,9 +1,9 @@
 # Hồ sơ nộp lại KD-31 | Top bi gầm ô tô dưới 5 triệu
 
 - URL preview: https://preview-365group.pages.dev/top-bi-gam-o-to-duoi-5-trieu/
-- Phiên bản đã kiểm: commit `9cfd595373d8f16b689cad8e809a5f0222e0c076` (9cfd5953) trên main; nội dung trang sửa ở `f1e6374a`, `9cfd5953` chỉ thêm link phiếu vào khối Duyệt nội bộ.
+- Phiên bản đã kiểm: commit `348f9d355666f4c207d5939d79e6dfaaec96feb5` (348f9d35) trên main. Nội dung sửa KD-31 ở `9cfd5953`; `348f9d35` thêm ghi nhận ĐÃ DUYỆT 08/12, lastReviewed 2026-12-08 và link phiếu U3 bản 08/12.
 - Ngày: 08/12/2026
-- Người duyệt (theo xác nhận owner): anh Nguyễn Quang Đạo đã duyệt bản 05/12 và bản sửa 07/12 (theo xác nhận của owner). **Phần sửa mới ngày 08/12 (mục 1–4 bên dưới): CHỜ XÁC NHẬN**; không ký thay.
+- Người duyệt (theo xác nhận owner): anh Nguyễn Quang Đạo đã duyệt bản 05/12, bản sửa 07/12 và **phần sửa 08/12 (mục 1–4 bên dưới) — ĐÃ DUYỆT theo xác nhận của owner ngày 08/12/2026**; không chèn chữ ký, không ký thay. Phiếu U3 V2.3 bản 08/12: `phieu-duyet/PHIEU_U3_TOP_BI_GAM_DUOI_5_TRIEU_V23_DA_DUYET_20261208.pdf`.
 - Phạm vi: preview, chưa nghiệm thu production.
 
 ## Bảng từng mục phiếu KD-31
@@ -17,7 +17,7 @@
 | 5. Vai trò khác bài GTR; không nhân bản bảng | Bài cùng chủ đề của GTR: https://gtrvietnam.com/top-bi-gam-gia-re-duoi-5-trieu (site GTR, owner cung cấp 08/12/2026; không phải auto365.vn). Phân vai: bài Auto365 đi theo tuyến hốc 2/3 inch → nhiệt màu → chi phí hoàn thiện, có 2 ca lắp thật tại Trụ Sở Chính, và không nhân bản bảng của bài GTR. Trên trang chỉ có ghi chú vai trò trung tính (GTR G1 Turbo V2 nằm ở nhóm vượt ngân sách, link trang SKU auto365.vn); **không đặt link ra gtrvietnam.com** vì owner chưa đồng ý. | Khối `#bang-gia-don-vi` dòng cuối; không có link gtrvietnam.com trong `index.html` |
 | 6. Link hub bi gầm và SKU | Link hub `https://auto365.vn/nang-cap-anh-sang-bi-gam` ở khối phân vai, lead, breadcrumb; 8 link SKU. | HTML |
 | 7. Title/H1 giữ "đáng mua hiện nay" | Giữ nguyên (owner chốt 05/12). | `<title>`, `<h1>` |
-| 8. U1 / U2 / U3 V2.3 | U3: phiếu PDF 05/12 (12/12 PASS, SHA 071ff360, theo xác nhận owner) và tái kiểm 07/12 giữ nguyên, **chưa chấm lại cho phần 08/12**. U1/U2: chưa có phiếu chấm riêng cho bản 9cfd5953 — chờ reviewer/owner, không suy ra đã đạt. | PDF `PHIEU_U3_…_20261205.pdf` |
+| 8. U1 / U2 / U3 V2.3 | Đã lập phiếu U3 V2.3 bản 08/12 (12/12 tiêu chí PASS, kiểm Playwright trên preview thật 1280/375: 12/12 ảnh, không tràn ngang, popup mở đúng, JSON-LD 7 FAQ khớp, lastReviewed/dateModified 2026-12-08). Nguyễn Quang Đạo – Kỹ thuật: ĐÃ DUYỆT theo xác nhận owner 08/12; Ngọc Trân – SEO: ĐÃ KIỂM TRA VÀ XÁC NHẬN PASS. | PDF `PHIEU_U3_…_V23_DA_DUYET_20261208.pdf`; phiếu 05/12 giữ nguyên |
 | 9. Mobile 375 | Playwright 375px: không tràn ngang (overflowX = 0); bảng đơn vị cuộn ngang trong khung (520/299). 1280: không tràn. | `toan-trang-375.png`, `toan-trang-1280.png` |
 | Không áp dụng | Sửa URL / canonical: không đổi URL đang có. JSON-LD giá: bài không có Offer, không phải sửa. | — |
 

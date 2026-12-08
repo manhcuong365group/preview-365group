@@ -56,3 +56,6 @@ PDF `auto365/top-bi-gam-o-to-duoi-5-trieu/phieu-duyet/PHIEU_U3_TOP_BI_GAM_DUOI_5
 
 ## Duyệt bản sửa 07/12/2026
 Owner xác nhận 07/12/2026: anh Nguyễn Quang Đạo (Kỹ thuật) đã duyệt phần sửa 07/12 (nhiệt màu X3 Ultra/F10 Turbo V2 theo phiên bản SKU, Cos/Pha từng mẫu). Ghi theo lời owner, không chèn chữ ký; PDF phiếu 05/12 giữ nguyên. Tác giả bài: Auto365 (Organization), owner chốt 07/12/2026.
+
+## Duyệt bản sửa 08/12/2026
+Owner xác nhận 08/12/2026: anh Nguyễn Quang Đạo (Kỹ thuật) đã duyệt phần sửa 08/12 (KD-31: bảng đơn vị/VAT/công, nhãn vượt ngân sách, đối chiếu SKU 08/12). Ghi theo lời owner, không chèn chữ ký. Phiếu PDF bản 08/12: `PHIEU_U3_TOP_BI_GAM_DUOI_5_TRIEU_V23_DA_DUYET_20261208.pdf` (SHA trang `348f9d355666f4c207d5939d79e6dfaaec96feb5`); phiếu 05/12 giữ nguyên.

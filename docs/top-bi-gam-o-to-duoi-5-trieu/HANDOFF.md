@@ -112,3 +112,8 @@ URL production `https://auto365.vn/top-bi-gam-o-to-duoi-5-trieu` đang giao di�
 - **Bài GTR cùng chủ đề:** https://gtrvietnam.com/top-bi-gam-gia-re-duoi-5-trieu (site GTR, owner cung cấp). Phân vai: bài Auto365 đi tuyến hốc 2/3 inch → nhiệt màu → chi phí hoàn thiện, có ca thật, không nhân bản bảng của bài GTR. **Chưa đặt link ra GTR trên trang — chờ owner đồng ý.**
 - Phần sửa 08/12 **chờ anh Nguyễn Quang Đạo xác nhận** (không ký thay).
 - Còn hỏi owner: đồng ý link ra bài GTR không; nhãn W/đèn và dấu "~" (Product).
+
+## Duyệt bản sửa 08/12/2026
+- Owner xác nhận 08/12/2026: anh Nguyễn Quang Đạo đã duyệt phần sửa 08/12 (KD-31). Khối Duyệt nội bộ ghi ĐÃ DUYỆT bản 08/12 theo xác nhận owner, không chèn chữ ký; byline kiểm duyệt 08/12/2026; JSON-LD `lastReviewed` và `dateModified` = 2026-12-08. SHA bản trang: `348f9d355666f4c207d5939d79e6dfaaec96feb5`.
+- Phiếu U3 V2.3 bản 08/12: `auto365/top-bi-gam-o-to-duoi-5-trieu/phieu-duyet/PHIEU_U3_TOP_BI_GAM_DUOI_5_TRIEU_V23_DA_DUYET_20261208.pdf` (3 trang, mẫu phiếu U3 trước; Ngọc Trân – SEO: ĐÃ KIỂM TRA VÀ XÁC NHẬN PASS). Phiếu 05/12 giữ nguyên. **Xoá thư mục `phieu-duyet/` khi lên production.**
+- Còn mở: link ra bài GTR chờ owner đồng ý; nhãn W/đèn, dấu "~" (Product); toàn bộ mục chờ IT.
