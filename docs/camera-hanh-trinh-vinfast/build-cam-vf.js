@@ -135,7 +135,7 @@ const SK = {
  "70mai 4K A810 Lite":["camera-hanh-trinh-70mai-4k-a810-lite","Cần Hardwire Kit 70mai (mua riêng; trang SKU không nêu mã)"],
  "Vietmap TS-2K Lite":["camera-hanh-trinh-vietmap-ts-2k-lite","Cần nguồn trực tiếp phù hợp (trang SKU không nêu mã)"],
  "70mai A210":["camera-hanh-trinh-70mai-a210","Cần Hardwire Kit 70mai UP03"],
- "70mai T400":["camera-hanh-trinh-70mai-t400","Cần Hardwire Kit 70mai tương thích (trang SKU nêu UP03, UP04, UP06)"],
+ "70mai T400":["camera-hanh-trinh-70mai-t400","Cần kit nguồn tương thích, xác nhận theo xe (trang SKU chưa thống nhất mã kit)"],
  "Vietmap R440":["camera-hanh-trinh-vietmap-r440","Cần mua thêm bộ nguồn trực tiếp (trang SKU không nêu mã)"],
  "Vietmap SpeedMap M2":["vietmap-speedmap-m2","Cần nguồn trực tiếp, mua thêm (trang SKU không nêu mã)"],
  "Yuemi Q5":["camera-hanh-trinh-yuemi-q5","Cần bộ nguồn bảo vệ điện áp (trang SKU không nêu mã)"],

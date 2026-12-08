@@ -101,3 +101,4 @@ Cuối trang, ngay trên footer, có khối `#internal-check` (nền vàng nhạ
 - Phiếu nộp lại: [HO-SO-NOP-LAI-KD-27-20261208.md](HO-SO-NOP-LAI-KD-27-20261208.md), PDF `auto365/camera-hanh-trinh-vinfast/phieu-duyet/HO-SO-NOP-LAI-KD-27-20261208.pdf`, ảnh trong `bang-chung-kd27/`. Phần sửa 08/12 chờ anh Đạo xác nhận.
 - Hỏi owner: mã kit T400 (trang SKU ghi UP03/UP04 và UP03/UP06 lẫn nhau); mã kit cho A810 Lite, TS-2K Lite, R440, M2, Q5 (trang SKU không nêu); SKU A500S dùng slug `camera-hanh-trinh-xiaomi-70mai-a500s`.
 - Chờ IT/SEO: URL thật của trang dòng xe VinFast (hiện mọi thử nghiệm đều 404) để liên kết; route production như mục P0.
+- Rà lại Codex 08/12: ô kit T400 trong ma trận đổi thành "xác nhận theo xe", không điền mã UP03/UP04/UP06 vì trang SKU mâu thuẫn (UP03/UP04 ở một đoạn, UP03/UP06 ở đoạn khác). Chờ owner/KD chốt mã trước khi điền lại.
