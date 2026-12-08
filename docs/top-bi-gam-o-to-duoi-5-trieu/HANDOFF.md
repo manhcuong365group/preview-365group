@@ -106,3 +106,9 @@ URL production `https://auto365.vn/top-bi-gam-o-to-duoi-5-trieu` đang giao di�
 - **Tác giả bài = Auto365 (Organization)**: hiển thị byline "Tác giả: Auto365" và `BlogPosting.author` trỏ Organization. Đã đóng mục hỏi owner số 2 (tên tác giả cá nhân).
 - **Anh Nguyễn Quang Đạo đã duyệt phần sửa 07/12** (nhiệt màu, Cos/Pha) theo xác nhận của owner: byline kiểm duyệt 07/12/2026, khối Duyệt nội bộ ĐÃ DUYỆT bản sửa 07/12 (không chèn chữ ký), JSON-LD WebPage `lastReviewed` 2026-12-07, dateModified 2026-12-07. Đã đóng mục hỏi owner số 3 (xác nhận F10 Turbo V2 và anh Đạo xác nhận lại).
 - **Còn mở:** số 1 (title/H1 giữ "đáng mua hiện nay" theo chốt 05/12 — chưa có thay đổi), số 4–5 (Product xác nhận lần cuối nhãn W/đèn, ca BR-V); toàn bộ mục chờ IT ở trên.
+
+## Bổ sung hồ sơ KD-31 (08/12/2026)
+- Đối chiếu lại 8 SKU 08/12; thêm khối `#bang-gia-don-vi` (đồng/cặp, tiền thiết bị, VAT/công tách riêng), nhãn "Vượt ngân sách 5 triệu" cho nhóm 5,5–6 triệu. Title/H1 giữ. Phiếu: `HO-SO-NOP-LAI-KD-31-20261208.md` + PDF trong `phieu-duyet/`.
+- **Bài GTR cùng chủ đề:** https://gtrvietnam.com/top-bi-gam-gia-re-duoi-5-trieu (site GTR, owner cung cấp). Phân vai: bài Auto365 đi tuyến hốc 2/3 inch → nhiệt màu → chi phí hoàn thiện, có ca thật, không nhân bản bảng của bài GTR. **Chưa đặt link ra GTR trên trang — chờ owner đồng ý.**
+- Phần sửa 08/12 **chờ anh Nguyễn Quang Đạo xác nhận** (không ký thay).
+- Còn hỏi owner: đồng ý link ra bài GTR không; nhãn W/đèn và dấu "~" (Product).
