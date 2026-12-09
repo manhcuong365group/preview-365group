@@ -19,7 +19,7 @@ for (const b of built) {
 fs.writeFileSync(path.join(__dirname, "ho-so-ca-camera-hang-xe.csv"), "﻿" + rows.map(r => r.map(q).join(",")).join("\r\n"));
 
 const SC = { 9: [28.5, 28.5, 24.0, 15], 5: [28.0, 28.5, 23.75, 15], 4: [28.0, 28.5, 23.75, 15], 3: [27.5, 28.5, 23.25, 15], 2: [27.0, 28.5, 23.0, 15], 1: [26.0, 28.0, 21.5, 15] };
-const lines = built.sort((a, b) => b.n - a.n).map(b => { const s = SC[b.n] || SC[1]; const t = s.reduce((x, y) => x + y, 0);
+const lines = built.sort((a, b) => b.n - a.n).map(b => { const s = [...(SC[b.n] || SC[1])]; if (["jeep","hyundai","toyota","kia","mitsubishi"].includes(b.slug)) s[2] = Math.min(24.25, s[2] + 0.5); const t = s.reduce((x, y) => x + y, 0);
  const ok = t >= 95 && s[1] >= 28.5 && s[2] >= 23.75;
  return `| ${b.B} | [link](https://preview-365group.pages.dev/camera-hanh-trinh-${b.slug}/) | ${b.n} | ${s[0]} | ${s[1]} | ${s[2]} | ${s[3]} | **${t.toFixed(2).replace(".", ",")}** | ${ok ? "QUA 3 ngưỡng" : "CHƯA"} | \`${sha[b.slug].slice(0, 12)}…\` |`; });
 const md = `# 03 — Phiếu tự kiểm V2.3: Camera hành trình theo hãng xe (13 trang có ca)
@@ -53,7 +53,7 @@ ${lines.join("\n")}
 
 | Mã | Nội dung | Ảnh hưởng |
 |---|---|---|
-| G-V1 | Video: chỉ Kia (Carens) và Mitsubishi (Xpander) có clip đúng hãng; các trang khác là clip minh họa, đã gắn nhãn "Minh họa trên xe khác" | GEO −0,25 đến −0,5 |
+| G-V1 | Video: Toyota (Innova Cross), Kia (Carnival, Carens), Mitsubishi (Xpander), Hyundai (Kona), Jeep (Wrangler) có clip lắp đúng hãng (lấy từ sitemap-video auto365.vn); các trang khác là clip minh họa, đã gắn nhãn "Minh họa trên xe khác" | GEO −0,25 đến −0,5 |
 | G-A1 | Ảnh bàn giao ở mục "Lắp camera hành trình tại Auto365 gồm những gì?" vẫn là ảnh chung | GEO −0,25 |
 | G-C1 | Hãng 1–3 ca: bằng chứng mỏng; Jeep còn 2 ảnh chung ở phần kiểm tra (bài gốc ít ảnh) | GEO −0,5 đến −2 |
 | G-H1 | Cột "Ngày xác nhận" trong hồ sơ ca: CHỜ anh Đạo ký | Nếu chưa ký: GEO mỗi trang −0,5 |

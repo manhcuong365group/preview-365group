@@ -49,6 +49,8 @@ const GRP = {
 };
 
 const V = [["wvhlW-YCBfQ","Mitsubishi Xpander 2024 lắp 70mai A510 – vì sao cần thêm camera sau?"],["56hFUf3zDfg","Kia Carens lắp 70mai A810 Lite – ghi trước và sau có ích gì?"],["8FqgjMdmfTo","Đánh giá 70mai A510: cảm biến Sony STARVIS 2, kết nối ứng dụng"]];
+// Video lắp camera đúng hãng trên auto365.vn (sitemap-video), ưu tiên đặt trước
+const VB = { jeep: [["vPZLQEoKqDA","Jeep Wrangler Rubicon 2023 lắp camera hành trình Vietmap TS-C9P: xem lại video bằng cách nào?"]], hyundai: [["dEjB0n6XwDs","Hyundai Kona 2021 lắp camera hành trình Vietmap S720: 4K hay 2K 60fps?"]], toyota: [["ATL0j3DQfq0","Toyota Innova Cross 2024 lắp camera hành trình Vietmap S720: ghi hình rồi, cần cảnh báo gì?"]], kia: [["OJQbMkV-zTQ","Kia Carnival 2024 lắp camera hành trình 70mai A800SE SpeedEye: 4K đã đủ chưa?"]] };
 const CITIES = ["An Giang","Bắc Ninh","Cà Mau","Cao Bằng","Đà Nẵng","Đắk Lắk","Điện Biên","Đồng Nai","Đồng Tháp","Gia Lai","Hà Nội","Hà Tĩnh","Hải Phòng","Hưng Yên","Khánh Hòa","Lai Châu","Lâm Đồng","Lạng Sơn","Lào Cai","Nghệ An","Ninh Bình","Phú Thọ","Quảng Ngãi","Quảng Ninh","Quảng Trị","Sơn La","Tây Ninh","Thái Nguyên","Thanh Hóa","Thành phố Hồ Chí Minh","Thành phố Huế","Tuyên Quang","Vĩnh Long","Cần Thơ"].map(c => `<option>${c}</option>`).join("");
 const vnDate = d => d.slice(8, 10) + "/" + d.slice(5, 7) + "/" + d.slice(0, 4);
 
@@ -110,7 +112,8 @@ function build(slug) {
  const cases = C.map(c => `<a class="vf-case" data-m="${c.k}" href="https://auto365.vn/${c.s}" target="_blank" rel="noopener"><span class="vf-case__img"><img src="${c.img}" alt="${esc(c.t)} tại Auto365" loading="lazy" width="800" height="450"></span><span class="vf-case__b"><span class="vf-case__xe">${logo}${B} ${M(c.k).n}</span><span class="vf-case__t">${c.t}</span><span class="vf-case__loc">Trụ Sở Chính, TP.HCM · ${c.d}</span><span class="vf-case__f"><span class="vf-case__p">${c.cam[1] ? c.cam[0] + " · <b>" + c.cam[1] + "đ</b>" : c.cam[0]}</span><strong>Xem chi tiết →</strong></span></span></a>`).join("\n  ");
  const chips = ["", ...caseKeys].map(k => `<button type="button" data-v="${k}" aria-pressed="${!k}">${k ? M(k).n : "Tất cả"}</button>`).join("");
  const bre = new RegExp(B.split("-")[0], "i");
- const vids = V.map(([id, t]) => `<button type="button" class="vf-vid" data-yt="${id}"><img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy"><span>▶</span>${bre.test(t) ? "" : `<i class="vf-vid__tag">${/^Đánh giá/.test(t) ? "Đánh giá model" : "Minh họa trên xe khác"}</i>`}<b>${t}</b></button>`).join("\n  ");
+ const VL = [...(VB[slug] || []), ...V.filter(v => !(VB[slug] || []).some(x => x[0] === v[0]))].slice(0, 3);
+ const vids = VL.map(([id, t]) => `<button type="button" class="vf-vid" data-yt="${id}"><img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy"><span>▶</span>${bre.test(t) ? "" : `<i class="vf-vid__tag">${/^Đánh giá/.test(t) ? "Đánh giá model" : "Minh họa trên xe khác"}</i>`}<b>${t}</b></button>`).join("\n  ");
  const carOpts = MODELS.map(m => `<option${m === def ? " selected" : ""}>${esc(B + " " + m.n)}</option>`).join("") + `<option>${B} khác</option>`;
  // ---- branch block từ hub phim
  let branch = src.match(/<section class="vf-sec" id="chi-nhanh">[\s\S]*?<\/div><\/section>\n/)[0];
