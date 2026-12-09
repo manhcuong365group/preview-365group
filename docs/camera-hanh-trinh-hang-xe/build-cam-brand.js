@@ -61,7 +61,7 @@ function build(slug) {
   .map(m => ({ n: m[1], k: m[2], t: GRP[m[3]] ? m[3] : "u", img: m[4] }));
  for (const m of MODELS) fs.copyFileSync(FD + "hinh/m/" + m.img + ".webp", OUT + "hinh/" + m.img + ".webp");
  const hasLogo = fs.existsSync(FD + "hinh/logo.webp"); if (hasLogo) fs.copyFileSync(FD + "hinh/logo.webp", OUT + "hinh/logo.webp");
- fs.copyFileSync(FD + "hinh/pro-shop-thi-cong.webp", OUT + "hinh/pro-shop-thi-cong.webp");
+
  // ---- ca thực tế
  const C = ALL.filter(c => norm(c.s).startsWith(prefix)).sort((a, b) => b.date.localeCompare(a.date)).map(c => {
   const t = c.h1.replace(/\s*\|\s*Auto365$/, "").replace(/\s*tại Auto365$/, "").replace(/–/g, " – ").replace(/ +/g, " ").replace(/trước-sau/g, "trước – sau");
@@ -74,10 +74,10 @@ function build(slug) {
   const cam = camOf(t); if (!cam) throw new Error("camera? " + t);
   return { k: m.k, t, cam, s: c.s, img: c.img, d: c.lap ? "Lắp " + c.lap : "Đăng " + vnDate(c.date) };
  });
- if (!C.length) return console.log("skip", slug, "(0 ca)");
+ const NC = !C.length; const HERO = C[0] || { img: "https://auto365.vn/uploads/images/pages/ky-thuat-viebn-tien-hanh-lap-dat-camera-hanh-trinh-1791349247.webp", t: "Kỹ thuật viên Auto365 lắp camera hành trình", s: "camera-hanh-trinh" };
  const caseKeys = [...new Set(C.map(c => c.k))];
  const M = k => MODELS.find(m => m.k === k);
- const def = M(C[0].k);
+ const def = NC ? MODELS.find(m => m.img) : M(C[0].k);
  const cams = [...new Map(C.map(c => [c.cam[0], c.cam])).values()];
  const camsP = cams.filter(p => p[1]).sort((a, b) => +a[1].replace(/\./g, "") - +b[1].replace(/\./g, ""));
  // ---- nhóm xe theo loại thân xe trên hub phim
@@ -86,6 +86,12 @@ function build(slug) {
  const guideRows = types.map(g => { const [tt, ch, chk] = GRP[g], ks = MODELS.filter(m => m.t === g), cs = C.filter(c => M(c.k).t === g), no = ks.filter(m => !caseKeys.includes(m.k)).map(m => m.n);
   return `<div class="vf-gd" data-g="${g}"><div class="vf-gd__h"><b>${tt}</b><span>${ks.map(m => m.n).join(", ")}</span><em>${ch}</em></div><div class="vf-gd__b"><p><strong>Điểm cần kiểm tra:</strong> ${chk}</p>${cs.length ? `<p><strong>Đã lắp tại Auto365:</strong></p><ul>${cs.map(c => `<li><a href="https://auto365.vn/${c.s}" target="_blank" rel="noopener">${c.t.slice(B.length + 1).replace(/^Benz /, "").replace(/ lắp .*/, "")} · ${c.cam[0]}${c.cam[1] ? " " + c.cam[1] + "đ" : ""}</a></li>`).join("")}</ul>` : ""}${no.length ? `<p class="vf-gd__no">Chưa có ca đã đăng: ${no.join(", ")} – kỹ thuật viên kiểm tra tại xe.</p>` : ""}</div></div>`; }).join("\n");
  const nGr = types.length;
+ const HS = [...slug].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
+ const pick = (i, arr) => arr[(HS + i * 5) % arr.length];
+ const TOPM = MODELS.filter(m => m.img).slice(0, 3).map(m => B + " " + m.n), TOP = TOPM.join(", ");
+ const GN = types.map(t => GRP[t][0].toLowerCase()).join(", ");
+ const CAMS = cams.map(p => p[0]).slice(0, 3).join(", ");
+ const LAST = C[0] ? C[0].t.replace(/ lắp .*/, "") : "";
  // ---- markup
  const logo = hasLogo ? `<img src="hinh/logo.webp" alt="" width="40" height="20">` : "";
  const models = MODELS.filter(m => m.img).map(m => `<button type="button" class="vf-model" data-name="${esc(m.n)}" data-m="${m.k}" aria-pressed="${m === def}">${caseKeys.includes(m.k) ? "<i>Đã lắp camera</i>" : ""}<img src="hinh/${m.img}.webp" alt="${esc(B + " " + m.n)}" loading="lazy" width="300" height="200"><span><b>${m.n}</b></span></button>`).join("");
@@ -108,14 +114,14 @@ function build(slug) {
  const camList = camsP.map(p => p[0] + " " + p[1] + "đ").join(", ");
  const FAQ = [
   [`Lắp camera hành trình có ảnh hưởng hệ thống điện xe ${B} không?`, `Kỹ thuật viên đi dây âm theo nẹp trần và trụ A, kiểm tra phương án cấp nguồn theo đời xe và phiên bản trước khi lắp. Với xe có camera, cảm biến hỗ trợ lái sau gương, vị trí gắn camera hành trình được chọn để không che vùng quan sát của cụm cảm biến. Chủ xe nên hỏi thêm đại lý ${B} về chính sách bảo hành của xe mình.`],
-  [`Nên chọn camera 1 kênh hay 2 kênh cho xe ${B}?`, `Camera 1 kênh ghi hình phía trước, phù hợp xe đi phố hằng ngày. Camera 2 kênh ghi cả trước và sau, phù hợp xe đi nhiều, hay đỗ ngoài đường hoặc cần bằng chứng khi bị va chạm từ phía sau. Xe nhiều chỗ có thể cân nhắc 3 kênh có cabin. Kỹ thuật viên tư vấn theo dòng xe và nhu cầu thực tế.`],
+  [`Nên chọn camera 1 kênh hay 2 kênh cho xe ${B}?`, pick(17, [`Với xe ${B}, camera 1 kênh ghi hình phía trước, phù hợp đi phố hằng ngày.`, `Camera 1 kênh chỉ ghi phía trước, phù hợp xe ${B} chủ yếu đi phố.`]) + ` Camera 2 kênh ghi cả trước và sau, phù hợp xe đi nhiều, hay đỗ ngoài đường hoặc cần bằng chứng khi bị va chạm từ phía sau. Xe nhiều chỗ có thể cân nhắc 3 kênh có cabin. Kỹ thuật viên tư vấn theo dòng xe và nhu cầu thực tế.`],
   [`Camera có ghi hình khi xe ${B} đã tắt máy không?`, `Có, nếu camera hỗ trợ chế độ giám sát đỗ xe (Parking Mode) và được lắp kèm bộ kit nguồn. Parking Mode vẫn tiêu thụ điện. Kit phù hợp có thể ngắt cấp điện cho camera tại ngưỡng cài đặt để hạn chế xả ắc quy. Kỹ thuật viên xác nhận thiết bị, điều kiện và bảo hành theo đúng phiên bản xe. Chi phí kit báo riêng theo xe. Tham khảo: hướng dẫn kit nguồn 70mai UP04 (70mai.com).`],
   [`Giá camera hành trình cho xe ${B} bao nhiêu?`, `Giá thiết bị niêm yết trên auto365.vn từ 1.690.000đ (70mai A210).${camList ? ` Các mẫu đã lắp trên xe ${B} tại Auto365: ${camList}.` : ""} Đây là giá thiết bị; công lắp và phụ kiện (kit Parking Mode, thẻ nhớ) báo theo xe khi tư vấn.`],
   [`Lắp camera hành trình cho xe ${B} ở đâu?`, `Chủ xe có thể đến Auto365.vn – Trụ Sở Chính, số 4/4/1/7 Đường Số 3, Phường Hiệp Bình, TP. Hồ Chí Minh (08:30–18:30 thứ Hai đến thứ Bảy, Chủ nhật nghỉ) hoặc tìm chi nhánh Auto365 theo tỉnh/thành. Hotline camera hành trình: 0365 365 911.`],
  ];
  const URL = "https://auto365.vn/camera-hanh-trinh/" + slug;
  const ld = { "@context": "https://schema.org", "@graph": [
-  { "@type": "WebPage", "name": "Lắp camera hành trình cho xe " + B, "url": URL, "inLanguage": "vi", "datePublished": TODAY, "dateModified": TODAY, "publisher": { "@type": "Organization", "name": "Auto365", "url": "https://auto365.vn/" }, "primaryImageOfPage": C[0].img },
+  { "@type": "WebPage", "name": "Lắp camera hành trình cho xe " + B, "url": URL, "inLanguage": "vi", "datePublished": TODAY, "dateModified": TODAY, "publisher": { "@type": "Organization", "name": "Auto365", "url": "https://auto365.vn/" }, "primaryImageOfPage": HERO.img },
   { "@type": "BreadcrumbList", "itemListElement": [{ "@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://auto365.vn/" }, { "@type": "ListItem", "position": 2, "name": "Camera hành trình ô tô", "item": "https://auto365.vn/camera-hanh-trinh" }, { "@type": "ListItem", "position": 3, "name": B, "item": URL }] },
   { "@type": "Service", "name": "Lắp camera hành trình cho xe " + B, "serviceType": "Lắp đặt camera hành trình ô tô", "areaServed": "VN", "provider": { "@type": "AutoRepair", "name": "Auto365", "url": "https://auto365.vn/", "telephone": "+84365365911" },
    "hasOfferCatalog": { "@type": "OfferCatalog", "name": "Camera hành trình cho " + B, "itemListElement": camsP.map(p => ({ "@type": "Offer", "price": p[1].replace(/\./g, ""), "priceCurrency": "VND", "url": "https://auto365.vn/" + p[2], "itemOffered": { "@type": "Product", "name": "Camera hành trình " + p[0], "image": p[3] } })) } },
@@ -133,7 +139,7 @@ function build(slug) {
  <label class="vf-ck"><input type="checkbox" name="consent" required><span>Tôi đồng ý để Auto365 sử dụng thông tin này để liên hệ tư vấn theo <a href="https://auto365.vn/chinh-sach-bao-mat-tai-auto365" target="_blank" rel="noopener">Chính sách bảo mật</a>.</span></label>
  <button class="vf-btn vf-btn--red" type="submit">Gửi thông tin tư vấn</button>
  <div class="vf-msg" role="status"></div>`;
- const img2 = (C[1] || C[0]), img3 = (C[2] || C[0]);
+ const DM = def || MODELS.find(m => m.img); const img2 = DM ? { img: "hinh/" + DM.img + ".webp", t: B + " " + DM.n } : { img: "https://auto365.vn/uploads/images/pages/ky-thuat-viebn-tien-hanh-lap-dat-camera-hanh-trinh-1791349247.webp", t: "Kỹ thuật viên Auto365 lắp camera hành trình" }, img3 = { img: "https://auto365.vn/uploads/images/pages/ky-thuat-viebn-tien-hanh-lap-dat-camera-hanh-trinh-1791349247.webp", t: "Kỹ thuật viên Auto365 đi dây camera hành trình" };
  const A810 = P[0];
 
  const html = `<!DOCTYPE html>
@@ -142,15 +148,15 @@ function build(slug) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Camera hành trình cho xe ${B} – Chọn mẫu theo dòng xe | Auto365</title>
-<meta name="description" content="Chọn camera hành trình theo dòng xe ${B}. Xem giá thiết bị từ 1.690.000đ, ${C.length} ca lắp thực tế tại Auto365 và lưu ý nguồn điện, camera sau, Parking Mode trước khi đặt lịch.">
+<meta name="description" content="Chọn camera hành trình theo dòng xe ${B}. Xem giá thiết bị từ 1.690.000đ, ${NC ? "" : C.length + " ca lắp thực tế tại Auto365 và "}lưu ý nguồn điện, camera sau, Parking Mode trước khi đặt lịch.">
 <meta name="robots" content="noindex,nofollow">
 <link rel="canonical" href="${URL}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Lắp camera hành trình cho xe ${B} | Auto365">
-<meta property="og:description" content="Chọn camera hành trình theo từng dòng xe ${B}, giá niêm yết và ${C.length} ca đã lắp tại Auto365.">
+<meta property="og:description" content="Chọn camera hành trình theo từng dòng xe ${B}, giá niêm yết${NC ? " và điểm cần kiểm tra trước khi lắp" : " và " + C.length + " ca đã lắp tại Auto365"}.">
 <meta property="og:url" content="${URL}">
-<meta property="og:image" content="${C[0].img}">
-<link rel="preload" as="image" href="${C[0].img}" fetchpriority="high">
+<meta property="og:image" content="${HERO.img}">
+<link rel="preload" as="image" href="${HERO.img}" fetchpriority="high">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-F1LBTQXVVB"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-F1LBTQXVVB');</script>
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
@@ -160,15 +166,19 @@ ${extraCss}
 <body>
 <header class="vf-top"><div class="vf-wrap vf-top__in">
  <a class="vf-logo" href="https://auto365.vn">AUTO<b>365</b></a>
- <nav class="vf-nav"><a href="#chon-xe">Chọn xe</a><a href="#xe-thuc-te">Xe thực tế</a><a href="#video">Video</a><a href="#chi-nhanh">Chi nhánh</a><a href="#faq">Hỏi đáp</a></nav>
+ <nav class="vf-nav"><a href="#chon-xe">Chọn xe</a>${NC ? '' : '<a href="#xe-thuc-te">Xe thực tế</a>'}<a href="#video">Video</a><a href="#chi-nhanh">Chi nhánh</a><a href="#faq">Hỏi đáp</a></nav>
  <a class="vf-btn vf-btn--red" href="tel:0365365911">☎ 0365 365 911</a>
 </div></header>
 
 <section class="vf-hero vf-cam-hero"><div class="vf-hero__in"><div class="vf-hero__tx">
  <nav class="vf-bc" aria-label="Breadcrumb"><a href="https://auto365.vn">Trang chủ</a> › <a href="https://auto365.vn/camera-hanh-trinh">Camera hành trình</a> › <span>${B}</span></nav>
  <h1>Camera hành trình cho xe <em>${B}</em></h1>
- <p>Auto365 tư vấn camera 1–3 kênh cho xe ${B}, giá thiết bị từ 1.690.000đ theo model. Kỹ thuật viên kiểm tra đời xe, cảm biến và phương án cấp nguồn trước khi báo giá lắp cùng phụ kiện theo cấu hình.</p>
- <p class="vf-upd">Cập nhật ${TODAY_VN} · ${C.length} ca lắp thực tế tại Auto365 · Giá thiết bị theo niêm yết trên auto365.vn</p>
+ <p>${pick(1, [
+  `Auto365 tư vấn camera 1–3 kênh cho xe ${B}, giá thiết bị từ 1.690.000đ theo model. Kỹ thuật viên kiểm tra đời xe, cảm biến và phương án cấp nguồn trước khi báo giá lắp cùng phụ kiện theo cấu hình.`,
+  `Từ ${TOP} đến các đời xe cũ hơn, Auto365 chọn camera 1–3 kênh theo từng dòng ${B}. Giá thiết bị từ 1.690.000đ; công lắp và phụ kiện báo sau khi kỹ thuật viên xem nguồn điện và vị trí gương trên xe.`,
+  `Camera hành trình cho ${B} ở Auto365 được chọn theo dòng xe và nhu cầu ghi trước, ghi sau hay giám sát khi đỗ. Thiết bị từ 1.690.000đ, kỹ thuật viên xem xe thực tế rồi mới báo giá lắp trọn gói.`,
+  `Chủ xe ${B} có thể chọn camera 1 kênh, 2 kênh hoặc 3 kênh có cabin, giá thiết bị từ 1.690.000đ. Trước khi báo giá lắp, kỹ thuật viên Auto365 kiểm tra đời xe, cụm cảm biến sau gương và cách lấy nguồn.`])}${C.length ? " " + pick(2, [`Ca gần nhất: ${LAST}.`, `Các mẫu đã lắp trên ${B}: ${CAMS}.`, `${C.length} ca ${B} đã lắp tại Auto365 có bài ghi lại.`]) : ""}</p>
+ <p class="vf-upd">Cập nhật ${TODAY_VN} ·${NC ? "" : " " + C.length + " ca lắp thực tế tại Auto365 ·"} Giá thiết bị theo niêm yết trên auto365.vn</p>
  <ul class="vf-ico">
   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg><span>Ghi hình<br>2K – 4K</span></li>
   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M8 8l-4 4 4 4M16 8l4 4-4 4"/></svg><span>Ghi trước<br>và sau</span></li>
@@ -177,12 +187,12 @@ ${extraCss}
  </ul>
  <div class="vf-hero__cta"><a class="vf-btn vf-btn--red" href="#bao-gia" data-quote>Nhận báo giá</a><a class="vf-btn vf-btn--ghost" href="tel:0365365911">☎ 0365 365 911</a><a class="vf-btn vf-hero__zalo" href="https://zalo.me/0365365911" target="_blank" rel="noopener">Zalo</a></div>
 </div>
-<figure class="vf-cam-fig"><a href="https://auto365.vn/${C[0].s}" target="_blank" rel="noopener"><img src="${C[0].img}" alt="${esc(C[0].t)} tại Auto365" width="1200" height="750" fetchpriority="high"></a><figcaption>${C[0].t} tại Auto365</figcaption></figure>
+<figure class="vf-cam-fig"><a href="https://auto365.vn/${HERO.s}" target="_blank" rel="noopener"><img src="${HERO.img}" alt="${esc(HERO.t)}${NC ? "" : " tại Auto365"}" width="1200" height="750" fetchpriority="high"></a><figcaption>${NC ? HERO.t : HERO.t + " tại Auto365"}</figcaption></figure>
 </div></section>
 
 <section class="vf-sec vf-step1" id="chon-xe"><div class="vf-wrap">
  <h2 class="vf-h2">Chọn dòng xe ${B} của bạn</h2>
- <p class="vf-sub">Chọn xe để xem các ca đã lắp camera tại Auto365 và gửi đúng dòng xe khi nhận tư vấn.</p>
+ <p class="vf-sub">${NC ? "Chọn xe để gửi đúng dòng xe khi nhận tư vấn camera." : "Chọn xe để xem các ca đã lắp camera tại Auto365 và gửi đúng dòng xe khi nhận tư vấn."}</p>
  <div class="vf-pick vf-cam-pick"><div><div class="vf-models" id="vf-models" role="group" aria-label="Dòng xe ${B}">${models}</div></div>
 <div class="vf-side"><form class="vf-quote vf-quote--hero vf-lf" id="bao-gia" action="/api/leads" method="post" novalidate>
  <h2>Tư vấn camera cho xe ${B}</h2>
@@ -194,7 +204,10 @@ ${extraCss}
 
 <section class="vf-sec" id="kiem-tra"><div class="vf-wrap">
  <h2 class="vf-h2">Kỹ thuật viên kiểm gì trên xe ${B} trước khi lắp</h2>
- <p class="vf-sub">Vị trí gương, cụm camera hỗ trợ lái và cách cấp nguồn khác nhau theo dòng xe và đời xe, nên kỹ thuật viên xem trực tiếp trên xe rồi mới chốt vị trí lắp.</p>
+ <p class="vf-sub">${pick(3, [
+  `Vị trí gương, cụm camera hỗ trợ lái và cách cấp nguồn khác nhau theo dòng xe và đời xe, nên kỹ thuật viên xem trực tiếp trên xe ${B} rồi mới chốt vị trí lắp.`,
+  `${TOPM[0] || B} và ${TOPM[1] || "các dòng khác"} khác nhau về kính lái, nẹp trần và cách lấy nguồn; năm bước dưới đây được làm trên từng xe trước khi lắp.`,
+  `Mỗi dòng ${B} (${GN}) có cách đi dây và vị trí gắn camera riêng. Kỹ thuật viên kiểm tra năm điểm sau ngay trên xe.`])}</p>
  <ul class="vf-chk">
   <li><img src="https://auto365.vn/uploads/images/pages/auto365vn-vinfast-vf3-70mai-4k-a810-lite-02-camera-truoc-img_6ab5f81165c290.21369568.webp" alt="Camera trước 70mai 4K A810 Lite gắn sau gương chiếu hậu tại Auto365" loading="lazy" width="800" height="450"><b>Vị trí camera trước</b><span>Gắn sau gương chiếu hậu, trong vùng gạt mưa, không che cụm camera, cảm biến hỗ trợ lái nếu xe có.</span></li>
   <li><img src="https://auto365.vn/uploads/images/pages/ky-thuat-viebn-tien-hanh-lap-dat-camera-hanh-trinh-1791349247.webp" alt="Kỹ thuật viên Auto365 đi dây camera hành trình" loading="lazy" width="800" height="450"><b>Đường đi dây</b><span>Đi dây âm theo nẹp trần, trụ A và gioăng cửa; không để dây lộ hay vướng túi khí rèm.</span></li>
@@ -204,7 +217,7 @@ ${extraCss}
  </ul>
 </div></section>
 
-<section class="vf-sec vf-sec--g" id="xe-thuc-te"><div class="vf-wrap">
+<section class="vf-sec vf-sec--g" id="xe-thuc-te"${NC ? " hidden" : ""}><div class="vf-wrap">
  <div class="vf-cx-hd"><div><h2 class="vf-h2">Xe <em>${B}</em> đã lắp camera hành trình tại Auto365</h2></div><a class="vf-btn vf-cx-all" href="https://auto365.vn/camera-hanh-trinh" target="_blank" rel="noopener">Xem tất cả camera hành trình →</a></div>
  <div class="vf-cx-f"><span>Dòng xe:</span><div class="vf-cx-chips" id="vf-chips">${chips}</div></div>
  <div class="vf-cases" id="vf-cases">
@@ -216,7 +229,7 @@ ${extraCss}
 </div></section>
 
 <section class="vf-sec" id="theo-dong-xe"><div class="vf-wrap">
- <details class="vf-gdw" id="vf-gdw"><summary><span><h2 class="vf-h2">Chọn camera theo nhóm xe <em>${B}</em></h2><span class="vf-sub">Số kênh gợi ý, điểm kỹ thuật viên kiểm tra và các ca đã lắp theo ${nGr} nhóm xe.</span></span><i>Xem chi tiết</i></summary>
+ <details class="vf-gdw" id="vf-gdw"><summary><span><h2 class="vf-h2">Chọn camera theo nhóm xe <em>${B}</em></h2><span class="vf-sub">Số kênh gợi ý, điểm kỹ thuật viên kiểm tra ${NC ? "" : "và các ca đã lắp "}theo ${nGr} nhóm xe.</span></span><i>Xem chi tiết</i></summary>
  <p class="vf-sub">Parking Mode: cần camera hỗ trợ và kit nguồn phù hợp, kỹ thuật viên xác nhận model và kit theo đời xe.</p>
  <div class="vf-gds">
 ${guideRows}
@@ -224,11 +237,11 @@ ${guideRows}
  </details>
 </div></section>
 
-<section class="vf-sec"><div class="vf-wrap"><div class="vf-cta"><div><b>Chưa chọn được mẫu camera cho xe?</b><span>Gửi dòng xe và nhu cầu, kỹ thuật viên Auto365 tư vấn mẫu phù hợp và báo giá lắp.</span></div>${ctaBtns}</div></div></section>
+<section class="vf-sec"><div class="vf-wrap"><div class="vf-cta"><div>${pick(4, [`<b>Chưa chọn được mẫu camera cho xe?</b><span>Gửi dòng xe và nhu cầu, kỹ thuật viên Auto365 tư vấn mẫu phù hợp và báo giá lắp.</span>`, `<b>Phân vân giữa 1 kênh và 2 kênh cho ${B}?</b><span>Để lại dòng xe, kỹ thuật viên gợi ý mẫu theo cách bạn sử dụng xe.</span>`, `<b>Cần báo giá camera cho xe ${B}?</b><span>Báo dòng xe và đời xe, Auto365 gọi lại với mẫu gợi ý và chi phí lắp.</span>`])}</div>${ctaBtns}</div></div></section>
 
 <section class="vf-sec" id="video"><div class="vf-wrap">
  <h2 class="vf-h2">Video lắp đặt &amp; trải nghiệm camera</h2>
- <p class="vf-sub">Video của Auto365 về các mẫu camera thường lắp. Clip quay trên xe hãng khác chỉ minh họa model camera; vị trí lắp và đi dây trên xe ${B} được kiểm tra theo từng xe.</p>
+ <p class="vf-sub">${pick(5, [`Video của Auto365 về các mẫu camera thường lắp. Clip quay trên xe hãng khác chỉ minh họa model camera; vị trí lắp và đi dây trên xe ${B} được kiểm tra theo từng xe.`, `Các clip dưới đây giới thiệu model camera Auto365 hay lắp. Clip quay trên xe hãng khác chỉ để xem chất lượng hình; cách lắp trên ${B} tùy từng xe.`, `Xem thử hình ảnh ghi được và cách dùng ứng dụng. Xe trong clip có thể khác hãng; vị trí camera trên ${B} được chốt khi kiểm tra xe.`])}</p>
  <div class="vf-vids">
   ${vids}
  </div>
@@ -237,22 +250,22 @@ ${guideRows}
 <section class="vf-sec" id="luu-y"><div class="vf-wrap">
  <h2 class="vf-h2">Chọn camera cho xe ${B} cần <em>lưu ý</em> gì?</h2>
  <div class="vf-w3">
-  <div><span class="vf-w3i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg></span><b>1 kênh hay 2 kênh</b><p>1 kênh ghi phía trước, đủ cho xe đi phố. 2 kênh ghi thêm phía sau, phù hợp xe đi nhiều hoặc hay đỗ ngoài đường.</p></div>
-  <div><span class="vf-w3i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15V9l2.5 3L12 9v6M15 9h2a2 2 0 0 1 0 6h-2z"/></svg></span><b>Độ phân giải</b><p>Bản 2K đủ đọc biển số ban ngày ở cự ly gần; bản 4K cho chi tiết tốt hơn khi cần trích xuất video sự cố.</p></div>
-  <div><span class="vf-w3i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 17V8h4a3 3 0 0 1 0 6H9"/></svg></span><b>Giám sát đỗ xe</b><p>Cần camera hỗ trợ Parking Mode. Chế độ này vẫn tiêu thụ điện, nên cần kit ngắt điện theo ngưỡng để hạn chế xả ắc quy.</p></div>
-  <div><span class="vf-w3i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M12 16v4M9 20h6"/></svg></span><b>Dạng lắp</b><p>Camera nhỏ gắn sau gương gọn nhất; camera dạng gương (S410, R440) thay màn hình gương; N500 lắp ẩn theo xe.</p></div>
+  <div><span class="vf-w3i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg></span><b>1 kênh hay 2 kênh</b><p>${pick(7, [`1 kênh ghi phía trước, đủ cho xe đi phố. 2 kênh ghi thêm phía sau, phù hợp xe đi nhiều hoặc hay đỗ ngoài đường.`, `Đi phố là chính thì 1 kênh là đủ. Xe ${B} hay đi đường dài hoặc đỗ ngoài trời nên chọn 2 kênh để có thêm hình phía sau.`, `Camera trước ghi phần lớn sự cố. Thêm camera sau khi bạn muốn có bằng chứng lúc bị va chạm phía đuôi xe.`])}</p></div>
+  <div><span class="vf-w3i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15V9l2.5 3L12 9v6M15 9h2a2 2 0 0 1 0 6h-2z"/></svg></span><b>Độ phân giải</b><p>${pick(8, [`Bản 2K đủ đọc biển số ban ngày ở cự ly gần; bản 4K cho chi tiết tốt hơn khi cần trích xuất video sự cố.`, `2K phù hợp nhu cầu cơ bản; 4K giữ chi tiết tốt hơn khi phóng to đoạn video để xem biển số hay tình huống.`, `Độ phân giải cao giúp xem lại rõ hơn, nhưng cần thẻ nhớ dung lượng lớn hơn. Kỹ thuật viên tư vấn mức phù hợp.`])}</p></div>
+  <div><span class="vf-w3i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 17V8h4a3 3 0 0 1 0 6H9"/></svg></span><b>Giám sát đỗ xe</b><p>${pick(9, [`Cần camera hỗ trợ Parking Mode. Chế độ này vẫn tiêu thụ điện, nên cần kit ngắt điện theo ngưỡng để hạn chế xả ắc quy.`, `Muốn ghi hình khi xe tắt máy, cần camera có Parking Mode và kit nguồn tự ngắt khi điện áp ắc quy xuống thấp.`, `Parking Mode giúp ghi lại va chạm lúc đỗ; kit nguồn đi kèm ngắt điện ở ngưỡng cài đặt để bảo vệ ắc quy.`])}</p></div>
+  <div><span class="vf-w3i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M12 16v4M9 20h6"/></svg></span><b>Dạng lắp</b><p>${pick(10, [`Camera nhỏ gắn sau gương gọn nhất; camera dạng gương (S410, R440) thay màn hình gương; N500 lắp ẩn theo xe.`, `Có ba kiểu: thân nhỏ sau gương, dạng gương có màn hình (S410, R440) và lắp ẩn theo xe (N500).`, `Muốn gọn chọn camera sau gương; muốn có màn hình xem lùi chọn dạng gương; muốn kín đáo chọn bản lắp ẩn.`])}</p></div>
  </div>
 </div></section>
 
-<section class="vf-sec"><div class="vf-wrap"><div class="vf-cta"><div><b>Muốn xem mẫu camera thực tế trên xe ${B}?</b><span>Ghé chi nhánh Auto365 gần bạn hoặc để lại số điện thoại để được gọi lại.</span></div>${ctaBtns}</div></div></section>
+<section class="vf-sec"><div class="vf-wrap"><div class="vf-cta"><div>${pick(6, [`<b>Muốn xem mẫu camera thực tế trên xe ${B}?</b><span>Ghé chi nhánh Auto365 gần bạn hoặc để lại số điện thoại để được gọi lại.</span>`, `<b>Xem camera trước khi lắp cho ${B}</b><span>Mẫu trưng bày có tại chi nhánh; gọi trước để kỹ thuật viên chuẩn bị theo dòng xe.</span>`, `<b>Đặt hẹn kiểm tra xe ${B}</b><span>Kỹ thuật viên xem vị trí gương, nguồn điện rồi gợi ý mẫu camera ngay tại xe.</span>`])}</div>${ctaBtns}</div></div></section>
 
 <section class="vf-sec" id="vi-sao"><div class="vf-wrap">
  <h2 class="vf-h2">Vì sao nên chọn hệ thống <em>Auto365</em> để lắp camera hành trình?</h2>
  <div class="vf-w6">
-  <article><span class="vf-w6m"><img src="${img2.img}" alt="${esc(img2.t)} tại Auto365" loading="lazy" width="800" height="533"></span><div><h3>Chọn mẫu theo đúng dòng xe ${B}</h3><p>Kính lái, gương và cụm cảm biến khác nhau theo dòng xe và đời xe; kỹ thuật viên chọn mẫu và vị trí lắp hợp với xe của bạn.</p><a href="#chon-xe">Chọn dòng xe của bạn →</a></div></article>
+  <article><span class="vf-w6m"><img src="${img2.img}" alt="${esc(img2.t)}" loading="lazy" width="300" height="200"></span><div><h3>${pick(11, [`Chọn mẫu theo đúng dòng xe ${B}`, `Tư vấn theo từng dòng ${B}`, `Mẫu camera hợp với xe ${B}`])}</h3><p>${pick(12, [`Kính lái, gương và cụm cảm biến khác nhau theo dòng xe và đời xe; kỹ thuật viên chọn mẫu và vị trí lắp hợp với xe của bạn.`, `Trang này có ${MODELS.filter(m => m.img).length} dòng ${B} để chọn; kỹ thuật viên gợi ý mẫu và vị trí gắn theo đúng xe bạn đi.`, `${TOP} có kính lái và gương khác nhau, nên mẫu camera và vị trí gắn được chọn riêng cho từng xe.`])}</p><a href="#chon-xe">Chọn dòng xe của bạn →</a></div></article>
   <article><span class="vf-w6m"><img src="${A810[3]}" alt="Camera hành trình 70mai 4K A810 Lite chính hãng tại Auto365" loading="lazy" width="600" height="600"></span><div><h3>Camera chính hãng, bảo hành theo hãng</h3><p>Đại lý lắp đặt chính thức 70mai; Vietmap có nguồn gốc rõ ràng. Khui hộp trước mặt khách, bảo hành theo chính sách từng hãng.</p></div></article>
-  <article><span class="vf-w6m"><img src="${img3.img}" alt="${esc(img3.t)} tại Auto365" loading="lazy" width="800" height="533"></span><div><h3>Lắp đúng cách theo đời xe</h3><p>Kiểm tra phương án cấp nguồn theo đời xe; với Parking Mode xác nhận model và kit nguồn phù hợp; không che cụm camera hỗ trợ lái.</p><a href="#kiem-tra">Xem các điểm kiểm tra →</a></div></article>
-  <article><span class="vf-w6m"><img src="hinh/pro-shop-thi-cong.webp" alt="Khu thi công tại chi nhánh Auto365" loading="lazy" width="1200" height="675"></span><div><h3>Kiểm tra trước khi giao, 90+ chi nhánh</h3><p>Test ghi hình, cài app và hướng dẫn xem video trên điện thoại trước khi giao xe; lắp và bảo hành tại hệ thống Auto365 toàn quốc.</p><a href="#chi-nhanh">Xem điểm lắp gần bạn →</a></div></article>
+  <article><span class="vf-w6m"><img src="${img3.img}" alt="${esc(img3.t)}" loading="lazy" width="800" height="533"></span><div><h3>${pick(13, [`Lắp đúng cách theo đời xe`, `Đi dây gọn, không lộ dây`, `Lấy nguồn đúng cách`])}</h3><p>${pick(14, [`Kiểm tra phương án cấp nguồn theo đời xe; với Parking Mode xác nhận model và kit nguồn phù hợp; không che cụm camera hỗ trợ lái.`, `Dây đi âm theo nẹp trần và trụ A, tránh túi khí rèm; nguồn được chọn theo đời xe ${B}.`, `Kỹ thuật viên chọn điểm lấy nguồn theo đời xe, lắp kit Parking Mode khi cần và giữ thông thoáng vùng cảm biến sau gương.`])}</p><a href="#kiem-tra">Xem các điểm kiểm tra →</a></div></article>
+  <article><span class="vf-w6m"><img src="https://auto365.vn/uploads/images/pages/vinfast-vf8-2026-lap-camera-70mai-4k-a810-lite-truoc-sau-4.webp" alt="Kiểm tra video camera trên điện thoại khi bàn giao tại Auto365" loading="lazy" width="800" height="450"></span><div><h3>Kiểm tra trước khi giao, 90+ chi nhánh</h3><p>${pick(15, [`Test ghi hình, cài app và hướng dẫn xem video trên điện thoại trước khi giao xe; lắp và bảo hành tại hệ thống Auto365 toàn quốc.`, `Trước khi giao xe, kỹ thuật viên chạy thử camera, kết nối app và chỉ cách tải video; bảo hành tại các chi nhánh Auto365.`, `Bàn giao gồm thử ghi hình, cài ứng dụng trên điện thoại và hướng dẫn lấy video; hơn 90 chi nhánh hỗ trợ bảo hành.`])}</p><a href="#chi-nhanh">Xem điểm lắp gần bạn →</a></div></article>
  </div>
 </div></section>
 
@@ -264,7 +277,7 @@ ${FAQ.map(([q, a]) => `  <details><summary>${q}</summary><p>${a}</p></details>`)
  </div>
 </div></section>
 
-<section class="vf-sec" id="dat-lich"><div class="vf-wrap"><div class="vf-cta vf-cta--end"><div><b>Đặt lịch lắp camera hành trình cho xe ${B}</b><span>✓ Tư vấn theo đúng dòng xe · ✓ Kiểm tra cấp nguồn theo đời xe · ✓ Bảo hành chính hãng</span></div>${ctaBtns}</div></div></section>
+<section class="vf-sec" id="dat-lich"><div class="vf-wrap"><div class="vf-cta vf-cta--end"><div><b>${pick(16, [`Đặt lịch lắp camera hành trình cho xe ${B}`, `Lắp camera hành trình cho ${B} tại Auto365`, `Nhận tư vấn camera cho xe ${B}`])}</b><span>✓ Tư vấn theo đúng dòng xe · ✓ Kiểm tra cấp nguồn theo đời xe · ✓ Bảo hành chính hãng</span></div>${ctaBtns}</div></div></section>
 
 <div class="vf-qm" id="vf-qm" hidden role="dialog" aria-modal="true" aria-labelledby="vf-qm-t"><div class="vf-qm__box"><button type="button" class="vf-qm__x" aria-label="Đóng">×</button><form class="vf-quote vf-quote--hero vf-lf" id="bao-gia-m" action="/api/leads" method="post" novalidate>
  <h2 id="vf-qm-t">Nhận báo giá camera cho xe ${B}</h2>

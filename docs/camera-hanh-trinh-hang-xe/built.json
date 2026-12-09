@@ -1,8 +1,43 @@
 [
  {
+  "slug": "acura",
+  "B": "Acura",
+  "n": 0
+ },
+ {
   "slug": "audi",
   "B": "Audi",
   "n": 1
+ },
+ {
+  "slug": "baic",
+  "B": "BAIC",
+  "n": 0
+ },
+ {
+  "slug": "bmw",
+  "B": "BMW",
+  "n": 0
+ },
+ {
+  "slug": "byd",
+  "B": "BYD",
+  "n": 0
+ },
+ {
+  "slug": "chery",
+  "B": "Chery",
+  "n": 0
+ },
+ {
+  "slug": "chevrolet",
+  "B": "Chevrolet",
+  "n": 0
+ },
+ {
+  "slug": "daewoo",
+  "B": "Daewoo",
+  "n": 0
  },
  {
   "slug": "ford",
@@ -10,14 +45,49 @@
   "n": 9
  },
  {
+  "slug": "gac",
+  "B": "GAC",
+  "n": 0
+ },
+ {
+  "slug": "geely",
+  "B": "Geely",
+  "n": 0
+ },
+ {
+  "slug": "haval",
+  "B": "Haval",
+  "n": 0
+ },
+ {
   "slug": "honda",
   "B": "Honda",
   "n": 5
  },
  {
+  "slug": "hongqi",
+  "B": "Hongqi",
+  "n": 0
+ },
+ {
   "slug": "hyundai",
   "B": "Hyundai",
   "n": 3
+ },
+ {
+  "slug": "infiniti",
+  "B": "Infiniti",
+  "n": 0
+ },
+ {
+  "slug": "isuzu",
+  "B": "Isuzu",
+  "n": 0
+ },
+ {
+  "slug": "jaecoo",
+  "B": "Jaecoo",
+  "n": 0
  },
  {
   "slug": "jeep",
@@ -30,6 +100,21 @@
   "n": 4
  },
  {
+  "slug": "land-rover",
+  "B": "Land Rover",
+  "n": 0
+ },
+ {
+  "slug": "lexus",
+  "B": "Lexus",
+  "n": 0
+ },
+ {
+  "slug": "lynk-co",
+  "B": "Lynk & Co",
+  "n": 0
+ },
+ {
   "slug": "mazda",
   "B": "Mazda",
   "n": 3
@@ -40,14 +125,49 @@
   "n": 1
  },
  {
+  "slug": "mg",
+  "B": "MG",
+  "n": 0
+ },
+ {
+  "slug": "mini",
+  "B": "MINI",
+  "n": 0
+ },
+ {
   "slug": "mitsubishi",
   "B": "Mitsubishi",
   "n": 4
  },
  {
+  "slug": "nissan",
+  "B": "Nissan",
+  "n": 0
+ },
+ {
+  "slug": "omoda",
+  "B": "Omoda",
+  "n": 0
+ },
+ {
   "slug": "peugeot",
   "B": "Peugeot",
   "n": 1
+ },
+ {
+  "slug": "porsche",
+  "B": "Porsche",
+  "n": 0
+ },
+ {
+  "slug": "skoda",
+  "B": "Skoda",
+  "n": 0
+ },
+ {
+  "slug": "ssangyong",
+  "B": "SsangYong",
+  "n": 0
  },
  {
   "slug": "subaru",
@@ -63,5 +183,25 @@
   "slug": "toyota",
   "B": "Toyota",
   "n": 9
+ },
+ {
+  "slug": "volkswagen",
+  "B": "Volkswagen",
+  "n": 0
+ },
+ {
+  "slug": "volvo",
+  "B": "Volvo",
+  "n": 0
+ },
+ {
+  "slug": "wuling",
+  "B": "Wuling",
+  "n": 0
+ },
+ {
+  "slug": "zeekr",
+  "B": "Zeekr",
+  "n": 0
  }
 ]
