@@ -7,7 +7,7 @@
   - Lộ trình/danh sách đại lý ủy quyền, chương trình đại lý
   - Form đã nối POST /api/leads (07/12) — chỉ chạy khi trang được host trên domain có /api/leads (auto365.vn); trên pages.dev sẽ báo lỗi gửi
   - Video giới thiệu (ghép từ ảnh, tạm)
-  Go-live: gỡ comment này + dòng "Bản xem trước nội bộ" ở footer, đổi canonical/og sang granturismo.vn, gỡ noindex.
+  Go-live: gỡ comment này + dòng "Bản xem trước nội bộ" ở footer, đổi canonical/og và mọi @id/url trong schema sang domain chính đã chốt, gỡ noindex.
 -->
 <html lang="vi" class="scroll-smooth">
 <head>
@@ -40,9 +40,9 @@
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://granturismo.vn/#organization",
+      "@id": "https://preview-365group.pages.dev/granturismo-prelaunch-v3/#organization",
       "name": "GRANTURISMO AutoFilm Việt Nam",
-      "url": "https://granturismo.vn/",
+      "url": "https://preview-365group.pages.dev/granturismo-prelaunch-v3/",
       "areaServed": {
         "@type": "Country",
         "name": "Vietnam"
@@ -56,7 +56,7 @@
     },
     {
       "@type": "Brand",
-      "@id": "https://granturismo.vn/#brand",
+      "@id": "https://preview-365group.pages.dev/granturismo-prelaunch-v3/#brand",
       "name": "GRANTURISMO AutoFilm",
       "alternateName": [
         "GT AutoFilm",
@@ -65,7 +65,7 @@
       ],
       "slogan": "Giữ chất nguyên bản — German Luxury Tech Surface Protection",
       "disambiguatingDescription": "GRANTURISMO AutoFilm là thương hiệu phim bảo vệ sơn ô tô (PPF) và phim cách nhiệt, đang ở giai đoạn tiền ra mắt tại Việt Nam. Thực thể này không liên quan đến dòng xe Maserati GranTurismo, trò chơi điện tử Gran Turismo của Sony.",
-      "url": "https://granturismo.vn/",
+      "url": "https://preview-365group.pages.dev/granturismo-prelaunch-v3/",
       "logo": {
         "@type": "ImageObject",
         "url": "https://preview-365group.pages.dev/granturismo-prelaunch-v3/apple-touch-icon.png",
@@ -75,7 +75,7 @@
     },
     {
       "@type": "FAQPage",
-      "@id": "https://granturismo.vn/#faq",
+      "@id": "https://preview-365group.pages.dev/granturismo-prelaunch-v3/#faq",
       "mainEntity": [
         {
           "@type": "Question",
@@ -113,7 +113,7 @@
     },
     {
       "@type": "Organization",
-      "@id": "https://granturismo.vn/#ban-ky-thuat",
+      "@id": "https://preview-365group.pages.dev/granturismo-prelaunch-v3/#ban-ky-thuat",
       "name": "Ban Kỹ thuật GRANTURISMO AutoFilm Việt Nam"
     },
     {
@@ -123,7 +123,7 @@
       "name": "GRANTURISMO AutoFilm Việt Nam",
       "inLanguage": "vi",
       "publisher": {
-        "@id": "https://granturismo.vn/#organization"
+        "@id": "https://preview-365group.pages.dev/granturismo-prelaunch-v3/#organization"
       }
     },
     {
@@ -133,13 +133,13 @@
       "name": "Phim PPF & phim cách nhiệt ô tô GRANTURISMO AutoFilm Việt Nam",
       "inLanguage": "vi",
       "about": {
-        "@id": "https://granturismo.vn/#brand"
+        "@id": "https://preview-365group.pages.dev/granturismo-prelaunch-v3/#brand"
       },
       "publisher": {
-        "@id": "https://granturismo.vn/#organization"
+        "@id": "https://preview-365group.pages.dev/granturismo-prelaunch-v3/#organization"
       },
       "reviewedBy": {
-        "@id": "https://granturismo.vn/#ban-ky-thuat"
+        "@id": "https://preview-365group.pages.dev/granturismo-prelaunch-v3/#ban-ky-thuat"
       },
       "lastReviewed": "2026-12-01",
       "dateModified": "2026-12-09",
@@ -168,7 +168,7 @@
       "duration": "PT8S",
       "inLanguage": "vi",
       "publisher": {
-        "@id": "https://granturismo.vn/#organization"
+        "@id": "https://preview-365group.pages.dev/granturismo-prelaunch-v3/#organization"
       }
     }
   ]
@@ -1777,10 +1777,6 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
             GRANTURISMO AutoFilm Việt Nam đang chuẩn bị giới thiệu dòng phim PPF và phim cách nhiệt ô tô.
           </p>
 
-          <div class="font-mono text-[11px] text-gtTitanium space-y-1 pt-1">
-            <p>VN Hub: <span class="text-gtSilver">granturismo.vn</span></p>
-            <p>Global Hub: <span class="text-gtSilver">granturismo-autofilm.com</span></p>
-          </div>
         </div>
 
         <!-- Roadmap & Quick Links -->
