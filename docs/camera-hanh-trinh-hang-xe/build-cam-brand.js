@@ -5,6 +5,7 @@ const fs = require("fs"), path = require("path");
 const R = path.join(__dirname, "../../auto365/").split(String.fromCharCode(92)).join("/");
 const VFGEN = fs.readFileSync(path.join(__dirname, "../camera-hanh-trinh-vinfast/build-cam-vf.js"), "utf8");
 const extraCss = VFGEN.match(/const extraCss = `([\s\S]*?)`;/)[1];
+const BCOPY = require("./brand-copy.js");
 const ALL = JSON.parse(fs.readFileSync(path.join(__dirname, "cases.json"), "utf8"));
 const TODAY = "2026-12-09", TODAY_VN = "09/12/2026";
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;");
@@ -86,6 +87,7 @@ function build(slug) {
  const guideRows = types.map(g => { const [tt, ch, chk] = GRP[g], ks = MODELS.filter(m => m.t === g), cs = C.filter(c => M(c.k).t === g), no = ks.filter(m => !caseKeys.includes(m.k)).map(m => m.n);
   return `<div class="vf-gd" data-g="${g}"><div class="vf-gd__h"><b>${tt}</b><span>${ks.map(m => m.n).join(", ")}</span><em>${ch}</em></div><div class="vf-gd__b"><p><strong>Điểm cần kiểm tra:</strong> ${chk}</p>${cs.length ? `<p><strong>Đã lắp tại Auto365:</strong></p><ul>${cs.map(c => `<li><a href="https://auto365.vn/${c.s}" target="_blank" rel="noopener">${c.t.slice(B.length + 1).replace(/^Benz /, "").replace(/ lắp .*/, "")} · ${c.cam[0]}${c.cam[1] ? " " + c.cam[1] + "đ" : ""}</a></li>`).join("")}</ul>` : ""}${no.length ? `<p class="vf-gd__no">Chưa có ca đã đăng: ${no.join(", ")} – kỹ thuật viên kiểm tra tại xe.</p>` : ""}</div></div>`; }).join("\n");
  const nGr = types.length;
+ const BC = BCOPY[slug]; if (!BC) throw new Error("thiếu brand-copy: " + slug);
  const HS = [...slug].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
  const pick = (i, arr) => arr[(HS + i * 5) % arr.length];
  const TOPM = MODELS.filter(m => m.img).slice(0, 3).map(m => B + " " + m.n), TOP = TOPM.join(", ");
@@ -119,6 +121,7 @@ function build(slug) {
   [`Giá camera hành trình cho xe ${B} bao nhiêu?`, `Giá thiết bị niêm yết trên auto365.vn từ 1.690.000đ (70mai A210).${camList ? ` Các mẫu đã lắp trên xe ${B} tại Auto365: ${camList}.` : ""} Đây là giá thiết bị; công lắp và phụ kiện (kit Parking Mode, thẻ nhớ) báo theo xe khi tư vấn.`],
   [`Lắp camera hành trình cho xe ${B} ở đâu?`, `Chủ xe có thể đến Auto365.vn – Trụ Sở Chính, số 4/4/1/7 Đường Số 3, Phường Hiệp Bình, TP. Hồ Chí Minh (08:30–18:30 thứ Hai đến thứ Bảy, Chủ nhật nghỉ) hoặc tìm chi nhánh Auto365 theo tỉnh/thành. Hotline camera hành trình: 0365 365 911.`],
  ];
+ FAQ.unshift(...BC.faq);
  const URL = "https://auto365.vn/camera-hanh-trinh/" + slug;
  const ld = { "@context": "https://schema.org", "@graph": [
   { "@type": "WebPage", "name": "Lắp camera hành trình cho xe " + B, "url": URL, "inLanguage": "vi", "datePublished": TODAY, "dateModified": TODAY, "publisher": { "@type": "Organization", "name": "Auto365", "url": "https://auto365.vn/" }, "primaryImageOfPage": HERO.img },
@@ -173,11 +176,7 @@ ${extraCss}
 <section class="vf-hero vf-cam-hero"><div class="vf-hero__in"><div class="vf-hero__tx">
  <nav class="vf-bc" aria-label="Breadcrumb"><a href="https://auto365.vn">Trang chủ</a> › <a href="https://auto365.vn/camera-hanh-trinh">Camera hành trình</a> › <span>${B}</span></nav>
  <h1>Camera hành trình cho xe <em>${B}</em></h1>
- <p>${pick(1, [
-  `Auto365 tư vấn camera 1–3 kênh cho xe ${B}, giá thiết bị từ 1.690.000đ theo model. Kỹ thuật viên kiểm tra đời xe, cảm biến và phương án cấp nguồn trước khi báo giá lắp cùng phụ kiện theo cấu hình.`,
-  `Từ ${TOP} đến các đời xe cũ hơn, Auto365 chọn camera 1–3 kênh theo từng dòng ${B}. Giá thiết bị từ 1.690.000đ; công lắp và phụ kiện báo sau khi kỹ thuật viên xem nguồn điện và vị trí gương trên xe.`,
-  `Camera hành trình cho ${B} ở Auto365 được chọn theo dòng xe và nhu cầu ghi trước, ghi sau hay giám sát khi đỗ. Thiết bị từ 1.690.000đ, kỹ thuật viên xem xe thực tế rồi mới báo giá lắp trọn gói.`,
-  `Chủ xe ${B} có thể chọn camera 1 kênh, 2 kênh hoặc 3 kênh có cabin, giá thiết bị từ 1.690.000đ. Trước khi báo giá lắp, kỹ thuật viên Auto365 kiểm tra đời xe, cụm cảm biến sau gương và cách lấy nguồn.`])}${C.length ? " " + pick(2, [`Ca gần nhất: ${LAST}.`, `Các mẫu đã lắp trên ${B}: ${CAMS}.`, `${C.length} ca ${B} đã lắp tại Auto365 có bài ghi lại.`]) : ""}</p>
+ <p>${BC.intro} Giá thiết bị từ 1.690.000đ; công lắp và phụ kiện báo sau khi kỹ thuật viên xem xe.</p>
  <p class="vf-upd">Cập nhật ${TODAY_VN} ·${NC ? "" : " " + C.length + " ca lắp thực tế tại Auto365 ·"} Giá thiết bị theo niêm yết trên auto365.vn</p>
  <ul class="vf-ico">
   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg><span>Ghi hình<br>2K – 4K</span></li>
@@ -215,6 +214,11 @@ ${extraCss}
   <li><img src="https://auto365.vn/uploads/images/pages/auto365vn-vinfast-vf3-70mai-4k-a810-lite-02-camera-sau-img_6ab5f81e007693.27269645.webp" alt="Camera sau 70mai A810 Lite gắn trên kính lưng" loading="lazy" width="800" height="450"><b>Camera sau</b><span>Kiểm kính lưng, đường sấy kính và vị trí đi dây qua cốp để camera sau ghi hình rõ.</span></li>
   <li><img src="https://auto365.vn/uploads/images/pages/vinfast-vf8-2026-lap-camera-70mai-4k-a810-lite-truoc-sau-4.webp" alt="Kiểm tra video camera 70mai trên điện thoại khi bàn giao tại Auto365" loading="lazy" width="800" height="450"><b>Bàn giao</b><span>Cài app, kiểm tra ghi hình ngày – đêm, hướng dẫn trích xuất video và chính sách bảo hành.</span></li>
  </ul>
+</div></section>
+
+<section class="vf-sec" id="rieng-hang"><div class="vf-wrap">
+ <h2 class="vf-h2">Lưu ý riêng khi lắp camera trên xe <em>${B}</em></h2>
+ <style>#rieng-hang .vf-w3{grid-template-columns:repeat(3,minmax(0,1fr))}#rieng-hang .vf-w3>div{display:flex!important;flex-direction:column;gap:6px;border-top:3px solid var(--red,#d71920)}@media(max-width:900px){#rieng-hang .vf-w3>div{flex:0 0 80%}}</style><div class="vf-w3">${BC.notes.map(([h, p]) => `<div><b>${h}</b><p>${p}</p></div>`).join("")}</div>
 </div></section>
 
 <section class="vf-sec vf-sec--g" id="xe-thuc-te"${NC ? " hidden" : ""}><div class="vf-wrap">
