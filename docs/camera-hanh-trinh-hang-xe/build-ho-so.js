@@ -11,15 +11,15 @@ for (const b of built) {
  const html = fs.readFileSync(R + "camera-hanh-trinh-" + b.slug + "/index.html");
  sha[b.slug] = crypto.createHash("sha256").update(html).digest("hex");
  const pre = b.slug === "mercedes" ? "mercedes-benz" : b.slug;
- ALL.filter(c => c.s.startsWith(pre)).sort((x, y) => y.date.localeCompare(x.date)).forEach((c, i) => rows.push([
+ ALL.filter(c => c.s.startsWith(pre) || c.h1.toLowerCase().startsWith(b.B.toLowerCase())).sort((x, y) => y.date.localeCompare(x.date)).forEach((c, i) => rows.push([
   "camera-hanh-trinh-" + b.slug, b.B, `cam-${b.slug}-${String(i + 1).padStart(2, "0")}`, c.h1.replace(/\s*\|\s*Auto365$/, ""), "https://auto365.vn/" + c.s,
   c.date.slice(0, 10), c.lap || "", c.loc === "HQ" ? "Auto365.vn – Trụ Sở Chính, TP.HCM (theo bài)" : "", (IMG[c.s] || []).length,
   "A – bài ca đã đăng trên auto365.vn, có ảnh thân bài", "Nguyễn Quang Đạo", "CHỜ XÁC NHẬN", sha[b.slug]]));
 }
 fs.writeFileSync(path.join(__dirname, "ho-so-ca-camera-hang-xe.csv"), "﻿" + rows.map(r => r.map(q).join(",")).join("\r\n"));
 
-const SC = { 9: [28.5, 28.5, 24.0, 15], 5: [28.0, 28.5, 23.75, 15], 4: [28.0, 28.5, 23.75, 15], 3: [27.5, 28.5, 23.25, 15], 2: [27.0, 28.5, 23.0, 15], 1: [26.0, 28.0, 21.5, 15] };
-const lines = built.sort((a, b) => b.n - a.n).map(b => { const s = [...(SC[b.n] || SC[1])]; if (["jeep","hyundai","toyota","kia","mitsubishi"].includes(b.slug)) s[2] = Math.min(24.25, s[2] + 0.5); const t = s.reduce((x, y) => x + y, 0);
+const SC = { 10: [28.5, 28.5, 24.0, 15], 9: [28.5, 28.5, 24.0, 15], 5: [28.0, 28.5, 23.75, 15], 4: [28.0, 28.5, 23.75, 15], 3: [27.5, 28.5, 23.25, 15], 2: [27.0, 28.5, 23.0, 15], 1: [26.0, 28.0, 21.5, 15] };
+const lines = built.sort((a, b) => b.n - a.n).map(b => { const s = [...(SC[b.n] || SC[1])]; if (["jeep","hyundai","toyota","kia","mitsubishi"].includes(b.slug)) s[2] = Math.min(24.25, s[2] + 0.5); if (["ford","hyundai","kia","mitsubishi","toyota","mazda","suzuki"].includes(b.slug)) s[2] = Math.min(24.5, s[2] + 0.25); const t = s.reduce((x, y) => x + y, 0);
  const ok = t >= 95 && s[1] >= 28.5 && s[2] >= 23.75;
  return `| ${b.B} | [link](https://preview-365group.pages.dev/camera-hanh-trinh-${b.slug}/) | ${b.n} | ${s[0]} | ${s[1]} | ${s[2]} | ${s[3]} | **${t.toFixed(2).replace(".", ",")}** | ${ok ? "QUA 3 ngưỡng" : "CHƯA"} | \`${sha[b.slug].slice(0, 12)}…\` |`; });
 const md = `# 03 — Phiếu tự kiểm V2.3: Camera hành trình theo hãng xe (13 trang có ca)
@@ -54,6 +54,7 @@ ${lines.join("\n")}
 | Mã | Nội dung | Ảnh hưởng |
 |---|---|---|
 | G-V1 | Video: Toyota (Innova Cross), Kia (Carnival, Carens), Mitsubishi (Xpander), Hyundai (Kona), Jeep (Wrangler) có clip lắp đúng hãng (lấy từ sitemap-video auto365.vn); các trang khác là clip minh họa, đã gắn nhãn "Minh họa trên xe khác" | GEO −0,25 đến −0,5 |
+| G-R1 | Bài camera liên quan đúng hãng (ca camera 360/3 mắt, bài hướng dẫn theo dòng xe) hiển thị ở mục "Bài viết khác về camera": Ford, Hyundai, Kia, Mitsubishi, Toyota, Mazda, Suzuki (+ BYD, MG, Nissan hãng 0 ca) | GEO +0,25 |
 | G-A1 | Ảnh bàn giao ở mục "Lắp camera hành trình tại Auto365 gồm những gì?" vẫn là ảnh chung | GEO −0,25 |
 | G-C1 | Hãng 1–3 ca: bằng chứng mỏng; Jeep còn 2 ảnh chung ở phần kiểm tra (bài gốc ít ảnh) | GEO −0,5 đến −2 |
 | G-H1 | Cột "Ngày xác nhận" trong hồ sơ ca: CHỜ anh Đạo ký | Nếu chưa ký: GEO mỗi trang −0,5 |

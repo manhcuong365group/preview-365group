@@ -27,6 +27,8 @@ const P = [
  ["Vietmap S720","3.990.000","camera-hanh-trinh-vietmap-s720",U+"product/camera-hanh-trinh/vietmap/vietmap-s720/camera-hanh-trinh-vietmap-s720.png.webp"],
  ["Vietmap TS-C9P","1.990.000","camera-hanh-trinh-vietmap-ts-c9p",U+"product/VIETMAP/vietmap-ts-c9p/an-toan-khi-co-cam-bien-va-cham-1.jpg.webp"],
  ["Vietmap C61 Pro","3.440.000","camera-hanh-trinh-vietmap-c61-pro",U+"product/VIETMAP/vietmap-c61.jpg.webp"],
+ ["Vietmap SpeedMap M1","","camera-hanh-trinh-vietmap-speedmap-m1",U+"product/camera-hanh-trinh/vietmap/vietmap-speedmap-m1.jpg.webp"],
+ ["Teyes X5","","camera-hanh-trinh-x5-teyes",U+"product/camera-hanh-trinh/teyes/camera-hanh-trinh-x5-teyes.jpg.webp"],
  ["Vietmap SpeedMap M2","8.980.000","vietmap-speedmap-m2",T+"product/SpeedMap-M2/camera-hanh-trinh-m2-10.jpg.webp"],
 ];
 const camOf = h1 => { const n = norm(h1).replace("70mai4ka810", "70maia810"); let best = null;
@@ -51,8 +53,21 @@ const GRP = {
 const V = [["wvhlW-YCBfQ","Mitsubishi Xpander 2024 lắp 70mai A510 – vì sao cần thêm camera sau?"],["56hFUf3zDfg","Kia Carens lắp 70mai A810 Lite – ghi trước và sau có ích gì?"],["8FqgjMdmfTo","Đánh giá 70mai A510: cảm biến Sony STARVIS 2, kết nối ứng dụng"]];
 // Video lắp camera đúng hãng trên auto365.vn (sitemap-video), ưu tiên đặt trước
 const VB = { jeep: [["vPZLQEoKqDA","Jeep Wrangler Rubicon 2023 lắp camera hành trình Vietmap TS-C9P: xem lại video bằng cách nào?"]], hyundai: [["dEjB0n6XwDs","Hyundai Kona 2021 lắp camera hành trình Vietmap S720: 4K hay 2K 60fps?"]], toyota: [["ATL0j3DQfq0","Toyota Innova Cross 2024 lắp camera hành trình Vietmap S720: ghi hình rồi, cần cảnh báo gì?"]], kia: [["OJQbMkV-zTQ","Kia Carnival 2024 lắp camera hành trình 70mai A800SE SpeedEye: 4K đã đủ chưa?"]] };
+const NW = "https://auto365.vn/uploads/images/news/";
+const REL = {
+ ford: [["ford-ranger-nap-thung-cao-camera-hanh-trinh-sau-trong-hay-ngoai","Ford Ranger có nắp thùng cao, nên gắn camera hành trình sau trong hay ngoài xe?",NW+"ford-ranger-nap-thung-cao-camera-hanh-trinh-sau-trong-hay-ngoai/ranger-hero.webp","Hướng dẫn"],["camera-360-ford-everest-gia-bao-nhieu","Camera 360 Ford Everest giá bao nhiêu? Có cần thay màn hình zin không?",NW+"camera-360-ford-everest-gia-bao-nhieu/everest-hero.webp","Camera 360"]],
+ hyundai: [["lap-dat-camera-360-elliview-v4-cho-hyundai-santa-fe","Hyundai Santa Fe lắp camera 360 Elliview V4","https://auto365.vn/uploads/images/camera-360-Elliview-V4-S-1%282%29%281%29.jpg.webp","Ca camera 360"]],
+ kia: [["kia-k3-premium-lap-camera-3-mat-elliview-y5-premium","Kia K3 1.6 Premium lắp camera 3 mắt Elliview Y5 Premium",NW+"kia-k3-premium-lap-camera-3-mat-elliview-y5-premium.webp","Ca camera 3 mắt"]],
+ mitsubishi: [["camera-hanh-trinh-xpander-cross-gia-bao-nhieu","Camera hành trình Xpander Cross giá bao nhiêu? Nên chọn trước hay trước–sau?",NW+"camera-hanh-trinh-xpander-cross-gia-bao-nhieu/camera-hero.webp","Hướng dẫn"],["mitsubishi-xforce-premium-2024-lap-camera-360-do-elliview-v5mx","Mitsubishi Xforce Premium 2024 lắp camera 360 độ Elliview V5MX",NW+"auto365vn-mitsubishi-xforce-premium-2024-lap-camera-360-do-elliview-v5mx-1-img_6aa37c9d123172.66836081.webp","Ca camera 360"],["triton-4wd-at-premium-2026-camera-360-giu-man-hinh-zin","Triton 4WD AT Premium 2026 lắp camera 360 có cần thay màn hình zin?",NW+"triton-4wd-at-premium-2026-camera-360-giu-man-hinh-zin/triton-hero.webp","Ca camera 360"]],
+ nissan: [["nissan-almera-2025-el-lap-camera-360-icar-ellicam-v6","Nissan Almera 2025 bản EL lắp camera 360 ICAR Ellicam V6+",NW+"nissan-almera-2025-el-lap-camera-360-icar-ellicam-v6.webp","Ca camera 360"]],
+ toyota: [["toyota-yaris-2017-ban-g-lap-man-hinh-vietmap-teyes-cc3-2k-lien-camera-360","Toyota Yaris 2017 bản G lắp màn hình Vietmap Teyes CC3 2K liền camera 360",NW+"toyota-yaris-2017-ban-g-lap-man-hinh-vietmap-teyes-cc3-2k-36.webp","Ca màn hình + 360"]],
+ byd: [["camera-hanh-trinh-byd-sealion-5-gia-bao-nhieu","Camera hành trình BYD Sealion 5 giá bao nhiêu? Nên chọn một hay hai kênh?",NW+"camera-hanh-trinh-byd-sealion-5-gia-bao-nhieu/camera-hanh-trinh-byd-sealion-5-gia-bao-nhieu-hero.webp","Hướng dẫn"]],
+ mazda: [["camera-hanh-trinh-mazda-cx5-gia-bao-nhieu","Camera hành trình Mazda CX-5 giá bao nhiêu? Nên chọn một hay hai kênh?",NW+"camera-hanh-trinh-mazda-cx5-gia-bao-nhieu/camera-cx5-hero.webp","Hướng dẫn"]],
+ mg: [["camera-hanh-trinh-mg-zs-gia-bao-nhieu","Camera hành trình MG ZS giá bao nhiêu? Nên chọn camera trước hay trước–sau?",NW+"camera-hanh-trinh-mg-zs-gia-bao-nhieu/camera-hanh-trinh-mg-zs-gia-bao-nhieu-hero.webp","Hướng dẫn"],["camera-hanh-trinh-mg-gt-gia-bao-nhieu","Camera hành trình MG GT giá bao nhiêu? Chọn trước hay trước–sau?",NW+"camera-hanh-trinh-mg-gt-gia-bao-nhieu/mgcam-hero.webp","Hướng dẫn"]],
+ suzuki: [["camera-hanh-trinh-suzuki-xl7-gia-bao-nhieu","Camera hành trình Suzuki XL7 giá bao nhiêu? Nên chọn camera trước hay trước–sau?",NW+"camera-hanh-trinh-suzuki-xl7-gia-bao-nhieu/camera-hanh-trinh-suzuki-xl7-gia-bao-nhieu-hero.webp","Hướng dẫn"]],
+};
 const CITIES = ["An Giang","Bắc Ninh","Cà Mau","Cao Bằng","Đà Nẵng","Đắk Lắk","Điện Biên","Đồng Nai","Đồng Tháp","Gia Lai","Hà Nội","Hà Tĩnh","Hải Phòng","Hưng Yên","Khánh Hòa","Lai Châu","Lâm Đồng","Lạng Sơn","Lào Cai","Nghệ An","Ninh Bình","Phú Thọ","Quảng Ngãi","Quảng Ninh","Quảng Trị","Sơn La","Tây Ninh","Thái Nguyên","Thanh Hóa","Thành phố Hồ Chí Minh","Thành phố Huế","Tuyên Quang","Vĩnh Long","Cần Thơ"].map(c => `<option>${c}</option>`).join("");
-const vnDate = d => d.slice(8, 10) + "/" + d.slice(5, 7) + "/" + d.slice(0, 4);
+const vnDate = d => d.length === 7 ? d.slice(5, 7) + "/" + d.slice(0, 4) : d.slice(8, 10) + "/" + d.slice(5, 7) + "/" + d.slice(0, 4);
 
 function build(slug) {
  const FD = R + "phim-cach-nhiet-o-to/" + slug + "/", OUT = R + "camera-hanh-trinh-" + slug + "/";
@@ -63,11 +78,12 @@ function build(slug) {
  // ---- dòng xe từ hub phim
  const MODELS = [...src.matchAll(/class="vf-model" data-name="([^"]+)" data-m="([^"']+)" data-g="\d" data-t="([a-z]+)"[^>]*>(?:<i>[^<]*<\/i>)?<img src="hinh\/m\/([^"]+)\.webp"/g)]
   .map(m => ({ n: m[1], k: m[2], t: GRP[m[3]] ? m[3] : "u", img: m[4] }));
+ if (!MODELS.length) for (const m of src.matchAll(/\['([^']+)','([^']+)',\d,'([a-z]+)','(m-[^']+)\.webp'\]/g)) if (!MODELS.some(x => x.k === m[2])) MODELS.push({ n: m[1], k: m[2], t: GRP[m[3]] ? m[3] : "u", img: m[4] });
  for (const m of MODELS) fs.copyFileSync(FD + "hinh/m/" + m.img + ".webp", OUT + "hinh/" + m.img + ".webp");
  const hasLogo = fs.existsSync(FD + "hinh/logo.webp"); if (hasLogo) fs.copyFileSync(FD + "hinh/logo.webp", OUT + "hinh/logo.webp");
 
  // ---- ca thực tế
- const C = ALL.filter(c => norm(c.s).startsWith(prefix)).sort((a, b) => b.date.localeCompare(a.date)).map(c => {
+ const C = ALL.filter(c => norm(c.s).startsWith(prefix) || norm(c.h1).startsWith(prefix)).sort((a, b) => b.date.localeCompare(a.date)).map(c => {
   const t = c.h1.replace(/\s*\|\s*Auto365$/, "").replace(/\s*tại Auto365$/, "").replace(/–/g, " – ").replace(/ +/g, " ").replace(/trước-sau/g, "trước – sau");
   const rest = norm(t).slice(prefix.length);
   let m = null;
@@ -75,7 +91,7 @@ function build(slug) {
   if (!m) for (const x of MODELS) if ((rest.startsWith(norm(x.n)) || norm(t).startsWith(norm(x.n))) && (!m || norm(x.n).length > norm(m.n).length)) m = x;
   for (const [a, [n, ty]] of Object.entries(EXTRA[slug] || {})) if (rest.startsWith(a)) { m = MODELS.find(x => x.k === "x" + norm(n)); if (!m) { m = { n, k: "x" + norm(n), t: ty, img: null }; MODELS.push(m); } }
   if (!m) throw new Error(slug + ": chưa map được dòng xe cho " + t);
-  const cam = camOf(t); if (!cam) throw new Error("camera? " + t);
+  const cam = c.cam ? P.find(p => p[0] === c.cam) : camOf(t); if (!cam) throw new Error("camera? " + t);
   return { k: m.k, t, cam, s: c.s, img: c.img, d: c.lap ? "Lắp " + c.lap : "Đăng " + vnDate(c.date) };
  });
  const NC = !C.length; const HERO = C[0] || { img: "https://auto365.vn/uploads/images/pages/ky-thuat-viebn-tien-hanh-lap-dat-camera-hanh-trinh-1791349247.webp", t: "Kỹ thuật viên Auto365 lắp camera hành trình", s: "camera-hanh-trinh" };
@@ -251,7 +267,13 @@ ${extraCss}
  <p class="vf-cx-empty" id="vf-cx-empty" hidden>Chưa có ca đã đăng cho dòng xe này. <a href="#theo-dong-xe" onclick="document.getElementById('vf-gdw').open=true">Xem điểm cần kiểm tra cho nhóm xe ↓</a> · <button type="button" id="vf-cx-reset">Xem tất cả ca</button></p>
 </div></section>
 
-<section class="vf-sec" id="theo-dong-xe"><div class="vf-wrap">
+${(REL[slug] || []).length ? `<section class="vf-sec" id="lien-quan"><div class="vf-wrap">
+ <h2 class="vf-h2">Bài viết khác về camera trên xe <em>${B}</em></h2>
+ <p class="vf-sub">Ca lắp camera 360, camera 3 mắt và bài hướng dẫn chọn camera theo dòng xe ${B} đã đăng trên auto365.vn.</p>
+ <div class="vf-cases">${REL[slug].map(([u, t, im, tag]) => `<a class="vf-case" href="https://auto365.vn/${u}" target="_blank" rel="noopener"><span class="vf-case__img"><img src="${im}" alt="${esc(t)}" loading="lazy" width="800" height="450"></span><span class="vf-case__b"><span class="vf-case__xe">${tag}</span><span class="vf-case__t">${t}</span><span class="vf-case__f"><strong>Đọc bài →</strong></span></span></a>`).join("")}</div>
+</div></section>
+
+` : ""}<section class="vf-sec" id="theo-dong-xe"><div class="vf-wrap">
  <details class="vf-gdw" id="vf-gdw"><summary><span><h2 class="vf-h2">Chọn camera theo nhóm xe <em>${B}</em></h2><span class="vf-sub">Số kênh gợi ý, điểm kỹ thuật viên kiểm tra ${NC ? "" : "và các ca đã lắp "}theo ${nGr} nhóm xe.</span></span><i>Xem chi tiết</i></summary>
  <p class="vf-sub">Parking Mode: cần camera hỗ trợ và kit nguồn phù hợp, kỹ thuật viên xác nhận model và kit theo đời xe.</p>
  <div class="vf-gds">

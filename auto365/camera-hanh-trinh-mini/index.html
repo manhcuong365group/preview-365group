@@ -401,14 +401,14 @@ section[id]{scroll-margin-top:64px}.vf-ptbl{margin-top:10px;border:1px solid var
 <section class="vf-sec vf-step1" id="chon-xe"><div class="vf-wrap">
  <h2 class="vf-h2">Chọn dòng xe MINI</h2>
  <p class="vf-sub">Chọn xe để gửi đúng dòng xe khi nhận tư vấn camera.</p>
- <div class="vf-pick vf-cam-pick"><div><div class="vf-models" id="vf-models" role="group" aria-label="Dòng xe MINI"></div></div>
+ <div class="vf-pick vf-cam-pick"><div><div class="vf-models" id="vf-models" role="group" aria-label="Dòng xe MINI"><button type="button" class="vf-model" data-name="Cooper 3 cửa / 5 cửa" data-m="Cooper" aria-pressed="true"><img src="hinh/m-mini-cooper.webp" alt="MINI Cooper 3 cửa / 5 cửa" loading="lazy" width="300" height="200"><span><b>Cooper 3 cửa / 5 cửa</b></span></button><button type="button" class="vf-model" data-name="Clubman" data-m="Clubman" aria-pressed="false"><img src="hinh/m-mini-clubman.webp" alt="MINI Clubman" loading="lazy" width="300" height="200"><span><b>Clubman</b></span></button><button type="button" class="vf-model" data-name="Countryman" data-m="Countryman" aria-pressed="false"><img src="hinh/m-mini-countryman.webp" alt="MINI Countryman" loading="lazy" width="300" height="200"><span><b>Countryman</b></span></button></div></div>
 <div class="vf-side"><form class="vf-quote vf-quote--hero vf-lf" id="bao-gia" action="/api/leads" method="post" novalidate>
  <h2>Tư vấn camera cho xe MINI</h2>
  <p>Kỹ thuật viên gọi lại tư vấn mẫu camera và báo giá lắp theo xe.</p>
  <div class="vf-lf-g">
   <label class="vf-lf-f">Họ và tên<input class="vf-in" name="fullname" placeholder="Nhập họ tên" autocomplete="name" required></label>
   <label class="vf-lf-f">Số điện thoại<input class="vf-in" name="phone" type="tel" inputmode="tel" placeholder="Nhập số điện thoại" autocomplete="tel" required></label>
-  <label class="vf-lf-f">Dòng xe MINI<select class="vf-in" name="car_model" id="f-car"><option>MINI khác</option></select></label>
+  <label class="vf-lf-f">Dòng xe MINI<select class="vf-in" name="car_model" id="f-car"><option selected>MINI Cooper 3 cửa / 5 cửa</option><option>MINI Clubman</option><option>MINI Countryman</option><option>MINI khác</option></select></label>
   <label class="vf-lf-f">Tỉnh / thành phố<select class="vf-in" name="city" autocomplete="address-level1" required><option value="">Chọn tỉnh / thành phố</option><option>An Giang</option><option>Bắc Ninh</option><option>Cà Mau</option><option>Cao Bằng</option><option>Đà Nẵng</option><option>Đắk Lắk</option><option>Điện Biên</option><option>Đồng Nai</option><option>Đồng Tháp</option><option>Gia Lai</option><option>Hà Nội</option><option>Hà Tĩnh</option><option>Hải Phòng</option><option>Hưng Yên</option><option>Khánh Hòa</option><option>Lai Châu</option><option>Lâm Đồng</option><option>Lạng Sơn</option><option>Lào Cai</option><option>Nghệ An</option><option>Ninh Bình</option><option>Phú Thọ</option><option>Quảng Ngãi</option><option>Quảng Ninh</option><option>Quảng Trị</option><option>Sơn La</option><option>Tây Ninh</option><option>Thái Nguyên</option><option>Thanh Hóa</option><option>Thành phố Hồ Chí Minh</option><option>Thành phố Huế</option><option>Tuyên Quang</option><option>Vĩnh Long</option><option>Cần Thơ</option></select></label>
   <label class="vf-lf-f vf-lf-full">Nhu cầu<select class="vf-in" name="need" id="f-pk"><option>Chưa rõ, cần tư vấn</option><option>Camera trước</option><option selected>Camera trước + sau</option><option>Camera 3 kênh có cabin</option><option>Camera có Parking Mode</option><option>Camera có 4G / Cloud</option><option>Tư vấn chọn model</option></select></label>
  </div>
@@ -422,7 +422,7 @@ section[id]{scroll-margin-top:64px}.vf-ptbl{margin-top:10px;border:1px solid var
 
 <section class="vf-sec" id="kiem-tra"><div class="vf-wrap">
  <h2 class="vf-h2">Kỹ thuật viên kiểm gì trên xe MINI trước khi lắp</h2>
- <p class="vf-sub">MINI và các dòng khác khác nhau về kính lái, nẹp trần và cách lấy nguồn; năm bước dưới đây được làm trên từng xe trước khi lắp.</p>
+ <p class="vf-sub">MINI Cooper 3 cửa / 5 cửa và MINI Clubman khác nhau về kính lái, nẹp trần và cách lấy nguồn; năm bước dưới đây được làm trên từng xe trước khi lắp.</p>
  <ul class="vf-chk">
   <li><img src="https://auto365.vn/uploads/images/pages/auto365vn-vinfast-vf3-70mai-4k-a810-lite-02-camera-truoc-img_6ab5f81165c290.21369568.webp" alt="Camera trước 70mai 4K A810 Lite gắn sau gương chiếu hậu tại Auto365" loading="lazy" width="800" height="450"><b>Vị trí camera trước</b><span>Gắn sau gương chiếu hậu, trong vùng gạt mưa, không che cụm camera, cảm biến hỗ trợ lái nếu xe có.</span></li>
   <li><img src="https://auto365.vn/uploads/images/pages/ky-thuat-viebn-tien-hanh-lap-dat-camera-hanh-trinh-1791349247.webp" alt="Kỹ thuật viên Auto365 đi dây camera hành trình" loading="lazy" width="800" height="450"><b>Đường đi dây</b><span>Đi dây âm theo nẹp trần, trụ A và gioăng cửa; không để dây lộ hay vướng túi khí rèm.</span></li>
@@ -449,10 +449,11 @@ section[id]{scroll-margin-top:64px}.vf-ptbl{margin-top:10px;border:1px solid var
 </div></section>
 
 <section class="vf-sec" id="theo-dong-xe"><div class="vf-wrap">
- <details class="vf-gdw" id="vf-gdw"><summary><span><h2 class="vf-h2">Chọn camera theo nhóm xe <em>MINI</em></h2><span class="vf-sub">Số kênh gợi ý, điểm kỹ thuật viên kiểm tra theo 0 nhóm xe.</span></span><i>Xem chi tiết</i></summary>
+ <details class="vf-gdw" id="vf-gdw"><summary><span><h2 class="vf-h2">Chọn camera theo nhóm xe <em>MINI</em></h2><span class="vf-sub">Số kênh gợi ý, điểm kỹ thuật viên kiểm tra theo 2 nhóm xe.</span></span><i>Xem chi tiết</i></summary>
  <p class="vf-sub">Parking Mode: cần camera hỗ trợ và kit nguồn phù hợp, kỹ thuật viên xác nhận model và kit theo đời xe.</p>
  <div class="vf-gds">
-
+<div class="vf-gd" data-g="s"><div class="vf-gd__h"><b>Sedan, hatchback</b><span>Cooper 3 cửa / 5 cửa, Clubman</span><em>1–2 kênh</em></div><div class="vf-gd__b"><p><strong>Điểm cần kiểm tra:</strong> Camera gọn sau gương, kiểm tra vùng gạt mưa và đường dây trụ A; camera sau gắn kính lưng, đi dây qua cốp, tránh dây sấy kính.</p><p class="vf-gd__no">Chưa có ca đã đăng: Cooper 3 cửa / 5 cửa, Clubman – kỹ thuật viên kiểm tra tại xe.</p></div></div>
+<div class="vf-gd" data-g="u"><div class="vf-gd__h"><b>SUV, crossover</b><span>Countryman</span><em>2 kênh</em></div><div class="vf-gd__b"><p><strong>Điểm cần kiểm tra:</strong> Kiểm tra cụm camera, cảm biến hỗ trợ lái sau gương (nếu có) để không che vùng quan sát; camera sau đi dây qua cốp, tránh dây sấy kính.</p><p class="vf-gd__no">Chưa có ca đã đăng: Countryman – kỹ thuật viên kiểm tra tại xe.</p></div></div>
  </div>
  </details>
 </div></section>
@@ -484,7 +485,7 @@ section[id]{scroll-margin-top:64px}.vf-ptbl{margin-top:10px;border:1px solid var
 <section class="vf-sec" id="vi-sao"><div class="vf-wrap">
  <h2 class="vf-h2">Lắp camera hành trình tại <em>Auto365</em> gồm những gì?</h2>
  <div class="vf-w6">
-  <article><span class="vf-w6m"><img src="https://auto365.vn/uploads/images/pages/ky-thuat-viebn-tien-hanh-lap-dat-camera-hanh-trinh-1791349247.webp" alt="Kỹ thuật viên Auto365 lắp camera hành trình" loading="lazy" width="300" height="200"></span><div><h3>Mẫu camera hợp với xe MINI</h3><p>Trang này có 0 dòng MINI để chọn; kỹ thuật viên gợi ý mẫu và vị trí gắn theo đúng xe.</p><a href="#chon-xe">Chọn dòng xe →</a></div></article>
+  <article><span class="vf-w6m"><img src="hinh/m-mini-cooper.webp" alt="MINI Cooper 3 cửa / 5 cửa" loading="lazy" width="300" height="200"></span><div><h3>Mẫu camera hợp với xe MINI</h3><p>Trang này có 3 dòng MINI để chọn; kỹ thuật viên gợi ý mẫu và vị trí gắn theo đúng xe.</p><a href="#chon-xe">Chọn dòng xe →</a></div></article>
   <article><span class="vf-w6m"><img src="https://auto365.vn/uploads/images/thumbnails/600x600xcrop/products/auto365vn-camera-hanh-trinh-70mai-4k-a810-lite-11jpg-img_6a1aa781334ab3.43724906_auto365vn-1780131713-0.jpg.webp" alt="Camera hành trình 70mai 4K A810 Lite chính hãng tại Auto365" loading="lazy" width="600" height="600"></span><div><h3>Camera chính hãng, bảo hành theo hãng</h3><p>Đại lý lắp đặt chính thức 70mai; Vietmap có nguồn gốc rõ ràng. Khui hộp trước mặt khách, bảo hành theo chính sách từng hãng.</p></div></article>
   <article><span class="vf-w6m"><img src="https://auto365.vn/uploads/images/pages/ky-thuat-viebn-tien-hanh-lap-dat-camera-hanh-trinh-1791349247.webp" alt="Kỹ thuật viên Auto365 đi dây camera hành trình" loading="lazy" width="800" height="533"></span><div><h3>Lắp đúng cách theo đời xe</h3><p>Kỹ thuật viên chọn điểm lấy nguồn theo đời xe, lắp kit Parking Mode khi cần và giữ thông thoáng vùng cảm biến sau gương.</p><a href="#kiem-tra">Xem các điểm kiểm tra →</a></div></article>
   <article><span class="vf-w6m"><img src="https://auto365.vn/uploads/images/pages/vinfast-vf8-2026-lap-camera-70mai-4k-a810-lite-truoc-sau-4.webp" alt="Kiểm tra video camera trên điện thoại khi bàn giao tại Auto365" loading="lazy" width="800" height="450"></span><div><h3>Kiểm tra trước khi giao, 90+ chi nhánh</h3><p>Trước khi giao xe, kỹ thuật viên chạy thử camera, kết nối app và chỉ cách tải video; bảo hành tại các chi nhánh Auto365.</p><a href="#chi-nhanh">Xem danh sách chi nhánh →</a></div></article>
@@ -536,7 +537,7 @@ section[id]{scroll-margin-top:64px}.vf-ptbl{margin-top:10px;border:1px solid var
  <div class="vf-lf-g">
   <label class="vf-lf-f">Họ và tên<input class="vf-in" name="fullname" placeholder="Nhập họ tên" autocomplete="name" required></label>
   <label class="vf-lf-f">Số điện thoại<input class="vf-in" name="phone" type="tel" inputmode="tel" placeholder="Nhập số điện thoại" autocomplete="tel" required></label>
-  <label class="vf-lf-f">Dòng xe MINI<select class="vf-in" name="car_model" id="f-car-m"><option>MINI khác</option></select></label>
+  <label class="vf-lf-f">Dòng xe MINI<select class="vf-in" name="car_model" id="f-car-m"><option selected>MINI Cooper 3 cửa / 5 cửa</option><option>MINI Clubman</option><option>MINI Countryman</option><option>MINI khác</option></select></label>
   <label class="vf-lf-f">Tỉnh / thành phố<select class="vf-in" name="city" autocomplete="address-level1" required><option value="">Chọn tỉnh / thành phố</option><option>An Giang</option><option>Bắc Ninh</option><option>Cà Mau</option><option>Cao Bằng</option><option>Đà Nẵng</option><option>Đắk Lắk</option><option>Điện Biên</option><option>Đồng Nai</option><option>Đồng Tháp</option><option>Gia Lai</option><option>Hà Nội</option><option>Hà Tĩnh</option><option>Hải Phòng</option><option>Hưng Yên</option><option>Khánh Hòa</option><option>Lai Châu</option><option>Lâm Đồng</option><option>Lạng Sơn</option><option>Lào Cai</option><option>Nghệ An</option><option>Ninh Bình</option><option>Phú Thọ</option><option>Quảng Ngãi</option><option>Quảng Ninh</option><option>Quảng Trị</option><option>Sơn La</option><option>Tây Ninh</option><option>Thái Nguyên</option><option>Thanh Hóa</option><option>Thành phố Hồ Chí Minh</option><option>Thành phố Huế</option><option>Tuyên Quang</option><option>Vĩnh Long</option><option>Cần Thơ</option></select></label>
   <label class="vf-lf-f vf-lf-full">Nhu cầu<select class="vf-in" name="need" id="f-pk-m"><option>Chưa rõ, cần tư vấn</option><option>Camera trước</option><option selected>Camera trước + sau</option><option>Camera 3 kênh có cabin</option><option>Camera có Parking Mode</option><option>Camera có 4G / Cloud</option><option>Tư vấn chọn model</option></select></label>
  </div>
@@ -549,7 +550,7 @@ section[id]{scroll-margin-top:64px}.vf-ptbl{margin-top:10px;border:1px solid var
 <nav class="vf-float" aria-label="Liên hệ nhanh"><a href="tel:0365365911">☎ Gọi ngay</a><a href="https://zalo.me/0365365911" target="_blank" rel="noopener">Zalo</a></nav>
 
 <script>
-var BR="MINI",VF_MG={},VF_CASES=[],VF_IMG={},VF_PR=[];
+var BR="MINI",VF_MG={"Cooper":"s","Clubman":"s","Countryman":"u"},VF_CASES=[],VF_IMG={"Cooper":"m-mini-cooper","Clubman":"m-mini-clubman","Countryman":"m-mini-countryman"},VF_PR=[];
 (function(){
 var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
 var cases=$$('#vf-cases .vf-case'),chips=$$('#vf-chips button'),empty=$('#vf-cx-empty');
