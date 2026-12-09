@@ -39,7 +39,7 @@ const priceTxt = p => p && p[1] ? p[1] + "đ" : "";
 // Bí danh dòng xe khi tên trong bài khác tên trên hub phim
 const ALIAS = { kia: { sedona: "Carnival" }, mercedes: { eclass: "EClass" } };
 // Xe trong bài không có trên hub phim: [tên hiển thị, loại]
-const EXTRA = { toyota: { innova20v: ["Innova", "m"] } };
+const EXTRA = { toyota: { innova: ["Innova", "m"] } };
 
 const GRP = {
  s: ["Sedan, hatchback", "1–2 kênh", "Camera gọn sau gương, kiểm tra vùng gạt mưa và đường dây trụ A; camera sau gắn kính lưng, đi dây qua cốp, tránh dây sấy kính."],
@@ -89,7 +89,7 @@ function build(slug) {
   let m = null;
   for (const [a, k] of Object.entries(ALIAS[slug] || {})) if (rest.startsWith(a)) m = MODELS.find(x => x.k === k);
   if (!m) for (const x of MODELS) if ((rest.startsWith(norm(x.n)) || norm(t).startsWith(norm(x.n))) && (!m || norm(x.n).length > norm(m.n).length)) m = x;
-  for (const [a, [n, ty]] of Object.entries(EXTRA[slug] || {})) if (rest.startsWith(a)) { m = MODELS.find(x => x.k === "x" + norm(n)); if (!m) { m = { n, k: "x" + norm(n), t: ty, img: null }; MODELS.push(m); } }
+  if (!m) for (const [a, [n, ty]] of Object.entries(EXTRA[slug] || {})) if (rest.startsWith(a)) { m = MODELS.find(x => x.k === "x" + norm(n)); if (!m) { m = { n, k: "x" + norm(n), t: ty, img: null }; MODELS.push(m); } }
   if (!m) throw new Error(slug + ": chưa map được dòng xe cho " + t);
   const cam = c.cam ? P.find(p => p[0] === c.cam) : camOf(t); if (!cam) throw new Error("camera? " + t);
   return { k: m.k, t, cam, s: c.s, img: c.img, d: c.lap ? "Lắp " + c.lap : "Đăng " + vnDate(c.date) };
@@ -177,7 +177,11 @@ function build(slug) {
  <label class="vf-ck"><input type="checkbox" name="consent" required><span>Tôi đồng ý để Auto365 sử dụng thông tin này để liên hệ tư vấn theo <a href="https://auto365.vn/chinh-sach-bao-mat-tai-auto365" target="_blank" rel="noopener">Chính sách bảo mật</a>.</span></label>
  <button class="vf-btn vf-btn--red" type="submit">Gửi thông tin tư vấn</button>
  <div class="vf-msg" role="status"></div>`;
- const DM = def || MODELS.find(m => m.img); const img2 = DM ? { img: "hinh/" + DM.img + ".webp", t: B + " " + DM.n } : { img: "https://auto365.vn/uploads/images/pages/ky-thuat-viebn-tien-hanh-lap-dat-camera-hanh-trinh-1791349247.webp", t: "Kỹ thuật viên Auto365 lắp camera hành trình" }, img3 = { img: "https://auto365.vn/uploads/images/pages/ky-thuat-viebn-tien-hanh-lap-dat-camera-hanh-trinh-1791349247.webp", t: "Kỹ thuật viên Auto365 đi dây camera hành trình" };
+ const DM = def || MODELS.find(m => m.img); const img2 = DM ? { img: "hinh/" + DM.img + ".webp", t: B + " " + DM.n } : { img: "https://auto365.vn/uploads/images/pages/ky-thuat-viebn-tien-hanh-lap-dat-camera-hanh-trinh-1791349247.webp", t: "Kỹ thuật viên Auto365 lắp camera hành trình" }; let img3 = { img: "https://auto365.vn/uploads/images/pages/ky-thuat-viebn-tien-hanh-lap-dat-camera-hanh-trinh-1791349247.webp", t: "Kỹ thuật viên Auto365 đi dây camera hành trình" };
+ const pickU = re => { const x = POOL.filter(p => !used.has(p.src) && re.test(p.alt))[0] || null; if (x) used.add(x.src); return x; };
+ const k3 = pickU(/kỹ thuật viên|thi công|lắp đặt|căn chỉnh/i), k4 = pickU(/ứng dụng|điện thoại|app|màn hình|giao/i);
+ if (k3) img3 = { img: k3.src, t: k3.alt };
+ const BG4 = k4 ? { img: k4.src, t: k4.alt } : { img: "https://auto365.vn/uploads/images/pages/vinfast-vf8-2026-lap-camera-70mai-4k-a810-lite-truoc-sau-4.webp", t: "Kiểm tra video camera trên điện thoại khi bàn giao tại Auto365" };
  const A810 = P[0];
 
  const html = `<!DOCTYPE html>
@@ -310,7 +314,7 @@ ${guideRows}
   <article><span class="vf-w6m"><img src="${img2.img}" alt="${esc(img2.t)}" loading="lazy" width="300" height="200"></span><div><h3>${pick(11, [`Chọn mẫu theo đúng dòng xe ${B}`, `Tư vấn theo từng dòng ${B}`, `Mẫu camera hợp với xe ${B}`])}</h3><p>${pick(12, [`Kính lái, gương và cụm cảm biến khác nhau theo dòng xe và đời xe; kỹ thuật viên chọn mẫu và vị trí lắp theo từng xe.`, `Trang này có ${MODELS.filter(m => m.img).length} dòng ${B} để chọn; kỹ thuật viên gợi ý mẫu và vị trí gắn theo đúng xe.`, `${TOP} có kính lái và gương khác nhau, nên mẫu camera và vị trí gắn được chọn riêng cho từng xe.`])}</p><a href="#chon-xe">Chọn dòng xe →</a></div></article>
   <article><span class="vf-w6m"><img src="${A810[3]}" alt="Camera hành trình 70mai 4K A810 Lite chính hãng tại Auto365" loading="lazy" width="600" height="600"></span><div><h3>Camera chính hãng, bảo hành theo hãng</h3><p>Đại lý lắp đặt chính thức 70mai; Vietmap có nguồn gốc rõ ràng. Khui hộp trước mặt khách, bảo hành theo chính sách từng hãng.</p></div></article>
   <article><span class="vf-w6m"><img src="${img3.img}" alt="${esc(img3.t)}" loading="lazy" width="800" height="533"></span><div><h3>${pick(13, [`Lắp đúng cách theo đời xe`, `Đi dây gọn, không lộ dây`, `Lấy nguồn đúng cách`])}</h3><p>${pick(14, [`Kiểm tra phương án cấp nguồn theo đời xe; với Parking Mode xác nhận model và kit nguồn phù hợp; không che cụm camera hỗ trợ lái.`, `Dây đi âm theo nẹp trần và trụ A, tránh túi khí rèm; nguồn được chọn theo đời xe ${B}.`, `Kỹ thuật viên chọn điểm lấy nguồn theo đời xe, lắp kit Parking Mode khi cần và giữ thông thoáng vùng cảm biến sau gương.`])}</p><a href="#kiem-tra">Xem các điểm kiểm tra →</a></div></article>
-  <article><span class="vf-w6m"><img src="https://auto365.vn/uploads/images/pages/vinfast-vf8-2026-lap-camera-70mai-4k-a810-lite-truoc-sau-4.webp" alt="Kiểm tra video camera trên điện thoại khi bàn giao tại Auto365" loading="lazy" width="800" height="450"></span><div><h3>Kiểm tra trước khi giao, 90+ chi nhánh</h3><p>${pick(15, [`Test ghi hình, cài app và hướng dẫn xem video trên điện thoại trước khi giao xe; lắp và bảo hành tại hệ thống Auto365 toàn quốc.`, `Trước khi giao xe, kỹ thuật viên chạy thử camera, kết nối app và chỉ cách tải video; bảo hành tại các chi nhánh Auto365.`, `Bàn giao gồm thử ghi hình, cài ứng dụng trên điện thoại và hướng dẫn lấy video; hơn 90 chi nhánh hỗ trợ bảo hành.`])}</p><a href="#chi-nhanh">Xem danh sách chi nhánh →</a></div></article>
+  <article><span class="vf-w6m"><img src="${BG4.img}" alt="${esc(BG4.t)}" loading="lazy" width="800" height="450"></span><div><h3>Kiểm tra trước khi giao, 90+ chi nhánh</h3><p>${pick(15, [`Test ghi hình, cài app và hướng dẫn xem video trên điện thoại trước khi giao xe; lắp và bảo hành tại hệ thống Auto365 toàn quốc.`, `Trước khi giao xe, kỹ thuật viên chạy thử camera, kết nối app và chỉ cách tải video; bảo hành tại các chi nhánh Auto365.`, `Bàn giao gồm thử ghi hình, cài ứng dụng trên điện thoại và hướng dẫn lấy video; hơn 90 chi nhánh hỗ trợ bảo hành.`])}</p><a href="#chi-nhanh">Xem danh sách chi nhánh →</a></div></article>
  </div>
 </div></section>
 
