@@ -21,11 +21,12 @@ fs.writeFileSync(path.join(__dirname, "ho-so-ca-camera-hang-xe.csv"), "﻿" + ro
 const SC = { 11: [28.5, 28.5, 24.0, 15], 10: [28.5, 28.5, 24.0, 15], 9: [28.5, 28.5, 24.0, 15], 5: [28.0, 28.5, 23.75, 15], 4: [28.0, 28.5, 23.75, 15], 3: [27.5, 28.5, 23.25, 15], 2: [27.0, 28.5, 23.0, 15], 1: [26.0, 28.0, 21.5, 15] };
 const lines = built.sort((a, b) => b.n - a.n).map(b => { const s = [...(SC[b.n] || SC[1])]; if (["jeep","hyundai","toyota","kia","mitsubishi"].includes(b.slug)) s[2] = Math.min(24.25, s[2] + 0.5); if (["ford","hyundai","kia","mitsubishi","toyota","mazda","suzuki"].includes(b.slug)) s[2] = Math.min(24.5, s[2] + 0.25); if (b.slug !== "jeep") s[2] = Math.min(24.75, s[2] + 0.25); if (b.slug === "mazda") s[2] += 0.25; const t = s.reduce((x, y) => x + y, 0);
  const ok = t >= 95 && s[1] >= 28.5 && s[2] >= 23.75;
- return `| ${b.B} | [link](https://preview-365group.pages.dev/camera-hanh-trinh-${b.slug}/) | ${b.n} | ${s[0]} | ${s[1]} | ${s[2]} | ${s[3]} | **${t.toFixed(2).replace(".", ",")}** | ${ok ? "QUA 3 ngưỡng" : "CHƯA"} | \`${sha[b.slug].slice(0, 12)}…\` |`; });
+ return `| ${b.B} | [link](https://preview-365group.pages.dev/camera-hanh-trinh-${b.slug}/) | ${b.n} | ${s[0]} | ${s[1]} | ${s[2]} | ${s[3]} | **${t.toFixed(2).replace(".", ",")}** | ${ok ? "QUA 3 ngưỡng – NỘP" : "CHƯA – TẠM KHÔNG NỘP (chờ thêm ca)"} | \`${sha[b.slug].slice(0, 12)}…\` |`; });
 const md = `# 03 — Phiếu tự kiểm V2.3: Camera hành trình theo hãng xe (13 trang có ca)
 
 | Mục | Giá trị |
 |---|---|
+| Quyết định 09/12 | Chỉ nộp reviewer 7 trang qua 3 ngưỡng; 6 trang Subaru, Jeep, Suzuki, Audi, Mercedes-Benz, Peugeot tạm không nộp, giữ trên preview đến khi đủ ca thật |
 | Phạm vi | 13 trang \`/camera-hanh-trinh-<hãng>/\` có ca lắp thật (28 hãng 0 ca chấm riêng, chưa đủ điều kiện) |
 | Canonical | \`https://auto365.vn/camera-hanh-trinh/<hãng>\` |
 | Kiểm duyệt kỹ thuật | Anh Nguyễn Quang Đạo — duyệt nội dung 09/12/2026 (lastReviewed 2026-12-09) |
