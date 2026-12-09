@@ -3,7 +3,7 @@
 | Mục | Giá trị |
 |---|---|
 | URL đối chiếu | https://preview-365group.pages.dev/granturismo-prelaunch-v3/ |
-| Phiên bản | commit `3f19612e` (origin/main) · SHA-256 index.html `8c209607a31d22c4…` |
+| Phiên bản | commit `718d177f` (origin/main) · SHA-256 index.html `bf1f2c990733cfec…` |
 | Ngày rà | 09/12/2026 |
 | Phạm vi | Bản preview tiền ra mắt, **chưa nghiệm thu production** |
 | Vai trò trang | Trang giới thiệu thương hiệu **trước ra mắt**. Mọi mốc thời gian là **dự kiến**, không phải cam kết |
@@ -17,7 +17,7 @@
 | Quyền lợi đại lý không ghi như cam kết | "Chương trình Đại lý Ủy quyền **dự kiến** … Nội dung đang chuẩn bị gồm …" | Đạt |
 | Thông số chưa có TDS | Bảng "Thông số kỹ thuật sẽ công bố". FAQ, tem và hồ sơ mẫu ghi "theo TDS". Hồ sơ bảo hành có nhãn "HỒ SƠ MÔ PHỎNG" | Đạt ở phần trình bày. TDS thật đang chờ |
 | Thông tin thương hiệu (KD-29 v2) | 09/12: đã gỡ toàn bộ câu "GT: Eine Marke von VOLTRONIC GmbH-Gruppe", "thuộc VOLTRONIC GmbH-Gruppe (Đức)", "CHLB Đức" và Nice 17/37 ở dòng dưới logo (đầu trang, footer, tem mô phỏng), FAQ 1 (hiển thị và schema), đoạn giới thiệu footer, khối định danh và mô tả Brand trong schema. Thay bằng câu trung tính reviewer đề xuất: "GRANTURISMO AutoFilm Việt Nam đang chuẩn bị giới thiệu dòng phim PPF và phim cách nhiệt ô tô". Dòng dưới logo ghi "AUTOFILM · VIỆT NAM". Ảnh: `kd29-v3-desktop-*.png`, `kd29-v3-mobile-*.png` (hero, FAQ, footer, khối định danh) | Đã sửa trên web. **Cần Brand xác nhận cách ghi trung tính** |
-| Metadata đồng bộ câu trung tính (tự rà 09/12) | Meta description và schema `WebPage`: "…đang chuẩn bị giới thiệu PPF và phim cách nhiệt ô tô GT-Protect. Xem lộ trình dự kiến…". `og:description`: "…đang chuẩn bị ra mắt… xem hồ sơ bảo hành mẫu" (bỏ "tra cứu bảo hành theo lô phim"). Tem mô phỏng trong HTML tĩnh bỏ "8.5 MIL", ghi "CẤU HÌNH DỰ KIẾN". Schema Organization và nhãn logo ghi "Việt Nam" | Đạt |
+| Metadata đồng bộ câu trung tính (tự rà 09/12) | Meta description và schema `WebPage`: "…đang chuẩn bị giới thiệu PPF và phim cách nhiệt ô tô GT-Protect. Xem lộ trình dự kiến…". `og:description`: "…đang chuẩn bị ra mắt… xem hồ sơ bảo hành mẫu" (bỏ "tra cứu bảo hành theo lô phim"). Tem mô phỏng trong HTML tĩnh bỏ "8.5 MIL", ghi "CẤU HÌNH DỰ KIẾN". Schema Organization và nhãn logo ghi "Việt Nam". Đoạn trả lời nhanh dưới hero: "…đang chuẩn bị giới thiệu dòng GT-Protect…" | Đạt |
 
 ## 2. SEO kỹ thuật và phân vai URL — log 08–09/12/2026
 
@@ -55,12 +55,12 @@
 |---|---|---|
 | U1 desktop | Chủ quản test máy thật OK ngày 05/12 | — |
 | U2 mobile 375 | 08/12 (trình duyệt giả lập): không tràn ngang, 0 ảnh lỗi, nút và link cao tối thiểu 40px, chữ nhỏ nhất 10,5px | — |
-| U3 máy thật | 05/12 OK (trước các bản vá 07–09/12) | Cần test lại trên bản `3f19612e` |
+| U3 máy thật | 05/12 OK (trước các bản vá 07–09/12) | Cần test lại trên bản `718d177f` |
 | Luồng gửi thật | — | Không áp dụng trên preview (không có `/api/leads`) |
 
 ## Kết luận
 
-Phần sửa trên web đã xong ở bản `3f19612e`. Các mục **chưa đóng** đều cần hồ sơ ngoài web:
+Phần sửa trên web đã xong ở bản `718d177f`. Các mục **chưa đóng** đều cần hồ sơ ngoài web:
 - domain production và ngày mở index;
 - xác nhận của Brand cho cách ghi trung tính, hoặc hồ sơ pháp nhân và thương hiệu nếu muốn đưa lại thông tin chủ sở hữu;
 - TDS;
