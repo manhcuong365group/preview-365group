@@ -55,7 +55,7 @@
 |---|---|---|
 | U1 desktop | Chủ quản test máy thật OK ngày 05/12 | — |
 | U2 mobile 375 | 08/12 (trình duyệt giả lập): không tràn ngang, 0 ảnh lỗi, nút và link cao tối thiểu 40px, chữ nhỏ nhất 10,5px | — |
-| U3 máy thật | Chủ quản test máy thật lại trên bản `718d177f` ngày 09/12/2026: OK (lượt trước 05/12 cũng OK) | Bản `bd3e08e9` sau đó đổi dòng H1 phía trên tagline và tên mã trên tem mô phỏng; đã kiểm bằng trình duyệt giả lập 375px, chưa test lại máy thật |
+| U3 máy thật | Chủ quản test máy thật ngày 09/12/2026: OK trên bản `718d177f`, sau đó test lại OK trên bản `bd3e08e9` (đổi dòng H1 và tên mã trên tem mô phỏng). Lượt 05/12 cũng OK | — |
 | Luồng gửi thật | — | Không áp dụng trên preview (không có `/api/leads`) |
 
 ## Kết luận
