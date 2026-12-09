@@ -94,6 +94,8 @@ function build(slug) {
   const cam = c.cam ? P.find(p => p[0] === c.cam) : camOf(t); if (!cam) throw new Error("camera? " + t);
   return { k: m.k, t, cam, s: c.s, img: c.img, d: c.lap ? "Lắp " + c.lap : "Đăng " + vnDate(c.date) };
  });
+ const myCams = new Set(C.map(c => c.cam[0]));
+ const OTHER = C.length && C.length < 3 ? ALL.filter(c => !norm(c.s).startsWith(prefix) && !norm(c.h1).startsWith(prefix) && !/^vinfast/.test(c.s)).map(c => ({ ...c, t: c.h1.replace(/s*|s*Auto365$/, "").replace(/s*tại Auto365$/, ""), cm: c.cam ? P.find(p => p[0] === c.cam) : camOf(c.h1) })).filter(c => c.cm).sort((x, y) => (myCams.has(y.cm[0]) - myCams.has(x.cm[0])) || y.date.localeCompare(x.date)).slice(0, 4) : [];
  const NC = !C.length; const HERO = C[0] || { img: "https://auto365.vn/uploads/images/pages/ky-thuat-viebn-tien-hanh-lap-dat-camera-hanh-trinh-1791349247.webp", t: "Kỹ thuật viên Auto365 lắp camera hành trình", s: "camera-hanh-trinh" };
  const caseKeys = [...new Set(C.map(c => c.k))];
  const M = k => MODELS.find(m => m.k === k);
@@ -273,7 +275,13 @@ ${extraCss}
  <p class="vf-cx-empty" id="vf-cx-empty" hidden>Chưa có ca đã đăng cho dòng xe này. <a href="#theo-dong-xe" onclick="document.getElementById('vf-gdw').open=true">Xem điểm cần kiểm tra cho nhóm xe ↓</a> · <button type="button" id="vf-cx-reset">Xem tất cả ca</button></p>
 </div></section>
 
-${(REL[slug] || []).length ? `<section class="vf-sec" id="lien-quan"><div class="vf-wrap">
+${OTHER.length ? `<section class="vf-sec" id="ca-xe-khac"><div class="vf-wrap">
+ <h2 class="vf-h2">Ca lắp cùng mẫu camera trên xe hãng khác</h2>
+ <p class="vf-sub">Auto365 đã đăng ${C.length} ca camera hành trình trên xe ${B}. Các ca dưới đây là xe hãng khác, lắp cùng mẫu camera hoặc cùng quy trình tại Auto365.vn – Trụ Sở Chính, để tham khảo vị trí lắp, đi dây và bàn giao.</p>
+ <div class="vf-cases">${OTHER.map(c => `<a class="vf-case" href="https://auto365.vn/${c.s}" target="_blank" rel="noopener"><span class="vf-case__img"><img src="${c.img}" alt="${esc(c.t)}" loading="lazy" width="800" height="450"></span><span class="vf-case__b"><span class="vf-case__xe">Xe hãng khác · ${c.cm[0]}</span><span class="vf-case__t">${c.t}</span><span class="vf-case__f"><strong>Đọc bài →</strong></span></span></a>`).join("")}</div>
+</div></section>
+
+` : ""}${(REL[slug] || []).length ? `<section class="vf-sec" id="lien-quan"><div class="vf-wrap">
  <h2 class="vf-h2">Bài viết khác về camera trên xe <em>${B}</em></h2>
  <p class="vf-sub">Ca lắp camera 360, camera 3 mắt và bài hướng dẫn chọn camera theo dòng xe ${B} đã đăng trên auto365.vn.</p>
  <div class="vf-cases">${REL[slug].map(([u, t, im, tag]) => `<a class="vf-case" href="https://auto365.vn/${u}" target="_blank" rel="noopener"><span class="vf-case__img"><img src="${im}" alt="${esc(t)}" loading="lazy" width="800" height="450"></span><span class="vf-case__b"><span class="vf-case__xe">${tag}</span><span class="vf-case__t">${t}</span><span class="vf-case__f"><strong>Đọc bài →</strong></span></span></a>`).join("")}</div>
