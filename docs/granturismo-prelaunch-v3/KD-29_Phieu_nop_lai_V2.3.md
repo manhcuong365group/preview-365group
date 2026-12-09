@@ -1,13 +1,13 @@
-# KD-29 — Phiếu nộp lại: GRANTURISMO prelaunch v3 (V2.3)
+# KD-29 — Phiếu nộp lại v3: GRANTURISMO prelaunch v3 (V2.3)
 
 | Mục | Giá trị |
 |---|---|
 | URL đối chiếu | https://preview-365group.pages.dev/granturismo-prelaunch-v3/ |
-| Phiên bản | commit `29d64a52` (origin/main) · SHA-256 index.html `573428a6c0234f81…` |
-| Ngày rà | 08/12/2026 |
+| Phiên bản | commit `59450af1` (origin/main) · SHA-256 index.html `9d050c7719b37758…` |
+| Ngày rà | 09/12/2026 |
 | Phạm vi | Bản preview tiền ra mắt, **chưa nghiệm thu production** |
 | Vai trò trang | Trang giới thiệu thương hiệu **trước ra mắt**. Mọi mốc thời gian là **dự kiến**, không phải cam kết |
-| Người xác nhận | **Nguyễn Ngọc Trân — đã duyệt bản preview ngày 08/12/2026** · Brand: chưa ký · Ban Kỹ thuật: chưa ký |
+| Người xác nhận | Reviewer: Nguyễn Ngọc Trân — phiếu v2 kết luận CHƯA QUA về căn cứ định danh thương hiệu, bản này nộp lại để tái kiểm · Chủ quản chốt cách ghi trung tính ngày 09/12/2026 · Brand: chưa ký · Ban Kỹ thuật: chưa ký |
 
 ## 1. Nội dung và ý định tìm kiếm
 
@@ -16,9 +16,9 @@
 | Mốc ra mắt ghi là dự kiến | Hero "PPF Dự kiến 03/2027 · Phim cách nhiệt Dự kiến 06/2027". Đoạn trả lời nhanh, thẻ 2 dòng phim, bảng thông số, pillar modal ("GIAI ĐOẠN 1 · DỰ KIẾN 03/2027"), footer "Lộ trình dự kiến" (03/2027, 06/2027, Q1/2027) và FAQ đều ghi "dự kiến". Đã bỏ hết chữ "mở bán tháng …" | Đạt |
 | Quyền lợi đại lý không ghi như cam kết | "Chương trình Đại lý Ủy quyền **dự kiến** … Nội dung đang chuẩn bị gồm …" | Đạt |
 | Thông số chưa có TDS | Bảng "Thông số kỹ thuật sẽ công bố". FAQ, tem và hồ sơ mẫu ghi "theo TDS". Hồ sơ bảo hành có nhãn "HỒ SƠ MÔ PHỎNG" | Đạt ở phần trình bày. TDS thật đang chờ |
-| Thông tin thương hiệu (VOLTRONIC, Nice 17/37) | Vẫn hiển thị theo quyết định giữ nguyên (07/12). Schema đã bỏ `parentOrganization` | **Chờ hồ sơ Brand** |
+| Thông tin thương hiệu (KD-29 v2) | 09/12: đã gỡ toàn bộ câu "GT: Eine Marke von VOLTRONIC GmbH-Gruppe", "thuộc VOLTRONIC GmbH-Gruppe (Đức)", "CHLB Đức" và Nice 17/37 ở dòng dưới logo (đầu trang, footer, tem mô phỏng), FAQ 1 (hiển thị và schema), đoạn giới thiệu footer, khối định danh và mô tả Brand trong schema. Thay bằng câu trung tính reviewer đề xuất: "GRANTURISMO AutoFilm Việt Nam đang chuẩn bị giới thiệu dòng phim PPF và phim cách nhiệt ô tô". Dòng dưới logo ghi "AUTOFILM · VIỆT NAM". Ảnh: `kd29-v3-desktop-*.png`, `kd29-v3-mobile-*.png` (hero, FAQ, footer, khối định danh) | Đã sửa trên web. **Cần Brand xác nhận cách ghi trung tính** |
 
-## 2. SEO kỹ thuật và phân vai URL — log 08/12/2026
+## 2. SEO kỹ thuật và phân vai URL — log 08–09/12/2026
 
 | Kiểm | Kết quả thực tế | Ghi chú |
 |---|---|---|
@@ -44,7 +44,7 @@
 |---|---|---|
 | Đặc tính PPF và phim (độ dày, cấu tạo, tự phục hồi) | TDS từng SKU | Chưa có. Trên trang ghi "sẽ công bố cùng TDS" |
 | Chính sách và hạn bảo hành | Văn bản chính sách bảo hành | Chưa có. Trang không nêu số năm bảo hành |
-| Chủ sở hữu thương hiệu, pháp nhân VN, Nice 17/37 | Hồ sơ đăng ký và giấy ủy quyền | Chưa có. Brand cần ký |
+| Chủ sở hữu thương hiệu, pháp nhân VN, Nice 17/37 | Hồ sơ đăng ký và giấy ủy quyền | Chưa có hồ sơ. Trang không còn nêu các thông tin này, FAQ ghi "sẽ được công bố khi ra mắt chính thức" |
 | Điểm thi công TP.HCM | Hồ sơ tiếp nhận đại lý | Chưa có. Trang ghi "dự kiến Q1/2027, chờ xác nhận" |
 | Video `gt-reel.mp4` | Ghép từ ảnh của trang | Brand cần xác nhận quyền dùng ở production |
 
@@ -54,16 +54,16 @@
 |---|---|---|
 | U1 desktop | Chủ quản test máy thật OK ngày 05/12 | — |
 | U2 mobile 375 | 08/12 (trình duyệt giả lập): không tràn ngang, 0 ảnh lỗi, nút và link cao tối thiểu 40px, chữ nhỏ nhất 10,5px | — |
-| U3 máy thật | 05/12 OK (trước bản vá 07–08/12) | Cần test lại trên bản `29d64a52` |
+| U3 máy thật | 05/12 OK (trước các bản vá 07–09/12) | Cần test lại trên bản `59450af1` |
 | Luồng gửi thật | — | Không áp dụng trên preview (không có `/api/leads`) |
 
 ## Kết luận
 
-Phần sửa trên web đã xong ở bản `29d64a52`. Các mục **chưa đóng** đều cần hồ sơ ngoài web:
+Phần sửa trên web đã xong ở bản `59450af1`. Các mục **chưa đóng** đều cần hồ sơ ngoài web:
 - domain production và ngày mở index;
-- hồ sơ pháp nhân và thương hiệu;
+- xác nhận của Brand cho cách ghi trung tính, hoặc hồ sơ pháp nhân và thương hiệu nếu muốn đưa lại thông tin chủ sở hữu;
 - TDS;
 - chính sách bảo hành;
 - lead UAT.
 
-Nguyễn Ngọc Trân đã duyệt phần web của bản preview ngày 08/12/2026. Việc duyệt này chưa bao gồm nghiệm thu production: các mục trên vẫn mở cho tới khi có bằng chứng.
+Phiếu này nộp lại theo KD-29 v2 để reviewer tái kiểm phần định danh thương hiệu. Bản xem trước chưa phải nghiệm thu production: các mục trên vẫn mở cho tới khi có bằng chứng. Phần giữ nguyên theo yêu cầu v2: mốc 03/2027 và 06/2027 ở dạng dự kiến, nhãn mô phỏng cho hồ sơ eWarranty, không thêm thông số hay niên hạn bảo hành, preview giữ noindex. Logo chữ, thanh ba màu cạnh logo và định vị thương hiệu không đổi.
