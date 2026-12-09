@@ -55,7 +55,7 @@
 |---|---|---|
 | U1 desktop | Chủ quản test máy thật OK ngày 05/12 | — |
 | U2 mobile 375 | 08/12 (trình duyệt giả lập): không tràn ngang, 0 ảnh lỗi, nút và link cao tối thiểu 40px, chữ nhỏ nhất 10,5px | — |
-| U3 máy thật | 05/12 OK (trước các bản vá 07–09/12) | Cần test lại trên bản `718d177f` |
+| U3 máy thật | Chủ quản test máy thật lại trên bản `718d177f` ngày 09/12/2026: OK (lượt trước 05/12 cũng OK) | — |
 | Luồng gửi thật | — | Không áp dụng trên preview (không có `/api/leads`) |
 
 ## Kết luận
