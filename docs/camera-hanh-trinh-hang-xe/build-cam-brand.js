@@ -108,6 +108,8 @@ function build(slug) {
  const nGr = types.length;
  const SLOT = [/camera (trước|chính)|gần gương|sau gương|gương chiếu hậu/i, /dây|kỹ thuật viên|thi công|trụ A|nẹp|trần/i, /nguồn|cầu chì|kit|hộp|bộ sản phẩm|set/i, /camera sau|kính (hậu|lưng|sau)|cửa hậu/i, /ứng dụng|điện thoại|app|giao diện/i];
  const POOL = C.flatMap(c => (CIMG[c.s] || []).map(x => ({ ...x, alt: x.alt.replace(/^Hình \d+[.:]\s*/, "").trim(), c })));
+ const RIMG = JSON.parse(fs.readFileSync(path.join(__dirname, "rel-images.json"), "utf8"));
+ for (const [u] of (REL[slug] || [])) for (const x of (RIMG[u] || [])) if (/thi công thật|trong ca|ca [A-Z0-9]|ca CX-5|ca Mazda|Ảnh tham khảo: (A510|camera sau|thao tác)/i.test(x.alt) && !/mockup|mô phỏng|minh họa|infographic|sơ đồ|nguồn hãng|checklist|giá/i.test(x.alt)) POOL.push({ c: { s: u, t: B }, src: x.src, alt: x.alt.replace(/^Ảnh (thi công thật Auto365|tham khảo): /,"").replace(/. (Bài|Ảnh|Không|Hotline|vị trí xe|quan sát)[^]*$/,"").trim() });
  const used = new Set(), usedCase = {};
  const KI = SLOT.map(re => { const cand = POOL.filter(x => re.test(x.alt) && !used.has(x.src)).sort((a, b) => (usedCase[a.c.s] || 0) - (usedCase[b.c.s] || 0))[0];
   if (!cand) return { re: true }; used.add(cand.src); usedCase[cand.c.s] = (usedCase[cand.c.s] || 0) + 1;

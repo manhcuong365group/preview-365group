@@ -20,7 +20,7 @@
 | Mitsubishi | [link](https://preview-365group.pages.dev/camera-hanh-trinh-mitsubishi/) | 5 | 28 | 28.5 | 24.75 | 15 | **96,25** | QUA 3 ngưỡng | `1806389a5335…` |
 | Kia | [link](https://preview-365group.pages.dev/camera-hanh-trinh-kia/) | 4 | 28 | 28.5 | 24.75 | 15 | **96,25** | QUA 3 ngưỡng | `4affeb65f7de…` |
 | Hyundai | [link](https://preview-365group.pages.dev/camera-hanh-trinh-hyundai/) | 3 | 27.5 | 28.5 | 24.25 | 15 | **95,25** | QUA 3 ngưỡng | `3967123096a3…` |
-| Mazda | [link](https://preview-365group.pages.dev/camera-hanh-trinh-mazda/) | 3 | 27.5 | 28.5 | 23.75 | 15 | **94,75** | CHƯA | `22c8db3691df…` |
+| Mazda | [link](https://preview-365group.pages.dev/camera-hanh-trinh-mazda/) | 3 | 27.5 | 28.5 | 24 | 15 | **95,00** | QUA 3 ngưỡng | `d324141141b7…` |
 | Subaru | [link](https://preview-365group.pages.dev/camera-hanh-trinh-subaru/) | 2 | 27 | 28.5 | 23.25 | 15 | **93,75** | CHƯA | `e6a25605de74…` |
 | Audi | [link](https://preview-365group.pages.dev/camera-hanh-trinh-audi/) | 1 | 26 | 28 | 21.75 | 15 | **90,75** | CHƯA | `20609faa0306…` |
 | Jeep | [link](https://preview-365group.pages.dev/camera-hanh-trinh-jeep/) | 1 | 26 | 28 | 22 | 15 | **91,00** | CHƯA | `319ae7956feb…` |
@@ -43,6 +43,7 @@
 |---|---|---|
 | G-V1 | Video: Toyota (Innova Cross), Kia (Carnival, Carens), Mitsubishi (Xpander), Hyundai (Kona), Jeep (Wrangler) có clip lắp đúng hãng (lấy từ sitemap-video auto365.vn); các trang khác là clip minh họa, đã gắn nhãn "Minh họa trên xe khác" | GEO −0,25 đến −0,5 |
 | G-R1 | Bài camera liên quan đúng hãng (ca camera 360/3 mắt, bài hướng dẫn theo dòng xe) hiển thị ở mục "Bài viết khác về camera": Ford, Hyundai, Kia, Mitsubishi, Toyota, Mazda, Suzuki (+ BYD, MG, Nissan hãng 0 ca) | GEO +0,25 |
+| G-M1 | Mazda: thêm ảnh thi công thật CX-5 (A510 trên CX-5 Luxury 2021, A810S trên CX-5 2026) lấy từ bài camera-hanh-trinh-mazda-cx5-gia-bao-nhieu; chờ anh Đạo xác nhận là ca Trụ Sở Chính | GEO +0,25 |
 | G-A1 | Ảnh thẻ 3–4 mục "Lắp camera hành trình tại Auto365 gồm những gì?" lấy từ thân bài ca đúng hãng (trừ Jeep: bài gốc ít ảnh) | GEO +0,25 |
 | G-C1 | Hãng 1–3 ca: bằng chứng mỏng; Jeep còn 2 ảnh chung ở phần kiểm tra (bài gốc ít ảnh) | GEO −0,5 đến −2 |
 | G-H1 | Cột "Ngày xác nhận" trong hồ sơ ca: CHỜ anh Đạo ký | Nếu chưa ký: GEO mỗi trang −0,5 |
