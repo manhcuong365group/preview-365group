@@ -1,0 +1,67 @@
+[
+ {
+  "slug": "audi",
+  "B": "Audi",
+  "n": 1
+ },
+ {
+  "slug": "ford",
+  "B": "Ford",
+  "n": 9
+ },
+ {
+  "slug": "honda",
+  "B": "Honda",
+  "n": 5
+ },
+ {
+  "slug": "hyundai",
+  "B": "Hyundai",
+  "n": 3
+ },
+ {
+  "slug": "jeep",
+  "B": "Jeep",
+  "n": 1
+ },
+ {
+  "slug": "kia",
+  "B": "Kia",
+  "n": 4
+ },
+ {
+  "slug": "mazda",
+  "B": "Mazda",
+  "n": 3
+ },
+ {
+  "slug": "mercedes",
+  "B": "Mercedes-Benz",
+  "n": 1
+ },
+ {
+  "slug": "mitsubishi",
+  "B": "Mitsubishi",
+  "n": 4
+ },
+ {
+  "slug": "peugeot",
+  "B": "Peugeot",
+  "n": 1
+ },
+ {
+  "slug": "subaru",
+  "B": "Subaru",
+  "n": 2
+ },
+ {
+  "slug": "suzuki",
+  "B": "Suzuki",
+  "n": 1
+ },
+ {
+  "slug": "toyota",
+  "B": "Toyota",
+  "n": 9
+ }
+]

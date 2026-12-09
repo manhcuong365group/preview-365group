@@ -1,0 +1,335 @@
+// Build trang "Camera hành trình cho xe <Hãng>" cho mọi hãng có ca lắp camera trên auto365.vn.
+// Dòng xe + ảnh lấy từ hub phim auto365/phim-cach-nhiet-o-to/<slug>/ ; ca thực tế lấy từ cases.json (fetch từ sitemap blog).
+// Chạy: node docs/camera-hanh-trinh-hang-xe/build-cam-brand.js [slug ...]
+const fs = require("fs"), path = require("path");
+const R = path.join(__dirname, "../../auto365/").split(String.fromCharCode(92)).join("/");
+const VFGEN = fs.readFileSync(path.join(__dirname, "../camera-hanh-trinh-vinfast/build-cam-vf.js"), "utf8");
+const extraCss = VFGEN.match(/const extraCss = `([\s\S]*?)`;/)[1];
+const ALL = JSON.parse(fs.readFileSync(path.join(__dirname, "cases.json"), "utf8"));
+const TODAY = "2026-12-09", TODAY_VN = "09/12/2026";
+const esc = s => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;");
+const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]/g, "");
+const T = "https://auto365.vn/uploads/images/thumbnails/600x600xcrop/";
+const U = "https://auto365.vn/uploads/images/";
+
+// [tên, giá ("" = không niêm yết), slug sản phẩm, ảnh]
+const P = [
+ ["70mai 4K A810 Lite","2.790.000","camera-hanh-trinh-70mai-4k-a810-lite",T+"products/auto365vn-camera-hanh-trinh-70mai-4k-a810-lite-11jpg-img_6a1aa781334ab3.43724906_auto365vn-1780131713-0.jpg.webp"],
+ ["70mai A510","2.690.000","camera-hanh-trinh-70mai-a510",T+"products/camera-hanh-trinh-70mai-a510-1793001016.webp"],
+ ["70mai A210","1.690.000","camera-hanh-trinh-70mai-a210",T+"products/auto365vn-anh-dai-dien-img_6a67310c4aa3f7.64974820.jpg.webp"],
+ ["70mai T400","3.890.000","camera-hanh-trinh-70mai-t400",T+"products/70mai/camera-hanh-trinh-70mai-t400-01-20261107.png.webp"],
+ ["70mai A800SE","","camera-hanh-trinh-70mai-a800se",U+"product/camera-hanh-trinh/70mai/camera-hanh-trinh-70mai-a800se/camera-hanh-trinh-70mai-a800se.jpg.webp"],
+ ["70mai A500S","","camera-hanh-trinh-xiaomi-70mai-a500s",U+"product/camera-hanh-trinh/70mai/70mai-a500s/1.jpg.webp"],
+ ["Vietmap TS-2K Lite","3.290.000","camera-hanh-trinh-vietmap-ts-2k-lite",T+"product/VIETMAP/vietmap-ts-2k-lite/vietmap-ts-2k-lite-1.jpg.webp"],
+ ["Vietmap TS-5K","5.590.000","camera-hanh-trinh-vietmap-ts-5k",T+"product/VIETMAP/vietmap-ts-5k/vietmap-ts-5k-1.webp"],
+ ["Vietmap S720","3.990.000","camera-hanh-trinh-vietmap-s720",U+"product/camera-hanh-trinh/vietmap/vietmap-s720/camera-hanh-trinh-vietmap-s720.png.webp"],
+ ["Vietmap TS-C9P","1.990.000","camera-hanh-trinh-vietmap-ts-c9p",U+"product/VIETMAP/vietmap-ts-c9p/an-toan-khi-co-cam-bien-va-cham-1.jpg.webp"],
+ ["Vietmap C61 Pro","3.440.000","camera-hanh-trinh-vietmap-c61-pro",U+"product/VIETMAP/vietmap-c61.jpg.webp"],
+ ["Vietmap SpeedMap M2","8.980.000","vietmap-speedmap-m2",T+"product/SpeedMap-M2/camera-hanh-trinh-m2-10.jpg.webp"],
+];
+const camOf = h1 => { const n = norm(h1).replace("70mai4ka810", "70maia810"); let best = null;
+  for (const p of P) { const k = norm(p[0]).replace("70mai4ka810", "70maia810"); if (n.includes(k) && (!best || k.length > norm(best[0]).length)) best = p; }
+  return best; };
+const priceTxt = p => p && p[1] ? p[1] + "đ" : "";
+
+// Bí danh dòng xe khi tên trong bài khác tên trên hub phim
+const ALIAS = { kia: { sedona: "Carnival" }, mercedes: { eclass: "EClass" } };
+// Xe trong bài không có trên hub phim: [tên hiển thị, loại]
+const EXTRA = { toyota: { innova20v: ["Innova", "m"] } };
+
+const GRP = {
+ s: ["Sedan, hatchback", "1–2 kênh", "Camera gọn sau gương, kiểm tra vùng gạt mưa và đường dây trụ A; camera sau gắn kính lưng, đi dây qua cốp, tránh dây sấy kính."],
+ u: ["SUV, crossover", "2 kênh", "Kiểm tra cụm camera, cảm biến hỗ trợ lái sau gương (nếu có) để không che vùng quan sát; camera sau đi dây qua cốp, tránh dây sấy kính."],
+ m: ["MPV, xe nhiều chỗ", "2–3 kênh", "Có thể cân nhắc 3 kênh có cabin; kiểm tra đường dây dài tới kính lưng, cửa trượt và cốp điện (nếu có)."],
+ p: ["Bán tải", "2 kênh / dạng gương", "Ưu tiên 2 kênh hoặc camera gương; camera sau gắn kính cabin sau, đường dây đi qua trần và vách cabin."],
+ c: ["Coupé, mui trần", "1–2 kênh", "Kính lái thấp và dốc: chọn camera thân nhỏ; với mui trần, kiểm tra vị trí camera sau và đường dây không vướng cơ cấu mui."],
+ ev: ["Xe điện", "2 kênh", "Kiểm tra phương án cấp nguồn theo phiên bản xe; không che cụm camera, cảm biến hỗ trợ lái sau gương."],
+};
+
+const V = [["wvhlW-YCBfQ","Mitsubishi Xpander 2024 lắp 70mai A510 – vì sao cần thêm camera sau?"],["56hFUf3zDfg","Kia Carens lắp 70mai A810 Lite – ghi trước và sau có ích gì?"],["8FqgjMdmfTo","Đánh giá 70mai A510: cảm biến Sony STARVIS 2, kết nối ứng dụng"]];
+const CITIES = ["An Giang","Bắc Ninh","Cà Mau","Cao Bằng","Đà Nẵng","Đắk Lắk","Điện Biên","Đồng Nai","Đồng Tháp","Gia Lai","Hà Nội","Hà Tĩnh","Hải Phòng","Hưng Yên","Khánh Hòa","Lai Châu","Lâm Đồng","Lạng Sơn","Lào Cai","Nghệ An","Ninh Bình","Phú Thọ","Quảng Ngãi","Quảng Ninh","Quảng Trị","Sơn La","Tây Ninh","Thái Nguyên","Thanh Hóa","Thành phố Hồ Chí Minh","Thành phố Huế","Tuyên Quang","Vĩnh Long","Cần Thơ"].map(c => `<option>${c}</option>`).join("");
+const vnDate = d => d.slice(8, 10) + "/" + d.slice(5, 7) + "/" + d.slice(0, 4);
+
+function build(slug) {
+ const FD = R + "phim-cach-nhiet-o-to/" + slug + "/", OUT = R + "camera-hanh-trinh-" + slug + "/";
+ const src = fs.readFileSync(FD + "index.html", "utf8");
+ const B = src.match(/<h1>Phim cách nhiệt xe <em>([^<]+)<\/em>/)[1];
+ const prefix = norm(slug === "mercedes" ? "mercedes-benz" : B);
+ fs.mkdirSync(OUT + "hinh", { recursive: true });
+ // ---- dòng xe từ hub phim
+ const MODELS = [...src.matchAll(/class="vf-model" data-name="([^"]+)" data-m="([^"']+)" data-g="\d" data-t="([a-z]+)"[^>]*>(?:<i>[^<]*<\/i>)?<img src="hinh\/m\/([^"]+)\.webp"/g)]
+  .map(m => ({ n: m[1], k: m[2], t: GRP[m[3]] ? m[3] : "u", img: m[4] }));
+ for (const m of MODELS) fs.copyFileSync(FD + "hinh/m/" + m.img + ".webp", OUT + "hinh/" + m.img + ".webp");
+ const hasLogo = fs.existsSync(FD + "hinh/logo.webp"); if (hasLogo) fs.copyFileSync(FD + "hinh/logo.webp", OUT + "hinh/logo.webp");
+ fs.copyFileSync(FD + "hinh/pro-shop-thi-cong.webp", OUT + "hinh/pro-shop-thi-cong.webp");
+ // ---- ca thực tế
+ const C = ALL.filter(c => norm(c.s).startsWith(prefix)).sort((a, b) => b.date.localeCompare(a.date)).map(c => {
+  const t = c.h1.replace(/\s*\|\s*Auto365$/, "").replace(/\s*tại Auto365$/, "").replace(/–/g, " – ").replace(/ +/g, " ").replace(/trước-sau/g, "trước – sau");
+  const rest = norm(t).slice(prefix.length);
+  let m = null;
+  for (const [a, k] of Object.entries(ALIAS[slug] || {})) if (rest.startsWith(a)) m = MODELS.find(x => x.k === k);
+  if (!m) for (const x of MODELS) if ((rest.startsWith(norm(x.n)) || norm(t).startsWith(norm(x.n))) && (!m || norm(x.n).length > norm(m.n).length)) m = x;
+  for (const [a, [n, ty]] of Object.entries(EXTRA[slug] || {})) if (rest.startsWith(a)) { m = MODELS.find(x => x.k === "x" + norm(n)); if (!m) { m = { n, k: "x" + norm(n), t: ty, img: null }; MODELS.push(m); } }
+  if (!m) throw new Error(slug + ": chưa map được dòng xe cho " + t);
+  const cam = camOf(t); if (!cam) throw new Error("camera? " + t);
+  return { k: m.k, t, cam, s: c.s, img: c.img, d: c.lap ? "Lắp " + c.lap : "Đăng " + vnDate(c.date) };
+ });
+ if (!C.length) return console.log("skip", slug, "(0 ca)");
+ const caseKeys = [...new Set(C.map(c => c.k))];
+ const M = k => MODELS.find(m => m.k === k);
+ const def = M(C[0].k);
+ const cams = [...new Map(C.map(c => [c.cam[0], c.cam])).values()];
+ const camsP = cams.filter(p => p[1]).sort((a, b) => +a[1].replace(/\./g, "") - +b[1].replace(/\./g, ""));
+ // ---- nhóm xe theo loại thân xe trên hub phim
+ const types = Object.keys(GRP).filter(t => MODELS.some(m => m.t === t));
+ const MG = Object.fromEntries(MODELS.map(m => [m.k, m.t]));
+ const guideRows = types.map(g => { const [tt, ch, chk] = GRP[g], ks = MODELS.filter(m => m.t === g), cs = C.filter(c => M(c.k).t === g), no = ks.filter(m => !caseKeys.includes(m.k)).map(m => m.n);
+  return `<div class="vf-gd" data-g="${g}"><div class="vf-gd__h"><b>${tt}</b><span>${ks.map(m => m.n).join(", ")}</span><em>${ch}</em></div><div class="vf-gd__b"><p><strong>Điểm cần kiểm tra:</strong> ${chk}</p>${cs.length ? `<p><strong>Đã lắp tại Auto365:</strong></p><ul>${cs.map(c => `<li><a href="https://auto365.vn/${c.s}" target="_blank" rel="noopener">${c.t.slice(B.length + 1).replace(/^Benz /, "").replace(/ lắp .*/, "")} · ${c.cam[0]}${c.cam[1] ? " " + c.cam[1] + "đ" : ""}</a></li>`).join("")}</ul>` : ""}${no.length ? `<p class="vf-gd__no">Chưa có ca đã đăng: ${no.join(", ")} – kỹ thuật viên kiểm tra tại xe.</p>` : ""}</div></div>`; }).join("\n");
+ const nGr = types.length;
+ // ---- markup
+ const logo = hasLogo ? `<img src="hinh/logo.webp" alt="" width="40" height="20">` : "";
+ const models = MODELS.filter(m => m.img).map(m => `<button type="button" class="vf-model" data-name="${esc(m.n)}" data-m="${m.k}" aria-pressed="${m === def}">${caseKeys.includes(m.k) ? "<i>Đã lắp camera</i>" : ""}<img src="hinh/${m.img}.webp" alt="${esc(B + " " + m.n)}" loading="lazy" width="300" height="200"><span><b>${m.n}</b></span></button>`).join("");
+ const cases = C.map(c => `<a class="vf-case" data-m="${c.k}" href="https://auto365.vn/${c.s}" target="_blank" rel="noopener"><span class="vf-case__img"><img src="${c.img}" alt="${esc(c.t)} tại Auto365" loading="lazy" width="800" height="450"></span><span class="vf-case__b"><span class="vf-case__xe">${logo}${B} ${M(c.k).n}</span><span class="vf-case__t">${c.t}</span><span class="vf-case__loc">Trụ Sở Chính, TP.HCM · ${c.d}</span><span class="vf-case__f"><span class="vf-case__p">${c.cam[1] ? c.cam[0] + " · <b>" + c.cam[1] + "đ</b>" : c.cam[0]}</span><strong>Xem chi tiết →</strong></span></span></a>`).join("\n  ");
+ const chips = ["", ...caseKeys].map(k => `<button type="button" data-v="${k}" aria-pressed="${!k}">${k ? M(k).n : "Tất cả"}</button>`).join("");
+ const bre = new RegExp(B.split("-")[0], "i");
+ const vids = V.map(([id, t]) => `<button type="button" class="vf-vid" data-yt="${id}"><img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy"><span>▶</span>${bre.test(t) ? "" : `<i class="vf-vid__tag">${/^Đánh giá/.test(t) ? "Đánh giá model" : "Minh họa trên xe khác"}</i>`}<b>${t}</b></button>`).join("\n  ");
+ const carOpts = MODELS.map(m => `<option${m === def ? " selected" : ""}>${esc(B + " " + m.n)}</option>`).join("") + `<option>${B} khác</option>`;
+ // ---- branch block từ hub phim
+ let branch = src.match(/<section class="vf-sec" id="chi-nhanh">[\s\S]*?<\/div><\/section>\n/)[0];
+ if (!branch.includes("8:30 – 18:30, tất cả các ngày")) throw new Error("branch hours " + slug);
+ branch = branch.split("8:30 – 18:30, tất cả các ngày").join("08:30 – 18:30, T2–T7 (Chủ nhật nghỉ)")
+  .replace(/xem mẫu phim 3M thực tế, đo thử trên kính xe [^<.]+ trước khi chọn/, `xem camera thực tế và để kỹ thuật viên tư vấn vị trí lắp trên xe ${B}`)
+  .replace(/<small>Phim cách nhiệt 3M<\/small><b>0365 365 365<\/b>/, "<small>Camera hành trình</small><b>0365 365 911</b>")
+  .replace(/tel:0365365365/g, "tel:0365365911").replace(/zalo\.me\/0365365365/g, "zalo.me/0365365911")
+  .replace(/Điện tử 3M, tra theo biển số/, "Chính hãng theo từng mẫu camera");
+ if (/0365 ?365 ?365|phim 3M/i.test(branch)) throw new Error("branch còn nội dung phim " + slug);
+ const css = src.match(/<style>[\s\S]*?<\/style>\n<style id="vf-tap">[\s\S]*?<\/style>/)[0];
+ // ---- FAQ
+ const camList = camsP.map(p => p[0] + " " + p[1] + "đ").join(", ");
+ const FAQ = [
+  [`Lắp camera hành trình có ảnh hưởng hệ thống điện xe ${B} không?`, `Kỹ thuật viên đi dây âm theo nẹp trần và trụ A, kiểm tra phương án cấp nguồn theo đời xe và phiên bản trước khi lắp. Với xe có camera, cảm biến hỗ trợ lái sau gương, vị trí gắn camera hành trình được chọn để không che vùng quan sát của cụm cảm biến. Chủ xe nên hỏi thêm đại lý ${B} về chính sách bảo hành của xe mình.`],
+  [`Nên chọn camera 1 kênh hay 2 kênh cho xe ${B}?`, `Camera 1 kênh ghi hình phía trước, phù hợp xe đi phố hằng ngày. Camera 2 kênh ghi cả trước và sau, phù hợp xe đi nhiều, hay đỗ ngoài đường hoặc cần bằng chứng khi bị va chạm từ phía sau. Xe nhiều chỗ có thể cân nhắc 3 kênh có cabin. Kỹ thuật viên tư vấn theo dòng xe và nhu cầu thực tế.`],
+  [`Camera có ghi hình khi xe ${B} đã tắt máy không?`, `Có, nếu camera hỗ trợ chế độ giám sát đỗ xe (Parking Mode) và được lắp kèm bộ kit nguồn. Parking Mode vẫn tiêu thụ điện. Kit phù hợp có thể ngắt cấp điện cho camera tại ngưỡng cài đặt để hạn chế xả ắc quy. Kỹ thuật viên xác nhận thiết bị, điều kiện và bảo hành theo đúng phiên bản xe. Chi phí kit báo riêng theo xe. Tham khảo: hướng dẫn kit nguồn 70mai UP04 (70mai.com).`],
+  [`Giá camera hành trình cho xe ${B} bao nhiêu?`, `Giá thiết bị niêm yết trên auto365.vn từ 1.690.000đ (70mai A210).${camList ? ` Các mẫu đã lắp trên xe ${B} tại Auto365: ${camList}.` : ""} Đây là giá thiết bị; công lắp và phụ kiện (kit Parking Mode, thẻ nhớ) báo theo xe khi tư vấn.`],
+  [`Lắp camera hành trình cho xe ${B} ở đâu?`, `Chủ xe có thể đến Auto365.vn – Trụ Sở Chính, số 4/4/1/7 Đường Số 3, Phường Hiệp Bình, TP. Hồ Chí Minh (08:30–18:30 thứ Hai đến thứ Bảy, Chủ nhật nghỉ) hoặc tìm chi nhánh Auto365 theo tỉnh/thành. Hotline camera hành trình: 0365 365 911.`],
+ ];
+ const URL = "https://auto365.vn/camera-hanh-trinh/" + slug;
+ const ld = { "@context": "https://schema.org", "@graph": [
+  { "@type": "WebPage", "name": "Lắp camera hành trình cho xe " + B, "url": URL, "inLanguage": "vi", "datePublished": TODAY, "dateModified": TODAY, "publisher": { "@type": "Organization", "name": "Auto365", "url": "https://auto365.vn/" }, "primaryImageOfPage": C[0].img },
+  { "@type": "BreadcrumbList", "itemListElement": [{ "@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://auto365.vn/" }, { "@type": "ListItem", "position": 2, "name": "Camera hành trình ô tô", "item": "https://auto365.vn/camera-hanh-trinh" }, { "@type": "ListItem", "position": 3, "name": B, "item": URL }] },
+  { "@type": "Service", "name": "Lắp camera hành trình cho xe " + B, "serviceType": "Lắp đặt camera hành trình ô tô", "areaServed": "VN", "provider": { "@type": "AutoRepair", "name": "Auto365", "url": "https://auto365.vn/", "telephone": "+84365365911" },
+   "hasOfferCatalog": { "@type": "OfferCatalog", "name": "Camera hành trình cho " + B, "itemListElement": camsP.map(p => ({ "@type": "Offer", "price": p[1].replace(/\./g, ""), "priceCurrency": "VND", "url": "https://auto365.vn/" + p[2], "itemOffered": { "@type": "Product", "name": "Camera hành trình " + p[0], "image": p[3] } })) } },
+  { "@type": "FAQPage", "mainEntity": FAQ.map(([q, a]) => ({ "@type": "Question", "name": q, "acceptedAnswer": { "@type": "Answer", "text": a } })) },
+ ] };
+ const ctaBtns = `<div class="vf-cta__b"><a class="vf-btn vf-btn--red" href="#bao-gia" data-quote>Nhận báo giá</a><a class="vf-btn vf-btn--ghost" href="tel:0365365911">☎ 0365 365 911</a><a class="vf-btn vf-hero__zalo" href="https://zalo.me/0365365911" target="_blank" rel="noopener">Zalo</a></div>`;
+ const formBody = (carId, pkId) => `<div class="vf-lf-g">
+  <label class="vf-lf-f">Họ và tên<input class="vf-in" name="fullname" placeholder="Nhập họ tên" autocomplete="name" required></label>
+  <label class="vf-lf-f">Số điện thoại<input class="vf-in" name="phone" type="tel" inputmode="tel" placeholder="Nhập số điện thoại" autocomplete="tel" required></label>
+  <label class="vf-lf-f">Dòng xe ${B}<select class="vf-in" name="car_model" id="${carId}">${carOpts}</select></label>
+  <label class="vf-lf-f">Tỉnh / thành phố<select class="vf-in" name="city" autocomplete="address-level1" required><option value="">Chọn tỉnh / thành phố</option>${CITIES}</select></label>
+  <label class="vf-lf-f vf-lf-full">Nhu cầu<select class="vf-in" name="need" id="${pkId}"><option>Chưa rõ, cần tư vấn</option><option>Camera trước</option><option selected>Camera trước + sau</option><option>Camera 3 kênh có cabin</option><option>Camera có Parking Mode</option><option>Camera có 4G / Cloud</option><option>Tư vấn chọn model</option></select></label>
+ </div>
+ <input type="text" name="form-honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+ <label class="vf-ck"><input type="checkbox" name="consent" required><span>Tôi đồng ý để Auto365 sử dụng thông tin này để liên hệ tư vấn theo <a href="https://auto365.vn/chinh-sach-bao-mat-tai-auto365" target="_blank" rel="noopener">Chính sách bảo mật</a>.</span></label>
+ <button class="vf-btn vf-btn--red" type="submit">Gửi thông tin tư vấn</button>
+ <div class="vf-msg" role="status"></div>`;
+ const img2 = (C[1] || C[0]), img3 = (C[2] || C[0]);
+ const A810 = P[0];
+
+ const html = `<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Camera hành trình cho xe ${B} – Chọn mẫu theo dòng xe | Auto365</title>
+<meta name="description" content="Chọn camera hành trình theo dòng xe ${B}. Xem giá thiết bị từ 1.690.000đ, ${C.length} ca lắp thực tế tại Auto365 và lưu ý nguồn điện, camera sau, Parking Mode trước khi đặt lịch.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="canonical" href="${URL}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lắp camera hành trình cho xe ${B} | Auto365">
+<meta property="og:description" content="Chọn camera hành trình theo từng dòng xe ${B}, giá niêm yết và ${C.length} ca đã lắp tại Auto365.">
+<meta property="og:url" content="${URL}">
+<meta property="og:image" content="${C[0].img}">
+<link rel="preload" as="image" href="${C[0].img}" fetchpriority="high">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-F1LBTQXVVB"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-F1LBTQXVVB');</script>
+<script type="application/ld+json">${JSON.stringify(ld)}</script>
+${css}
+${extraCss}
+</head>
+<body>
+<header class="vf-top"><div class="vf-wrap vf-top__in">
+ <a class="vf-logo" href="https://auto365.vn">AUTO<b>365</b></a>
+ <nav class="vf-nav"><a href="#chon-xe">Chọn xe</a><a href="#xe-thuc-te">Xe thực tế</a><a href="#video">Video</a><a href="#chi-nhanh">Chi nhánh</a><a href="#faq">Hỏi đáp</a></nav>
+ <a class="vf-btn vf-btn--red" href="tel:0365365911">☎ 0365 365 911</a>
+</div></header>
+
+<section class="vf-hero vf-cam-hero"><div class="vf-hero__in"><div class="vf-hero__tx">
+ <nav class="vf-bc" aria-label="Breadcrumb"><a href="https://auto365.vn">Trang chủ</a> › <a href="https://auto365.vn/camera-hanh-trinh">Camera hành trình</a> › <span>${B}</span></nav>
+ <h1>Camera hành trình cho xe <em>${B}</em></h1>
+ <p>Auto365 tư vấn camera 1–3 kênh cho xe ${B}, giá thiết bị từ 1.690.000đ theo model. Kỹ thuật viên kiểm tra đời xe, cảm biến và phương án cấp nguồn trước khi báo giá lắp cùng phụ kiện theo cấu hình.</p>
+ <p class="vf-upd">Cập nhật ${TODAY_VN} · ${C.length} ca lắp thực tế tại Auto365 · Giá thiết bị theo niêm yết trên auto365.vn</p>
+ <ul class="vf-ico">
+  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg><span>Ghi hình<br>2K – 4K</span></li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M8 8l-4 4 4 4M16 8l4 4-4 4"/></svg><span>Ghi trước<br>và sau</span></li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 17V8h4a3 3 0 0 1 0 6H9"/></svg><span>Giám sát<br>khi đỗ xe</span></li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><span>Xem video<br>trên điện thoại</span></li>
+ </ul>
+ <div class="vf-hero__cta"><a class="vf-btn vf-btn--red" href="#bao-gia" data-quote>Nhận báo giá</a><a class="vf-btn vf-btn--ghost" href="tel:0365365911">☎ 0365 365 911</a><a class="vf-btn vf-hero__zalo" href="https://zalo.me/0365365911" target="_blank" rel="noopener">Zalo</a></div>
+</div>
+<figure class="vf-cam-fig"><a href="https://auto365.vn/${C[0].s}" target="_blank" rel="noopener"><img src="${C[0].img}" alt="${esc(C[0].t)} tại Auto365" width="1200" height="750" fetchpriority="high"></a><figcaption>${C[0].t} tại Auto365</figcaption></figure>
+</div></section>
+
+<section class="vf-sec vf-step1" id="chon-xe"><div class="vf-wrap">
+ <h2 class="vf-h2">Chọn dòng xe ${B} của bạn</h2>
+ <p class="vf-sub">Chọn xe để xem các ca đã lắp camera tại Auto365 và gửi đúng dòng xe khi nhận tư vấn.</p>
+ <div class="vf-pick vf-cam-pick"><div><div class="vf-models" id="vf-models" role="group" aria-label="Dòng xe ${B}">${models}</div></div>
+<div class="vf-side"><form class="vf-quote vf-quote--hero vf-lf" id="bao-gia" action="/api/leads" method="post" novalidate>
+ <h2>Tư vấn camera cho xe ${B}</h2>
+ <p>Kỹ thuật viên gọi lại tư vấn mẫu camera và báo giá lắp theo xe.</p>
+ ${formBody("f-car", "f-pk")}
+</form></div>
+</div>
+</div></section>
+
+<section class="vf-sec" id="kiem-tra"><div class="vf-wrap">
+ <h2 class="vf-h2">Kỹ thuật viên kiểm gì trên xe ${B} trước khi lắp</h2>
+ <p class="vf-sub">Vị trí gương, cụm camera hỗ trợ lái và cách cấp nguồn khác nhau theo dòng xe và đời xe, nên kỹ thuật viên xem trực tiếp trên xe rồi mới chốt vị trí lắp.</p>
+ <ul class="vf-chk">
+  <li><img src="https://auto365.vn/uploads/images/pages/auto365vn-vinfast-vf3-70mai-4k-a810-lite-02-camera-truoc-img_6ab5f81165c290.21369568.webp" alt="Camera trước 70mai 4K A810 Lite gắn sau gương chiếu hậu tại Auto365" loading="lazy" width="800" height="450"><b>Vị trí camera trước</b><span>Gắn sau gương chiếu hậu, trong vùng gạt mưa, không che cụm camera, cảm biến hỗ trợ lái nếu xe có.</span></li>
+  <li><img src="https://auto365.vn/uploads/images/pages/ky-thuat-viebn-tien-hanh-lap-dat-camera-hanh-trinh-1791349247.webp" alt="Kỹ thuật viên Auto365 đi dây camera hành trình" loading="lazy" width="800" height="450"><b>Đường đi dây</b><span>Đi dây âm theo nẹp trần, trụ A và gioăng cửa; không để dây lộ hay vướng túi khí rèm.</span></li>
+  <li><img src="https://auto365.vn/uploads/images/pages/ky-thuat-vien-lap-dat.webp" alt="Kỹ thuật viên Auto365 lắp camera hành trình Vietmap" loading="lazy" width="800" height="450"><b>Nguồn điện</b><span>Kỹ thuật viên kiểm tra phương án cấp nguồn theo đời xe. Với Parking Mode, kỹ thuật viên xác nhận model và kit nguồn phù hợp trước khi lắp.</span></li>
+  <li><img src="https://auto365.vn/uploads/images/pages/auto365vn-vinfast-vf3-70mai-4k-a810-lite-02-camera-sau-img_6ab5f81e007693.27269645.webp" alt="Camera sau 70mai A810 Lite gắn trên kính lưng" loading="lazy" width="800" height="450"><b>Camera sau</b><span>Kiểm kính lưng, đường sấy kính và vị trí đi dây qua cốp để camera sau ghi hình rõ.</span></li>
+  <li><img src="https://auto365.vn/uploads/images/pages/vinfast-vf8-2026-lap-camera-70mai-4k-a810-lite-truoc-sau-4.webp" alt="Kiểm tra video camera 70mai trên điện thoại khi bàn giao tại Auto365" loading="lazy" width="800" height="450"><b>Bàn giao</b><span>Cài app, kiểm tra ghi hình ngày – đêm, hướng dẫn trích xuất video và chính sách bảo hành.</span></li>
+ </ul>
+</div></section>
+
+<section class="vf-sec vf-sec--g" id="xe-thuc-te"><div class="vf-wrap">
+ <div class="vf-cx-hd"><div><h2 class="vf-h2">Xe <em>${B}</em> đã lắp camera hành trình tại Auto365</h2></div><a class="vf-btn vf-cx-all" href="https://auto365.vn/camera-hanh-trinh" target="_blank" rel="noopener">Xem tất cả camera hành trình →</a></div>
+ <div class="vf-cx-f"><span>Dòng xe:</span><div class="vf-cx-chips" id="vf-chips">${chips}</div></div>
+ <div class="vf-cases" id="vf-cases">
+  ${cases}
+ </div>
+ <button type="button" class="vf-btn vf-btn--ghost vf-cx-more" id="vf-cx-more" hidden></button>
+ <p class="vf-cx-note">Giá thiết bị niêm yết trên auto365.vn. Công lắp và phụ kiện (kit nguồn Parking Mode, thẻ nhớ) báo theo xe khi tư vấn. <a href="https://auto365.vn/camera-hanh-trinh" target="_blank" rel="noopener">Xem bảng giá đầy đủ các mẫu camera →</a></p>
+ <p class="vf-cx-empty" id="vf-cx-empty" hidden>Chưa có ca đã đăng cho dòng xe này. <a href="#theo-dong-xe" onclick="document.getElementById('vf-gdw').open=true">Xem điểm cần kiểm tra cho nhóm xe ↓</a> · <button type="button" id="vf-cx-reset">Xem tất cả ca</button></p>
+</div></section>
+
+<section class="vf-sec" id="theo-dong-xe"><div class="vf-wrap">
+ <details class="vf-gdw" id="vf-gdw"><summary><span><h2 class="vf-h2">Chọn camera theo nhóm xe <em>${B}</em></h2><span class="vf-sub">Số kênh gợi ý, điểm kỹ thuật viên kiểm tra và các ca đã lắp theo ${nGr} nhóm xe.</span></span><i>Xem chi tiết</i></summary>
+ <p class="vf-sub">Parking Mode: cần camera hỗ trợ và kit nguồn phù hợp, kỹ thuật viên xác nhận model và kit theo đời xe.</p>
+ <div class="vf-gds">
+${guideRows}
+ </div>
+ </details>
+</div></section>
+
+<section class="vf-sec"><div class="vf-wrap"><div class="vf-cta"><div><b>Chưa chọn được mẫu camera cho xe?</b><span>Gửi dòng xe và nhu cầu, kỹ thuật viên Auto365 tư vấn mẫu phù hợp và báo giá lắp.</span></div>${ctaBtns}</div></div></section>
+
+<section class="vf-sec" id="video"><div class="vf-wrap">
+ <h2 class="vf-h2">Video lắp đặt &amp; trải nghiệm camera</h2>
+ <p class="vf-sub">Video của Auto365 về các mẫu camera thường lắp. Clip quay trên xe hãng khác chỉ minh họa model camera; vị trí lắp và đi dây trên xe ${B} được kiểm tra theo từng xe.</p>
+ <div class="vf-vids">
+  ${vids}
+ </div>
+</div></section>
+
+<section class="vf-sec" id="luu-y"><div class="vf-wrap">
+ <h2 class="vf-h2">Chọn camera cho xe ${B} cần <em>lưu ý</em> gì?</h2>
+ <div class="vf-w3">
+  <div><span class="vf-w3i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg></span><b>1 kênh hay 2 kênh</b><p>1 kênh ghi phía trước, đủ cho xe đi phố. 2 kênh ghi thêm phía sau, phù hợp xe đi nhiều hoặc hay đỗ ngoài đường.</p></div>
+  <div><span class="vf-w3i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15V9l2.5 3L12 9v6M15 9h2a2 2 0 0 1 0 6h-2z"/></svg></span><b>Độ phân giải</b><p>Bản 2K đủ đọc biển số ban ngày ở cự ly gần; bản 4K cho chi tiết tốt hơn khi cần trích xuất video sự cố.</p></div>
+  <div><span class="vf-w3i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 17V8h4a3 3 0 0 1 0 6H9"/></svg></span><b>Giám sát đỗ xe</b><p>Cần camera hỗ trợ Parking Mode. Chế độ này vẫn tiêu thụ điện, nên cần kit ngắt điện theo ngưỡng để hạn chế xả ắc quy.</p></div>
+  <div><span class="vf-w3i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M12 16v4M9 20h6"/></svg></span><b>Dạng lắp</b><p>Camera nhỏ gắn sau gương gọn nhất; camera dạng gương (S410, R440) thay màn hình gương; N500 lắp ẩn theo xe.</p></div>
+ </div>
+</div></section>
+
+<section class="vf-sec"><div class="vf-wrap"><div class="vf-cta"><div><b>Muốn xem mẫu camera thực tế trên xe ${B}?</b><span>Ghé chi nhánh Auto365 gần bạn hoặc để lại số điện thoại để được gọi lại.</span></div>${ctaBtns}</div></div></section>
+
+<section class="vf-sec" id="vi-sao"><div class="vf-wrap">
+ <h2 class="vf-h2">Vì sao nên chọn hệ thống <em>Auto365</em> để lắp camera hành trình?</h2>
+ <div class="vf-w6">
+  <article><span class="vf-w6m"><img src="${img2.img}" alt="${esc(img2.t)} tại Auto365" loading="lazy" width="800" height="533"></span><div><h3>Chọn mẫu theo đúng dòng xe ${B}</h3><p>Kính lái, gương và cụm cảm biến khác nhau theo dòng xe và đời xe; kỹ thuật viên chọn mẫu và vị trí lắp hợp với xe của bạn.</p><a href="#chon-xe">Chọn dòng xe của bạn →</a></div></article>
+  <article><span class="vf-w6m"><img src="${A810[3]}" alt="Camera hành trình 70mai 4K A810 Lite chính hãng tại Auto365" loading="lazy" width="600" height="600"></span><div><h3>Camera chính hãng, bảo hành theo hãng</h3><p>Đại lý lắp đặt chính thức 70mai; Vietmap có nguồn gốc rõ ràng. Khui hộp trước mặt khách, bảo hành theo chính sách từng hãng.</p></div></article>
+  <article><span class="vf-w6m"><img src="${img3.img}" alt="${esc(img3.t)} tại Auto365" loading="lazy" width="800" height="533"></span><div><h3>Lắp đúng cách theo đời xe</h3><p>Kiểm tra phương án cấp nguồn theo đời xe; với Parking Mode xác nhận model và kit nguồn phù hợp; không che cụm camera hỗ trợ lái.</p><a href="#kiem-tra">Xem các điểm kiểm tra →</a></div></article>
+  <article><span class="vf-w6m"><img src="hinh/pro-shop-thi-cong.webp" alt="Khu thi công tại chi nhánh Auto365" loading="lazy" width="1200" height="675"></span><div><h3>Kiểm tra trước khi giao, 90+ chi nhánh</h3><p>Test ghi hình, cài app và hướng dẫn xem video trên điện thoại trước khi giao xe; lắp và bảo hành tại hệ thống Auto365 toàn quốc.</p><a href="#chi-nhanh">Xem điểm lắp gần bạn →</a></div></article>
+ </div>
+</div></section>
+
+${branch}
+<section class="vf-sec vf-sec--g" id="faq"><div class="vf-wrap">
+ <div class="vf-faq">
+  <h2 class="vf-h2">Câu hỏi thường gặp</h2>
+${FAQ.map(([q, a]) => `  <details><summary>${q}</summary><p>${a}</p></details>`).join("\n")}
+ </div>
+</div></section>
+
+<section class="vf-sec" id="dat-lich"><div class="vf-wrap"><div class="vf-cta vf-cta--end"><div><b>Đặt lịch lắp camera hành trình cho xe ${B}</b><span>✓ Tư vấn theo đúng dòng xe · ✓ Kiểm tra cấp nguồn theo đời xe · ✓ Bảo hành chính hãng</span></div>${ctaBtns}</div></div></section>
+
+<div class="vf-qm" id="vf-qm" hidden role="dialog" aria-modal="true" aria-labelledby="vf-qm-t"><div class="vf-qm__box"><button type="button" class="vf-qm__x" aria-label="Đóng">×</button><form class="vf-quote vf-quote--hero vf-lf" id="bao-gia-m" action="/api/leads" method="post" novalidate>
+ <h2 id="vf-qm-t">Nhận báo giá camera cho xe ${B}</h2>
+ <p>Kỹ thuật viên gọi lại tư vấn mẫu camera và báo giá lắp theo xe.</p>
+ ${formBody("f-car-m", "f-pk-m")}
+</form></div></div>
+<footer class="vf-foot"><div class="vf-wrap"><b>Auto365 – thuộc 365Group</b> · Hotline camera <a href="tel:0365365911">0365 365 911</a> · <a href="https://auto365.vn/camera-hanh-trinh">Tất cả camera hành trình</a></div></footer>
+<nav class="vf-float" aria-label="Liên hệ nhanh"><a href="tel:0365365911">☎ Gọi ngay</a><a href="https://zalo.me/0365365911" target="_blank" rel="noopener">Zalo</a></nav>
+
+<script>
+var BR=${JSON.stringify(B)},VF_MG=${JSON.stringify(MG)},VF_CASES=${JSON.stringify(C.map(c => [c.k, c.cam[0], c.s]))},VF_IMG=${JSON.stringify(Object.fromEntries(MODELS.filter(m => m.img).map(m => [m.k, m.img])))},VF_PR=${JSON.stringify(cams.map(p => [p[0], p[1], p[2], p[3]]))};
+(function(){
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+var cases=$$('#vf-cases .vf-case'),chips=$$('#vf-chips button'),empty=$('#vf-cx-empty');
+var cxAll=false,cxMore=$('#vf-cx-more');function cxCap(){return innerWidth<=900?99:8}
+function filterCases(k){chips.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v===k)});var n=0,cap=cxCap();cases.forEach(function(c){var on=!k||c.dataset.m===k;if(on)n++;c.hidden=!on||(!cxAll&&n>cap)});empty.hidden=n>0;cxMore.hidden=cxAll||n<=cap;cxMore.textContent='Xem thêm '+(n-cap)+' ca thực tế ↓';cxMore.dataset.k=k||''}
+chips.forEach(function(b){b.addEventListener('click',function(){cxAll=false;filterCases(b.dataset.v)})});
+cxMore.addEventListener('click',function(){cxAll=true;filterCases(cxMore.dataset.k)});
+$('#vf-cx-reset').addEventListener('click',function(){filterCases('')});
+filterCases('');
+function setCar(nm){['#f-car','#f-car-m'].forEach(function(i){var c=$(i);if(c&&c.value!==nm)c.value=nm})}
+['#f-car','#f-car-m'].forEach(function(i){var c=$(i);if(c)c.addEventListener('change',function(){setCar(c.value);var m=$$('#vf-models .vf-model').filter(function(x){return BR+' '+x.dataset.name===c.value})[0];$$('#vf-models .vf-model').forEach(function(x){x.setAttribute('aria-pressed',x===m)});if(m){cxAll=false;filterCases(m.dataset.m)}})});
+$$('#vf-models .vf-model').forEach(function(b){b.addEventListener('click',function(){
+ $$('#vf-models .vf-model').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+ var nm=BR+' '+b.dataset.name;setCar(nm);
+ cxAll=false;filterCases(b.dataset.m);var g=VF_MG[b.dataset.m];$$('.vf-gd').forEach(function(d){d.classList.toggle('is-on',d.dataset.g===g)});
+ if(window.gtag)gtag('event','select_model',{model:nm});
+})});
+$$('.vf-vid').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title=b.textContent.replace('▶','').trim();f.className='vf-vid vf-vid--on';f.style.cssText='width:100%;aspect-ratio:16/9;border:0;border-radius:12px';b.replaceWith(f)})});
+['#bao-gia','#bao-gia-m'].forEach(function(id){var f=$(id),msg=$('.vf-msg',f);
+function show(t,ok){msg.textContent=t;msg.className='vf-msg '+(ok?'ok':'err')}
+f.addEventListener('submit',function(e){e.preventDefault();
+ if(f['form-honey'].value)return;
+ var name=f.fullname.value.trim(),phone=f.phone.value.replace(/[\\s.\\-]/g,'');
+ if(!name)return show('Vui lòng nhập họ tên.');
+ if(!/^0(3|5|7|8|9)\\d{8}$/.test(phone))return show('Số điện thoại chưa đúng (vd: 0365 365 911).');
+ if(!f.city.value)return show('Vui lòng chọn tỉnh / thành phố.');
+ if(!f.consent.checked)return show('Vui lòng xác nhận đồng ý để Auto365 liên hệ.');
+ var d=new FormData(f),q=new URLSearchParams(location.search);d.delete('form-honey');
+ d.set('phone',phone);d.set('consent',f.consent.checked?'1':'0');d.set('package_name',f.need.value);d.set('service','Camera hành trình');d.set('source_page','Camera hành trình '+BR);d.set('source_url',location.href);d.set('referrer',document.referrer||'');
+ ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','gclid','gbraid','wbraid','fbclid'].forEach(function(k){d.set(k,q.get(k)||'')});
+ var btn=$('button[type=submit]',f);btn.disabled=true;
+ fetch(f.action,{method:'POST',body:d}).then(function(r){return r.json()}).then(function(j){
+  if(j&&j.success===true){show('Đã nhận thông tin. Kỹ thuật viên Auto365 sẽ gọi lại tư vấn camera cho '+f.car_model.value+'. Cần gấp: gọi 0365 365 911.',true);if(window.gtag)gtag('event','generate_lead',{form_id:'camera_${slug.replace(/-/g, "_")}'+(id==='#bao-gia'?'':'_popup')});f.reset()}else throw 0;
+ }).catch(function(){show('Chưa gửi được. Vui lòng gọi 0365 365 911 hoặc nhắn Zalo.')}).then(function(){btn.disabled=false});
+});
+});
+var qm=$('#vf-qm'),qlast=null;
+function qOpen(t){qlast=t;setCar($('#f-car').value);qm.hidden=false;document.body.style.overflow='hidden';var m=$('.vf-msg',qm);m.textContent='';m.className='vf-msg';$('[name=fullname]',qm).focus();if(window.gtag)gtag('event','open_quote_form')}
+function qClose(){qm.hidden=true;document.body.style.overflow='';if(qlast)qlast.focus()}
+$$('[data-quote]').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();qOpen(b)})});
+$('.vf-qm__x',qm).addEventListener('click',qClose);
+qm.addEventListener('click',function(e){if(e.target===qm)qClose()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!qm.hidden)qClose()});
+})();
+</script>
+</body>
+</html>
+`;
+ fs.writeFileSync(OUT + "index.html", html);
+ console.log("ok", slug, B, "models", MODELS.length, "cases", C.length, "groups", nGr, html.length);
+ return { slug, B, n: C.length };
+}
+
+const args = process.argv.slice(2);
+const slugs = args.length ? args : fs.readdirSync(R + "phim-cach-nhiet-o-to").filter(d => d !== "hinh" && d !== "vinfast" && fs.existsSync(R + "phim-cach-nhiet-o-to/" + d + "/index.html"));
+const done = slugs.map(build).filter(Boolean);
+fs.writeFileSync(path.join(__dirname, "built.json"), JSON.stringify(done, null, 1));
