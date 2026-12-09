@@ -3,7 +3,7 @@
 | Mục | Giá trị |
 |---|---|
 | URL đối chiếu | https://preview-365group.pages.dev/granturismo-prelaunch-v3/ |
-| Phiên bản | commit `bd3e08e9` (origin/main) · SHA-256 index.html `e57b232addb48875…` |
+| Phiên bản | commit `54f9478e` (origin/main) · SHA-256 index.html `485408b214f2855e…` |
 | Ngày rà | 09/12/2026 |
 | Phạm vi | Bản preview tiền ra mắt, **chưa nghiệm thu production** |
 | Vai trò trang | Trang giới thiệu thương hiệu **trước ra mắt**. Mọi mốc thời gian là **dự kiến**, không phải cam kết |
@@ -29,7 +29,7 @@
 | Canonical | `https://preview-365group.pages.dev/granturismo-prelaunch-v3/` (tự trỏ) | Đổi sang domain chính lúc phát hành |
 | og:url / og:image | Host preview, `hinh/og-image.jpg` 1200×630 | Như trên |
 | Sitemap | Preview không có mục granturismo | Đúng giai đoạn. Domain chính sẽ có sitemap riêng |
-| Domain `granturismo.vn` | `curl`: **Could not resolve host** (08/12). Lượt 07/12 gặp `ERR_HTTP2_PROTOCOL_ERROR` | **Chưa đạt. Chờ IT/Brand** |
+| Domain `granturismo.vn` | `curl`: **Could not resolve host** (08/12 và 09/12). Lượt 07/12 gặp `ERR_HTTP2_PROTOCOL_ERROR`. Từ bản `54f9478e`: schema (`Organization`, `Brand`, FAQ, `@id`) trỏ về URL preview, footer bỏ dòng "VN Hub/Global Hub" — trang preview không còn trỏ tới domain chưa truy cập được | Phần trên trang: đã xử lý. Domain chính: **chờ IT/Brand**; khi chạy, đổi `@id`/`url` sang domain đã chốt |
 | Luồng bảo hành | eWarranty trên trang là **mô phỏng**, mã mẫu GT85-LOT2027A-001 và GT120-DEMO-911 | Chưa có endpoint thật. Chốt khi phát hành |
 | Form lead | POST `/api/leads`, chỉ báo thành công khi nhận `{"success": true}`, lỗi thì giữ dữ liệu. Đã thử bằng phản hồi giả lập | Preview không có `/api/leads`. Cần IT gửi 1 lead UAT trên domain chính |
 
@@ -55,12 +55,12 @@
 |---|---|---|
 | U1 desktop | Chủ quản test máy thật OK ngày 05/12 | — |
 | U2 mobile 375 | 08/12 (trình duyệt giả lập): không tràn ngang, 0 ảnh lỗi, nút và link cao tối thiểu 40px, chữ nhỏ nhất 10,5px | — |
-| U3 máy thật | Chủ quản test máy thật ngày 09/12/2026: OK trên bản `718d177f`, sau đó test lại OK trên bản `bd3e08e9` (đổi dòng H1 và tên mã trên tem mô phỏng). Lượt 05/12 cũng OK | — |
+| U3 máy thật | Chủ quản test máy thật ngày 09/12/2026: OK trên bản `718d177f`, sau đó test lại OK trên bản `bd3e08e9` (đổi dòng H1 và tên mã trên tem mô phỏng). Lượt 05/12 cũng OK | Bản `54f9478e` chỉ đổi URL trong schema và bỏ 2 dòng ở footer; đã kiểm trình duyệt giả lập 375px |
 | Luồng gửi thật | — | Không áp dụng trên preview (không có `/api/leads`) |
 
 ## Kết luận
 
-Phần sửa trên web đã xong ở bản `bd3e08e9`. Các mục **chưa đóng** đều cần hồ sơ ngoài web:
+Phần sửa trên web đã xong ở bản `54f9478e`. Các mục **chưa đóng** đều cần hồ sơ ngoài web:
 - domain production và ngày mở index;
 - xác nhận của Brand cho cách ghi trung tính, hoặc hồ sơ pháp nhân và thương hiệu nếu muốn đưa lại thông tin chủ sở hữu;
 - TDS;
