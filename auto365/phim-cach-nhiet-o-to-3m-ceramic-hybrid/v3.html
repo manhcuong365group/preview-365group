@@ -358,6 +358,20 @@ h2.h{font-weight:600;letter-spacing:0;font-size:clamp(20px,2.1vw,24px)}h3{font-w
 @media(max-width:640px){.ben{min-width:0!important;width:100%}.ben td:first-child{width:36%}.ben td,.ben th{padding:10px 10px!important;font-size:13px}}
 .kn-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.kn-grid article{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}.kn-grid i{width:42px;height:42px;border-radius:12px;background:rgba(224,27,43,.1);color:var(--red);display:grid;place-items:center;margin-bottom:10px}.kn-grid h3{font-size:14.5px;margin:0 0 6px}.kn-grid p{font-size:13px;color:var(--muted);margin:0;line-height:1.5}.kn-act{margin:14px 0 18px}
 @media(max-width:900px){.kn-grid{grid-template-columns:1fr 1fr}.kn-grid article:last-child{grid-column:1/-1}}
+@media(max-width:640px){
+#phoi-theo-xe .tbl-wrap{overflow:visible;border:0;background:none;box-shadow:none}
+#phoi-theo-xe table{display:block;min-width:0!important;width:auto}#phoi-theo-xe tbody{display:grid;grid-auto-flow:column;grid-auto-columns:84%;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 10px}#phoi-theo-xe tr{scroll-snap-align:start;margin:0!important}#phoi-theo-xe td{text-align:left!important}
+#phoi-theo-xe thead{display:none}
+#phoi-theo-xe tr{display:grid;grid-template-columns:repeat(3,1fr);gap:6px 8px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px}
+#phoi-theo-xe td{display:block;padding:0!important;border:0!important;white-space:normal!important;font-size:13px}
+#phoi-theo-xe td:first-child{grid-column:1/-1;font-size:15px;font-weight:700}
+#phoi-theo-xe td:nth-child(2)::before{content:'Kính lái';display:block;font-size:11px;color:var(--muted);font-weight:400}
+#phoi-theo-xe td:nth-child(3)::before{content:'Sườn trước';display:block;font-size:11px;color:var(--muted);font-weight:400}
+#phoi-theo-xe td:nth-child(4)::before{content:'Sườn sau · lưng';display:block;font-size:11px;color:var(--muted);font-weight:400}
+#phoi-theo-xe td:last-child{grid-column:1/-1;color:var(--muted)!important;border-top:1px dashed var(--line)!important;padding-top:8px!important}
+.ben-row .tech-ph.wide{display:none}
+}
+@media(max-width:640px){.kn-grid,.alt3{display:grid!important;grid-template-columns:none!important;grid-auto-flow:column;grid-auto-columns:72%;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 10px;gap:10px}.alt3{grid-auto-columns:80%}.kn-grid>*,.alt3>*{scroll-snap-align:start}.kn-grid article:last-child{grid-column:auto}}
 </style>
 </head>
 <body>
