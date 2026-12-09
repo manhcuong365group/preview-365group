@@ -1120,10 +1120,10 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
       <div class="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-10 pt-16 pb-14 lg:pt-28 lg:pb-20 my-auto gt-hero-copy">
         <div class="max-w-2xl">
           <!-- Eyebrow -->
-          <h1 id="hero-heading" class="text-5xl sm:text-6xl lg:text-[76px] font-bold text-white tracking-[-0.045em] leading-[1.03]">
-            <span class="flex items-center gap-3 mb-6 font-mono text-[11px] sm:text-xs uppercase tracking-[0.2em] text-gtTitanium font-medium" style="line-height:1.6"><span class="w-6 shrink-0 h-[1px] bg-gtTitanium" aria-hidden="true"></span>Phim PPF &amp; phim cách nhiệt ô tô</span>
-            Giữ chất<br><span class="gt-hero-subline">nguyên bản.</span>
-          </h1>
+          <div id="hero-heading" class="text-5xl sm:text-6xl lg:text-[76px] font-bold text-white tracking-[-0.045em] leading-[1.03]">
+            <h1 class="flex items-center gap-3 mb-6 font-mono text-[11px] sm:text-xs uppercase tracking-[0.2em] text-gtTitanium font-medium" style="line-height:1.6"><span class="w-6 shrink-0 h-[1px] bg-gtTitanium" aria-hidden="true"></span><span>GRANTURISMO AutoFilm Việt Nam</span></h1>
+            <p>Giữ chất<br><span class="gt-hero-subline">nguyên bản.</span></p>
+          </div>
 
           <!-- Calm, Consultative Lead Copy -->
           <p class="mt-6 text-base sm:text-lg text-gtSilver/90 leading-relaxed max-w-xl font-normal gt-hero-lead">
@@ -1926,13 +1926,13 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
         <div class="bg-[#121212] text-white rounded-md p-3 my-2">
           <div class="flex items-center justify-between text-[9px] text-gtTitanium mb-1">
             <span>GT-PROTECT SERIES</span>
-            <span>ALIPHATIC TPU</span>
+            <span>MẪU MÔ PHỎNG</span>
           </div>
           <div id="label-sku-code" class="text-xl font-bold tracking-wider text-white">
-            GT-ULTRA 85
+            MÃ DỰ KIẾN 2
           </div>
           <div id="label-sku-sub" class="text-[10px] text-gtSilver mt-0.5">
-            CẤU HÌNH DỰ KIẾN
+            TÊN MÃ VÀ CẤU HÌNH CHỐT THEO TDS
           </div>
         </div>
 
@@ -1941,7 +1941,7 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
           <div>ROLL: <strong>1.52m × 15m</strong></div>
           <div>THICKNESS: <strong id="label-sku-mil">Theo TDS</strong></div>
           <div>ADHESIVE: <strong>Acrylic PSA</strong></div>
-          <div>LOT: <strong id="label-sku-lot">GT2703-U85</strong></div>
+          <div>LOT: <strong id="label-sku-lot">LOT-DEMO-02</strong></div>
         </div>
 
         <!-- Barcode, Compliance Marks & QR -->
@@ -2277,11 +2277,11 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
     // 3. TÊN MÃ DỰ KIẾN (dùng cho tem mô phỏng; thông số chốt theo TDS)
     // -----------------------------------------------------------------------
     const PPF_SKUS = [
-      { id: 'evo75', code: 'GT-EVO 75', finishLabel: 'Entry-Premium Clear Gloss', lotCode: 'GT2703-E75' },
-      { id: 'ultra85', code: 'GT-ULTRA 85', finishLabel: 'Hydrophobic Wet-Look Gloss', lotCode: 'GT2703-U85' },
-      { id: 'supreme100', code: 'GT-SUPREME 100', finishLabel: 'High-Depth Ceramic Gloss', lotCode: 'GT2703-S100' },
-      { id: 'extreme120', code: 'GT-EXTREME 120', finishLabel: 'Ultra-Thick Armor Gloss', lotCode: 'GT2703-X120' },
-      { id: 'matte80', code: 'GT-MATTE 80', finishLabel: 'Satin Stealth Matte Finish', lotCode: 'GT2703-M80' }
+      { id: 'evo75', code: 'MÃ DỰ KIẾN 1', lotCode: 'LOT-DEMO-01' },
+      { id: 'ultra85', code: 'MÃ DỰ KIẾN 2', lotCode: 'LOT-DEMO-02' },
+      { id: 'supreme100', code: 'MÃ DỰ KIẾN 3', lotCode: 'LOT-DEMO-03' },
+      { id: 'extreme120', code: 'MÃ DỰ KIẾN 4', lotCode: 'LOT-DEMO-04' },
+      { id: 'matte80', code: 'MÃ DỰ KIẾN 5', lotCode: 'LOT-DEMO-05' }
     ];
 
     // -----------------------------------------------------------------------
@@ -2391,7 +2391,7 @@ dialog { position: fixed; inset: 0; margin: auto; color: inherit; }
       const sku = PPF_SKUS.find((s) => s.id === skuId);
       if (!sku) return;
       document.getElementById('label-sku-code').textContent = sku.code;
-      document.getElementById('label-sku-sub').textContent = `CẤU HÌNH DỰ KIẾN · ${sku.finishLabel.toUpperCase()}`;
+      document.getElementById('label-sku-sub').textContent = 'TÊN MÃ VÀ CẤU HÌNH CHỐT THEO TDS';
       document.getElementById('label-sku-mil').textContent = 'Theo TDS';
       document.getElementById('label-sku-lot').textContent = sku.lotCode;
     }
