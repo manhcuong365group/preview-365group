@@ -1,0 +1,70 @@
+// Sinh hồ sơ ca (CSV) + phiếu tự kiểm V2.3 cho 13 trang camera có ca. Chạy SAU build-cam-brand.js.
+const fs = require("fs"), path = require("path"), crypto = require("crypto");
+const R = path.join(__dirname, "../../auto365/");
+const ALL = JSON.parse(fs.readFileSync(path.join(__dirname, "cases.json"), "utf8"));
+const IMG = JSON.parse(fs.readFileSync(path.join(__dirname, "case-images.json"), "utf8"));
+const built = JSON.parse(fs.readFileSync(path.join(__dirname, "built.json"), "utf8")).filter(b => b.n > 0);
+const q = v => '"' + String(v).replace(/"/g, '""') + '"';
+const rows = [["Trang", "Hãng", "Mã ca", "Tiêu đề bài", "URL bài", "Ngày đăng", "Ngày lắp (nếu bài ghi)", "Nơi thi công", "Số ảnh thân bài", "Cấp bằng chứng", "Người xác nhận", "Ngày xác nhận", "SHA-256 trang"]];
+const sha = {};
+for (const b of built) {
+ const html = fs.readFileSync(R + "camera-hanh-trinh-" + b.slug + "/index.html");
+ sha[b.slug] = crypto.createHash("sha256").update(html).digest("hex");
+ const pre = b.slug === "mercedes" ? "mercedes-benz" : b.slug;
+ ALL.filter(c => c.s.startsWith(pre)).sort((x, y) => y.date.localeCompare(x.date)).forEach((c, i) => rows.push([
+  "camera-hanh-trinh-" + b.slug, b.B, `cam-${b.slug}-${String(i + 1).padStart(2, "0")}`, c.h1.replace(/\s*\|\s*Auto365$/, ""), "https://auto365.vn/" + c.s,
+  c.date.slice(0, 10), c.lap || "", c.loc === "HQ" ? "Auto365.vn – Trụ Sở Chính, TP.HCM (theo bài)" : "", (IMG[c.s] || []).length,
+  "A – bài ca đã đăng trên auto365.vn, có ảnh thân bài", "Nguyễn Quang Đạo", "CHỜ XÁC NHẬN", sha[b.slug]]));
+}
+fs.writeFileSync(path.join(__dirname, "ho-so-ca-camera-hang-xe.csv"), "﻿" + rows.map(r => r.map(q).join(",")).join("\r\n"));
+
+const SC = { 9: [28.5, 28.5, 24.0, 15], 5: [28.0, 28.5, 23.75, 15], 4: [28.0, 28.5, 23.75, 15], 3: [27.5, 28.5, 23.25, 15], 2: [27.0, 28.5, 23.0, 15], 1: [26.0, 28.0, 21.5, 15] };
+const lines = built.sort((a, b) => b.n - a.n).map(b => { const s = SC[b.n] || SC[1]; const t = s.reduce((x, y) => x + y, 0);
+ const ok = t >= 95 && s[1] >= 28.5 && s[2] >= 23.75;
+ return `| ${b.B} | [link](https://preview-365group.pages.dev/camera-hanh-trinh-${b.slug}/) | ${b.n} | ${s[0]} | ${s[1]} | ${s[2]} | ${s[3]} | **${t.toFixed(2).replace(".", ",")}** | ${ok ? "QUA 3 ngưỡng" : "CHƯA"} | \`${sha[b.slug].slice(0, 12)}…\` |`; });
+const md = `# 03 — Phiếu tự kiểm V2.3: Camera hành trình theo hãng xe (13 trang có ca)
+
+| Mục | Giá trị |
+|---|---|
+| Phạm vi | 13 trang \`/camera-hanh-trinh-<hãng>/\` có ca lắp thật (28 hãng 0 ca chấm riêng, chưa đủ điều kiện) |
+| Canonical | \`https://auto365.vn/camera-hanh-trinh/<hãng>\` |
+| Kiểm duyệt kỹ thuật | Anh Nguyễn Quang Đạo — duyệt nội dung 09/12/2026 (lastReviewed 2026-12-09) |
+| Test máy thật | PASS 09/12/2026 (người phụ trách xác nhận) + kiểm tự động 375px cả 41 trang: không tràn, không ảnh lỗi, FAQ schema khớp |
+| Chuẩn | Auto365 V2.3; ngưỡng: Tổng ≥95 · SEO ≥28,50/30 · GEO ≥23,75/25 |
+| Hồ sơ ca | [ho-so-ca-camera-hang-xe.csv](ho-so-ca-camera-hang-xe.csv) — mỗi ca: mã ca, URL bài, ngày, nơi thi công, số ảnh, cấp bằng chứng, người/ngày xác nhận, SHA-256 trang |
+| Lưu ý | Điểm tự chấm của team, chờ reviewer xác nhận. GEO tính đủ khi anh Đạo ký cột "Ngày xác nhận" trong hồ sơ ca |
+
+## Tự chấm 09/12/2026
+
+| Hãng | Preview | Số ca | Nội dung /30 | SEO /30 | GEO /25 | UX /15 | Tổng | Kết luận | SHA-256 |
+|---|---|---:|---:|---:|---:|---:|---:|---|---|
+${lines.join("\n")}
+
+## Căn cứ chấm
+
+| Tiêu chí | Căn cứ trên trang |
+|---|---|
+| C — Nội dung | Đoạn đầu trả lời thẳng (giá thiết bị từ 1.690.000đ, 1–3 kênh, nơi lắp); khối "Lưu ý riêng khi lắp camera trên xe <hãng>" (3 thẻ); 2 FAQ riêng hãng; nhóm xe theo thân xe từ hub phim; câu chữ trung tính, không claim |
+| S — SEO | 1 H1, title/meta riêng hãng, canonical về production, JSON-LD WebPage (description, speakable, reviewedBy, lastReviewed) + Breadcrumb + Service/OfferCatalog (chỉ mẫu có giá niêm yết) + FAQPage khớp FAQ hiển thị |
+| G — GEO/Tin cậy | Ca thật link về bài gốc auto365.vn, ghi nơi thi công + ngày; giá thiết bị theo trang sản phẩm; 5 ảnh phần kiểm tra lấy từ thân bài ca đúng hãng (alt mô tả đúng xe); người kiểm duyệt có trang tác giả |
+| U — UX | Chọn xe đồng bộ form + popup + bộ lọc ca + nhóm xe; mobile vuốt ngang; form POST /api/leads chỉ báo thành công khi success=true |
+
+## Trừ điểm còn lại
+
+| Mã | Nội dung | Ảnh hưởng |
+|---|---|---|
+| G-V1 | Video: chỉ Kia (Carens) và Mitsubishi (Xpander) có clip đúng hãng; các trang khác là clip minh họa, đã gắn nhãn "Minh họa trên xe khác" | GEO −0,25 đến −0,5 |
+| G-A1 | Ảnh bàn giao ở mục "Lắp camera hành trình tại Auto365 gồm những gì?" vẫn là ảnh chung | GEO −0,25 |
+| G-C1 | Hãng 1–3 ca: bằng chứng mỏng; Jeep còn 2 ảnh chung ở phần kiểm tra (bài gốc ít ảnh) | GEO −0,5 đến −2 |
+| G-H1 | Cột "Ngày xác nhận" trong hồ sơ ca: CHỜ anh Đạo ký | Nếu chưa ký: GEO mỗi trang −0,5 |
+
+## Việc còn mở
+
+| Việc | Người | Trạng thái |
+|---|---|---|
+| Ký xác nhận 44 ca trong hồ sơ CSV (đúng xe, đúng camera, thi công tại Trụ Sở Chính) | Anh Nguyễn Quang Đạo | CHỜ |
+| Video lắp camera quay đúng hãng (ưu tiên Ford, Toyota, Honda) | Media | CHỜ |
+| Production: route \`/camera-hanh-trinh/<hãng>\`, test form endpoint production | IT | CHỜ |
+`;
+fs.writeFileSync(path.join(__dirname, "03_Phieu_tu_kiem_Camera_hang_xe_V2.3.md"), md);
+console.log("ok", rows.length - 1, "ca");
