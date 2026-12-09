@@ -64,3 +64,6 @@ Owner xác nhận 08/12/2026: anh Nguyễn Quang Đạo (Kỹ thuật) đã duy�
 Hồ sơ `HO-SO-NOP-LAI-KD-31-20261208.md` mục 5 (URL/phân vai GTR, commit `30eac3c9`) và mục 8 (phiếu U3 V2.3 08/12, anh Đạo đã duyệt theo xác nhận owner) đã đóng. PDF phiếu: https://preview-365group.pages.dev/top-bi-gam-o-to-duoi-5-trieu/phieu-duyet/PHIEU_U3_TOP_BI_GAM_DUOI_5_TRIEU_V23_DA_DUYET_20261208.pdf
 
 Link ra bài GTR: owner chốt 08/12/2026 không link, giữ trang như hiện tại (đã đóng).
+
+## Bản giao diện 09/12/2026
+- 72d9a540 chỉ đổi giao diện (ảnh full width, biểu đồ giá, khối giá thẻ) theo góp ý owner 09/12, không đổi nội dung/dữ liệu. Ảnh trước/sau (1280 và 375): `docs/top-bi-gam-o-to-duoi-5-trieu/bang-chung-ui-0912/`. Byline/dateModified giữ 08/12 vì không đổi nội dung.

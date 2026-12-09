@@ -121,3 +121,6 @@ URL production `https://auto365.vn/top-bi-gam-o-to-duoi-5-trieu` đang giao di�
 - **URL + phân vai GTR: ĐÃ ĐÓNG.** https://gtrvietnam.com/top-bi-gam-gia-re-duoi-5-trieu, ghi ở commit `30eac3c9`. Link ra GTR: **ĐÃ CHỐT KHÔNG LINK, giữ trang như hiện tại** (owner 08/12/2026).
 - **Phiếu U3 V2.3 bản 08/12: ĐÃ CÓ, anh Đạo ĐÃ DUYỆT** (xác nhận owner 08/12, không chèn chữ ký). PDF preview: https://preview-365group.pages.dev/top-bi-gam-o-to-duoi-5-trieu/phieu-duyet/PHIEU_U3_TOP_BI_GAM_DUOI_5_TRIEU_V23_DA_DUYET_20261208.pdf (commit `b92a1f85`, dàn lại `cffdfd7e`). Hồ sơ nộp lại PDF cập nhật cùng ngày.
 - **Meta robots:** trang giữ `<meta name="robots" content="noindex,nofollow">`. **IT gỡ noindex khi lên production** (cùng canonical/sitemap/xoá `#internal-check`, `phieu-duyet/`).
+
+## Bản giao diện 09/12/2026
+- 72d9a540 chỉ đổi giao diện (ảnh full width, biểu đồ giá, khối giá thẻ) theo góp ý owner 09/12, không đổi nội dung/dữ liệu. Ảnh trước/sau (1280 và 375): `docs/top-bi-gam-o-to-duoi-5-trieu/bang-chung-ui-0912/`. Byline/dateModified giữ 08/12 vì không đổi nội dung.
