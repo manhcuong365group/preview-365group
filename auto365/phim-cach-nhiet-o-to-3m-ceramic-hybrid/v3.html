@@ -356,6 +356,8 @@ h2.h{font-weight:600;letter-spacing:0;font-size:clamp(20px,2.1vw,24px)}h3{font-w
 .rv-col{min-width:0}.rv-more{margin-top:12px;background:transparent;border:0;padding:0}.rv-more summary{display:inline-block;list-style:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 16px;font-size:14px}.rv-more summary::-webkit-details-marker{display:none}.rv-more[open] summary{display:none}.rv-more .rv-list{margin-top:0}
 @media(max-width:900px){.ben-row{grid-template-columns:1fr}.ben-row .tech-ph.wide{aspect-ratio:16/9;min-height:0}}
 @media(max-width:640px){.ben{min-width:0!important;width:100%}.ben td:first-child{width:36%}.ben td,.ben th{padding:10px 10px!important;font-size:13px}}
+.kn-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.kn-grid article{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}.kn-grid i{width:42px;height:42px;border-radius:12px;background:rgba(224,27,43,.1);color:var(--red);display:grid;place-items:center;margin-bottom:10px}.kn-grid h3{font-size:14.5px;margin:0 0 6px}.kn-grid p{font-size:13px;color:var(--muted);margin:0;line-height:1.5}.kn-act{margin:14px 0 18px}
+@media(max-width:900px){.kn-grid{grid-template-columns:1fr 1fr}.kn-grid article:last-child{grid-column:1/-1}}
 </style>
 </head>
 <body>
@@ -643,14 +645,8 @@ h2.h{font-weight:600;letter-spacing:0;font-size:clamp(20px,2.1vw,24px)}h3{font-w
  <div class="wrap">
   <h2 class="h">Phim 3M NR có ảnh hưởng đến GPS, Bluetooth, Android Box và ETC/VETC không?</h2>
   <p class="sub">Dòng phim này được thiết kế để hạn chế ảnh hưởng đến các thiết bị kết nối phổ biến trên ô tô như điện thoại, GPS, Bluetooth, Android Box, camera hành trình và hệ thống ETC/VETC. Hiệu quả thực tế phụ thuộc vị trí dán, thiết bị và điều kiện vận hành.</p>
-  <div class="kn-card"><ul class="check">
-     <li>Điện thoại và kết nối Bluetooth: được thiết kế để hạn chế ảnh hưởng.</li>
-     <li>Định vị GPS, bản đồ dẫn đường: sử dụng thuận tiện.</li>
-     <li>Camera hành trình có GPS: được thiết kế để hạn chế ảnh hưởng.</li>
-     <li>Thẻ ETC/VETC, thu phí không dừng: có thể thay đổi tùy thiết bị, vị trí anten, cấu hình xe.</li>
-     <li>Phù hợp xe đời mới, xe điện và xe có nhiều thiết bị hỗ trợ lái.</li>
-    </ul>
-   <a class="btn btn-line" href="https://www.youtube.com/watch?v=4mME6pmutt8" target="_blank" rel="noopener">Xem video thử sóng GPS, VETC →</a></div>
+  <div class="kn-grid"><article><i><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></i><h3>Điện thoại, Bluetooth</h3><p>Được thiết kế để hạn chế ảnh hưởng đến sóng điện thoại và kết nối Bluetooth.</p></article><article><i><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-6-5.5-6-11a6 6 0 0112 0c0 5.5-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/></svg></i><h3>GPS, bản đồ</h3><p>Định vị và dẫn đường trên điện thoại, Android Box sử dụng thuận tiện.</p></article><article><i><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="7" width="13" height="10" rx="2"/><path d="M16 11l5-3v8l-5-3"/></svg></i><h3>Camera hành trình có GPS</h3><p>Được thiết kế để hạn chế ảnh hưởng đến tín hiệu GPS của camera.</p></article><article><i><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 10h4M7 14h7"/></svg></i><h3>Thẻ ETC/VETC</h3><p>Có thể thay đổi tùy thiết bị, vị trí anten và cấu hình xe; nên kiểm tra sau khi dán.</p></article><article><i><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg></i><h3>Xe điện, xe đời mới</h3><p>Phù hợp xe có nhiều thiết bị kết nối và hỗ trợ lái.</p></article></div>
+  <p class="kn-act"><a class="btn btn-line" href="https://www.youtube.com/watch?v=4mME6pmutt8" target="_blank" rel="noopener">▶ Xem video thử sóng GPS, VETC sau khi dán</a></p>
   <aside class="xp" aria-label="Ý kiến chuyên gia Đặng Minh Hoàng">
    <svg class="xp-q" viewBox="0 0 24 24" width="34" height="34" fill="currentColor" aria-hidden="true"><path d="M9.5 6C6.5 7.2 4.5 9.9 4.5 13.3V18h5.6v-5.6H7.3c.1-2 1.3-3.6 3.2-4.4L9.5 6zm9 0c-3 1.2-5 3.9-5 7.3V18h5.6v-5.6h-2.8c.1-2 1.3-3.6 3.2-4.4L18.5 6z"/></svg>
    <blockquote><p>Một số khách hàng khi chọn phim cách nhiệt thường quan tâm đến khả năng kết nối của điện thoại, GPS hoặc ETC/VETC sau khi dán phim. Với dòng 3M Ceramic NR, sản phẩm được thiết kế để hạn chế ảnh hưởng đến các thiết bị kết nối phổ biến; hiệu quả thực tế vẫn phụ thuộc vào thiết bị, vị trí anten, cấu hình xe và điều kiện vận hành.</p></blockquote>
