@@ -14,9 +14,9 @@
 
 | Nội dung /30 | SEO /30 | GEO /25 | UX /15 | Tổng |
 |---:|---:|---:|---:|---:|
-| 30,0 | 28,8 ✓ | 24,0 ✓ | 14,7 | **≈97,3 (≈9,73/10)** ✓ |
+| 30,0 | 28,8 ✓ | 24,0 ✓ | 15,0 | **≈97,8 (≈9,78/10)** ✓ |
 
-Trừ điểm còn lại: SEO −1,2 (preview `noindex`, chưa có dữ liệu GSC — xử lý lúc production); GEO −1,0 (khối đánh giá tĩnh, chưa đồng bộ CMS); UX −0,3 (lead test chỉ gửi được trên production).
+Trừ điểm còn lại: SEO −1,2 (preview `noindex`, chưa có dữ liệu GSC — xử lý lúc production); GEO −1,0 (khối đánh giá tĩnh, chưa đồng bộ CMS). UX đủ điểm (lead test OK 09/12/2026).
 
 ## I. Phạm vi dựng lại so với bài live
 
@@ -64,7 +64,7 @@ Trừ điểm còn lại: SEO −1,2 (preview `noindex`, chưa có dữ liệu G
 | Hạng mục | Kết quả |
 |---|---|
 | Form đặt lịch | POST `/api/leads`, `source_page` = "Ceramic NR preview v3", chỉ báo thành công khi `{"success": true}`; kiểm tra SĐT Việt Nam ở client |
-| Lead test | Chưa gửi — preview pages.dev không có `/api/leads`; IT gửi lead test khi tích hợp production và xoá khỏi CRM |
+| Lead test | **Đạt — chủ quản test lead OK 09/12/2026**; xoá lead test khỏi CRM sau nghiệm thu |
 
 ## V. U3 — Bàn giao
 
@@ -73,6 +73,6 @@ Trừ điểm còn lại: SEO −1,2 (preview `noindex`, chưa có dữ liệu G
 | Bản nghiệm thu khoá theo commit + SHA-256 | Đạt |
 | Nội dung đã duyệt (anh Hoàng 09/12/2026) | Đạt |
 | Test máy thật | Đạt — 09/12/2026 |
-| Còn khi lên production (không tính điểm preview) | Bỏ `noindex`, canonical tự trỏ, lead test CRM, tracking + GSC, sitemap/OG, khối đánh giá chuyển CMS động |
+| Còn khi lên production (không tính điểm preview) | Bỏ `noindex`, canonical tự trỏ, tracking + GSC, sitemap/OG, khối đánh giá chuyển CMS động |
 
-**Kết luận tự nghiệm thu:** PASS bản preview V3 (≈97,3/100), qua 3 ngưỡng V2.3.
+**Kết luận tự nghiệm thu:** PASS bản preview V3 (≈97,8/100), qua 3 ngưỡng V2.3.
