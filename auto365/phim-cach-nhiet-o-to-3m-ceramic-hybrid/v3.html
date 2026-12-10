@@ -870,7 +870,7 @@ h2.h{font-weight:600;letter-spacing:0;font-size:clamp(20px,2.1vw,24px)}h3{font-w
   <form class="lead-form" id="lead-form" novalidate>
    <input type="text" name="fullname" placeholder="Họ tên" autocomplete="name" required>
    <input type="tel" name="phone" placeholder="Số điện thoại *" autocomplete="tel" inputmode="tel" required>
-   <input type="text" name="province" placeholder="Khu vực (tỉnh/thành) *" autocomplete="address-level1" maxlength="80" required>
+   <select name="province" aria-label="Tỉnh/thành" required><option value="">Tỉnh/thành *</option><option>TP.HCM</option><option>Hà Nội</option><option>An Giang</option><option>Bắc Ninh</option><option>Cà Mau</option><option>Cao Bằng</option><option>Cần Thơ</option><option>Đà Nẵng</option><option>Đắk Lắk</option><option>Điện Biên</option><option>Đồng Nai</option><option>Đồng Tháp</option><option>Gia Lai</option><option>Hà Tĩnh</option><option>Hải Phòng</option><option>Huế</option><option>Hưng Yên</option><option>Khánh Hòa</option><option>Lạng Sơn</option><option>Lào Cai</option><option>Lâm Đồng</option><option>Nghệ An</option><option>Ninh Bình</option><option>Phú Thọ</option><option>Quảng Ngãi</option><option>Quảng Ninh</option><option>Quảng Trị</option><option>Sơn La</option><option>Tây Ninh</option><option>Thái Nguyên</option><option>Thanh Hóa</option><option>Tuyên Quang</option><option>Vĩnh Long</option><option>Tỉnh khác</option></select>
    <select name="vehicle" aria-label="Nhóm xe"><option value="">Nhóm xe</option><option>Minicar</option><option>Sedan</option><option>SUV</option></select>
    <input type="text" name="car_model" placeholder="Dòng xe (không bắt buộc)">
    <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -937,11 +937,11 @@ h2.h{font-weight:600;letter-spacing:0;font-size:clamp(20px,2.1vw,24px)}h3{font-w
   e.preventDefault();
   var phone=f.phone.value.replace(/\s/g,'');
   var pn=phone.replace(/^\+84/,'0');if(!/^0[35789]\d{8}$/.test(pn)||/(\d)\1{7}/.test(pn)){msg.textContent='Vui lòng nhập số điện thoại hợp lệ.';return}
-  if(!f.province.value.trim()){msg.textContent='Vui lòng nhập khu vực (tỉnh/thành) để Auto365 hẹn chi nhánh gần bạn.';f.province.focus();return}
+  if(!f.province.value){msg.textContent='Vui lòng chọn tỉnh/thành để Auto365 hẹn chi nhánh gần bạn.';f.province.focus();return}
   if(!f.consent.checked){msg.textContent='Vui lòng đồng ý để Auto365 liên hệ tư vấn.';return}
   if(f.website.value)return;
   var btn=f.querySelector('button');btn.disabled=true;msg.textContent='Đang gửi…';
-  var data={fullname:f.fullname.value,phone:phone,province:f.province.value.trim(),vehicle:f.vehicle.value,car_model:f.car_model.value,service:'Phim cách nhiệt 3M Ceramic NR',source_page:'Ceramic NR preview v3',filmmatch:window.__fm||'',interest:ctx,source_url:location.href};
+  var data={fullname:f.fullname.value,phone:phone,province:f.province.value,vehicle:f.vehicle.value,car_model:f.car_model.value,service:'Phim cách nhiệt 3M Ceramic NR',source_page:'Ceramic NR preview v3',filmmatch:window.__fm||'',interest:ctx,source_url:location.href};
   fetch('/api/leads',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
    .then(function(r){return r.json()}).then(function(j){
     if(j&&j.success===true){msg.textContent='Đã gửi. Auto365 sẽ liên hệ bạn sớm.';f.reset()}
