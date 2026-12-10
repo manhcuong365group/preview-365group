@@ -9,7 +9,7 @@
 | Test máy thật | PASS 09/12/2026; test lại máy thật sau sửa KD-148..151 (gồm 17 trang sửa bộ chọn dòng xe) PASS 10/12/2026 (người phụ trách xác nhận) + kiểm tự động 375px cả 41 trang: không tràn, không ảnh lỗi, FAQ schema khớp |
 | Chuẩn | Auto365 V2.3; ngưỡng: Tổng ≥95 · SEO ≥28,50/30 · GEO ≥23,75/25 |
 | Hồ sơ ca | [ho-so-ca-camera-hang-xe.csv](ho-so-ca-camera-hang-xe.csv) — mỗi ca: mã ca, URL bài, ngày, nơi thi công, số ảnh, cấp bằng chứng, người/ngày xác nhận, SHA-256 trang |
-| Lưu ý | Điểm tự chấm của team, chờ reviewer xác nhận. GEO tính đủ khi anh Đạo ký cột "Ngày xác nhận" trong hồ sơ ca |
+| Lưu ý | Điểm tự chấm của team, chờ reviewer xác nhận. Anh Đạo đã ký cột "Ngày xác nhận" trong hồ sơ ca ngày 10/12/2026 |
 
 ## Tự chấm 09/12/2026
 
@@ -44,16 +44,16 @@
 |---|---|---|
 | G-V1 | Video: Toyota (Innova Cross), Kia (Carnival, Carens), Mitsubishi (Xpander), Hyundai (Kona), Jeep (Wrangler) có clip lắp đúng hãng (lấy từ sitemap-video auto365.vn); các trang khác là clip minh họa, đã gắn nhãn "Minh họa trên xe khác" | GEO −0,25 đến −0,5 |
 | G-R1 | Bài camera liên quan đúng hãng (ca camera 360/3 mắt, bài hướng dẫn theo dòng xe) hiển thị ở mục "Bài viết khác về camera": Ford, Hyundai, Kia, Mitsubishi, Toyota, Mazda, Suzuki (+ BYD, MG, Nissan hãng 0 ca) | GEO +0,25 |
-| G-M1 | Mazda: thêm ảnh thi công thật CX-5 (A510 trên CX-5 Luxury 2021, A810S trên CX-5 2026) lấy từ bài camera-hanh-trinh-mazda-cx5-gia-bao-nhieu; chờ anh Đạo xác nhận là ca Trụ Sở Chính | GEO +0,25 |
+| G-M1 | Mazda: thêm ảnh thi công thật CX-5 (A510 trên CX-5 Luxury 2021, A810S trên CX-5 2026) lấy từ bài camera-hanh-trinh-mazda-cx5-gia-bao-nhieu; anh Đạo đã xác nhận 10/12 | GEO +0,25 |
 | G-X1 | Trang 1–2 ca: thêm mục "Ca lắp cùng mẫu camera trên xe hãng khác" (4 ca, ghi rõ xe hãng khác, link bài gốc) theo cách bù ca của hub phim theo hãng | GEO +0,75 |
 | G-A1 | Ảnh thẻ 3–4 mục "Lắp camera hành trình tại Auto365 gồm những gì?" lấy từ thân bài ca đúng hãng (trừ Jeep: bài gốc ít ảnh) | GEO +0,25 |
 | G-C1 | Hãng 1–3 ca: bằng chứng mỏng; Jeep còn 2 ảnh chung ở phần kiểm tra (bài gốc ít ảnh) | GEO −0,5 đến −2 |
-| G-H1 | Cột "Ngày xác nhận" trong hồ sơ ca: CHỜ anh Đạo ký | Nếu chưa ký: GEO mỗi trang −0,5 |
+| G-H1 | Cột "Ngày xác nhận" trong hồ sơ ca: anh Đạo ĐÃ KÝ 10/12/2026 | Không trừ |
 
 ## Việc còn mở
 
 | Việc | Người | Trạng thái |
 |---|---|---|
-| Ký xác nhận 44 ca trong hồ sơ CSV (đúng xe, đúng camera, thi công tại Trụ Sở Chính) | Anh Nguyễn Quang Đạo | CHỜ |
+| Ký xác nhận 44 ca trong hồ sơ CSV (đúng xe, đúng camera, thi công tại Trụ Sở Chính) | Anh Nguyễn Quang Đạo | ĐÃ KÝ 10/12/2026 |
 | Video lắp camera quay đúng hãng (ưu tiên Ford, Toyota, Honda) | Media | CHỜ |
 | Production: route `/camera-hanh-trinh/<hãng>`, test form endpoint production | IT | CHỜ |
