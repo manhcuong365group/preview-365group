@@ -2,7 +2,7 @@
 
 - **URL preview (giữ nguyên):** https://preview-365group.pages.dev/phim-cach-nhiet-o-to-3m-ceramic-hybrid/v3
 - **Trạng thái index:** `noindex,nofollow` (giữ nguyên)
-- **Commit:** `d0134309` · SHA-256 file v3.html: `a0fc8d34f402a6913faf1aac4c9d6c40d32b97519190b77cbdb3953e3e3688c7`
+- **Commit:** `92807dab` · SHA-256 file v3.html: `852df4b39af7da747c055a16bef5a1ac081089541e60b05c1680b64d751839bf`
 - **Ngày sửa:** 10/12/2026 (dateModified 2026-12-10, "Cập nhật 10/12/2026")
 - **Kiểm duyệt chuyên môn:** anh Đặng Minh Hoàng đã duyệt lại toàn bộ câu chữ sửa ngày 10/12/2026 (lastReviewed 2026-12-10)
 
@@ -24,4 +24,4 @@
 
 ## Thay đổi giao diện cùng đợt (không thuộc KD-143)
 
-Thêm khối "⚡ Trả lời nhanh" (#tra_loi_nhanh) và câu "Trả lời nhanh" dưới H1 như bài live, giữ id neo sitelink; gộp Trả lời nhanh thành 1 đoạn; câu mở mục "phù hợp ai" và "chọn mã theo vị trí kính" viết dạng trả lời trước (anh Hoàng duyệt 10/12). Đồng bộ tiêu đề và đủ 31 mã neo mục lục của bài live để giữ thứ hạng, sitelink. Bỏ dòng thông số lặp ở sơ đồ kính và thẻ mã; CTA đầu trang mở form; ca thực tế chuyển lên trước bảng giá; khối Trụ Sở Chính + bộ tìm 91 chi nhánh; gọn khối "là gì", tiêu đề và ô số liệu đầu trang.
+Thêm khối "⚡ Trả lời nhanh" (#tra_loi_nhanh) và câu "Trả lời nhanh" dưới H1 như bài live, giữ id neo sitelink; gộp Trả lời nhanh thành 1 đoạn; câu mở mục "phù hợp ai" và "chọn mã theo vị trí kính" viết dạng trả lời trước (anh Hoàng duyệt 10/12). Đồng bộ tiêu đề và đủ 31 mã neo mục lục của bài live để giữ thứ hạng, sitelink. Bỏ dòng tiêu đề "Trả lời nhanh" (giữ id #tra_loi_nhanh); làm gọn khung trích dẫn chuyên gia; form đặt lịch thêm ô chọn tỉnh/thành bắt buộc (gửi trường province). Bỏ dòng thông số lặp ở sơ đồ kính và thẻ mã; CTA đầu trang mở form; ca thực tế chuyển lên trước bảng giá; khối Trụ Sở Chính + bộ tìm 91 chi nhánh; gọn khối "là gì", tiêu đề và ô số liệu đầu trang.
