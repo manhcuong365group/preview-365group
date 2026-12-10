@@ -2,7 +2,7 @@
 
 - **URL preview (giữ nguyên):** https://preview-365group.pages.dev/phim-cach-nhiet-o-to-3m-ceramic-hybrid/v3
 - **Trạng thái index:** `noindex,nofollow` (giữ nguyên)
-- **Commit:** `c9e0df8f` · SHA-256 file v3.html: `3ad43409dddd9c7ca3b1ac0e48d33f90a6dd4d6d7f82379c9a4ed8cc175b2d64`
+- **Commit:** `01705510` · SHA-256 file v3.html: `b23b6c78411819ededeca38031e6eeb6e3430bb99c9faacc8913c0d25999dd81`
 - **Ngày sửa:** 10/12/2026 (dateModified 2026-12-10, "Cập nhật 10/12/2026")
 - **Kiểm duyệt chuyên môn:** anh Đặng Minh Hoàng đã duyệt lại toàn bộ câu chữ sửa ngày 10/12/2026 (lastReviewed 2026-12-10)
 
@@ -24,4 +24,4 @@
 
 ## Thay đổi giao diện cùng đợt (không thuộc KD-143)
 
-Thêm khối "⚡ Trả lời nhanh" (#tra_loi_nhanh) và câu "Trả lời nhanh" dưới H1 như bài live, giữ id neo sitelink (anh Hoàng duyệt 10/12). Bỏ dòng thông số lặp ở sơ đồ kính và thẻ mã; CTA đầu trang mở form; ca thực tế chuyển lên trước bảng giá; khối Trụ Sở Chính + bộ tìm 91 chi nhánh; gọn khối "là gì", tiêu đề và ô số liệu đầu trang.
+Thêm khối "⚡ Trả lời nhanh" (#tra_loi_nhanh) và câu "Trả lời nhanh" dưới H1 như bài live, giữ id neo sitelink; gộp Trả lời nhanh thành 1 đoạn; câu mở mục "phù hợp ai" và "chọn mã theo vị trí kính" viết dạng trả lời trước (anh Hoàng duyệt 10/12). Bỏ dòng thông số lặp ở sơ đồ kính và thẻ mã; CTA đầu trang mở form; ca thực tế chuyển lên trước bảng giá; khối Trụ Sở Chính + bộ tìm 91 chi nhánh; gọn khối "là gì", tiêu đề và ô số liệu đầu trang.
