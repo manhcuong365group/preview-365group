@@ -1,0 +1,27 @@
+# Phiếu nộp lại KD-143 · 3M Ceramic NR (v3 preview)
+
+- **URL preview (giữ nguyên):** https://preview-365group.pages.dev/phim-cach-nhiet-o-to-3m-ceramic-hybrid/v3
+- **Trạng thái index:** `noindex,nofollow` (giữ nguyên)
+- **Commit:** `0ac7cadd` · SHA-256 file v3.html: `d6b8c4ec61d29377047507a774c74781e17fba83ef13ccba81ff3b2e80e8d642`
+- **Ngày sửa:** 10/12/2026 (dateModified 2026-12-10, "Cập nhật 10/12/2026")
+- **Kiểm duyệt chuyên môn:** anh Đặng Minh Hoàng đã duyệt lại toàn bộ câu chữ sửa ngày 10/12/2026 (lastReviewed 2026-12-10)
+
+## Đối chiếu từng yêu cầu KD-143
+
+| # | Yêu cầu reviewer | Đã xử lý | Vị trí trên trang | Ảnh |
+|---|---|---|---|---|
+| 1 | GPS/VETC: ghi rõ theo catalog 3M 03/2026, NR có lớp phủ kim loại, phải kiểm tra theo xe/thiết bị/anten; giới hạn claim video | Bỏ toàn bộ câu "hạn chế ảnh hưởng". Thêm câu lớp phủ kim loại theo catalog 03/2026, mức ảnh hưởng phụ thuộc xe, thiết bị, vị trí anten. 5 ô đổi thành việc cần kiểm tra. Dưới nút video thêm "kết quả chỉ áp dụng cho xe và thiết bị được thử trong video". Đồng bộ thẻ công nghệ, bảng lợi ích, 2 FAQ (hiển thị + schema), PropertyValue trong Product | `#ket-noi`, `#ceramic-nr-la-gi`, `#hoi-dap` | [01](kd143/01-ket-noi-gps-vetc.png), [04](kd143/04-faq.png) |
+| 2 | Không hướng dẫn so IRR đo trên kính với IRR trong bảng | Đổi thành: đo VLT, UVR trước và sau khi dán trên chính xe; không so thẳng với catalog (đo trên kính xanh 6 mm, IRR dải 900–1.000 nm). Sửa ở mục bảo hành, mục "2 cách kiểm tra", FAQ e-Warranty (hiển thị + schema) | `#bao-hanh`, `#hoi-dap` | [02](kd143/02-bao-hanh-do-tren-kinh.png) |
+| 3 | Xác nhận nguồn đánh giá 4,9/13, nếu không thì bỏ sao/đánh giá/AggregateRating | Đã gỡ toàn bộ khối đánh giá (4,9, 13 lượt, 12 đánh giá), link menu "Đánh giá", AggregateRating và 10 Review trong schema. Bản production dùng block đánh giá của hệ thống CMS | (đã gỡ `#danh-gia`) | — |
+| 4 | Tách "91 điểm hệ thống" khỏi điểm nhận dán NR | Tiêu đề "Hệ thống Auto365: 91 chi nhánh tại 33 tỉnh thành" + ghi chú: gọi/đặt lịch để xác nhận chi nhánh nhận dán Ceramic NR. TP.HCM ghi rõ 2 điểm thi công: Trụ Sở Chính và 3M Pro Shop & 3M Training Center | khối chi nhánh trong `#vi-sao-auto365` | [03](kd143/03-chi-nhanh.png) |
+| 5 | Nêu điều kiện bảo hành 10 năm | "Bảo hành điện tử 3M 10 năm áp dụng cho phim 3M chính hãng đúng mã đã dán, sau khi kích hoạt trên hệ thống e-Warranty của 3M, theo chính sách bảo hành của 3M." | `#bao-hanh` | [02](kd143/02-bao-hanh-do-tren-kinh.png) |
+
+## Kiểm tra sau sửa (10/12/2026, trên preview)
+
+- robots = `noindex,nofollow`; không còn `Review`/`AggregateRating` trong JSON-LD; `lastReviewed` = 2026-12-10.
+- JSON-LD parse OK; FAQ hiển thị = FAQ schema.
+- Desktop 1280px và mobile 375px: không tràn ngang; form đặt lịch mở đúng từ các nút CTA.
+
+## Thay đổi giao diện cùng đợt (không thuộc KD-143)
+
+Bỏ dòng thông số lặp ở sơ đồ kính và thẻ mã; CTA đầu trang mở form; ca thực tế chuyển lên trước bảng giá; khối Trụ Sở Chính + bộ tìm 91 chi nhánh; gọn khối "là gì", tiêu đề và ô số liệu đầu trang.
