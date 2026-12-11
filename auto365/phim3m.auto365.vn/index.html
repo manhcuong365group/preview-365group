@@ -1286,6 +1286,13 @@ main>section.section:nth-of-type(even){background:#f6f4f0}
 .premium-hero .hero-media{align-self:stretch;display:flex;flex-direction:column}
 .premium-hero .hero-media img{flex:1;min-height:0;height:100%;aspect-ratio:auto;object-fit:cover}
 }
+
+.hs{position:relative}.hs-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;flex:1;min-height:0}.hs-track::-webkit-scrollbar{display:none}
+.hs-slide{flex:0 0 100%;scroll-snap-align:start;min-height:0}.hs-slide img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover}
+.hs-nav{position:absolute;top:42%;width:40px;height:40px;border:0;border-radius:50%;background:rgba(0,0,0,.45);color:#fff;font-size:26px;line-height:1;cursor:pointer}.hs-prev{left:10px}.hs-next{right:10px}
+.hs-dots{position:absolute;left:0;right:0;bottom:78px;display:flex;justify-content:center;gap:6px}.hs-dots button{width:8px;height:8px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.5)}.hs-dots button[aria-current=true]{background:#fff;width:20px;border-radius:4px}
+@media(min-width:901px){.premium-hero .hero-media.hs .hs-slide img{aspect-ratio:auto}.hs-track{height:100%}}
+@media(max-width:900px){.hs-slide img{aspect-ratio:3/2}.hs-dots{bottom:70px}}
 </style>
 </head>
 <body class="premium-edition" data-service="film">
@@ -1330,12 +1337,14 @@ main>section.section:nth-of-type(even){background:#f6f4f0}
             <button class="text-action hero-book" type="button" data-request="film-quote">Nhận báo giá</button>
           </div>
         </div>
-        <figure class="hero-media film-media premium-media">
-          <img src="hinh/anh-10.jpg" alt="Porsche Panamera trong khoang dán phim 3M tại Auto365.vn – Trụ Sở Chính" width="800" height="533" fetchpriority="high" referrerpolicy="no-referrer">
+        <figure class="hero-media film-media premium-media hs" aria-roledescription="carousel" aria-label="Ảnh tại Auto365.vn – Trụ Sở Chính">
+          <div class="hs-track"><div class="hs-slide" data-k="KHOANG DÁN PHIM" data-t="Porsche Panamera · 3M Ceramic NR"><img src="hinh/anh-10.jpg" alt="Porsche Panamera trong khoang dán phim 3M tại Auto365.vn – Trụ Sở Chính" fetchpriority="high" decoding="async"></div><div class="hs-slide" data-k="THI CÔNG TẠI TRỤ SỞ CHÍNH" data-t="VinFast VF3 · 3M Crystalline Hybrid"><img src="hinh/anh-2.jpg" alt="Kỹ thuật viên Auto365 thi công phim 3M Crystalline Hybrid cho VinFast VF3" loading="lazy" decoding="async"></div><div class="hs-slide" data-k="ĐO TRÊN KÍNH XE" data-t="Đo thông số trước và sau khi dán"><img src="hinh/anh-4.webp" alt="Đo kính lái bằng máy đo tại Auto365.vn – Trụ Sở Chính" loading="lazy" decoding="async"></div><div class="hs-slide" data-k="SẢNH TƯ VẤN" data-t="Xem mẫu phim 3M tại sảnh"><img src="hinh/anh-11.webp" alt="Sảnh tiếp khách với kệ mẫu phim 3M tại Auto365.vn – Trụ Sở Chính" loading="lazy" decoding="async"></div><div class="hs-slide" data-k="4/4/1/7 ĐƯỜNG SỐ 3, HIỆP BÌNH" data-t="Auto365.vn – Trụ Sở Chính"><img src="hinh/anh-13.jpg" alt="Mặt tiền Auto365.vn – Trụ Sở Chính tại Hiệp Bình" loading="lazy" decoding="async"></div></div>
+          <button type="button" class="hs-nav hs-prev" aria-label="Ảnh trước">‹</button><button type="button" class="hs-nav hs-next" aria-label="Ảnh sau">›</button>
+          <div class="hs-dots"><button type="button" aria-label="Ảnh 1" aria-current="true"></button><button type="button" aria-label="Ảnh 2"></button><button type="button" aria-label="Ảnh 3"></button><button type="button" aria-label="Ảnh 4"></button><button type="button" aria-label="Ảnh 5"></button></div>
           <figcaption class="media-caption">
             <div>
-              <span class="caption-kicker">KHOANG DÁN PHIM · AUTO365.VN – TRỤ SỞ CHÍNH</span>
-              <strong data-media-title>Porsche Panamera · 3M Ceramic NR</strong>
+              <span class="caption-kicker" id="hs-k">KHOANG DÁN PHIM</span>
+              <strong data-media-title id="hs-t">Porsche Panamera · 3M Ceramic NR</strong>
             </div>
             <a class="media-link" href="#thu-phim">Xem cách đo &amp; thử phim</a>
           </figcaption>
@@ -2984,6 +2993,18 @@ tA.addEventListener("click",function(){tab(false)});tB.addEventListener("click",
 panel.addEventListener("click",function(e){var el=e.target.closest("[data-g]");if(el)pick(el.getAttribute("data-g"))});
 document.addEventListener("click",function(e){var b=e.target.closest('[data-film-need="windshield"]');if(b){setTimeout(function(){tab(true);pick("kinh-lai")},0)}else if(e.target.closest('[data-film-need="full"],[data-film-need="night"]')){setTimeout(function(){tab(false)},0)}});
 pick("kinh-lai");
+})();
+</script>
+<script>
+(function(){var r=document.querySelector('.hs');if(!r)return;var t=r.querySelector('.hs-track'),sl=[].slice.call(r.querySelectorAll('.hs-slide')),d=[].slice.call(r.querySelectorAll('.hs-dots button')),k=document.getElementById('hs-k'),ti=document.getElementById('hs-t'),cur=0,tm;
+function show(i){cur=i;d.forEach(function(b,j){b.setAttribute('aria-current',j===i)});k.textContent=sl[i].dataset.k;ti.textContent=sl[i].dataset.t}
+function go(i){i=(i+sl.length)%sl.length;show(i);var x=i*t.clientWidth;t.scrollTo({left:x,behavior:'smooth'});setTimeout(function(){if(Math.abs(t.scrollLeft-x)>2)t.scrollLeft=x},700)}
+function upd(){var i=Math.round(t.scrollLeft/t.clientWidth);if(sl[i]&&i!==cur)show(i)}
+t.addEventListener('scroll',function(){clearTimeout(t._s);t._s=setTimeout(upd,120)});t.addEventListener('scrollend',upd);
+r.querySelector('.hs-prev').onclick=function(){go(cur-1);stop()};r.querySelector('.hs-next').onclick=function(){go(cur+1);stop()};
+d.forEach(function(b,j){b.onclick=function(){go(j);stop()}});
+function play(){tm=setInterval(function(){go(cur+1)},4500)}function stop(){clearInterval(tm)}
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)play();t.addEventListener('pointerdown',stop);t.addEventListener('touchstart',stop,{passive:true});
 })();
 </script>
 </body>
