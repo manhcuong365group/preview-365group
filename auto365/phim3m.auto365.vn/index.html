@@ -25,12 +25,12 @@
   <script type="application/json" id="auto365-visit-offer-config">
     {
       "preview": false,
-      "enabled": false,
+      "enabled": true,
       "title": "Mang xe đến thử phim 3M, nhận bình giữ nhiệt Auto365",
       "terms": "Đặt lịch tại Auto365 Hiệp Bình, check-in tại quầy và thử phim trực tiếp trên kính xe. Mỗi xe theo lịch đã xác nhận nhận 01 bình sau buổi trải nghiệm. Anh/chị có thể quyết định dán sau.",
       "starts_on": "",
       "ends_on": "",
-      "image_data_url": "",
+      "image_data_url": "hinh/qua-binh-giu-nhiet.jpg",
       "old_film_support": {
         "enabled": false,
         "terms": "Với xe dán trọn gói đủ điều kiện, cố vấn kiểm tra phim cũ và ghi mức hỗ trợ công tháo phim vào báo giá."
@@ -2249,7 +2249,7 @@ function getVisitOffer() {
       title: title.trim(),
       preview: preview === true,
       endsOn,
-      imageUrl: typeof imageUrl === "string" && /^data:image\/(?:jpeg|png|webp|avif);base64,[A-Za-z0-9+/=]+$/.test(imageUrl) ? imageUrl : "",
+      imageUrl: typeof imageUrl === "string" && (/^data:image\/(?:jpeg|png|webp|avif);base64,[A-Za-z0-9+/=]+$/.test(imageUrl) || /^hinh\/[\w.-]+$/.test(imageUrl)) ? imageUrl : "",
       terms: [
         terms.trim(),
         startsOn ? "Từ " + formattedDay(startsOn) : "",
