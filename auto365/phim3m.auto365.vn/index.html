@@ -1317,6 +1317,9 @@ main>section.section:nth-of-type(even){background:#f6f4f0}
 #mo-phong-kinh{display:none!important}
 
 main>section.section#thu-phim{background:#191a1e}
+
+.offer-price,.premium-hero .offer-price{font-size:24px!important;font-weight:700!important;letter-spacing:-.2px!important;line-height:1.2!important;margin:8px 0 4px!important}
+@media(max-width:760px){.offer-price{font-size:21px!important}}
 </style>
 </head>
 <body class="premium-edition" data-service="film">
@@ -2307,9 +2310,9 @@ function renderTint() {
     : "Giá niêm yết từng mã phim cho kính lái";
   const offers = byId("tint-offers");
   offers.dataset.coverage = isFull ? "full" : "windshield";
-  offers.replaceChildren(...(isFull ? fullCarPackages.slice(0, 3) : windshieldPackages).map(tintCard));
-  byId("tint-more").hidden = !isFull;
-  byId("tint-extra").replaceChildren(...(isFull ? fullCarPackages.slice(3).map(tintCard) : []));
+  offers.replaceChildren(...(isFull ? fullCarPackages.slice().sort((a, b) => a.prices.minicar - b.prices.minicar) : windshieldPackages).map(tintCard));
+  byId("tint-more").hidden = true;
+  byId("tint-extra").replaceChildren();
   byId("price-terms-copy").textContent = isFull
     ? "Giá trọn xe đã gồm phim, công dán và VAT. Cố vấn báo trước chi phí tháo phim cũ và xử lý cửa sổ trời hoặc kính đặc biệt."
     : "Giá theo mã phim cho kính lái. Cố vấn xác nhận VAT và chi phí xử lý phim cũ theo xe trước khi làm.";
