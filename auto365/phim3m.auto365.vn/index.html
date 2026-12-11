@@ -1277,6 +1277,15 @@ main>.section,main>section.section{padding-block:36px;background:#fff}
 main>section.section:nth-of-type(even){background:#f6f4f0}
 .section-heading{margin-bottom:16px}
 @media(max-width:760px){main>.section,main>section.section{padding-block:26px}}
+
+/* Hero cân 2 cột */
+@media(min-width:901px){
+.premium-hero .hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"copy media" "support media";column-gap:40px;row-gap:14px;align-items:start}
+.premium-hero .hero-copy,.premium-hero .hero-support{max-width:none;width:100%}
+.premium-hero .hero-deck{max-width:none}
+.premium-hero .hero-media{align-self:stretch;display:flex;flex-direction:column}
+.premium-hero .hero-media img{flex:1;min-height:0;height:100%;aspect-ratio:auto;object-fit:cover}
+}
 </style>
 </head>
 <body class="premium-edition" data-service="film">
@@ -1322,11 +1331,11 @@ main>section.section:nth-of-type(even){background:#f6f4f0}
           </div>
         </div>
         <figure class="hero-media film-media premium-media">
-          <img src="hinh/anh-2.jpg" alt="Kỹ thuật viên Auto365 thi công phim 3M Crystalline Hybrid cho VinFast VF3" width="720" height="540" fetchpriority="high" referrerpolicy="no-referrer">
+          <img src="hinh/anh-10.jpg" alt="Porsche Panamera trong khoang dán phim 3M tại Auto365.vn – Trụ Sở Chính" width="800" height="533" fetchpriority="high" referrerpolicy="no-referrer">
           <figcaption class="media-caption">
             <div>
-              <span class="caption-kicker">THI CÔNG TẠI AUTO365 HIỆP BÌNH</span>
-              <strong data-media-title>VinFast VF3 · 3M Crystalline Hybrid</strong>
+              <span class="caption-kicker">KHOANG DÁN PHIM · AUTO365.VN – TRỤ SỞ CHÍNH</span>
+              <strong data-media-title>Porsche Panamera · 3M Ceramic NR</strong>
             </div>
             <a class="media-link" href="#thu-phim">Xem cách đo &amp; thử phim</a>
           </figcaption>
