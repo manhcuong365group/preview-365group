@@ -2,7 +2,7 @@
 
 - **URL preview (giữ nguyên):** https://preview-365group.pages.dev/phim-cach-nhiet-o-to-3m-ceramic-hybrid/v3
 - **Trạng thái index:** `noindex,nofollow` (giữ nguyên)
-- **Commit:** `a0919287` · SHA-256 file v3.html: `54a9f263c8c47023528ed1adab2a3668934c8ffe7f776944f1b8d3b725d1994d`
+- **Commit:** `246014ec` · SHA-256 file v3.html: `822360d3f8c8bfed0ce1ae72a5ccb001348bae0cb0a0b2877789066b954514c9`
 - **Ngày sửa:** 10–11/12/2026 (dateModified 2026-12-11, "Cập nhật 11/12/2026")
 - **Kiểm duyệt chuyên môn:** anh Đặng Minh Hoàng đã duyệt lại toàn bộ câu chữ sửa ngày 10/12/2026 (lastReviewed 2026-12-10)
 
@@ -25,3 +25,5 @@
 ## Thay đổi giao diện cùng đợt (không thuộc KD-143)
 
 Thêm khối "⚡ Trả lời nhanh" (#tra_loi_nhanh) và câu "Trả lời nhanh" dưới H1 như bài live, giữ id neo sitelink; gộp Trả lời nhanh thành 1 đoạn; câu mở mục "phù hợp ai" và "chọn mã theo vị trí kính" viết dạng trả lời trước (anh Hoàng duyệt 10/12). Đồng bộ tiêu đề và đủ 31 mã neo mục lục của bài live để giữ thứ hạng, sitelink. Bỏ dòng tiêu đề "Trả lời nhanh" (giữ id #tra_loi_nhanh); làm gọn khung trích dẫn chuyên gia; form đặt lịch thêm ô chọn tỉnh/thành bắt buộc (gửi trường province). Bỏ dòng thông số lặp ở sơ đồ kính và thẻ mã; CTA đầu trang mở form; ca thực tế chuyển lên trước bảng giá; khối Trụ Sở Chính + bộ tìm 91 chi nhánh; gọn khối "là gì", tiêu đề và ô số liệu đầu trang.
+
+**Bổ sung 11/12/2026:** rút gọn nội dung trùng lặp giữa các mục và rút gọn 11 câu trả lời FAQ (hiển thị + FAQPage schema khớp nhau); trang còn khoảng 4.200 chữ, không đổi số liệu, giá, bố cục. Anh Đặng Minh Hoàng đã duyệt.
