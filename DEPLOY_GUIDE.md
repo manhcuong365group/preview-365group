@@ -19,14 +19,14 @@ Mở Terminal/PowerShell tại thư mục dự án trên máy của bạn và th
 
 **Trên hệ điều hành Windows (PowerShell):**
 ```powershell
-$env:CLOUDFLARE_API_TOKEN="cfut_utQ9u00eUCM9eJNBrsJvUTvdcFXgKaCUlV8H23npca9be5b2"
-$env:CLOUDFLARE_ACCOUNT_ID="8ce5d250461b2f3297c8984846c97943"
+$env:CLOUDFLARE_API_TOKEN="<CLOUDFLARE_API_TOKEN — xin Owner, không commit>"
+$env:CLOUDFLARE_ACCOUNT_ID="<CLOUDFLARE_ACCOUNT_ID — xin Owner>"
 ```
 
 **Trên macOS / Linux / Git Bash:**
 ```bash
-export CLOUDFLARE_API_TOKEN="cfut_utQ9u00eUCM9eJNBrsJvUTvdcFXgKaCUlV8H23npca9be5b2"
-export CLOUDFLARE_ACCOUNT_ID="8ce5d250461b2f3297c8984846c97943"
+export CLOUDFLARE_API_TOKEN="<CLOUDFLARE_API_TOKEN — xin Owner, không commit>"
+export CLOUDFLARE_ACCOUNT_ID="<CLOUDFLARE_ACCOUNT_ID — xin Owner>"
 ```
 
 ### 4. Thực hiện Deploy

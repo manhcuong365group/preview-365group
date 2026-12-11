@@ -1,6 +1,6 @@
 # preview-365group
 
-Môi trường preview / staging cho các landing page tĩnh của **auto365.vn** (thuộc 365Group). Mỗi trang là một thư mục con trong [auto365/](auto365/), chứa `index.html` độc lập cùng với ảnh (`hinh/`) và tài liệu nguồn (`docs/`, `.md`, `.pdf`). Deploy lên **Cloudflare Pages** dưới project `preview-365group` → https://preview-365group.pages.dev/.
+Môi trường preview / staging cho các landing page tĩnh của **auto365.vn** (thuộc 365Group). Mỗi trang là một thư mục con trong [auto365/](auto365/), chứa `index.html` độc lập cùng với ảnh (`hinh/`) và tài liệu nguồn (`docs/`, `.md`, `.pdf`). Deploy lên **Cloudflare Pages** (project `preview-365group` → https://preview-365group.pages.dev/). Ngoài ra có workflow GitHub Pages `.github/workflows/pages.yml` (push `main` → copy `auto365/` sang `_site`, sinh catalog bằng `scripts/generate-preview-catalog.mjs`, sửa đường dẫn `/` theo base path).
 
 Ngôn ngữ nội dung: **tiếng Việt**. Ngôn ngữ giao tiếp với user cũng là tiếng Việt.
 
@@ -8,30 +8,25 @@ Ngôn ngữ nội dung: **tiếng Việt**. Ngôn ngữ giao tiếp với user c
 
 ```
 preview-365group/
-├── auto365/                       # Thư mục được deploy (root của Cloudflare Pages)
-│   ├── index.html                 # Trang danh sách card, link tới các preview
-│   ├── phim-cach-nhiet/           # Hub phim cách nhiệt (Money Hub, ~4k dòng)
-│   ├── phim-cach-nhiet-3m/        # Landing 3M
-│   ├── phim-cach-nhiet-o-to-3m-ceramic-hybrid/
-│   ├── 3m-ceramic-nr-preview/
-│   ├── crystalline-cr-blk/
-│   ├── danh-gia-3m-ceramic-nr/
-│   ├── bao-chi-noi-ve-auto365-365group-3m-pro-shop/  # PR / báo chí, có bảng entity
-│   ├── dang-minh-hoang/           # Landing cá nhân
-│   ├── g1-tubor-v2/               # Money page GTR G1 Turbo V2
-│   ├── xlight-f30-ultra/          # Landing đèn Xlight F30 Ultra
-│   ├── he-thong/                  # Trang danh bạ 90 điểm — DÙNG SHELL BUILD (main.html + _shell/)
-│   └── bi-led-x-light-v30-ultra/  # Pillar V30 Ultra — DÙNG SHELL BUILD (index-src.html + _shell/)
-├── _shell/                        # Header/footer/floating/scripts trích từ production auto365.vn — dùng chung
-├── _src-media/                    # Ảnh gốc PNG/JPG chưa optimize (KHÔNG deploy — nằm ngoài auto365/). Xem [_src-media/README.md](_src-media/README.md)
-├── scripts/                       # Node scripts: build-pages, extract-shell, convert-*, sync-*
-├── docs/                          # Ghi chú fix (fix_baochi.md, fix đặng minh hoàng.md)
-├── update_html.js                 # Script cheerio patch 1-lần cho bao-chi-* (regex thay text + inject entity table)
-├── check.js                       # Snippet cheerio nháp để kiểm tra section (file bị lỗi encoding UTF-16, không chạy trực tiếp được)
-├── links.txt                      # Danh sách URL Auto365 gốc để đối chiếu
-├── package.json                   # cheerio, jsdom, puppeteer, html-to-docx (không có script npm)
-├── DEPLOY_GUIDE.md                # Hướng dẫn deploy Cloudflare Pages (Wrangler + GitHub)
-└── .agents/                       # Bộ agent nội bộ, đã .gitignore — không đụng vào
+├── auto365/            # Thư mục deploy (root Cloudflare Pages). ~113 mục: mỗi trang = 1 thư mục con có index.html + hinh/
+│   ├── index.html, pages.json   # trang danh sách preview; pages.json sinh bởi generate-preview-catalog.mjs
+│   ├── _headers        # noindex toàn site (preview) — KHÔNG copy sang production
+│   ├── _redirects      # redirect 301/302 giữa các slug preview
+│   ├── he-thong/, bi-led-x-light-v30-ultra/   # 2 trang DÙNG SHELL BUILD (xem dưới)
+│   └── ...             # nhóm chính: camera-hanh-trinh-*, bi-gam/*, phim-cach-nhiet*, ppf-*, qhn-* (Quân Hà Nội), ceramic-ir, 3m-*...
+├── functions/api/lead.js        # Pages Function POST /api/lead → forward sang LEAD_WEBHOOK_URL (env Cloudflare; chưa set → 501). Có bản khác ở auto365/functions/api/lead.js — chưa xác minh bản nào đang chạy thật
+├── admin-dashboard/    # Next.js 16 + shadcn, deploy Worker (wrangler.jsonc, name auto365-preview-admin) — app riêng, có AGENTS.md riêng
+├── review-builder/     # Tool Node: bundle URL preview → 1 HTML + PDF (xem review-builder/README.md)
+├── _shell/             # Header/footer/floating/scripts trích từ production auto365.vn
+├── _src-media/         # Ảnh gốc chưa optimize, NẰM NGOÀI auto365/ nên không deploy; hiện có file được commit (xem _src-media/README.md)
+├── scripts/            # build-bi-gam-*.mjs / export-bi-gam-*-docs.mjs (theo hãng xe), build-pages, build-v30-main, extract-shell, convert-*, sync-*, serve-preview, generate-*...
+├── docs/               # Hồ sơ từng page: phiếu tự kiểm/duyệt (KD-xxx), brief, handoff/, superpowers/specs+plans, CSV dữ liệu
+├── scratch/            # Script nháp 1 lần (đã commit, KHÔNG phải nguồn chuẩn; đừng dựa vào)
+├── update_html.js      # Patch 1-lần cho bao-chi-*
+├── check.js, script.js, diff.txt  # Rác/nháp ở root (check.js & diff.txt lỗi encoding UTF-16) — không dùng
+├── links.txt           # URL Auto365 gốc để đối chiếu
+├── DEPLOY_GUIDE.md, SEO_EDIT_GUIDE.md   # Deploy Cloudflare; quy trình SEO sửa qua PR (70mai)
+└── package.json        # cheerio, html-to-docx, jsdom, puppeteer (không có script npm)
 ```
 
 ## Quy ước làm việc
@@ -55,6 +50,8 @@ node scripts/build-v30-main.mjs          # transform index-src.html → main.htm
 node scripts/convert-v30-images.mjs      # convert PNG/JPG → WebP + tạo og-image cho V30 Ultra
 node scripts/serve-preview.mjs           # local preview server
 node scripts/sync-branchdata-from-csv.mjs # sync danh bạ chi nhánh vào he-thong
+node scripts/build-bi-gam-<hang>.mjs     # sinh trang bi gầm theo hãng xe (mỗi hãng 1 script; export-bi-gam-<hang>-docs.mjs xuất tài liệu)
+node scripts/generate-preview-catalog.mjs <dir>  # sinh pages.json/index catalog (CI gọi với _site)
 ```
 
 Trước khi tạo script mới, cân nhắc dùng luôn `cheerio` (đã có sẵn) thay vì `jsdom` cho công việc regex + DOM đơn giản. `puppeteer` và `html-to-docx` phục vụ xuất PDF/DOCX (xem commit `abbb1af`). `sharp` cần `npm install sharp --no-save` khi cần optimize ảnh.
@@ -115,7 +112,9 @@ Deploy Cloudflare Pages, build directory = `auto365`, framework = None. Hai các
 1. **Wrangler CLI thủ công** — set `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID` rồi `npx wrangler pages deploy auto365 --project-name=preview-365group`.
 2. **Git Integration** — push lên nhánh `main`, Cloudflare auto-build.
 
-Chi tiết + token dev trong [DEPLOY_GUIDE.md](DEPLOY_GUIDE.md). **Không commit token thật vào file khác**; hiện token trong DEPLOY_GUIDE.md là token dev chia sẻ nội bộ — nếu rotate thì cập nhật ở đây.
+Chi tiết trong [DEPLOY_GUIDE.md](DEPLOY_GUIDE.md). **Không ghi token vào bất kỳ file nào trong repo**; lấy `CLOUDFLARE_API_TOKEN`/`CLOUDFLARE_ACCOUNT_ID` từ Owner. Token cũ từng nằm trong DEPLOY_GUIDE.md (lịch sử git) → cần Owner rotate.
+
+PR vào `main` kích hoạt preview Cloudflare (theo SEO_EDIT_GUIDE.md; chưa xác minh trạng thái hiện tại); push `main` chạy thêm workflow GitHub Pages.
 
 ## Lưu ý khi sửa nội dung
 
