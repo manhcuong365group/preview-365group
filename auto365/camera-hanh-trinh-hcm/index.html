@@ -184,6 +184,9 @@ a{color:inherit}
 .dn-h3s{margin:28px 0 12px;font-size:20px}
 .dn-sec--dark{background:#14171c;color:#e6e8eb}.dn-sec--dark .dn-h2{color:#fff}.dn-end{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center}.dn-end p{color:#c9ced6;line-height:1.6}.dn-end a{color:#fff;font-weight:700}.dn-end .dn-qf a{color:inherit;font-weight:400}
 @media (max-width:768px){.dn-end{grid-template-columns:1fr;gap:14px}.dn-hero__form{margin-top:16px}.dn-qf{padding:16px}}
+.dn-pain{padding-bottom:0}.dn-pain__g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.dn-pain__c{display:flex;flex-direction:column;gap:8px;border:1px solid #eceef1;border-left:4px solid #d71920;border-radius:12px;padding:16px;background:#fff}.dn-pain__c b{font-size:17px;line-height:1.35}.dn-pain__c span{color:#5b6470;line-height:1.5;flex:1}.dn-pain__a{align-self:flex-start;background:none;border:0;padding:0;font:inherit;font-weight:700;color:#d71920;cursor:pointer;text-decoration:none}
+.dn-chk{list-style:none;padding:0;margin:0 0 18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 20px}.dn-chk li{padding-left:28px;position:relative;line-height:1.5}.dn-chk li:before{content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:#e7f6ec;color:#16803c;font-weight:700;font-size:13px;text-align:center;line-height:20px}
+@media (max-width:768px){.dn-pain__g,.dn-chk{grid-template-columns:1fr}.dn-pain__g{gap:10px}}
 </style>
 </head>
 <body>
@@ -199,10 +202,10 @@ a{color:inherit}
 <section class="dn-hero">
  <div class="dn-wrap">
   <div class="dn-hero__grid"><div class="dn-hero__txt">
-  <h1>Lắp camera hành trình ô tô tại TP.HCM</h1>
-  <p class="dn-hero__intro">Auto365 tư vấn lắp camera 1–3 kênh tại Hiệp Bình, TP.HCM. Giá thiết bị từ 1.690.000đ theo niêm yết. Kỹ thuật viên kiểm tra dòng xe, vị trí lắp và cách lấy nguồn trước khi báo tổng chi phí lắp đặt.</p>
+  <h1>Va quẹt, bị đổ lỗi? Lắp camera hành trình tại TP.HCM – có video là có bằng chứng</h1>
+  <p class="dn-hero__intro">Kỹ thuật viên xem xe, tư vấn cam trước hoặc cam trước + sau và báo giá trước khi lắp. Lắp tại Trụ Sở Chính Hiệp Bình, giá thiết bị từ 1.690.000đ (đã gồm VAT).</p>
   <p class="dn-rvw">Kiểm duyệt: <a href="https://auto365.vn/tac-gia/nguyen-quang-dao" target="_blank" rel="noopener">Nguyễn Quang Đạo</a> (08/12/2026) · Cập nhật: 11/12/2026</p>
-  <p class="dn-role" style="margin:0 0 10px;font-size:14px;line-height:1.55;color:#c9ced6">Đây là trang tư vấn lắp camera dành cho khách tại khu vực TP.HCM, nhận xe tại Trụ Sở Chính (Hiệp Bình). Danh mục đầy đủ, mọi dòng xe và các chi nhánh khác xem tại <a href="https://auto365.vn/camera-hanh-trinh" style="color:inherit;font-weight:600">trang Camera hành trình auto365.vn</a>.</p><div class="dn-eco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg><span><b>Auto365.vn – Trụ Sở Chính</b> · Đại lý lắp đặt chính thức 70mai</span></div>
+  <div class="dn-eco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg><span><b>Auto365.vn – Trụ Sở Chính</b> · Đại lý lắp đặt chính thức 70mai</span></div>
   <div class="dn-hero__cta">
    <a class="dn-btn dn-btn--red" href="#mau-noi-bat">Xem mẫu &amp; giá →</a>
    <a class="dn-btn dn-btn--ghost" href="tel:0365365911" data-track="call_hero">☎ Tư vấn camera 0365 365 911</a>
@@ -223,6 +226,13 @@ a{color:inherit}
    <p class="dn-msg" role="status" aria-live="polite"></p>
   </form>
   </div></div>
+ </div>
+</section>
+
+<section class="dn-sec dn-pain" id="noi-lo">
+ <div class="dn-wrap">
+  <h2 class="dn-h2">Anh/chị đang lo điều gì?</h2>
+  <div class="dn-pain__g"><div class="dn-pain__c"><b>Va chạm trên đường, không có bằng chứng</b><span>Cam trước ghi lại hành trình phía trước xe.</span><button type="button" class="dn-pain__a" data-go-cat="1-kenh">Xem cam trước →</button></div><div class="dn-pain__c"><b>Bị tông đuôi, cào xe khi đỗ</b><span>Cam trước + cam sau; ghi khi đỗ (Parking Mode) nếu model hỗ trợ.</span><button type="button" class="dn-pain__a" data-go-cat="2-kenh">Xem cam trước + sau →</button></div><div class="dn-pain__c"><b>Sợ lắp xấu, hở dây, ảnh hưởng điện xe</b><span>Đi dây ẩn theo trần và trụ A, nguồn chốt theo từng dòng xe.</span><a class="dn-pain__a" href="#xe-thuc-te">Xem xe đã lắp →</a></div></div>
  </div>
 </section>
 
@@ -270,8 +280,9 @@ a{color:inherit}
 
 <section class="dn-sec" id="vi-sao">
  <div class="dn-wrap">
-  <h2 class="dn-h2">Vì sao nên lắp camera hành trình tại Auto365.vn – Trụ Sở Chính?</h2>
+  <h2 class="dn-h2">Anh/chị kiểm tra được gì khi lắp camera tại Auto365</h2>
   <p class="dn-sub">Kỹ thuật viên xem xe trước khi tư vấn, đi dây gọn và cùng chủ xe kiểm tra ghi hình trước khi nhận xe.</p>
+  <ul class="dn-chk"><li>Khui hộp trước mặt, kiểm tra đủ phụ kiện.</li><li>Chốt vị trí lắp và cách lấy nguồn trước khi làm.</li><li>Thử ghi hình, xem lại trên app trước khi nhận xe.</li><li>Bảo hành chính hãng theo từng model; Trụ Sở Chính là Đại lý lắp đặt chính thức 70mai.</li></ul>
   <div class="dn-why">
    <figure><a href="hinh/chung-nhan-70mai.webp?v=2" data-zoom aria-label="Xem ảnh lớn: Đại lý lắp đặt chính thức 70mai"><img src="hinh/chung-nhan-70mai.webp?v=2" alt="Chứng nhận của Công ty CP Công nghệ Auto Châu Á: Auto365 – Trụ Sở Chính là Đại lý lắp đặt chính thức camera hành trình và phụ kiện 70mai, hiệu lực 01/01/2026 đến 31/12/2026" width="1600" height="900" loading="lazy"></a><figcaption><b>Đại lý lắp đặt chính thức 70mai</b><span>Công ty CP Công nghệ Auto Châu Á, nhà phân phối chính thức camera hành trình và phụ kiện 70mai tại Việt Nam, chứng nhận Auto365 – Trụ Sở Chính (4/4/1/7 Đường Số 3, P. Hiệp Bình) là đại lý lắp đặt chính thức camera hành trình và phụ kiện 70mai. Hiệu lực 01/01/2026 – 31/12/2026.</span></figcaption></figure><figure><a href="hinh/chung-nhan-vietmap.webp" data-zoom aria-label="Xem ảnh lớn: Đại lý chính hãng Vietmap"><img src="hinh/chung-nhan-vietmap.webp" alt="Giấy chứng nhận Đại lý chính hãng Vietmap do Công ty CP Ứng dụng Bản đồ Việt (VIETMAP JSC) cấp cho Công ty TNHH Thương mại và Dịch vụ Auto365, hiệu lực đến 08/07/2027" width="1400" height="1050" loading="lazy"></a><figcaption><b>Đại lý chính hãng Vietmap</b><span>Công ty CP Ứng dụng Bản đồ Việt (VIETMAP JSC) cấp Giấy chứng nhận Đại lý chính hãng Vietmap cho Công ty TNHH Thương mại và Dịch vụ Auto365, 4/4/1/7 Đường số 3, KP31, P. Hiệp Bình, TP.HCM. Phạm vi: camera hành trình, Android Box, phần mềm dẫn đường Vietmap Live, phim cách nhiệt Rayno, phụ kiện Vietmap. Ký 08/07/2026, hiệu lực đến 08/07/2027; mã VMG-KDSG-HDBH-ĐL-25-048.</span></figcaption></figure>
    <figure><img src="hinh/hop-70mai-a510.webp" alt="Hộp sản phẩm 70mai A510 nguyên seal trước khi lắp tại Auto365" width="800" height="533" loading="lazy"><figcaption><b>Bảo hành chính hãng theo từng model</b><span>Khui hộp trước mặt khách, kiểm tra đủ phụ kiện; bảo hành theo chính sách của từng hãng và model.</span></figcaption></figure>
@@ -427,5 +438,6 @@ apply()})();
 document.addEventListener('click',function(e){var a=e.target.closest('a[data-zoom]');if(a){e.preventDefault();var t=a.querySelector('img');im.src=a.getAttribute('href');im.alt=t?t.alt:'';d.showModal();return}
 if(e.target===d||e.target.closest('#dn-lb button'))d.close()})})();
 </script>
+<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-go-cat],[data-go-tab]');if(!b)return;var t=b.dataset.goCat?document.querySelector('.dn-tab[data-cat="'+b.dataset.goCat+'"]'):document.getElementById(b.dataset.goTab);if(t)t.click();document.getElementById('mau-noi-bat').scrollIntoView({behavior:'smooth'})});</script>
 </body>
 </html>

@@ -112,3 +112,5 @@
 
 [camera+ppf] Owner chốt 08/12/2026: ảnh khối địa chỉ (xe Hyundai trước Auto365) tỉ lệ 1:1 (aspect-ratio 1/1, object-fit cover, căn giữa dọc, cột ảnh 300px), không kéo theo chiều cao cột phải; mobile 375 ảnh 1:1 rộng hết khung. Áp dụng cả camera-hanh-trinh-hcm và ppf-o-to-hcm. Ảnh: docs/<slug>/anh/khoi-dia-chi-1280-20261208.png.
 - 11/12/2026: Sắp lại luồng chốt đơn theo góp ý sếp ("rời rạc, chưa chốt đơn"): form ngắn trong hero; ô tư vấn lấp chỗ trống cho đủ hàng sản phẩm; xe thực tế + đánh giá ngay sau giá; gộp Vì sao + Quy trình; form đặt lịch hiện sẵn cuối trang. Không đổi giá/nội dung đã duyệt.
+
+- 11/12/2026 (bản thử, chờ duyệt): H1 + sapo theo nỗi lo khách (Ads TP.HCM); thêm 3 thẻ "Anh/chị đang lo điều gì?"; khối Vì sao đổi thành "Anh/chị kiểm tra được gì" + checklist; bỏ dòng "Đây là trang tư vấn…". Câu chữ mới cần anh Hoàng duyệt.
