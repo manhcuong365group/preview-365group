@@ -14,7 +14,7 @@
 
 | Nội dung /30 | SEO /30 | GEO /25 | UX /15 | Tổng | Kết luận |
 |---|---|---|---|---|---|
-| 28 | 28.5 | 24 | 15 | **95,50** | QUA 3 ngưỡng – NỘP |
+| 28 | 28.5 | 24.25 | 15 | **95,75** | QUA 3 ngưỡng – NỘP |
 
 ## Phạm vi đã duyệt
 
@@ -37,6 +37,8 @@
 | cam-subaru-04 | [Subaru Forester i-L 2020 lắp camera hành trình 70mai A510](https://auto365.vn/subaru-forester-i-l-2020-lap-camera-hanh-trinh-70mai-a510) | 2026-09-11 | Nguyễn Quang Đạo | 2026-12-10 |
 
 ## Chỉnh giao diện 11/12/2026
+
+- Sapo viết lại dạng định nghĩa ("Camera hành trình cho xe Subaru (dòng xe…) là thiết bị…"), nêu cụm camera an toàn của hãng; anh Đạo duyệt 11/12/2026. Chấm lại: GEO +0,25 (G-S1) → tổng **95,75**.
 
 - Ảnh hero đổi sang ảnh thi công trong thân bài ca (không dùng ảnh thumbnail có chữ).
 - H1 nhỏ lại (24–32px).

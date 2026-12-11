@@ -14,7 +14,7 @@
 
 | Nội dung /30 | SEO /30 | GEO /25 | UX /15 | Tổng | Kết luận |
 |---|---|---|---|---|---|
-| 27.5 | 28.5 | 24 | 15 | **95,00** | QUA 3 ngưỡng – NỘP |
+| 27.5 | 28.5 | 24.25 | 15 | **95,25** | QUA 3 ngưỡng – NỘP |
 
 ## Phạm vi đã duyệt
 
@@ -35,6 +35,8 @@
 | cam-mazda-03 | [Mazda CX-30 2024 Luxury lắp camera hành trình 70mai 4K A810 Lite](https://auto365.vn/mazda-cx-30-2024-luxury-lap-camera-hanh-trinh-70mai-4k-a810-lite) | 2026-09-03 | Nguyễn Quang Đạo | 2026-12-10 |
 
 ## Chỉnh giao diện 11/12/2026
+
+- Sapo viết lại dạng định nghĩa ("Camera hành trình cho xe Mazda (dòng xe…) là thiết bị…"), nêu cụm camera an toàn của hãng; anh Đạo duyệt 11/12/2026. Chấm lại: GEO +0,25 (G-S1) → tổng **95,25**.
 
 - Ảnh hero đổi sang ảnh thi công trong thân bài ca (không dùng ảnh thumbnail có chữ).
 - H1 nhỏ lại (24–32px).
