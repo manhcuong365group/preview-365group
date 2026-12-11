@@ -3,7 +3,7 @@
 | Trường | Giá trị |
 |---|---|
 | Trang | `auto365/camera-hanh-trinh-mazda/` — preview https://preview-365group.pages.dev/camera-hanh-trinh-mazda/ |
-| Bản trình duyệt | Bản 11/12/2026 — SHA-256 `c3d6162a7b457593b97173a8b65704409ea37da35a79017327328b314072d6df` |
+| Bản trình duyệt | Bản 11/12/2026 — SHA-256 `b91975108a4e64a0f61a12f7a5527b72840d0556d8a2111c0c8d56a208a70621` |
 | Kết quả | **ĐÃ DUYỆT 10/12/2026** |
 | Biên soạn | Team Content Auto365 |
 | Rà soát kỹ thuật nội dung | Nguyễn Quang Đạo — Giám đốc điều hành Auto365.vn – Trụ sở chính (`lastReviewed` 2026-12-11 — anh Đạo duyệt sapo + hero mới 11/12) |
