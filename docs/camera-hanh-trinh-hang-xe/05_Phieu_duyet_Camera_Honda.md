@@ -3,7 +3,7 @@
 | Trường | Giá trị |
 |---|---|
 | Trang | `auto365/camera-hanh-trinh-honda/` — preview https://preview-365group.pages.dev/camera-hanh-trinh-honda/ |
-| Bản trình duyệt | Bản 10/12/2026 — SHA-256 `f967b9c12e78b3056ea6a668936bb62ff7efa3afc7855f7edb17349bd0e277ca` |
+| Bản trình duyệt | Bản 10/12/2026 — SHA-256 `f89b17b28b283d4ff7db9cc34f0b04becef42af9719bdbe28959fb19d1943824` |
 | Kết quả | **ĐÃ DUYỆT 10/12/2026** |
 | Biên soạn | Team Content Auto365 |
 | Rà soát kỹ thuật nội dung | Nguyễn Quang Đạo — Giám đốc điều hành Auto365.vn – Trụ sở chính (`lastReviewed` 2026-12-10) |
@@ -39,7 +39,8 @@
 ## Chỉnh giao diện 11/12/2026
 
 - Ảnh hero đổi sang ảnh thi công trong thân bài ca (không dùng ảnh thumbnail có chữ).
-- H1 nhỏ lại (24–32px), sapo rút còn 2 câu: giá từ + số kênh, số xe đã lắp tại Trụ Sở Chính.
+- H1 nhỏ lại (24–32px).
+- Sapo 3 câu, không ghi giá sản phẩm (giá thay đổi theo thời điểm; giá xem ở thẻ ca, FAQ, bảng giá): cách chọn camera theo dòng xe, lưu ý riêng của hãng, số xe đã lắp tại Trụ Sở Chính. Meta description cũng bỏ giá.
 
 ## Nghiệm thu
 

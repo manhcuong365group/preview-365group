@@ -3,7 +3,7 @@
 | Trường | Giá trị |
 |---|---|
 | Trang | `auto365/camera-hanh-trinh-subaru/` — preview https://preview-365group.pages.dev/camera-hanh-trinh-subaru/ |
-| Bản trình duyệt | Bản 11/12/2026 — SHA-256 `8a70062e99b47be6e4fe6eafc4b22a45354144d24984e54c9a71793c84ff2991` |
+| Bản trình duyệt | Bản 11/12/2026 — SHA-256 `23e36fda59394f63a7cafc62a685a6814706812d92a09264dbdc1f89ae653d20` |
 | Kết quả | **ĐÃ DUYỆT 11/12/2026** (trang duyệt 10/12; 2 ca bổ sung xác nhận 11/12) |
 | Biên soạn | Team Content Auto365 |
 | Rà soát kỹ thuật nội dung | Nguyễn Quang Đạo — Giám đốc điều hành Auto365.vn – Trụ sở chính (`lastReviewed` 2026-12-11) |
@@ -39,7 +39,8 @@
 ## Chỉnh giao diện 11/12/2026
 
 - Ảnh hero đổi sang ảnh thi công trong thân bài ca (không dùng ảnh thumbnail có chữ).
-- H1 nhỏ lại (24–32px), sapo rút còn 2 câu: giá từ + số kênh, số xe đã lắp tại Trụ Sở Chính.
+- H1 nhỏ lại (24–32px).
+- Sapo 3 câu, không ghi giá sản phẩm (giá thay đổi theo thời điểm; giá xem ở thẻ ca, FAQ, bảng giá): cách chọn camera theo dòng xe, lưu ý riêng của hãng, số xe đã lắp tại Trụ Sở Chính. Meta description cũng bỏ giá.
 
 ## Nghiệm thu
 

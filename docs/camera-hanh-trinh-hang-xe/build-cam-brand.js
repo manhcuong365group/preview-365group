@@ -165,7 +165,7 @@ function build(slug) {
  const sents = BC.intro.match(/[^.]+\./g).map(x => x.trim());
  const FACT = sents.find(x => !/Auto365/.test(x)) || sents[0];
  const CM = [...new Set(C.map(c => M(c.k).n))].join(", ");
- const LEAD = `Camera hành trình cho xe ${B} tại Auto365 từ 1.690.000đ (70mai A210, camera trước), chọn loại 1, 2 hoặc 3 kênh theo dòng xe. ${NC ? `Kỹ thuật viên kiểm tra xe trước khi báo giá, lắp tại Trụ Sở Chính TP.HCM và hơn 90 chi nhánh.` : `Auto365 đã lắp ${C.length} xe ${B} (${CM}) tại Trụ Sở Chính TP.HCM.`}`;
+ const LEAD = `Chọn camera hành trình cho xe ${B} theo dòng xe, vị trí gắn và nhu cầu ghi hình khi đỗ. ${FACT.length > 130 ? FACT.split(/;\s*/)[0].replace(/\.?$/, ".") : FACT} ${NC ? `Kỹ thuật viên kiểm tra xe trước khi tư vấn mẫu, lắp tại Trụ Sở Chính TP.HCM và hơn 90 chi nhánh.` : `Auto365 đã lắp ${C.length} xe ${B} (${CM}) tại Trụ Sở Chính TP.HCM, mỗi ca có ảnh thi công và mẫu camera cụ thể.`}`;
  const URL = "https://auto365.vn/camera-hanh-trinh/" + slug;
  const ld = { "@context": "https://schema.org", "@graph": [
   { "@type": "WebPage", "name": "Lắp camera hành trình cho xe " + B, "url": URL, "description": LEAD, "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".vf-lead", "#faq summary"] }, "inLanguage": "vi", "datePublished": TODAY, "dateModified": (DMOD[slug] || [TODAY])[0], "lastReviewed": (slug === "subaru" ? "2026-12-11" : "2026-12-10"), "reviewedBy": { "@type": "Person", "@id": "https://auto365.vn/tac-gia/nguyen-quang-dao#person", "name": "Nguyễn Quang Đạo", "url": "https://auto365.vn/tac-gia/nguyen-quang-dao", "jobTitle": "Giám đốc điều hành Auto365.vn – Trụ sở chính" }, "publisher": { "@type": "Organization", "name": "Auto365", "url": "https://auto365.vn/" }, "primaryImageOfPage": HERO.img },
@@ -199,7 +199,7 @@ function build(slug) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Camera hành trình cho xe ${B} – Chọn mẫu theo dòng xe | Auto365</title>
-<meta name="description" content="Chọn camera hành trình theo dòng xe ${B}. Xem giá thiết bị từ 1.690.000đ (camera trước), ${NC ? "" : C.length + " ca lắp thực tế tại Auto365 và "}lưu ý nguồn điện, camera sau, Parking Mode trước khi đặt lịch.">
+<meta name="description" content="Chọn camera hành trình theo dòng xe ${B}. ${NC ? "Xem" : "Xem " + C.length + " ca lắp thực tế tại Auto365,"} mẫu camera phù hợp và lưu ý nguồn điện, camera sau, Parking Mode trước khi đặt lịch.">
 <meta name="robots" content="noindex,nofollow">
 <link rel="canonical" href="${URL}">
 <meta property="og:type" content="website">

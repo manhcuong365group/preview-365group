@@ -3,7 +3,7 @@
 | Trường | Giá trị |
 |---|---|
 | Trang | `auto365/camera-hanh-trinh-mazda/` — preview https://preview-365group.pages.dev/camera-hanh-trinh-mazda/ |
-| Bản trình duyệt | Bản 10/12/2026 — SHA-256 `3301a38d8c32a22b7be3b310c496c2212ce6a69cbb7f4080c7fbb9afaa6fa6e2` |
+| Bản trình duyệt | Bản 10/12/2026 — SHA-256 `2d35f7cdb553803c1f665bf614aa4300667e5d503c27fa955b80cb266a95b134` |
 | Kết quả | **ĐÃ DUYỆT 10/12/2026** |
 | Biên soạn | Team Content Auto365 |
 | Rà soát kỹ thuật nội dung | Nguyễn Quang Đạo — Giám đốc điều hành Auto365.vn – Trụ sở chính (`lastReviewed` 2026-12-10) |
@@ -37,7 +37,8 @@
 ## Chỉnh giao diện 11/12/2026
 
 - Ảnh hero đổi sang ảnh thi công trong thân bài ca (không dùng ảnh thumbnail có chữ).
-- H1 nhỏ lại (24–32px), sapo rút còn 2 câu: giá từ + số kênh, số xe đã lắp tại Trụ Sở Chính.
+- H1 nhỏ lại (24–32px).
+- Sapo 3 câu, không ghi giá sản phẩm (giá thay đổi theo thời điểm; giá xem ở thẻ ca, FAQ, bảng giá): cách chọn camera theo dòng xe, lưu ý riêng của hãng, số xe đã lắp tại Trụ Sở Chính. Meta description cũng bỏ giá.
 
 ## Nghiệm thu
 

@@ -3,7 +3,7 @@
 | Trường | Giá trị |
 |---|---|
 | Trang | `auto365/camera-hanh-trinh-hyundai/` — preview https://preview-365group.pages.dev/camera-hanh-trinh-hyundai/ |
-| Bản trình duyệt | Bản 10/12/2026 — SHA-256 `086bd217cc84bbd14b3f1fd1325b0213d81e2ac9461a702a1084639e16ec8509` |
+| Bản trình duyệt | Bản 10/12/2026 — SHA-256 `f48ffff5b4b953bac78948a290dd769eb412ea00fcd64ebc2d18e3fea2730f99` |
 | Kết quả | **ĐÃ DUYỆT 10/12/2026** |
 | Biên soạn | Team Content Auto365 |
 | Rà soát kỹ thuật nội dung | Nguyễn Quang Đạo — Giám đốc điều hành Auto365.vn – Trụ sở chính (`lastReviewed` 2026-12-10) |
@@ -37,7 +37,8 @@
 ## Chỉnh giao diện 11/12/2026
 
 - Ảnh hero đổi sang ảnh thi công trong thân bài ca (không dùng ảnh thumbnail có chữ).
-- H1 nhỏ lại (24–32px), sapo rút còn 2 câu: giá từ + số kênh, số xe đã lắp tại Trụ Sở Chính.
+- H1 nhỏ lại (24–32px).
+- Sapo 3 câu, không ghi giá sản phẩm (giá thay đổi theo thời điểm; giá xem ở thẻ ca, FAQ, bảng giá): cách chọn camera theo dòng xe, lưu ý riêng của hãng, số xe đã lắp tại Trụ Sở Chính. Meta description cũng bỏ giá.
 
 ## Nghiệm thu
 
