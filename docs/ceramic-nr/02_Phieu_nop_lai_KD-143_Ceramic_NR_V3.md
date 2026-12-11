@@ -2,8 +2,8 @@
 
 - **URL preview (giữ nguyên):** https://preview-365group.pages.dev/phim-cach-nhiet-o-to-3m-ceramic-hybrid/v3
 - **Trạng thái index:** `noindex,nofollow` (giữ nguyên)
-- **Commit:** `92807dab` · SHA-256 file v3.html: `852df4b39af7da747c055a16bef5a1ac081089541e60b05c1680b64d751839bf`
-- **Ngày sửa:** 10/12/2026 (dateModified 2026-12-10, "Cập nhật 10/12/2026")
+- **Commit:** `a0919287` · SHA-256 file v3.html: `54a9f263c8c47023528ed1adab2a3668934c8ffe7f776944f1b8d3b725d1994d`
+- **Ngày sửa:** 10–11/12/2026 (dateModified 2026-12-11, "Cập nhật 11/12/2026")
 - **Kiểm duyệt chuyên môn:** anh Đặng Minh Hoàng đã duyệt lại toàn bộ câu chữ sửa ngày 10/12/2026 (lastReviewed 2026-12-10)
 
 ## Đối chiếu từng yêu cầu KD-143
