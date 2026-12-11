@@ -1301,6 +1301,13 @@ main>section.section:nth-of-type(even){background:#f6f4f0}
 .hs-track{height:auto}
 .premium-hero .hero-media.hs .hs-slide img,.premium-hero .hero-media img{height:auto;flex:none;aspect-ratio:3/2}
 }
+
+.price-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:0 0 14px}
+.price-top .price-tabs{margin:0}
+.price-top #vehicle-choices{margin:0;padding:0;border:0;min-width:0}
+.price-top #vehicle-choices .choice-line{margin:0}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:760px){.price-top{flex-direction:column;align-items:stretch}}
 </style>
 </head>
 <body class="premium-edition" data-service="film">
@@ -1435,9 +1442,19 @@ main>section.section:nth-of-type(even){background:#f6f4f0}
           </div>
         </div>
 
-        <div class="price-tabs" role="tablist" aria-label="Cách dán">
+        <div class="price-top"><div class="price-tabs" role="tablist" aria-label="Cách dán">
           <button type="button" role="tab" id="tab-tron-goi" aria-controls="chon-gia-phim" aria-selected="true">Trọn gói cả xe</button>
           <button type="button" role="tab" id="tab-dan-le" aria-controls="dan-le" aria-selected="false">Dán lẻ từng kính</button>
+        </div>
+          <fieldset class="choice-group" id="vehicle-choices">
+              <legend class="sr-only">Nhóm xe</legend>
+              <div class="choice-line">
+                <label class="pill"><input type="radio" name="vehicle-group" value="minicar" checked><span>Minicar</span></label>
+                <label class="pill"><input type="radio" name="vehicle-group" value="sedan"><span>Sedan</span></label>
+                <label class="pill"><input type="radio" name="vehicle-group" value="suv"><span>SUV / MPV</span></label>
+                <label class="pill"><input type="radio" name="vehicle-group" value="unknown"><span>Chưa rõ</span></label>
+              </div>
+            </fieldset>
         </div>
         <div class="le-panel" id="dan-le" role="tabpanel" aria-labelledby="tab-dan-le" hidden>
           <div class="le-stage">
@@ -1481,15 +1498,7 @@ main>section.section:nth-of-type(even){background:#f6f4f0}
                 <label class="pill"><input type="radio" name="coverage" value="windshield"><span>Chỉ kính lái</span></label>
               </div>
             </fieldset>
-            <fieldset class="choice-group" id="vehicle-choices">
-              <legend>2. Nhóm xe của anh/chị</legend>
-              <div class="choice-line">
-                <label class="pill"><input type="radio" name="vehicle-group" value="minicar" checked><span>Minicar</span></label>
-                <label class="pill"><input type="radio" name="vehicle-group" value="sedan"><span>Sedan</span></label>
-                <label class="pill"><input type="radio" name="vehicle-group" value="suv"><span>SUV / MPV</span></label>
-                <label class="pill"><input type="radio" name="vehicle-group" value="unknown"><span>Chưa rõ</span></label>
-              </div>
-            </fieldset>
+            
           </div>
           <p class="price-status" id="price-status" role="status" tabindex="-1">Minicar · Trọn xe · Đã gồm phim 3M chính hãng, công dán và VAT</p>
           <div class="offer-grid" id="tint-offers"></div>
@@ -2995,7 +3004,7 @@ var panel=document.getElementById("dan-le"),cfg=document.getElementById("chon-gi
 function pick(g){var d=D[g];document.getElementById("le-title").textContent=d.t;document.getElementById("le-note").textContent=d.n;document.getElementById("le-cta").textContent=d.c;
  document.getElementById("le-list").innerHTML=d.o.map(function(o){return "<li><div><strong>"+o[0]+"</strong><span>"+o[1]+"</span></div><b>"+vnd(o[2])+"</b></li>"}).join("");
  panel.querySelectorAll("[data-g]").forEach(function(e){var on=e.getAttribute("data-g")===g;if(e.tagName==="BUTTON")e.setAttribute("aria-pressed",on);else e.classList.toggle("is-on",on)})}
-function tab(le){tA.setAttribute("aria-selected",!le);tB.setAttribute("aria-selected",le);panel.hidden=!le;cfg.hidden=le;
+function tab(le){tA.setAttribute("aria-selected",!le);document.getElementById("vehicle-choices").hidden=le;tB.setAttribute("aria-selected",le);panel.hidden=!le;cfg.hidden=le;
  if(!le){var r=document.querySelector('input[name="coverage"][value="full"]');if(r&&!r.checked){r.checked=true;r.dispatchEvent(new Event("change",{bubbles:true}))}}}
 tA.addEventListener("click",function(){tab(false)});tB.addEventListener("click",function(){tab(true)});
 panel.addEventListener("click",function(e){var el=e.target.closest("[data-g]");if(el)pick(el.getAttribute("data-g"))});
