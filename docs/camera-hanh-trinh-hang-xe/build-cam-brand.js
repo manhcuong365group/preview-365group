@@ -164,7 +164,7 @@ function build(slug) {
  FAQ.unshift(...BC.faq);
  const sents = BC.intro.match(/[^.]+\./g).map(x => x.trim());
  const FACT = sents.find(x => !/Auto365/.test(x)) || sents[0];
- const CM = [...new Set(C.map(c => M(c.k).n))].join(", ");
+ const CM = slug === "mazda" ? "Mazda3, CX-5, CX-8, CX-30" : [...new Set(C.map(c => M(c.k).n))].join(", ");
  const LEAD = `Chọn camera hành trình cho xe ${B} theo dòng xe, vị trí gắn và nhu cầu ghi hình khi đỗ. ${FACT.length > 130 ? FACT.split(/;\s*/)[0].replace(/\.?$/, ".") : FACT} ${NC ? `Kỹ thuật viên kiểm tra xe trước khi tư vấn mẫu, lắp tại Trụ Sở Chính TP.HCM và hơn 90 chi nhánh.` : `Auto365 đã lắp camera cho các dòng xe ${B} như ${CM} tại Trụ Sở Chính TP.HCM, mỗi ca có ảnh thi công và mẫu camera cụ thể.`}`;
  const URL = "https://auto365.vn/camera-hanh-trinh/" + slug;
  const ld = { "@context": "https://schema.org", "@graph": [
