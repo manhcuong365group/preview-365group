@@ -12,4 +12,4 @@ Source media (PNG artwork gốc, ảnh scenic chưa optimize) cho các landing p
 - Ảnh PSD/AI/PNG gốc > 5MB nên **không commit** (bloat repo). Team giữ trên Drive/Dropbox và pull về khi cần re-convert.
 - Ảnh JPG scenic < 500KB có thể commit nếu team muốn giữ pipeline reproducible từ git thuần.
 
-Hiện tại các folder trong `_src-media/` đang untracked — quyết định commit hay không tuỳ team.
+Hiện tại một số file trong `_src-media/` đã được commit (~157 file theo git ls-files ngày 11/12/2026); file lớn vẫn nên giữ ngoài git.
