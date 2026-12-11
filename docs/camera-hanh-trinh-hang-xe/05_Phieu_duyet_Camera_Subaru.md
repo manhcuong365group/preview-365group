@@ -6,7 +6,7 @@
 | Bản trình duyệt | Bản 11/12/2026 — SHA-256 `23e36fda59394f63a7cafc62a685a6814706812d92a09264dbdc1f89ae653d20` |
 | Kết quả | **ĐÃ DUYỆT 11/12/2026** (trang duyệt 10/12; 2 ca bổ sung xác nhận 11/12) |
 | Biên soạn | Team Content Auto365 |
-| Rà soát kỹ thuật nội dung | Nguyễn Quang Đạo — Giám đốc điều hành Auto365.vn – Trụ sở chính (`lastReviewed` 2026-12-11) |
+| Rà soát kỹ thuật nội dung | Nguyễn Quang Đạo — Giám đốc điều hành Auto365.vn – Trụ sở chính (`lastReviewed` 2026-12-11 — anh Đạo duyệt sapo + hero mới 11/12) |
 | Căn cứ ghi nhận | Chủ quản xác nhận 10/12/2026: anh Đạo đã duyệt trang và ký xác nhận ca; 11/12/2026 xác nhận thêm 2 ca bổ sung |
 | Phiếu tự kiểm | [03_Phieu_tu_kiem_Camera_hang_xe_V2.3.md](03_Phieu_tu_kiem_Camera_hang_xe_V2.3.md) |
 
