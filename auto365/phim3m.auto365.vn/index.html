@@ -3007,11 +3007,11 @@ var panel=document.getElementById("dan-le"),cfg=document.getElementById("chon-gi
 function pick(g){var d=D[g];document.getElementById("le-title").textContent=d.t;document.getElementById("le-note").textContent=d.n;document.getElementById("le-cta").textContent=d.c;
  document.getElementById("le-list").innerHTML=d.o.map(function(o){return "<li><div><strong>"+o[0]+"</strong><span>"+o[1]+"</span></div><b>"+vnd(o[2])+"</b></li>"}).join("");
  panel.querySelectorAll("[data-g]").forEach(function(e){var on=e.getAttribute("data-g")===g;if(e.tagName==="BUTTON")e.setAttribute("aria-pressed",on);else e.classList.toggle("is-on",on)})}
-function tab(le){tA.setAttribute("aria-selected",!le);document.getElementById("vehicle-choices").hidden=le;tB.setAttribute("aria-selected",le);panel.hidden=!le;cfg.hidden=le;
- if(!le){var r=document.querySelector('input[name="coverage"][value="full"]');if(r&&!r.checked){r.checked=true;r.dispatchEvent(new Event("change",{bubbles:true}))}}}
+function tab(le,keep){tA.setAttribute("aria-selected",!le);document.getElementById("vehicle-choices").hidden=le;tB.setAttribute("aria-selected",le);panel.hidden=!le;cfg.hidden=le;
+ if(!le&&!keep){var r=document.querySelector('input[name="coverage"][value="full"]');if(r&&!r.checked){r.checked=true;r.dispatchEvent(new Event("change",{bubbles:true}))}}}
 tA.addEventListener("click",function(){tab(false)});tB.addEventListener("click",function(){tab(true)});
 panel.addEventListener("click",function(e){var el=e.target.closest("[data-g]");if(el)pick(el.getAttribute("data-g"))});
-document.addEventListener("click",function(e){var b=e.target.closest('[data-film-need="windshield"]');if(b){setTimeout(function(){tab(true);pick("kinh-lai")},0)}else if(e.target.closest('[data-film-need="full"],[data-film-need="night"]')){setTimeout(function(){tab(false)},0)}});
+document.addEventListener("click",function(e){var b=e.target.closest('[data-film-need="windshield"]');if(b){setTimeout(function(){tab(true);pick("kinh-lai")},0)}else if(e.target.closest('[data-film-need="full"]')){setTimeout(function(){tab(false)},0)}else if(e.target.closest('[data-film-need="night"]')){setTimeout(function(){tab(false,true)},0)}});
 pick("kinh-lai");
 })();
 </script>
