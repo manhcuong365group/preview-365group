@@ -412,8 +412,17 @@ body{margin:0}
 .qg p,.qg li,.qg figcaption,.qg small,.qg span,.qg dd,.qg summary,.qg td,.qg .certnote{text-wrap:pretty}.qg h3,.qg .cert strong,.qg .step b,.qg .link-card b{text-wrap:balance}.qg h2{text-wrap:wrap}.qg .story-photo figcaption{padding-top:46px;background:linear-gradient(0deg,rgba(12,8,18,.9) 0,rgba(12,8,18,.82) 55%,rgba(12,8,18,.45) 82%,rgba(12,8,18,0) 100%)}.qg .certgrid{align-items:stretch}.qg .cert figcaption{flex:1}
 .casegrid{align-items:stretch!important}
 .qg .casegrid .case{display:flex!important;flex-direction:column}
-.qg .casegrid .case img{width:100%!important;height:auto!important;aspect-ratio:auto!important;object-fit:cover!important;background:none!important;display:block}
-.qg .casegrid .case>div{flex:1;align-content:start}
+.qg .casegrid .case img{width:100%!important;height:auto!important;aspect-ratio:4/3!important;object-fit:cover!important;object-position:50% 50%;background:none!important;display:block;flex:0 0 auto}
+.qg .casegrid .case img[src*="accent"],.qg .casegrid .case img[src*="rav4"]{object-position:50% 58%}
+.qg .casegrid .case>div{flex:1;align-content:start;align-items:baseline}
+.qg .casegrid .case strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.qg .casegrid .case small{white-space:nowrap}
+/* faq: thanh ngang, không khung */
+.qg .faq{gap:0!important;border-top:1px solid #e6e8ec}
+.qg .faq details{background:none!important;border:0!important;border-bottom:1px solid #e6e8ec!important;border-radius:0!important;box-shadow:none!important}
+.qg .faq summary{padding:14px 0!important}
+.qg .faq .ans{padding:0 0 10px!important}
+@media(min-width:701px){.qg .faq{column-gap:32px!important}}
 .qg .kg-grid figcaption{white-space:nowrap}
 .qg .kv-chips:not(.kv-svc) li{display:inline-flex;align-items:center;gap:6px;background:#fff;border-color:#e6e8ec;transition:background .18s,color .18s,border-color .18s}
 .qg .kv-chips:not(.kv-svc) li::before{content:"";flex:0 0 13px;width:13px;height:13px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237a5a94' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z'/%3E%3Ccircle cx='12' cy='10' r='3'/%3E%3C/svg%3E") center/contain no-repeat}
