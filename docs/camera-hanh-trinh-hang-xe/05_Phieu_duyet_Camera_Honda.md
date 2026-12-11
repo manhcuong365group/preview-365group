@@ -1,0 +1,48 @@
+# 05 — Phiếu duyệt: Camera hành trình Honda
+
+| Trường | Giá trị |
+|---|---|
+| Trang | `auto365/camera-hanh-trinh-honda/` — preview https://preview-365group.pages.dev/camera-hanh-trinh-honda/ |
+| Bản trình duyệt | Bản 10/12/2026 — SHA-256 `5e16de2652ee1ecd4f1f573d5a8826a1c632d2f4bd625ee035134b2138bcfbb9` |
+| Kết quả | **ĐÃ DUYỆT 10/12/2026** |
+| Biên soạn | Team Content Auto365 |
+| Rà soát kỹ thuật nội dung | Nguyễn Quang Đạo — Giám đốc điều hành Auto365.vn – Trụ sở chính (`lastReviewed` 2026-12-10) |
+| Căn cứ ghi nhận | Chủ quản xác nhận 10/12/2026: anh Đạo đã duyệt trang và ký xác nhận ca |
+| Phiếu tự kiểm | [03_Phieu_tu_kiem_Camera_hang_xe_V2.3.md](03_Phieu_tu_kiem_Camera_hang_xe_V2.3.md) |
+
+## Tự chấm V2.3
+
+| Nội dung /30 | SEO /30 | GEO /25 | UX /15 | Tổng | Kết luận |
+|---|---|---|---|---|---|
+| 28 | 28.5 | 24 | 15 | **95,50** | QUA 3 ngưỡng – NỘP |
+
+## Phạm vi đã duyệt
+
+| Mục | Kết quả |
+|---|---|
+| Khung trang theo trang camera VinFast; câu chữ riêng Honda, giọng trung tính | Duyệt |
+| Dòng xe lấy từ hub phim cách nhiệt Honda; bộ chọn dòng xe | Duyệt |
+| Ca xe thực tế từ bài đã đăng trên auto365.vn, ảnh thi công thật | Duyệt |
+| Giá trên thẻ ca theo cấu hình của ca (camera trước / bộ trước – sau), đã gồm VAT; công lắp, bộ kit, thẻ nhớ báo giá riêng; "từ 1.690.000đ" = 70mai A210 camera trước | Duyệt 10/12 (cùng bản vá KD-148..151) |
+| Schema: Offer tách giá camera trước và giá bộ, `valueAddedTaxIncluded` | Duyệt 10/12 |
+
+## Ca (5 ca)
+
+| Mã ca | Bài | Ngày đăng | Người xác nhận | Ngày xác nhận |
+|---|---|---|---|---|
+| cam-honda-01 | [Honda City 1.5 CVT 2017 lắp camera hành trình 70mai A500S](https://auto365.vn/honda-city-15-cvt-2017-lap-camera-hanh-trinh-70mai-a500s) | 2026-10-07 | Nguyễn Quang Đạo | 2026-12-10 |
+| cam-honda-02 | [Honda Civic 1.5 RS 2020 lắp camera hành trình 70mai A500S](https://auto365.vn/honda-civic-15-rs-2020-lap-camera-hanh-trinh-70mai-a500s) | 2026-10-06 | Nguyễn Quang Đạo | 2026-12-10 |
+| cam-honda-03 | [Honda City 1.5 TOP 2020 lắp camera hành trình 70mai A510](https://auto365.vn/honda-city-1-5-top-2020-lap-camera-hanh-trinh-70mai-a510) | 2026-09-17 | Nguyễn Quang Đạo | 2026-12-10 |
+| cam-honda-04 | [Honda Civic 2025 RS lắp Vietmap Speedmap M2 trước–sau](https://auto365.vn/honda-civic-lap-camera-hanh-trinh-vietmap-speedmap-m2) | 2026-09-14 | Nguyễn Quang Đạo | 2026-12-10 |
+| cam-honda-05 | [Honda City RS 2021 lắp camera hành trình 70mai T400 Set](https://auto365.vn/honda-city-rs-2021-lap-camera-hanh-trinh-70mai-t400-set) | 2026-09-05 | Nguyễn Quang Đạo | 2026-12-10 |
+
+## Nghiệm thu
+
+- Test máy thật PASS 10/12/2026 (chủ quản xác nhận).
+- Kiểm 375 px: không tràn ngang, giá trên thẻ ca đúng cấu hình.
+- Bản preview giữ `noindex`.
+
+## Ngoài phạm vi trang
+
+- Video lắp camera quay đúng hãng: chờ Media.
+- Route production, test form production: chờ IT.
