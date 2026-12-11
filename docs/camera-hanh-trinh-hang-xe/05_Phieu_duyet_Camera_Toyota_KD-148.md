@@ -4,7 +4,7 @@
 |---|---|
 | Trang | `auto365/camera-hanh-trinh-toyota/` — preview https://preview-365group.pages.dev/camera-hanh-trinh-toyota/ |
 | Phiếu reviewer | KD-148 — Nguyễn Ngọc Trân, SEO/GEO V2.3 (CHƯA ĐẠT, đã vá) |
-| Bản trình duyệt | Bản 10/12/2026 — SHA-256 `ace371d484a0938d56b535909a36a69a8b4452113072df2e71f4c306c8051bd1` |
+| Bản trình duyệt | Bản 10/12/2026 — SHA-256 `eabfab38a71c8eec7edf1cc82e42bb92297770c4124dd18c5ab5c4caa1d0ae08` |
 | Kết quả | **ĐÃ DUYỆT 10/12/2026** |
 | Biên soạn | Team Content Auto365 |
 | Rà soát kỹ thuật nội dung | Nguyễn Quang Đạo — Giám đốc điều hành Auto365.vn – Trụ sở chính (`lastReviewed` 2026-12-10) |

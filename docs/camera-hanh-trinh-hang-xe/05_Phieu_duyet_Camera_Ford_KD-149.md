@@ -4,7 +4,7 @@
 |---|---|
 | Trang | `auto365/camera-hanh-trinh-ford/` — preview https://preview-365group.pages.dev/camera-hanh-trinh-ford/ |
 | Phiếu reviewer | KD-149 — Nguyễn Ngọc Trân, SEO/GEO V2.3 (CHƯA ĐẠT, đã vá) |
-| Bản trình duyệt | Bản 10/12/2026 — SHA-256 `957d40e3fddf368e7e63dd53517de32f48960a7be13c17579944866d37960ece` |
+| Bản trình duyệt | Bản 10/12/2026 — SHA-256 `b311b70821cd9b94f248b4f56f749aba921422e6ee9d96731e86b255fc708ee2` |
 | Kết quả | **ĐÃ DUYỆT 10/12/2026** |
 | Biên soạn | Team Content Auto365 |
 | Rà soát kỹ thuật nội dung | Nguyễn Quang Đạo — Giám đốc điều hành Auto365.vn – Trụ sở chính (`lastReviewed` 2026-12-10) |

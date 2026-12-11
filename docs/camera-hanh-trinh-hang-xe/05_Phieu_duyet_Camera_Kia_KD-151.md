@@ -4,7 +4,7 @@
 |---|---|
 | Trang | `auto365/camera-hanh-trinh-kia/` — preview https://preview-365group.pages.dev/camera-hanh-trinh-kia/ |
 | Phiếu reviewer | KD-151 — Nguyễn Ngọc Trân, SEO/GEO V2.3 (CHƯA ĐẠT, đã vá) |
-| Bản trình duyệt | Bản 10/12/2026 — SHA-256 `681ef629cb6107becafcd03b7a770032355af08097efe06f0400df7fdbd72a2a` |
+| Bản trình duyệt | Bản 10/12/2026 — SHA-256 `8a6e6449c079c3cf6f0aa8ba64da09dc4f5af11c907e04359f747ae0754346de` |
 | Kết quả | **ĐÃ DUYỆT 10/12/2026** |
 | Biên soạn | Team Content Auto365 |
 | Rà soát kỹ thuật nội dung | Nguyễn Quang Đạo — Giám đốc điều hành Auto365.vn – Trụ sở chính (`lastReviewed` 2026-12-10) |
