@@ -188,3 +188,5 @@
 - 11/12/2026 (bản thử, chờ duyệt): H1 + sapo theo nỗi lo khách (Ads TP.HCM); thêm 3 thẻ "Anh/chị đang lo điều gì?"; khối Vì sao đổi thành "Anh/chị kiểm tra được gì" + checklist; bỏ dòng "Đây là trang tư vấn…". Câu chữ mới cần anh Đạo duyệt.
 
 - 11/12/2026: Tab "Cam trước + cam sau" thêm 3 bản trước + sau (70mai A210-1 2.100.000đ, A510 2.990.000đ, A800SE 3.590.000đ – giá đã ghi trên chính thẻ cam trước); mục xe thực tế bỏ hàng lọc "Mẫu", giữ Camera + Hãng xe.
+
+- 11/12/2026: Rút gọn chú thích 6 thẻ "kiểm tra được gì" (2 chứng nhận 70mai/Vietmap chỉ còn đơn vị cấp + hiệu lực, chi tiết xem ở ảnh phóng to).
