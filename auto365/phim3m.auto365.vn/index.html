@@ -1293,6 +1293,14 @@ main>section.section:nth-of-type(even){background:#f6f4f0}
 .hs-dots{position:absolute;left:0;right:0;bottom:78px;display:flex;justify-content:center;gap:6px}.hs-dots button{width:8px;height:8px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.5)}.hs-dots button[aria-current=true]{background:#fff;width:20px;border-radius:4px}
 @media(min-width:901px){.premium-hero .hero-media.hs .hs-slide img{aspect-ratio:auto}.hs-track{height:100%}}
 @media(max-width:900px){.hs-slide img{aspect-ratio:3/2}.hs-dots{bottom:70px}}
+
+/* Slide hero dẹp 3:2, không kéo cao theo cột trái */
+@media(min-width:901px){
+.premium-hero .hero-grid{align-content:start}
+.premium-hero .hero-media,.premium-hero .hero-media.hs{align-self:center;display:block}
+.hs-track{height:auto}
+.premium-hero .hero-media.hs .hs-slide img,.premium-hero .hero-media img{height:auto;flex:none;aspect-ratio:3/2}
+}
 </style>
 </head>
 <body class="premium-edition" data-service="film">
