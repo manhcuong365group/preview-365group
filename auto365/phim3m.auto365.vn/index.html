@@ -1389,30 +1389,6 @@ main>section.section#thu-phim{background:#191a1e}
 .of-ic svg{width:22px;height:22px;fill:none;stroke:#c8102e;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:760px){#uu-dai .offers-list{grid-template-columns:1fr 1fr;gap:8px}#uu-dai .offers-list li{flex-direction:column;align-items:flex-start;padding:12px;font-size:14px;gap:8px}#uu-dai .offers-cta .button{width:100%}}
 
-#danh-gia .visit-reviews{display:grid!important;grid-template-columns:320px 1fr;gap:16px;background:none!important;border:0!important;padding:0!important}
-#danh-gia .review-rating{background:#1a1b1d;color:#fff;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:8px}
-#danh-gia .review-rating h3{color:#fff;font-size:16px;margin:0;opacity:.85}
-#danh-gia .review-rating p{margin:0;color:#d8d3cb}
-#danh-gia .review-rating p strong{display:block;font-size:52px;line-height:1;color:#fff;font-weight:800}
-#danh-gia .review-rating p strong span{font-size:20px;color:#bdb6ab;font-weight:600}
-#danh-gia .review-rating p::before{content:'★★★★★';display:block;color:#f5b301;font-size:22px;letter-spacing:3px;margin-bottom:6px}
-#danh-gia .review-rating .text-action{color:#fff!important;background:#c8102e;border-radius:8px;padding:10px 14px;text-decoration:none!important;text-align:center;margin-top:6px;font-weight:700}
-#danh-gia .review-rating small{color:#9c958b}
-#danh-gia .review-quotes{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:stretch}#danh-gia .visit-reviews{align-items:stretch!important}
-#danh-gia .review-quotes blockquote{margin:0;background:#fff;border:1px solid #e6dfd4!important;border-left:0!important;border-radius:16px;padding:22px;font-size:18px;line-height:1.5;font-weight:600;color:#1a1b1d;display:flex;flex-direction:column;box-shadow:0 4px 16px rgba(0,0,0,.05)}
-#danh-gia .review-quotes blockquote::before{content:'★★★★★';color:#f5b301;font-size:16px;letter-spacing:2px;margin-bottom:10px}
-#danh-gia .review-quotes cite{margin-top:auto;padding-top:14px;font-style:normal;font-size:14px;font-weight:500;color:#6b665e}
-#danh-gia .press-strip{margin-top:36px;border:0!important;padding:0!important;background:none!important}
-#danh-gia .press-links{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-#danh-gia .press-link{background:#fff;border:1px solid #e6dfd4;border-top:4px solid #c8102e;border-radius:12px;padding:18px 20px 44px;position:relative;text-decoration:none;color:#1a1b1d;transition:.2s;display:flex;flex-direction:column;gap:10px}
-#danh-gia .press-link:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,0,0,.08)}
-#danh-gia .press-link::after{content:'Đọc bài →';position:absolute;left:20px;bottom:16px;color:#c8102e;font-weight:700;font-size:14px}
-#danh-gia .press-byline{display:flex;justify-content:space-between;align-items:baseline}
-#danh-gia .press-byline strong{font-size:20px;font-weight:800;color:#c8102e}
-#danh-gia .press-byline time{font-size:13px;color:#8a8378}
-#danh-gia .press-title{font-size:16px;font-weight:600;line-height:1.45}
-@media(max-width:900px){#danh-gia .visit-reviews{grid-template-columns:1fr}#danh-gia .press-links{grid-template-columns:1fr}}
-@media(max-width:600px){#danh-gia .review-quotes{grid-template-columns:1fr}#danh-gia .review-rating p strong{font-size:42px}}
 
 .why-more>summary{display:none!important}
 
@@ -1420,10 +1396,37 @@ main>section.section#thu-phim{background:#191a1e}
 
 .hero-call{background:transparent!important;color:#fff!important;border:1.5px solid rgba(255,255,255,.55)!important}.hero-call:hover{border-color:#fff!important;background:rgba(255,255,255,.08)!important}
 
-.premium-proof .proof-items{grid-template-columns:repeat(4,1fr)}.proof-cert-pt{text-decoration:none;color:inherit}.proof-cert-pt u{color:#e8c9a0;font-weight:700}.proof-cert-pt:hover strong{color:#e8c9a0}
-@media(max-width:900px) and (min-width:761px){.premium-proof .proof-items{grid-template-columns:repeat(2,1fr)}}
+.proof-cert-pt{text-decoration:none;color:inherit}.proof-cert-pt u{color:#e8c9a0;font-weight:700}.proof-cert-pt:hover strong{color:#e8c9a0}
+
 
 @media(min-width:901px){#chon-gia-phim,#dan-le{min-height:566px;box-sizing:border-box}#chon-gia-phim{display:flex;flex-direction:column;justify-content:center}.lc-left .vf-dia{margin:auto 0 0!important}.lc-left .lc-tip{margin:12px 0 auto}}
+
+#danh-gia .visit-reviews{display:grid!important;grid-template-columns:260px 1fr;gap:20px;align-items:stretch!important;background:#fbf8f3!important;border:1px solid #ece4d8!important;border-radius:18px!important;padding:24px!important}
+#danh-gia .review-rating{display:flex;flex-direction:column;justify-content:center;gap:6px;padding-right:20px;border-right:1px solid #ece4d8}
+#danh-gia .review-rating h3{font-size:15px;margin:0;color:#4a463f;font-weight:600}
+#danh-gia .review-rating p{margin:0;color:#6b665e;font-size:14px}
+#danh-gia .review-rating p strong{display:block;font-size:46px;line-height:1.05;color:#1a1b1d;font-weight:800}
+#danh-gia .review-rating p strong span{font-size:18px;color:#9c958b;font-weight:600}
+#danh-gia .review-rating p::before{content:'★★★★★';display:block;color:#f5b301;font-size:20px;letter-spacing:2px}
+#danh-gia .review-rating .text-action{margin-top:8px;font-weight:700}
+#danh-gia .review-rating small{color:#9c958b;font-size:12px}
+#danh-gia .review-quotes{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#danh-gia .review-quotes blockquote{margin:0;background:#fff;border:0!important;border-radius:14px;padding:20px;font-size:17px;line-height:1.5;color:#1a1b1d;display:flex;flex-direction:column;gap:10px;box-shadow:0 2px 10px rgba(60,40,20,.06)}
+.rv-stars{color:#f5b301;font-size:15px;letter-spacing:2px}
+#danh-gia .review-quotes cite{margin-top:auto;display:flex;align-items:center;gap:10px;font-style:normal}
+#danh-gia cite b{display:block;font-size:14px}#danh-gia cite small{font-size:12px;color:#8a8378}
+.rv-av{width:36px;height:36px;border-radius:50%;background:#fdecee;color:#c8102e;font-weight:800;display:grid;place-items:center;flex:none}
+#danh-gia .press-strip{margin-top:32px;border:0!important;padding:0!important;background:none!important}
+#danh-gia .press-links{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+#danh-gia .press-link{background:#fff;border:1px solid #ece4d8;border-radius:14px;padding:18px 20px;text-decoration:none;color:#1a1b1d;display:flex;flex-direction:column;gap:8px;transition:.2s}
+#danh-gia .press-link:hover{border-color:#d9c9b4;box-shadow:0 8px 20px rgba(60,40,20,.08)}
+#danh-gia .press-byline{display:flex;justify-content:space-between;align-items:center;gap:8px}
+#danh-gia .press-byline strong{font-size:13px;font-weight:700;color:#4a463f;background:#f3eee6;border-radius:999px;padding:4px 10px}
+#danh-gia .press-byline time{font-size:12px;color:#9c958b}
+#danh-gia .press-title{font-size:16px;font-weight:600;line-height:1.45}
+#danh-gia .press-link:hover .press-title{color:#c8102e}
+@media(max-width:900px){#danh-gia .visit-reviews{grid-template-columns:1fr}#danh-gia .review-rating{border-right:0;padding:0 0 16px;border-bottom:1px solid #ece4d8}#danh-gia .press-links{grid-template-columns:1fr}}
+@media(max-width:600px){#danh-gia .review-quotes{grid-template-columns:1fr}#danh-gia .visit-reviews{padding:16px!important}}
 </style>
 </head>
 <body class="premium-edition" data-service="film">
@@ -1497,7 +1500,6 @@ main>section.section#thu-phim{background:#191a1e}
         <div class="proof-point"><strong>Thử phim trên kính xe</strong><span>So độ sáng và đo trên kính trước khi chọn.</span></div>
         <div class="proof-point"><strong>Giá trọn xe gồm VAT</strong><span>Xác nhận phạm vi kính và xử lý phim cũ theo xe.</span></div>
         <div class="proof-point"><strong>Bảo hành điện tử 3M chính hãng</strong><span>Đối chiếu mã từng kính và tra cứu trên trang 3M Việt Nam.</span></div>
-        <a class="proof-point proof-cert-pt" href="https://auto365.vn/uploads/images/landing/phim-3m-tphcm/cert-3m-pro-shop.webp" target="_blank" rel="noopener"><strong>Chứng nhận 3M Pro Shop</strong><span>3M Việt Nam cấp, hiệu lực 06/2026–06/2029. <u>Xem chứng nhận</u></span></a>
       </div>
     </div>
 
@@ -1654,8 +1656,8 @@ main>section.section#thu-phim{background:#191a1e}
             <small>Theo trang Auto365 công bố · đối chiếu 11/12/2026</small>
           </div>
           <div class="review-quotes">
-            <blockquote>“Kiểm tra đối chiếu thông số rõ ràng sau khi dán.”<cite>Nguyen Dong Van · Google</cite></blockquote>
-            <blockquote>“Đầy đủ đồ chơi, chuyên nghiệp, lịch sự.”<cite>Hân Gia · Google</cite></blockquote>
+            <blockquote><span class="rv-stars" aria-label="5 sao">★★★★★</span>“Kiểm tra đối chiếu thông số rõ ràng sau khi dán.”<cite><span class="rv-av" aria-hidden="true">N</span><span><b>Nguyen Dong Van</b><small>Đánh giá trên Google</small></span></cite></blockquote>
+            <blockquote><span class="rv-stars" aria-label="5 sao">★★★★★</span>“Đầy đủ đồ chơi, chuyên nghiệp, lịch sự.”<cite><span class="rv-av" aria-hidden="true">H</span><span><b>Hân Gia</b><small>Đánh giá trên Google</small></span></cite></blockquote>
           </div>
         </div>
         <aside class="press-strip" id="bao-chi-3m" aria-labelledby="press-title">
