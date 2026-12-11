@@ -3,7 +3,7 @@
 | Trường | Giá trị |
 |---|---|
 | Trang | `auto365/camera-hanh-trinh-hyundai/` — preview https://preview-365group.pages.dev/camera-hanh-trinh-hyundai/ |
-| Bản trình duyệt | Bản 10/12/2026 — SHA-256 `fd885064bf69ea6318f85ae7aa1c88d901a0caee3d5a2131abb29f36db8db749` |
+| Bản trình duyệt | Bản 10/12/2026 — SHA-256 `f22437ae945daa85197789d61175170f2537a6048d860e09fb51c01c5cfe9c54` |
 | Kết quả | **ĐÃ DUYỆT 10/12/2026** |
 | Biên soạn | Team Content Auto365 |
 | Rà soát kỹ thuật nội dung | Nguyễn Quang Đạo — Giám đốc điều hành Auto365.vn – Trụ sở chính (`lastReviewed` 2026-12-10) |
@@ -33,6 +33,11 @@
 | cam-hyundai-01 | [Hyundai Elantra AT 2024 lắp camera hành trình Vietmap TS-2K Lite](https://auto365.vn/hyundai-elantra-at-2024-lap-camera-hanh-trinh-vietmap-ts-2k-lite) | 2026-11-13 | Nguyễn Quang Đạo | 2026-12-10 |
 | cam-hyundai-02 | [Hyundai Kona 2021 lắp Vietmap S720 trước–sau](https://auto365.vn/hyundai-kona-2021-lap-camera-hanh-trinh-vietmap-s720) | 2026-09-25 | Nguyễn Quang Đạo | 2026-12-10 |
 | cam-hyundai-03 | [Hyundai Custin 2024 lắp camera hành trình 70mai A510](https://auto365.vn/hyundai-custin-2024-lap-camera-hanh-trinh-70mai-a510) | 2026-09-14 | Nguyễn Quang Đạo | 2026-12-10 |
+
+## Chỉnh giao diện 11/12/2026
+
+- Ảnh hero đổi sang ảnh thi công trong thân bài ca (không dùng ảnh thumbnail có chữ).
+- H1 nhỏ lại (24–32px), sapo rút còn 2 câu: giá từ + số kênh, số xe đã lắp tại Trụ Sở Chính.
 
 ## Nghiệm thu
 

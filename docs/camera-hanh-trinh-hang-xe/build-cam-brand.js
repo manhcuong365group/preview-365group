@@ -8,7 +8,7 @@ const extraCss = VFGEN.match(/const extraCss = `([\s\S]*?)`;/)[1];
 const BCOPY = require("./brand-copy.js");
 const CIMG = JSON.parse(fs.readFileSync(path.join(__dirname, "case-images.json"), "utf8"));
 const ALL = JSON.parse(fs.readFileSync(path.join(__dirname, "cases.json"), "utf8"));
-const TODAY = "2026-12-10", TODAY_VN = "10/12/2026";
+const TODAY = "2026-12-11", TODAY_VN = "11/12/2026";
 const DMOD = { subaru: ["2026-12-11", "11/12/2026"] };
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;");
 const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]/g, "");
@@ -101,7 +101,7 @@ function build(slug) {
  });
  const myCams = new Set(C.map(c => c.cam[0]));
  const OTHER = C.length && C.length < 3 ? ALL.filter(c => !norm(c.s).startsWith(prefix) && !norm(c.h1).startsWith(prefix) && !/^vinfast/.test(c.s)).map(c => ({ ...c, t: c.h1.replace(/s*|s*Auto365$/, "").replace(/s*tại Auto365$/, ""), cm: c.cam ? P.find(p => p[0] === c.cam) : camOf(c.h1) })).filter(c => c.cm).sort((x, y) => (myCams.has(y.cm[0]) - myCams.has(x.cm[0])) || y.date.localeCompare(x.date)).slice(0, 4) : [];
- const NC = !C.length; const HERO = C[0] || { img: "https://auto365.vn/uploads/images/pages/ky-thuat-viebn-tien-hanh-lap-dat-camera-hanh-trinh-1791349247.webp", t: "Kỹ thuật viên Auto365 lắp camera hành trình", s: "camera-hanh-trinh" };
+ const NC = !C.length; let HERO = C[0] || { img: "https://auto365.vn/uploads/images/pages/ky-thuat-viebn-tien-hanh-lap-dat-camera-hanh-trinh-1791349247.webp", t: "Kỹ thuật viên Auto365 lắp camera hành trình", s: "camera-hanh-trinh" };
  const caseKeys = [...new Set(C.map(c => c.k))];
  if (slug === "kia") { const cv = MODELS.find(m => m.k === "Carnival"); if (cv) cv.n = "Carnival/Sedona"; }
  const M = k => MODELS.find(m => m.k === k);
@@ -116,6 +116,7 @@ function build(slug) {
  const nGr = types.length;
  const SLOT = [/camera (trước|chính)|gần gương|sau gương|gương chiếu hậu/i, /dây|kỹ thuật viên|thi công|trụ A|nẹp|trần/i, /nguồn|cầu chì|kit|hộp|bộ sản phẩm|set/i, /camera sau|kính (hậu|lưng|sau)|cửa hậu/i, /ứng dụng|điện thoại|app|giao diện/i];
  const POOL = C.flatMap(c => (CIMG[c.s] || []).map(x => ({ ...x, alt: x.alt.replace(/^Hình \d+[.:]\s*/, "").trim(), c })));
+ { const bad = x => /minh họa|mô phỏng|hộp|thân máy|thumbnail|infographic|sơ đồ/i.test(x.alt) || /-tn|thumb|hop-san-pham|than-may|hop-camera/i.test(x.src); const ok = x => !bad(x) && !/hiển thị|màn hình|giao diện/i.test(x.alt + x.src) && !/hien-thi|man-hinh/.test(x.src); let pk = null; for (const pass of [1, 2]) { for (const c of C) { const x = (CIMG[c.s] || []).find(x => x.src !== c.img && ok(x) && (pass === 2 || x.alt.includes(B))); if (x) { pk = { ...c, img: x.src, t: x.alt.replace(/^Hình \d+[.:]\s*/, "").replace(/\s*tại Auto365.*$|\.\s*$/, "").trim() || c.t }; break; } } if (pk) break; } if (pk) HERO = pk; }
  const RIMG = JSON.parse(fs.readFileSync(path.join(__dirname, "rel-images.json"), "utf8"));
  for (const [u] of (REL[slug] || [])) for (const x of (RIMG[u] || [])) if (/thi công thật|trong ca|ca [A-Z0-9]|ca CX-5|ca Mazda|Ảnh tham khảo: (A510|camera sau|thao tác)/i.test(x.alt) && !/mockup|mô phỏng|minh họa|infographic|sơ đồ|nguồn hãng|checklist|giá/i.test(x.alt)) POOL.push({ c: { s: u, t: B }, src: x.src, alt: x.alt.replace(/^Ảnh (thi công thật Auto365|tham khảo): /,"").replace(/. (Bài|Ảnh|Không|Hotline|vị trí xe|quan sát)[^]*$/,"").trim() });
  const used = new Set(), usedCase = {};
@@ -164,10 +165,7 @@ function build(slug) {
  const sents = BC.intro.match(/[^.]+\./g).map(x => x.trim());
  const FACT = sents.find(x => !/Auto365/.test(x)) || sents[0];
  const CM = [...new Set(C.map(c => M(c.k).n))].join(", ");
- const LEAD = `Camera hành trình cho xe ${B} tại Auto365 có giá thiết bị từ 1.690.000đ (70mai A210, camera trước), gồm loại 1 kênh, 2 kênh trước – sau hoặc 3 kênh có cabin, chọn theo dòng xe và nhu cầu ghi hình khi đỗ. ${FACT} ${NC
-  ? `Kỹ thuật viên kiểm tra vị trí gương, cụm cảm biến và nguồn điện trên xe trước khi báo giá lắp tại Trụ Sở Chính TP.HCM và hơn 90 chi nhánh Auto365.`
-  : `Auto365 đã lắp ${C.length} xe ${B} (${CM}) với ${cams.length > 1 ? "các mẫu" : "mẫu"} ${cams.map(p => p[0]).slice(0, 3).join(", ")}; xe được thi công tại Trụ Sở Chính TP.HCM, công lắp báo sau khi kiểm tra xe.`}`;
- const URL = "https://auto365.vn/camera-hanh-trinh/" + slug;
+ const LEAD = `Camera hành trình cho xe ${B} tại Auto365 từ 1.690.000đ (70mai A210, camera trước), chọn loại 1, 2 hoặc 3 kênh theo dòng xe. ${NC ? `Kỹ thuật viên kiểm tra xe trước khi báo giá, lắp tại Trụ Sở Chính TP.HCM và hơn 90 chi nhánh.` : `Auto365 đã lắp ${C.length} xe ${B} (${CM}) tại Trụ Sở Chính TP.HCM.`}`;
  const ld = { "@context": "https://schema.org", "@graph": [
   { "@type": "WebPage", "name": "Lắp camera hành trình cho xe " + B, "url": URL, "description": LEAD, "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".vf-lead", "#faq summary"] }, "inLanguage": "vi", "datePublished": TODAY, "dateModified": (DMOD[slug] || [TODAY])[0], "lastReviewed": (slug === "subaru" ? "2026-12-11" : "2026-12-10"), "reviewedBy": { "@type": "Person", "@id": "https://auto365.vn/tac-gia/nguyen-quang-dao#person", "name": "Nguyễn Quang Đạo", "url": "https://auto365.vn/tac-gia/nguyen-quang-dao", "jobTitle": "Giám đốc điều hành Auto365.vn – Trụ sở chính" }, "publisher": { "@type": "Organization", "name": "Auto365", "url": "https://auto365.vn/" }, "primaryImageOfPage": HERO.img },
   { "@type": "BreadcrumbList", "itemListElement": [{ "@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://auto365.vn/" }, { "@type": "ListItem", "position": 2, "name": "Camera hành trình ô tô", "item": "https://auto365.vn/camera-hanh-trinh" }, { "@type": "ListItem", "position": 3, "name": B, "item": URL }] },
@@ -267,7 +265,7 @@ ${extraCss}
 
 <section class="vf-sec" id="rieng-hang"><div class="vf-wrap">
  <h2 class="vf-h2">Lưu ý riêng khi lắp camera trên xe <em>${B}</em></h2>
- <style>#rieng-hang .vf-w3{grid-template-columns:repeat(3,minmax(0,1fr))}#rieng-hang .vf-w3>div{display:flex!important;flex-direction:column;gap:6px;border-top:3px solid var(--red,#d71920)}@media(max-width:900px){#rieng-hang .vf-w3>div{flex:0 0 80%}}</style><div class="vf-w3">${BC.notes.map(([h, p]) => `<div><b>${h}</b><p>${p}</p></div>`).join("")}</div>
+ <style>h1{font-size:clamp(24px,2.6vw,32px)!important;line-height:1.2!important}#rieng-hang .vf-w3{grid-template-columns:repeat(3,minmax(0,1fr))}#rieng-hang .vf-w3>div{display:flex!important;flex-direction:column;gap:6px;border-top:3px solid var(--red,#d71920)}@media(max-width:900px){#rieng-hang .vf-w3>div{flex:0 0 80%}}</style><div class="vf-w3">${BC.notes.map(([h, p]) => `<div><b>${h}</b><p>${p}</p></div>`).join("")}</div>
 </div></section>
 
 <section class="vf-sec vf-sec--g" id="xe-thuc-te"${NC ? " hidden" : ""}><div class="vf-wrap">

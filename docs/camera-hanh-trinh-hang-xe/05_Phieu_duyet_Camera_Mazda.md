@@ -3,7 +3,7 @@
 | Trường | Giá trị |
 |---|---|
 | Trang | `auto365/camera-hanh-trinh-mazda/` — preview https://preview-365group.pages.dev/camera-hanh-trinh-mazda/ |
-| Bản trình duyệt | Bản 10/12/2026 — SHA-256 `9f66592bbe7c03a3fba142a0fd7684a745124f7ea523aab52e3efa69ee78a08a` |
+| Bản trình duyệt | Bản 10/12/2026 — SHA-256 `50f53fa1272fe9c583cf01e3213206a83249e7a80f64253865a7d68eb43b8c3e` |
 | Kết quả | **ĐÃ DUYỆT 10/12/2026** |
 | Biên soạn | Team Content Auto365 |
 | Rà soát kỹ thuật nội dung | Nguyễn Quang Đạo — Giám đốc điều hành Auto365.vn – Trụ sở chính (`lastReviewed` 2026-12-10) |
@@ -33,6 +33,11 @@
 | cam-mazda-01 | [Mazda 3 Sedan 1.5L 2017 lắp camera hành trình 70mai A500S](https://auto365.vn/mazda-3-sedan-15l-2017-lap-camera-hanh-trinh-70mai-a500s) | 2026-10-07 | Nguyễn Quang Đạo | 2026-12-10 |
 | cam-mazda-02 | [Mazda CX-8 2022 Luxury lắp 70mai A800SE 2 kênh](https://auto365.vn/mazda-cx-8-2022-luxury-lap-camera-hanh-trinh-70mai-a800se) | 2026-09-10 | Nguyễn Quang Đạo | 2026-12-10 |
 | cam-mazda-03 | [Mazda CX-30 2024 Luxury lắp camera hành trình 70mai 4K A810 Lite](https://auto365.vn/mazda-cx-30-2024-luxury-lap-camera-hanh-trinh-70mai-4k-a810-lite) | 2026-09-03 | Nguyễn Quang Đạo | 2026-12-10 |
+
+## Chỉnh giao diện 11/12/2026
+
+- Ảnh hero đổi sang ảnh thi công trong thân bài ca (không dùng ảnh thumbnail có chữ).
+- H1 nhỏ lại (24–32px), sapo rút còn 2 câu: giá từ + số kênh, số xe đã lắp tại Trụ Sở Chính.
 
 ## Nghiệm thu
 

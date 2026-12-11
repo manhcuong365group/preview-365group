@@ -3,7 +3,7 @@
 | Trường | Giá trị |
 |---|---|
 | Trang | `auto365/camera-hanh-trinh-subaru/` — preview https://preview-365group.pages.dev/camera-hanh-trinh-subaru/ |
-| Bản trình duyệt | Bản 11/12/2026 — SHA-256 `b768e14c3105dcc1960c8f46c834c587763b6d5326016030e245cedb256c3532` |
+| Bản trình duyệt | Bản 11/12/2026 — SHA-256 `5d200c9882f94c27398ee74c36bacfba3b7533c078ebb4e4d63c51316530174d` |
 | Kết quả | **ĐÃ DUYỆT 11/12/2026** (trang duyệt 10/12; 2 ca bổ sung xác nhận 11/12) |
 | Biên soạn | Team Content Auto365 |
 | Rà soát kỹ thuật nội dung | Nguyễn Quang Đạo — Giám đốc điều hành Auto365.vn – Trụ sở chính (`lastReviewed` 2026-12-11) |
@@ -35,6 +35,11 @@
 | cam-subaru-02 | [Subaru Forester 2.0 i-S EyeSight 2020 lắp 70mai A500S](https://auto365.vn/subaru-forester-20-i-s-eyesight-2020-lap-70mai-a500s) | 2026-10-08 | Nguyễn Quang Đạo | 2026-12-11 |
 | cam-subaru-03 | [Subaru Outback 2017 2.5i-S lắp camera hành trình Vietmap S720 hai kênh trước–sau tại Auto365](https://auto365.vn/subaru-outback-2017-2-5i-s-lap-vietmap-s720) | 2026-09-23 | Nguyễn Quang Đạo | 2026-12-11 |
 | cam-subaru-04 | [Subaru Forester i-L 2020 lắp camera hành trình 70mai A510](https://auto365.vn/subaru-forester-i-l-2020-lap-camera-hanh-trinh-70mai-a510) | 2026-09-11 | Nguyễn Quang Đạo | 2026-12-10 |
+
+## Chỉnh giao diện 11/12/2026
+
+- Ảnh hero đổi sang ảnh thi công trong thân bài ca (không dùng ảnh thumbnail có chữ).
+- H1 nhỏ lại (24–32px), sapo rút còn 2 câu: giá từ + số kênh, số xe đã lắp tại Trụ Sở Chính.
 
 ## Nghiệm thu
 

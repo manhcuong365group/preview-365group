@@ -3,7 +3,7 @@
 | Trường | Giá trị |
 |---|---|
 | Trang | `auto365/camera-hanh-trinh-honda/` — preview https://preview-365group.pages.dev/camera-hanh-trinh-honda/ |
-| Bản trình duyệt | Bản 10/12/2026 — SHA-256 `5e16de2652ee1ecd4f1f573d5a8826a1c632d2f4bd625ee035134b2138bcfbb9` |
+| Bản trình duyệt | Bản 10/12/2026 — SHA-256 `ce21fc3e20d5d51a77c8d16fb53fddb80a1cf398467c198d6f363c0883a740a5` |
 | Kết quả | **ĐÃ DUYỆT 10/12/2026** |
 | Biên soạn | Team Content Auto365 |
 | Rà soát kỹ thuật nội dung | Nguyễn Quang Đạo — Giám đốc điều hành Auto365.vn – Trụ sở chính (`lastReviewed` 2026-12-10) |
@@ -35,6 +35,11 @@
 | cam-honda-03 | [Honda City 1.5 TOP 2020 lắp camera hành trình 70mai A510](https://auto365.vn/honda-city-1-5-top-2020-lap-camera-hanh-trinh-70mai-a510) | 2026-09-17 | Nguyễn Quang Đạo | 2026-12-10 |
 | cam-honda-04 | [Honda Civic 2025 RS lắp Vietmap Speedmap M2 trước–sau](https://auto365.vn/honda-civic-lap-camera-hanh-trinh-vietmap-speedmap-m2) | 2026-09-14 | Nguyễn Quang Đạo | 2026-12-10 |
 | cam-honda-05 | [Honda City RS 2021 lắp camera hành trình 70mai T400 Set](https://auto365.vn/honda-city-rs-2021-lap-camera-hanh-trinh-70mai-t400-set) | 2026-09-05 | Nguyễn Quang Đạo | 2026-12-10 |
+
+## Chỉnh giao diện 11/12/2026
+
+- Ảnh hero đổi sang ảnh thi công trong thân bài ca (không dùng ảnh thumbnail có chữ).
+- H1 nhỏ lại (24–32px), sapo rút còn 2 câu: giá từ + số kênh, số xe đã lắp tại Trụ Sở Chính.
 
 ## Nghiệm thu
 
