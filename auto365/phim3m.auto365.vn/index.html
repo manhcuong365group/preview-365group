@@ -1376,6 +1376,11 @@ main>section.section#thu-phim{background:#191a1e}
 .vf-lc-go{border:0;background:#c8102e;color:#fff;border-radius:8px;padding:11px 16px;font:inherit;font-weight:700;cursor:pointer;white-space:nowrap}
 @media(max-width:900px){.lc-panel{grid-template-columns:1fr}}
 @media(max-width:600px){.vf-lc-cols{display:none}.vf-lr{grid-template-columns:1fr auto;row-gap:6px}.vf-lr-c{grid-column:1/-1;margin-left:28px}.vf-lr-p{grid-row:1;grid-column:2}.vf-lc-lines button{padding:6px 7px;font-size:12px}.vf-pin{padding:2px 5px}.vf-pin b{font-size:11px}.vf-lc-ft{flex-wrap:wrap}.vf-lc-go{width:100%}}
+
+.lc-gl{fill:rgba(26,27,29,0);transition:fill .2s}.lc-gl.on{fill:rgba(200,16,46,.6)}
+.lc-panel{align-items:stretch!important}.lc-left{display:flex;flex-direction:column;background:#fff;border:1px solid #e3dbcf;border-radius:12px;padding:14px 16px}.lc-left .vf-dia{margin:auto 0;margin-top:auto}.lc-left .lc-h{margin-bottom:0}.vf-lc{display:flex;flex-direction:column}.vf-lc-rows{flex:1}
+
+.expert-advice{display:none!important}
 </style>
 </head>
 <body class="premium-edition" data-service="film">
@@ -1483,14 +1488,14 @@ main>section.section#thu-phim{background:#191a1e}
 
         <div class="pricing-advisor" id="goi-theo-nhu-cau">
           <div class="need-choices" role="group" aria-label="Bắt đầu theo nhu cầu">
-            <button class="need-choice" type="button" data-film-need="windshield" aria-pressed="false">
-              <strong>Chỉ nóng rát kính lái</strong><span>Xem bảng giá dán riêng kính lái 3M</span>
+            <button class="need-choice" type="button" data-pk-need="tiet-kiem" aria-pressed="true">
+              <strong>Tiết kiệm, dán đủ cả xe</strong><span>Ceramic NR · Ceramic IR · Crystalline Hybrid</span>
             </button>
-            <button class="need-choice" type="button" data-film-need="full" aria-pressed="true">
-              <strong>Nắng gắt toàn xe</strong><span>So 6 gói trọn xe đã gồm công &amp; VAT</span>
+            <button class="need-choice" type="button" data-pk-need="chong-nong" aria-pressed="false">
+              <strong>Chống nóng tốt nhất</strong><span>Crystalline Hybrid Pro · CR BLK · CR BLK Pro</span>
             </button>
-            <button class="need-choice" type="button" data-film-need="night" aria-pressed="false">
-              <strong>Hay chạy đêm, sợ bị tối</strong><span>So mã phim theo độ truyền sáng (VLT)</span>
+            <button class="need-choice" type="button" data-pk-need="lai-dem" aria-pressed="false">
+              <strong>Lái đêm, kính lái nhìn rõ</strong><span>Kính lái Crystalline CR BLK 60/50 hoặc IR 50</span>
             </button>
           </div>
           <div class="expert-advice" aria-labelledby="expert-heading">
@@ -2347,7 +2352,8 @@ function renderTint() {
     : "Giá niêm yết từng mã phim cho kính lái";
   const offers = byId("tint-offers");
   offers.dataset.coverage = isFull ? "full" : "windshield";
-  offers.replaceChildren(...(isFull ? fullCarPackages.slice().sort((a, b) => a.prices.minicar - b.prices.minicar) : windshieldPackages).map(tintCard));
+  const PKN = {"tiet-kiem": ["ceramic-nr", "ceramic-ir", "hybrid"], "chong-nong": ["hybrid-pro", "cr-blk", "cr-blk-pro"], "lai-dem": ["ceramic-ir", "hybrid", "cr-blk"]}[window.auto365PkNeed || "tiet-kiem"];
+  offers.replaceChildren(...(isFull ? fullCarPackages.filter((p) => PKN.includes(p.id)).sort((a, b) => a.prices.minicar - b.prices.minicar) : windshieldPackages).map(tintCard));
   byId("tint-more").hidden = true;
   byId("tint-extra").replaceChildren();
   byId("price-terms-copy").textContent = isFull
@@ -3039,6 +3045,7 @@ moreC.addEventListener('click',function(){shown+=STEP;apply()});apply()})();
 var vnd=function(x){return Math.round(x*1e6).toLocaleString('vi-VN').replace(/,/g,'.')+'đ'};
 var panel=document.getElementById('dan-le'),cfg=document.getElementById('chon-gia-phim'),tA=document.getElementById('tab-tron-goi'),tB=document.getElementById('tab-dan-le'),dia=document.getElementById('vf-dia');
 var DIAP=[[[38,40],[48,40],[60,40],[52,33],[74,40]],[[36,40],[48,40],[64,40],[55,31],[85,42]]];
+var GL=[['31,44 34,40 40,33 37.5,43','37.5,43 41,34 54.7,31.5 55,42','57,42 57.5,32.5 69,33 70,41.5','47,29.4 64,29.4 64,30.8 47,30.8','70,41.5 69.5,33.5 77.5,39.5'],['33.5,45.5 36,41 46,32.5 37.5,45','37.5,45.5 40,37.5 51.5,33 52,45.5','54.5,45 55,33 73,34.5 74.5,43','53,30.3 80,30.3 80,31.8 53,31.8','75,43 74,34.5 85,35.5 88,42.5']];
 var LAB=[[8,18,'Kính lái'],[27,4,'Sườn trước'],[76,10,'Sườn sau'],[52,4,'Kính nóc'],[93,22,'Kính lưng']];
 var RW=[['Kính lái','Tầm nhìn chính, chừa vùng camera',0,0],['Kính sườn trước','1 cặp, phía người lái',1,1],['Kính sườn sau','1 cặp, hàng ghế sau',1,2],['Kính lưng','Kính sau xe',2,4],['Cửa sổ trời panorama','Giá bằng 1 kính lái',3,3],['Cửa sổ trời nhỏ','Giá bằng 1 kính sườn',4,3]];
 var CODES=[
@@ -3047,7 +3054,7 @@ var CODES=[
  [[['NR 35',2.6]],[['NR 25',1.7],['NR 15',1.7],['NR 5',1.7]],[['NR 25',1.9],['NR 15',1.9],['NR 5',1.9]],[['NR 35',2.6],['NR 25',2.6],['NR 15',2.6],['NR 5',2.6]],[['NR 25',0.85],['NR 15',0.85],['NR 5',0.85]]]];
 var LINE=0,ST=RW.map(function(){return {on:false,c:0}}),rows=document.getElementById('vf-lc-rows'),lc=document.getElementById('vf-lc');
 function grp(){var r=document.querySelector('input[name="vehicle-group"]:checked');return r&&r.value==='suv'?1:0}
-function drawDia(){var d=DIAP[grp()];dia.innerHTML='<img src="hinh/'+(grp()?'so-do-suv':'so-do-sedan')+'.webp" alt="" width="640" height="400"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="'+LAB.map(function(l,k){return 'M'+l[0]+' '+l[1]+' L'+d[k][0]+' '+d[k][1]}).join(' ')+'"/></svg>'+d.map(function(p){return '<i class="vf-dot" style="left:'+p[0]+'%;top:'+p[1]+'%"></i>'}).join('')+LAB.map(function(l){return '<button type="button" class="vf-pin" style="left:'+l[0]+'%;top:'+l[1]+'%"><b>'+l[2]+'</b></button>'}).join('');hiDia()}
+function drawDia(){var d=DIAP[grp()];dia.innerHTML='<img src="hinh/'+(grp()?'so-do-suv':'so-do-sedan')+'.webp" alt="" width="640" height="400"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">'+GL[grp()].map(function(p){return '<polygon class="lc-gl" points="'+p+'"/>'}).join('')+'<path d="'+LAB.map(function(l,k){return 'M'+l[0]+' '+l[1]+' L'+d[k][0]+' '+d[k][1]}).join(' ')+'"/></svg>'+d.map(function(p){return '<i class="vf-dot" style="left:'+p[0]+'%;top:'+p[1]+'%"></i>'}).join('')+LAB.map(function(l){return '<button type="button" class="vf-pin" style="left:'+l[0]+'%;top:'+l[1]+'%"><b>'+l[2]+'</b></button>'}).join('');hiDia()}
 function drawPz(){var sum=0,parts=[];
  rows.innerHTML=RW.map(function(r,i){var cs=CODES[LINE][r[2]],s=ST[i];if(s.c>=cs.length)s.c=0;var o=cs[s.c];if(s.on){sum+=o[1];parts.push(r[0]+' 3M '+o[0]+' '+vnd(o[1]))}
   var dis=i>=4&&ST[9-i].on;return '<div class="vf-lr'+(s.on?' on':'')+(dis?' dis':'')+'" data-i="'+i+'"><label class="vf-lr-n"><input type="checkbox" data-k="on"'+(s.on?' checked':'')+(dis?' disabled':'')+'><span><b>'+r[0]+'</b><small>'+r[1]+'</small></span></label><div class="vf-lr-c" role="group" aria-label="Mã phim '+r[0]+'">'+cs.map(function(c,j){return '<button type="button" data-c="'+j+'" aria-pressed="'+(j===s.c)+'" title="3M '+c[0]+'">'+c[0].replace(/^(CR BLK|IR|NR) /,'')+'</button>'}).join('')+'</div><div class="vf-lr-p">'+(s.on?vnd(o[1]):'<s>'+vnd(o[1])+'</s>')+'</div></div>'}).join('');
@@ -3055,7 +3062,7 @@ function drawPz(){var sum=0,parts=[];
  document.getElementById('pz-total').textContent=vnd(sum);document.getElementById('pz-clr').hidden=!n;
  document.getElementById('pz-list').textContent=n?n+' vị trí · 3M '+ln+(ST[4].on||ST[5].on?' · cửa sổ trời: kỹ thuật viên kiểm xe trước khi báo giá':''):'Chưa chọn vị trí nào – tích ô hoặc bấm nhãn trên xe';
  window.auto365LeNote=n?'Dán lẻ: '+parts.join('; ')+' · Tạm tính '+vnd(sum):'';hiDia()}
-function hiDia(){var on=[0,0,0,0,0];RW.forEach(function(r,i){if(ST[i].on)on[r[3]]=1});dia.querySelectorAll('.vf-pin').forEach(function(p,k){p.classList.toggle('on',!!on[k]);p.setAttribute('aria-pressed',!!on[k])});dia.querySelectorAll('.vf-dot').forEach(function(p,k){p.classList.toggle('on',!!on[k])})}
+function hiDia(){var on=[0,0,0,0,0];RW.forEach(function(r,i){if(ST[i].on)on[r[3]]=1});dia.querySelectorAll('.vf-pin').forEach(function(p,k){p.classList.toggle('on',!!on[k]);p.setAttribute('aria-pressed',!!on[k])});dia.querySelectorAll('.vf-dot').forEach(function(p,k){p.classList.toggle('on',!!on[k])});dia.querySelectorAll('.lc-gl').forEach(function(p,k){p.classList.toggle('on',!!on[k])})}
 lc.addEventListener('click',function(e){var t=e.target,r=t.closest('.vf-lr');
  if(t.closest('#pz-clr')){ST.forEach(function(s){s.on=false});drawPz();return}
  if(t.closest('[data-l]')){LINE=+t.closest('[data-l]').dataset.l;lc.querySelectorAll('[data-l]').forEach(function(x){x.setAttribute('aria-selected',+x.dataset.l===LINE)});drawPz();return}
@@ -3082,5 +3089,6 @@ function play(){tm=setInterval(function(){go(cur+1)},4500)}function stop(){clear
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches)play();t.addEventListener('pointerdown',stop);t.addEventListener('touchstart',stop,{passive:true});
 })();
 </script>
+<script>document.addEventListener("click",function(e){var b=e.target.closest("[data-pk-need]");if(!b)return;window.auto365PkNeed=b.dataset.pkNeed;document.querySelectorAll("[data-pk-need]").forEach(function(x){x.setAttribute("aria-pressed",x===b)});document.getElementById("tab-tron-goi").click();var r=document.querySelector("input[name=vehicle-group]:checked");if(r)r.dispatchEvent(new Event("change",{bubbles:true}))});</script>
 </body>
 </html>
