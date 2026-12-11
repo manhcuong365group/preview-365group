@@ -1320,6 +1320,25 @@ main>section.section#thu-phim{background:#191a1e}
 
 .offer-price,.premium-hero .offer-price{font-size:24px!important;font-weight:700!important;letter-spacing:-.2px!important;line-height:1.2!important;margin:8px 0 4px!important}
 @media(max-width:760px){.offer-price{font-size:21px!important}}
+
+.le-panel{background:#f1eee8;border:1px solid #ded7cd;border-radius:14px;padding:22px;gap:20px;overflow:visible}
+.le-stage{background:#fff;border:1px solid #e6dfd4;border-radius:12px;color:#1a1b1d;justify-content:flex-start}
+.le-stage-head{border-bottom:1px solid #eee7dc;padding:12px 16px}.le-stage-head span{color:#8a8378}
+.le-car{padding:24px 14px 10px}
+.le-body{fill:#d9d3ca}.le-wheel{fill:#2a2b2f}.le-hub{fill:#b5aea4}.le-glass{fill:#5b616b}.le-glass.is-chosen{fill:#7a1222}.le-glass.is-on{fill:#c8102e}
+.le-dot circle{fill:rgba(26,27,29,.8)}
+.le-side{padding:0}
+.le-pos button{background:#fff}
+.le-list li{padding:0;border:0}
+.le-opt{width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:10px 12px;border:1px solid #e3dbcf;border-radius:8px;background:#fff;cursor:pointer}
+.le-opt div{flex:1}.le-opt span{color:#575b60;font-size:13px;display:block}.le-opt b{white-space:nowrap}
+.le-opt[aria-pressed=true]{border-color:#c8102e;box-shadow:0 0 0 1px #c8102e}
+.le-radio{width:16px;height:16px;border:2px solid #b8b0a5;border-radius:50%;flex:none;display:inline-block!important}
+.le-opt[aria-pressed=true] .le-radio{border-color:#c8102e;background:radial-gradient(#c8102e 45%,transparent 50%)}
+.le-sum{background:#fff;border:1px solid #e3dbcf;border-radius:8px;padding:10px 12px}
+.le-sum ul{list-style:none;margin:6px 0;padding:0;display:grid;gap:4px;font-size:14px}.le-sum li{display:flex;justify-content:space-between;gap:10px}
+.le-total{margin:6px 0 0;padding-top:6px;border-top:1px solid #eee7dc;display:flex;justify-content:space-between;font-weight:700}
+@media(max-width:760px){.le-panel{padding:14px}}
 </style>
 </head>
 <body class="premium-edition" data-service="film">
@@ -1491,6 +1510,7 @@ main>section.section#thu-phim{background:#191a1e}
             <h3 id="le-title">Kính lái</h3>
             <p class="le-note" id="le-note"></p>
             <ul class="le-list" id="le-list" role="list"></ul>
+            <div class="le-sum" id="le-sum" hidden><p class="le-label">Đã chọn</p><ul id="le-sum-list" role="list"></ul><p class="le-total">Tạm tính <b id="le-total"></b></p></div>
             <p class="le-foot">Giá đã gồm phim 3M chính hãng, công dán và VAT. Kính đặc biệt, phim cũ cố vấn báo trước khi dán.</p>
             <button type="button" class="button button-primary" data-request="film-quote" id="le-cta">Hẹn dán kính lái</button>
           </div>
@@ -2610,7 +2630,7 @@ async function postLead(endpoint, lead, requestId) {
     d.set("service", "Phim cách nhiệt 3M");
     d.set("branch", "Auto365.vn – Trụ Sở Chính (Hiệp Bình)");
     d.set("package_name", pk ? pk.title : "");
-    d.set("note", [groupLabels[lead.vehicle_group] || "", lead.scope === "windshield" ? "Chỉ kính lái" : "Trọn xe", lead.requested_date ? "Ngày ghé: " + lead.requested_date : "", lead.requested_time || ""].filter(Boolean).join(" · "));
+    d.set("note", [window.auto365LeNote || "", groupLabels[lead.vehicle_group] || "", lead.scope === "windshield" ? "Chỉ kính lái" : "Trọn xe", lead.requested_date ? "Ngày ghé: " + lead.requested_date : "", lead.requested_time || ""].filter(Boolean).join(" · "));
     d.set("consent", "on");
     d.set("source_page", "Landing Ads phim 3M – " + lead.request_type);
     d.set("source_url", location.href);
@@ -3005,15 +3025,16 @@ var D={
  "kinh-sau":{t:"Kính sau",n:"Kính lưng phía sau xe.",c:"Hẹn dán kính sau",o:[["Ceramic NR 25 / 15 / 5","Kính sau",1900000],["Ceramic IR 25 / 15","Kính sau",2300000],["Crystalline CR BLK 35 / 15","Kính sau",4100000]]},
  "cua-so-troi":{t:"Cửa sổ trời",n:"Cửa sổ trời nhỏ tính như 1 kính sườn; kính toàn cảnh (panorama) tính như 1 kính lái.",c:"Hẹn dán cửa sổ trời",o:[["Ceramic NR","Cửa sổ trời nhỏ",850000],["Ceramic IR","Cửa sổ trời nhỏ",900000],["Crystalline CR BLK","Cửa sổ trời nhỏ",1300000],["Ceramic NR 35","Panorama",2600000],["Ceramic IR 50","Panorama",3300000],["Crystalline CR BLK 60 / 50","Panorama",5700000]]}
 };
+var SEL={},CUR="kinh-lai";function sum(){var keys=Object.keys(SEL),t=0,h="",note=[];keys.forEach(function(g){var o=D[g].o[SEL[g]];t+=o[2];h+="<li><span>"+D[g].t+" · "+o[0]+(o[1]!==D[g].t?" ("+o[1]+")":"")+"</span><b>"+vnd(o[2])+"</b></li>";note.push(D[g].t+": "+o[0]+" "+(o[1])+" "+vnd(o[2]))});document.getElementById("le-sum").hidden=!keys.length;document.getElementById("le-sum-list").innerHTML=h;document.getElementById("le-total").textContent=vnd(t);window.auto365LeNote=keys.length?"Dán lẻ: "+note.join("; ")+" · Tạm tính "+vnd(t):"";var c=document.getElementById("le-cta");c.textContent=keys.length?"Hẹn dán các kính đã chọn · "+vnd(t):D[CUR].c}
 var vnd=function(x){return x.toLocaleString("vi-VN")+"đ"};
 var panel=document.getElementById("dan-le"),cfg=document.getElementById("chon-gia-phim"),tA=document.getElementById("tab-tron-goi"),tB=document.getElementById("tab-dan-le");
-function pick(g){var d=D[g];document.getElementById("le-title").textContent=d.t;document.getElementById("le-note").textContent=d.n;document.getElementById("le-cta").textContent=d.c;
- document.getElementById("le-list").innerHTML=d.o.map(function(o){return "<li><div><strong>"+o[0]+"</strong><span>"+o[1]+"</span></div><b>"+vnd(o[2])+"</b></li>"}).join("");
- panel.querySelectorAll("[data-g]").forEach(function(e){var on=e.getAttribute("data-g")===g;if(e.tagName==="BUTTON")e.setAttribute("aria-pressed",on);else e.classList.toggle("is-on",on)})}
+function pick(g){var d=D[g];document.getElementById("le-title").textContent=d.t;document.getElementById("le-note").textContent=d.n;
+ document.getElementById("le-list").innerHTML=d.o.map(function(o,j){var on=SEL[g]===j;return "<li><button type=\"button\" class=\"le-opt\" data-j=\""+j+"\" aria-pressed=\""+on+"\"><span class=\"le-radio\" aria-hidden=\"true\"></span><div><strong>"+o[0]+"</strong><span>"+o[1]+"</span></div><b>"+vnd(o[2])+"</b></button></li>"}).join("");CUR=g;
+ panel.querySelectorAll("[data-g]").forEach(function(e){var on=e.getAttribute("data-g")===g;if(e.tagName==="BUTTON")e.setAttribute("aria-pressed",on);else{e.classList.toggle("is-on",on);e.classList.toggle("is-chosen",SEL[e.getAttribute("data-g")]!==undefined)}});sum()}
 function tab(le,keep){tA.setAttribute("aria-selected",!le);document.getElementById("vehicle-choices").hidden=le;tB.setAttribute("aria-selected",le);panel.hidden=!le;cfg.hidden=le;
  if(!le&&!keep){var r=document.querySelector('input[name="coverage"][value="full"]');if(r&&!r.checked){r.checked=true;r.dispatchEvent(new Event("change",{bubbles:true}))}}}
 tA.addEventListener("click",function(){tab(false)});tB.addEventListener("click",function(){tab(true)});
-panel.addEventListener("click",function(e){var el=e.target.closest("[data-g]");if(el)pick(el.getAttribute("data-g"))});
+panel.addEventListener("click",function(e){var op=e.target.closest(".le-opt");if(op){var j=+op.dataset.j;if(SEL[CUR]===j)delete SEL[CUR];else SEL[CUR]=j;pick(CUR);return}var el=e.target.closest("[data-g]");if(el)pick(el.getAttribute("data-g"))});
 document.addEventListener("click",function(e){var b=e.target.closest('[data-film-need="windshield"]');if(b){setTimeout(function(){tab(true);pick("kinh-lai")},0)}else if(e.target.closest('[data-film-need="full"]')){setTimeout(function(){tab(false)},0)}else if(e.target.closest('[data-film-need="night"]')){setTimeout(function(){tab(false,true)},0)}});
 pick("kinh-lai");
 })();
