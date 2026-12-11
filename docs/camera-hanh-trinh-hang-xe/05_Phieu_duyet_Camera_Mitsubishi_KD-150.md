@@ -4,7 +4,7 @@
 |---|---|
 | Trang | `auto365/camera-hanh-trinh-mitsubishi/` — preview https://preview-365group.pages.dev/camera-hanh-trinh-mitsubishi/ |
 | Phiếu reviewer | KD-150 — Nguyễn Ngọc Trân, SEO/GEO V2.3 (CHƯA ĐẠT, đã vá) |
-| Bản trình duyệt | Bản 10/12/2026 — SHA-256 `d92e293dc1d1d6fb4a0c5eefd0d6609de2028418fdaebaeab046e6f5f46e84d5` |
+| Bản trình duyệt | Bản 10/12/2026 — SHA-256 `d70136f1a6fcfafa20e9d1d69435275e97bcb28fee7947c140ea84d7fef9af0d` |
 | Kết quả | **ĐÃ DUYỆT 10/12/2026** |
 | Biên soạn | Team Content Auto365 |
 | Rà soát kỹ thuật nội dung | Nguyễn Quang Đạo — Giám đốc điều hành Auto365.vn – Trụ sở chính (`lastReviewed` 2026-12-10) |
