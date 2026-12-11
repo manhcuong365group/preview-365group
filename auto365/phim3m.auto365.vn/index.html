@@ -13,7 +13,7 @@
        GTM dùng custom events từ dataLayer; chỉ generate_lead là lead đã được server xác nhận. -->
   <meta name="auto365-lead-endpoint" content="/api/leads">
   <link rel="canonical" href="https://phim3m.auto365.vn/">
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-F1LBTQXVVB"></script>
+  <script>(function(){var l=0;function g(){if(l)return;l=1;var e=document.createElement("script");e.async=true;e.src="https://www.googletagmanager.com/gtag/js?id=G-F1LBTQXVVB";document.head.appendChild(e)}["pointerdown","keydown","scroll","touchstart"].forEach(function(t){addEventListener(t,g,{once:true,passive:true})});addEventListener("load",function(){setTimeout(g,4000)})})();</script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-F1LBTQXVVB');</script>
   <meta name="auto365-gtm-id" content="">
   <!-- Xem thử ưu đãi của Auto365 Trụ Sở Chính Hiệp Bình.
@@ -450,9 +450,8 @@ em { font-style: normal; }
       z-index: 11;
       inset: auto 0 0;
       padding: 8px 12px calc(8px + env(safe-area-inset-bottom));
-      background: #fffc;
+      background: #fffffff2;
       border-top: 1px solid #dbdcd8;
-      backdrop-filter: blur(12px);
     }
   .mobile-dock .button { font-size: .9rem; min-height: 47px; }
   .button-dock-call { color: var(--ink); border-color: #c9c9c3; background: #fff; }
@@ -1493,7 +1492,7 @@ main>section.section#thu-phim{background:#191a1e}
           </div>
         </div>
         <figure class="hero-media film-media premium-media hs" aria-roledescription="carousel" aria-label="Ảnh tại Auto365.vn – Trụ Sở Chính">
-          <div class="hs-track"><div class="hs-slide"><img src="hinh/xe-hyundai-palisade.webp" alt="Hyundai Palisade tại 3M Pro Shop, Auto365.vn – Trụ Sở Chính" width="1200" height="800" fetchpriority="high" decoding="async"></div><div class="hs-slide"><img src="hinh/xe-sedan-crystalline.webp" alt="Xe dán phim 3M Crystalline CR BLK 50 kính lái và CR BLK 15 kính sườn tại Auto365.vn – Trụ Sở Chính" width="1200" height="800" loading="lazy" decoding="async"></div><div class="hs-slide"><img src="hinh/xe-mercedes-gle.webp" alt="Mercedes-Benz GLE tại 3M Pro Shop, Auto365.vn – Trụ Sở Chính" width="1200" height="800" loading="lazy" decoding="async"></div><div class="hs-slide"><img src="hinh/xe-vinfast-do.webp" alt="VinFast tại 3M Pro Shop, Auto365.vn – Trụ Sở Chính" width="1200" height="800" loading="lazy" decoding="async"></div><div class="hs-slide"><img src="hinh/anh-10.jpg" alt="Porsche Panamera dán phim 3M tại Auto365.vn – Trụ Sở Chính" width="1200" height="800" loading="lazy" decoding="async"></div></div>
+          <div class="hs-track"><div class="hs-slide"><img src="hinh/xe-hyundai-palisade.webp" srcset="hinh/xe-hyundai-palisade-720.webp 720w, hinh/xe-hyundai-palisade.webp 1200w" sizes="(min-width:901px) 640px, 100vw" alt="Hyundai Palisade tại 3M Pro Shop, Auto365.vn – Trụ Sở Chính" width="1200" height="800" fetchpriority="high" decoding="async"></div><div class="hs-slide"><img src="hinh/xe-sedan-crystalline.webp" srcset="hinh/xe-sedan-crystalline-720.webp 720w, hinh/xe-sedan-crystalline.webp 1200w" sizes="(min-width:901px) 640px, 100vw" alt="Xe dán phim 3M Crystalline CR BLK 50 kính lái và CR BLK 15 kính sườn tại Auto365.vn – Trụ Sở Chính" width="1200" height="800" loading="lazy" decoding="async"></div><div class="hs-slide"><img src="hinh/xe-mercedes-gle.webp" srcset="hinh/xe-mercedes-gle-720.webp 720w, hinh/xe-mercedes-gle.webp 1200w" sizes="(min-width:901px) 640px, 100vw" alt="Mercedes-Benz GLE tại 3M Pro Shop, Auto365.vn – Trụ Sở Chính" width="1200" height="800" loading="lazy" decoding="async"></div><div class="hs-slide"><img src="hinh/xe-vinfast-do.webp" srcset="hinh/xe-vinfast-do-720.webp 720w, hinh/xe-vinfast-do.webp 1200w" sizes="(min-width:901px) 640px, 100vw" alt="VinFast tại 3M Pro Shop, Auto365.vn – Trụ Sở Chính" width="1200" height="800" loading="lazy" decoding="async"></div><div class="hs-slide"><img src="hinh/anh-10.webp" srcset="hinh/anh-10-720.webp 720w, hinh/anh-10.webp 800w" sizes="(min-width:901px) 640px, 100vw" alt="Porsche Panamera dán phim 3M tại Auto365.vn – Trụ Sở Chính" width="1200" height="800" loading="lazy" decoding="async"></div></div>
           <button type="button" class="hs-nav hs-prev" aria-label="Ảnh trước">‹</button><button type="button" class="hs-nav hs-next" aria-label="Ảnh sau">›</button>
           <div class="hs-dots"><button type="button" aria-label="Ảnh 1" aria-current="true"></button><button type="button" aria-label="Ảnh 2"></button><button type="button" aria-label="Ảnh 3"></button><button type="button" aria-label="Ảnh 4"></button><button type="button" aria-label="Ảnh 5"></button></div>
           
@@ -1863,14 +1862,14 @@ main>section.section#thu-phim{background:#191a1e}
           </div>
           <div class="workshop-grid">
             <figure class="workshop-photo">
-              <img src="hinh/anh-10.jpg" width="800" height="533" loading="lazy" decoding="async" alt="Porsche Panamera trong khoang dán phim có đèn chiếu sáng và biển 3M Pro Shop tại Auto365 Trụ Sở Chính">
+              <img src="hinh/anh-10.webp" width="800" height="533" loading="lazy" decoding="async" alt="Porsche Panamera trong khoang dán phim có đèn chiếu sáng và biển 3M Pro Shop tại Auto365 Trụ Sở Chính">
               <figcaption>
                 <strong>Khoang dán phim</strong>
                 Khoang có đèn soi mép phim, hạn chế bụi bám khi dán.
               </figcaption>
             </figure>
             <figure class="workshop-photo">
-              <img src="hinh/anh-11.webp" width="1080" height="1080" loading="lazy" decoding="async" alt="Sảnh tiếp khách với kệ mẫu phim 3M Pro Shop tại Auto365 Trụ Sở Chính">
+              <img src="hinh/anh-11.webp" srcset="hinh/anh-11-640.webp 640w, hinh/anh-11.webp 1080w" sizes="(min-width:901px) 560px, 100vw" width="1080" height="1080" loading="lazy" decoding="async" alt="Sảnh tiếp khách với kệ mẫu phim 3M Pro Shop tại Auto365 Trụ Sở Chính">
               <figcaption>
                 <strong>Sảnh chờ và kệ mẫu phim</strong>
                 Anh/chị ngồi chờ và xem mẫu phim 3M trong lúc xe đang dán.
@@ -1944,7 +1943,7 @@ main>section.section#thu-phim{background:#191a1e}
               <a class="button button-dark-outline" href="tel:0365365365" data-phone>Gọi 0365 365 365</a>
             </div>
           </div>
-          <img src="hinh/anh-13.jpg" alt="Mặt tiền Auto365.vn – Trụ Sở Chính tại Hiệp Bình" width="1240" height="720" loading="lazy" referrerpolicy="no-referrer">
+          <img src="hinh/anh-13.webp" alt="Mặt tiền Auto365.vn – Trụ Sở Chính tại Hiệp Bình" width="1240" height="720" loading="lazy" referrerpolicy="no-referrer">
         </div>
       </div>
     </section>
@@ -1976,7 +1975,7 @@ main>section.section#thu-phim{background:#191a1e}
         <button type="button" data-cert-view="team" aria-pressed="false" aria-controls="cert-panel-team">Đội kỹ thuật viên</button>
       </div>
       <figure class="certificate-main" id="cert-panel-pro-shop" data-cert-panel="pro-shop">
-        <img id="cert-image-pro-shop" decoding="async" src="hinh/anh-14.webp" width="1200" height="800" alt="Chứng nhận 3M Pro Shop cấp cho Auto365 Center tại số 4/4/1/7 Đường Số 3, hiệu lực từ 06/2026 đến 06/2029">
+        <img id="cert-image-pro-shop" decoding="async" src="hinh/anh-14.webp" data-thumb="hinh/anh-14-t.webp" loading="lazy" width="1200" height="800" alt="Chứng nhận 3M Pro Shop cấp cho Auto365 Center tại số 4/4/1/7 Đường Số 3, hiệu lực từ 06/2026 đến 06/2029">
         <figcaption>
           <strong>3M Pro Shop</strong>
           <span>Hiệu lực 06/2026–06/2029</span>
@@ -1984,7 +1983,7 @@ main>section.section#thu-phim{background:#191a1e}
         </figcaption>
       </figure>
       <figure class="certificate-main" id="cert-panel-preferred" data-cert-panel="preferred" hidden>
-        <img id="cert-image-preferred" decoding="async" src="hinh/anh-15.webp" width="1200" height="800" alt="Chứng nhận Preferred Installer của Auto365.vn – Trụ Sở Chính">
+        <img id="cert-image-preferred" decoding="async" src="hinh/anh-15.webp" data-thumb="hinh/anh-15-t.webp" loading="lazy" width="1200" height="800" alt="Chứng nhận Preferred Installer của Auto365.vn – Trụ Sở Chính">
         <figcaption>
           <strong>Preferred Installer</strong>
           <span>Xác nhận năng lực thi công</span>
@@ -1992,7 +1991,7 @@ main>section.section#thu-phim{background:#191a1e}
         </figcaption>
       </figure>
       <figure class="certificate-main" id="cert-panel-distributor" data-cert-panel="distributor" hidden>
-        <img id="cert-image-distributor" decoding="async" src="hinh/anh-16.webp" width="1400" height="990" alt="Chứng nhận nhà phân phối phim 3M của 365Group">
+        <img id="cert-image-distributor" decoding="async" src="hinh/anh-16.webp" data-thumb="hinh/anh-16-t.webp" loading="lazy" width="1400" height="990" alt="Chứng nhận nhà phân phối phim 3M của 365Group">
         <figcaption>
           <strong>365Group</strong>
           <span>Nhà phân phối phim 3M</span>
@@ -2000,7 +1999,7 @@ main>section.section#thu-phim{background:#191a1e}
         </figcaption>
       </figure>
       <figure class="certificate-main" id="cert-panel-team" data-cert-panel="team" hidden>
-        <img id="cert-image-team" decoding="async" src="hinh/anh-17.webp" width="960" height="605" alt="Ảnh đội kỹ thuật viên Auto365 nhận chứng nhận đào tạo">
+        <img id="cert-image-team" decoding="async" src="hinh/anh-17.webp" data-thumb="hinh/anh-17-t.webp" loading="lazy" width="960" height="605" alt="Ảnh đội kỹ thuật viên Auto365 nhận chứng nhận đào tạo">
         <figcaption>
           <strong>Đội kỹ thuật viên</strong>
           <span>Đào tạo thi công chuẩn 3M</span>
@@ -2863,7 +2862,7 @@ let certTrigger = null;
 
 // Each preview shares the embedded original instead of adding a second image payload.
 for (const thumbnail of document.querySelectorAll("[data-cert-thumbnail]")) {
-  thumbnail.src = byId("cert-image-" + thumbnail.dataset.certThumbnail).src;
+  { const big = byId("cert-image-" + thumbnail.dataset.certThumbnail); thumbnail.src = big.getAttribute("data-thumb") || big.src; }
 }
 
 function showCertificate(id) {
@@ -3021,12 +3020,12 @@ document.addEventListener("change", (event) => {
 
 const tintScenes = {
   night: {
-    src: "hinh/anh-18.jpg",
+    src: "hinh/anh-18.webp",
     alt: "Góc nhìn ban đêm từ ghế lái Mazda CX-30",
     advice: "Khi thử trên xe, có thể so CR BLK 60, 50 và 40 từ ghế lái. Nếu hay lái đêm, ưu tiên độ sáng phù hợp với kính gốc."
   },
   side: {
-    src: "hinh/anh-19.jpg",
+    src: "hinh/anh-19.webp",
     alt: "Kính sườn Mazda CX-30 nhìn từ bên ngoài",
     advice: "VLT thấp làm vùng kính minh họa đậm hơn. Khi thử mã cho kính sườn trước, kiểm tra cả tầm nhìn qua gương."
   }
