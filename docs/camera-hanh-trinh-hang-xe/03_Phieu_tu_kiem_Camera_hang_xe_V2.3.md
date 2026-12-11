@@ -20,7 +20,7 @@
 | Honda | [link](https://preview-365group.pages.dev/camera-hanh-trinh-honda/) | 5 | 28 | 28.5 | 24 | 15 | **95,50** | QUA 3 ngưỡng – NỘP | `5e16de2652ee…` |
 | Mitsubishi | [link](https://preview-365group.pages.dev/camera-hanh-trinh-mitsubishi/) | 5 | 28 | 28.5 | 24.75 | 15 | **96,25** | QUA 3 ngưỡng – NỘP | `d92e293dc1d1…` |
 | Kia | [link](https://preview-365group.pages.dev/camera-hanh-trinh-kia/) | 4 | 28 | 28.5 | 24.75 | 15 | **96,25** | QUA 3 ngưỡng – NỘP | `fd371683aa5b…` |
-| Subaru | [link](https://preview-365group.pages.dev/camera-hanh-trinh-subaru/) | 4 | 28 | 28.5 | 24 | 15 | **95,50** | QUA 3 ngưỡng – NỘP | `cbad024eadf7…` |
+| Subaru | [link](https://preview-365group.pages.dev/camera-hanh-trinh-subaru/) | 4 | 28 | 28.5 | 24 | 15 | **95,50** | QUA 3 ngưỡng – NỘP | `b768e14c3105…` |
 | Hyundai | [link](https://preview-365group.pages.dev/camera-hanh-trinh-hyundai/) | 3 | 27.5 | 28.5 | 24.25 | 15 | **95,25** | QUA 3 ngưỡng – NỘP | `fd885064bf69…` |
 | Mazda | [link](https://preview-365group.pages.dev/camera-hanh-trinh-mazda/) | 3 | 27.5 | 28.5 | 24 | 15 | **95,00** | QUA 3 ngưỡng – NỘP | `9f66592bbe7c…` |
 | Audi | [link](https://preview-365group.pages.dev/camera-hanh-trinh-audi/) | 1 | 26 | 28 | 22.5 | 15 | **91,50** | CHƯA – TẠM KHÔNG NỘP (chờ thêm ca) | `356748d97c08…` |

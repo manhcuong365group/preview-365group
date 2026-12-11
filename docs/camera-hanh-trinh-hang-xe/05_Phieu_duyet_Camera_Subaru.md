@@ -3,11 +3,11 @@
 | Trường | Giá trị |
 |---|---|
 | Trang | `auto365/camera-hanh-trinh-subaru/` — preview https://preview-365group.pages.dev/camera-hanh-trinh-subaru/ |
-| Bản trình duyệt | Bản 11/12/2026 — SHA-256 `cbad024eadf7c8fa336b50a6994adb8cfd858754cbb2b10a27202dcf43e12a79` |
-| Kết quả | **ĐÃ DUYỆT 10/12/2026 — chờ anh Đạo xác nhận 2 ca bổ sung 11/12** |
+| Bản trình duyệt | Bản 11/12/2026 — SHA-256 `b768e14c3105dcc1960c8f46c834c587763b6d5326016030e245cedb256c3532` |
+| Kết quả | **ĐÃ DUYỆT 11/12/2026** (trang duyệt 10/12; 2 ca bổ sung xác nhận 11/12) |
 | Biên soạn | Team Content Auto365 |
-| Rà soát kỹ thuật nội dung | Nguyễn Quang Đạo — Giám đốc điều hành Auto365.vn – Trụ sở chính (`lastReviewed` 2026-12-10) |
-| Căn cứ ghi nhận | Chủ quản xác nhận 10/12/2026: anh Đạo đã duyệt trang và ký xác nhận ca |
+| Rà soát kỹ thuật nội dung | Nguyễn Quang Đạo — Giám đốc điều hành Auto365.vn – Trụ sở chính (`lastReviewed` 2026-12-11) |
+| Căn cứ ghi nhận | Chủ quản xác nhận 10/12/2026: anh Đạo đã duyệt trang và ký xác nhận ca; 11/12/2026 xác nhận thêm 2 ca bổ sung |
 | Phiếu tự kiểm | [03_Phieu_tu_kiem_Camera_hang_xe_V2.3.md](03_Phieu_tu_kiem_Camera_hang_xe_V2.3.md) |
 
 ## Tự chấm V2.3
@@ -25,15 +25,15 @@
 | Ca xe thực tế từ bài đã đăng trên auto365.vn, ảnh thi công thật | Duyệt |
 | Giá trên thẻ ca theo cấu hình của ca (camera trước / bộ trước – sau), đã gồm VAT; công lắp, bộ kit, thẻ nhớ báo giá riêng; "từ 1.690.000đ" = 70mai A210 camera trước | Duyệt 10/12 (cùng bản vá KD-148..151) |
 | Schema: Offer tách giá camera trước và giá bộ, `valueAddedTaxIncluded` | Duyệt 10/12 |
-| Bổ sung 11/12: 2 ca thật Forester 2.0 i-S EyeSight 2020 (70mai A500S) và Outback 2017 2.5i-S (Vietmap S720); câu mở đầu + 1 FAQ Outback | **Chờ anh Đạo xác nhận** |
+| Bổ sung 11/12: 2 ca thật Forester 2.0 i-S EyeSight 2020 (70mai A500S) và Outback 2017 2.5i-S (Vietmap S720); câu mở đầu + 1 FAQ Outback | Duyệt 11/12 (anh Đạo xác nhận 2 ca) |
 
 ## Ca (4 ca)
 
 | Mã ca | Bài | Ngày đăng | Người xác nhận | Ngày xác nhận |
 |---|---|---|---|---|
 | cam-subaru-01 | [Subaru Forester 2024 2.0i-L lắp Camera hành trình Vietmap TS-2K Lite](https://auto365.vn/subaru-forester-2024-20i-l-lap-camera-hanh-trinh-vietmap-ts-2k-lite) | 2026-11-10 | Nguyễn Quang Đạo | 2026-12-10 |
-| cam-subaru-02 | [Subaru Forester 2.0 i-S EyeSight 2020 lắp 70mai A500S](https://auto365.vn/subaru-forester-20-i-s-eyesight-2020-lap-70mai-a500s) | 2026-10-08 | Nguyễn Quang Đạo | CHỜ XÁC NHẬN |
-| cam-subaru-03 | [Subaru Outback 2017 2.5i-S lắp camera hành trình Vietmap S720 hai kênh trước–sau tại Auto365](https://auto365.vn/subaru-outback-2017-2-5i-s-lap-vietmap-s720) | 2026-09-23 | Nguyễn Quang Đạo | CHỜ XÁC NHẬN |
+| cam-subaru-02 | [Subaru Forester 2.0 i-S EyeSight 2020 lắp 70mai A500S](https://auto365.vn/subaru-forester-20-i-s-eyesight-2020-lap-70mai-a500s) | 2026-10-08 | Nguyễn Quang Đạo | 2026-12-11 |
+| cam-subaru-03 | [Subaru Outback 2017 2.5i-S lắp camera hành trình Vietmap S720 hai kênh trước–sau tại Auto365](https://auto365.vn/subaru-outback-2017-2-5i-s-lap-vietmap-s720) | 2026-09-23 | Nguyễn Quang Đạo | 2026-12-11 |
 | cam-subaru-04 | [Subaru Forester i-L 2020 lắp camera hành trình 70mai A510](https://auto365.vn/subaru-forester-i-l-2020-lap-camera-hanh-trinh-70mai-a510) | 2026-09-11 | Nguyễn Quang Đạo | 2026-12-10 |
 
 ## Nghiệm thu
