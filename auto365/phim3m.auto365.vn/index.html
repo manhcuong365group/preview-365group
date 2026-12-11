@@ -1245,6 +1245,32 @@ main h3,h3,.case-info h3,.expert-copy h3,.sim-controls h3,.price-scope-intro h3{
 /* H2 nhỏ lại, bỏ nhãn đỏ trên H2 */
 h2,.press-heading h2{font-size:26px}
 @media(max-width:760px){h2,.press-heading h2{font-size:21px}}
+
+.price-tabs{display:inline-flex;gap:4px;padding:4px;margin:0 0 14px;border:1px solid #d9cfc3;border-radius:10px;background:#fff}
+.price-tabs button{min-height:42px;padding:0 18px;border:0;border-radius:7px;background:transparent;font-weight:700;color:#575b60}
+.price-tabs button[aria-selected="true"]{background:#1a1b1d;color:#fff}
+.le-panel{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);border:1px solid #d9cfc3;border-radius:12px;overflow:hidden;background:#fff}
+.le-stage{background:#17181b;color:#e9e4dc;display:flex;flex-direction:column}
+.le-stage-head{display:flex;justify-content:space-between;padding:14px 18px;border-bottom:1px solid #2c2d31;font-size:14px}
+.le-stage-head span{color:#a9a39a}
+.le-car{width:100%;height:auto;margin:auto 0;padding:28px 18px}
+.le-body{fill:#c9c2b8}.le-wheel{fill:#2a2b2f}.le-hub{fill:#8d877e}
+.le-glass{fill:#3b4048;cursor:pointer;transition:fill .2s}
+.le-glass.is-on{fill:#c8102e}
+.le-dot{cursor:pointer}.le-dot circle{fill:rgba(23,24,27,.75);stroke:#fff;stroke-width:2}.le-dot path{stroke:#fff;stroke-width:2}
+.le-dot.is-on circle{fill:#fff}.le-dot.is-on path{stroke:#17181b}
+.le-side{padding:18px 20px;display:flex;flex-direction:column;gap:10px}
+.le-label{margin:0;font-weight:700;font-size:14px}
+.le-pos{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.le-pos button{min-height:42px;border:1px solid #d9cfc3;border-radius:8px;background:#fff;font-weight:700}
+.le-pos button[aria-pressed="true"]{background:#1a1b1d;color:#fff;border-color:#1a1b1d}
+.le-note{margin:0;color:#575b60;font-size:14px}
+.le-list{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.le-list li{display:flex;justify-content:space-between;gap:10px;padding:10px 12px;border:1px solid #ece4da;border-radius:8px}
+.le-list li span{color:#575b60;font-size:13px;display:block}
+.le-list li b{white-space:nowrap}
+.le-foot{margin:0;font-size:13px;color:#575b60}
+@media(max-width:760px){.le-panel{grid-template-columns:1fr}.price-tabs{display:flex}.price-tabs button{flex:1;padding:0 8px}.le-car{padding:16px 6px}}
 </style>
 </head>
 <body class="premium-edition" data-service="film">
@@ -1378,9 +1404,46 @@ h2,.press-heading h2{font-size:26px}
           </div>
         </div>
 
-        <div class="configurator" id="chon-gia-phim" tabindex="-1">
+        <div class="price-tabs" role="tablist" aria-label="Cách dán">
+          <button type="button" role="tab" id="tab-tron-goi" aria-controls="chon-gia-phim" aria-selected="true">Trọn gói cả xe</button>
+          <button type="button" role="tab" id="tab-dan-le" aria-controls="dan-le" aria-selected="false">Dán lẻ từng kính</button>
+        </div>
+        <div class="le-panel" id="dan-le" role="tabpanel" aria-labelledby="tab-dan-le" hidden>
+          <div class="le-stage">
+            <div class="le-stage-head"><strong>Chọn vị trí kính trên xe</strong><span>Ảnh minh họa</span></div>
+            <svg class="le-car" viewBox="0 0 800 300" role="img" aria-label="Ảnh minh họa vị trí kính trên xe">
+  <path class="le-body" d="M40 215 Q38 180 70 170 L200 150 Q250 95 330 80 L520 78 Q590 80 640 140 L730 160 Q765 170 765 205 L765 225 Q765 235 750 235 L690 235 A55 55 0 0 0 580 235 L250 235 A55 55 0 0 0 140 235 L55 235 Q40 235 40 215 Z"/>
+  <circle class="le-wheel" cx="195" cy="235" r="44"/><circle class="le-wheel" cx="635" cy="235" r="44"/>
+  <circle class="le-hub" cx="195" cy="235" r="18"/><circle class="le-hub" cx="635" cy="235" r="18"/>
+  <polygon class="le-glass" data-g="kinh-lai" points="212,150 262,104 330,88 334,150"/>
+  <polygon class="le-glass" data-g="kinh-suon" points="345,148 342,90 430,88 432,148"/>
+  <polygon class="le-glass" data-g="kinh-suon" points="444,148 442,88 520,88 560,148"/>
+  <polygon class="le-glass" data-g="kinh-sau" points="572,148 532,90 590,96 632,146"/>
+  <rect class="le-glass" data-g="cua-so-troi" x="380" y="72" width="120" height="9" rx="4"/>
+  <g class="le-dot" data-g="kinh-lai" transform="translate(285 125)"><circle r="17"/><path d="M-7 0H7M0-7V7"/></g>
+  <g class="le-dot" data-g="kinh-suon" transform="translate(440 118)"><circle r="17"/><path d="M-7 0H7M0-7V7"/></g>
+  <g class="le-dot" data-g="kinh-sau" transform="translate(585 122)"><circle r="17"/><path d="M-7 0H7M0-7V7"/></g>
+  <g class="le-dot" data-g="cua-so-troi" transform="translate(440 52)"><circle r="17"/><path d="M-7 0H7M0-7V7"/></g>
+</svg>
+          </div>
+          <div class="le-side">
+            <p class="le-label">Vị trí kính</p>
+            <div class="le-pos" role="group" aria-label="Vị trí kính">
+              <button type="button" data-g="kinh-lai" aria-pressed="true">Kính lái</button>
+              <button type="button" data-g="kinh-suon" aria-pressed="false">Kính sườn</button>
+              <button type="button" data-g="kinh-sau" aria-pressed="false">Kính sau</button>
+              <button type="button" data-g="cua-so-troi" aria-pressed="false">Cửa sổ trời</button>
+            </div>
+            <h3 id="le-title">Kính lái</h3>
+            <p class="le-note" id="le-note"></p>
+            <ul class="le-list" id="le-list" role="list"></ul>
+            <p class="le-foot">Giá đã gồm phim 3M chính hãng, công dán và VAT. Kính đặc biệt, phim cũ cố vấn báo trước khi dán.</p>
+            <button type="button" class="button button-primary" data-request="film-quote" id="le-cta">Hẹn dán kính lái</button>
+          </div>
+        </div>
+        <div class="configurator" id="chon-gia-phim" tabindex="-1" role="tabpanel" aria-labelledby="tab-tron-goi">
           <div class="price-controls">
-            <fieldset class="choice-group" id="coverage-choices">
+            <fieldset class="choice-group" id="coverage-choices" hidden>
               <legend>1. Phạm vi dán</legend>
               <div class="choice-line">
                 <label class="pill"><input type="radio" name="coverage" value="full" checked><span>Trọn xe</span></label>
@@ -1800,6 +1863,16 @@ h2,.press-heading h2{font-size:26px}
         <div class="form-context" id="request-context"></div>
         <form id="request-form" data-mode="zalo" novalidate>
           <div class="request-inputs">
+            <div class="form-row" data-callback-only hidden>
+              <label for="request-name">Họ tên</label>
+              <input class="text-field" type="text" id="request-name" maxlength="60" autocomplete="name" placeholder="Ví dụ: Anh Minh" aria-describedby="name-error">
+              <p class="field-error" id="name-error" hidden>Vui lòng nhập họ tên.</p>
+            </div>
+            <div class="form-row" data-callback-only hidden>
+              <label for="request-area">Khu vực</label>
+              <select class="text-field" id="request-area" aria-describedby="area-error"><option value="">Chọn khu vực</option><option>TP.HCM</option><option>Bình Dương</option><option>Đồng Nai</option><option>Long An</option><option>Bà Rịa – Vũng Tàu</option><option>Tỉnh khác</option></select>
+              <p class="field-error" id="area-error" hidden>Vui lòng chọn khu vực.</p>
+            </div>
             <div class="form-row">
               <label for="request-car">Dòng và đời xe</label>
               <input class="text-field" type="text" id="request-car" maxlength="80" placeholder="Ví dụ: VF3, CX-5 2025" autocomplete="off" aria-describedby="car-error">
@@ -2484,10 +2557,10 @@ async function postLead(endpoint, lead, requestId) {
   try {
     const q = new URLSearchParams(location.search), d = new FormData();
     const pk = (typeof fullCarPackages !== "undefined" ? fullCarPackages.concat(windshieldPackages) : []).find(p => p.id === lead.package_id);
-    d.set("fullname", "Khách landing phim 3M");
+    d.set("fullname", lead.full_name || "Khách landing phim 3M");
     d.set("phone", lead.phone.replace(/^\+84/, "0"));
     d.set("car_model", lead.vehicle_model);
-    d.set("province", "TP.HCM");
+    d.set("province", lead.area || "TP.HCM");
     d.set("service", "Phim cách nhiệt 3M");
     d.set("branch", "Auto365.vn – Trụ Sở Chính (Hiệp Bình)");
     d.set("package_name", pk ? pk.title : "");
@@ -2523,9 +2596,12 @@ requestForm.addEventListener("submit", async (event) => {
   requestStatus.hidden = true;
   const model = carField.value.trim();
   const phone = phoneField.value.trim().replace(/[ .()-]/g, "");
+  const fullName = byId("request-name").value.trim(), area = byId("request-area").value;
   if (!model) return showError(carField, "car-error");
   if (requestForm.dataset.mode === "zalo") return showRequestSummary();
+  if (!fullName) return showError(byId("request-name"), "name-error");
   if (!/^(?:(?:0|\+84)[35789][0-9]{8}|(?:0|\+84)2[0-9]{9})$/.test(phone)) return showError(phoneField, "phone-error");
+  if (!area) return showError(byId("request-area"), "area-error");
   if (!consentField.checked) return showError(consentField, "consent-error");
   const schedule = requestSchedule();
   if (!schedule) return;
@@ -2541,6 +2617,8 @@ requestForm.addEventListener("submit", async (event) => {
     scope: selectedValue("coverage"),
     need: filmNeed,
     vehicle_model: model,
+    full_name: fullName,
+    area,
     phone,
     requested_date: schedule.date,
     requested_time: schedule.time,
@@ -2872,6 +2950,27 @@ if (initialPackage) {
 function apply(){var m=cards.filter(function(c){return(!cf.loai||c.dataset.loai.split('|').indexOf(cf.loai)>-1)&&(!cf.brand||c.dataset.brand===cf.brand)});var g=cards[0].parentNode,cols=getComputedStyle(g).gridTemplateColumns.split(' ').length||1,lim=Math.ceil(shown/cols)*cols;cards.forEach(function(c){c.hidden=true});m.forEach(function(c,i){c.hidden=i>=lim});cnt.textContent=m.length?'':'Chưa có xe phù hợp bộ lọc.';cnt.hidden=!!m.length;moreC.hidden=m.length<=lim}
 document.querySelectorAll('.h3m-cfx__chips').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;if(b.hasAttribute('data-plus')){g.querySelectorAll('.is-x').forEach(function(x){x.hidden=false});b.hidden=true;return}g.querySelectorAll('button').forEach(function(x){x.classList.toggle('is-on',x===b)});cf[g.dataset.f]=b.dataset.v;shown=STEP;apply()})});
 moreC.addEventListener('click',function(){shown+=STEP;apply()});apply()})();
+</script>
+<script>
+(function(){
+var D={
+ "kinh-lai":{t:"Kính lái",n:"Ưu tiên tầm nhìn. Nếu thường lái đêm, nên thử mẫu trên kính xe trước khi chọn.",c:"Hẹn dán kính lái",o:[["Ceramic NR 35","Kính lái",2600000],["Ceramic IR 50","Kính lái",3300000],["Crystalline CR BLK 60 / 50","Kính lái",5700000],["Crystalline CR BLK 40","Kính lái",6500000]]},
+ "kinh-suon":{t:"Kính sườn",n:"Giá tính theo 1 cặp kính sườn (trái + phải).",c:"Hẹn dán kính sườn",o:[["Ceramic NR 25 / 15 / 5","1 cặp kính sườn",1700000],["Ceramic IR 25 / 15","1 cặp kính sườn",1800000],["Crystalline CR BLK 35 / 15","1 cặp kính sườn",2600000]]},
+ "kinh-sau":{t:"Kính sau",n:"Kính lưng phía sau xe.",c:"Hẹn dán kính sau",o:[["Ceramic NR 25 / 15 / 5","Kính sau",1900000],["Ceramic IR 25 / 15","Kính sau",2300000],["Crystalline CR BLK 35 / 15","Kính sau",4100000]]},
+ "cua-so-troi":{t:"Cửa sổ trời",n:"Cửa sổ trời nhỏ tính như 1 kính sườn; kính toàn cảnh (panorama) tính như 1 kính lái.",c:"Hẹn dán cửa sổ trời",o:[["Ceramic NR","Cửa sổ trời nhỏ",850000],["Ceramic IR","Cửa sổ trời nhỏ",900000],["Crystalline CR BLK","Cửa sổ trời nhỏ",1300000],["Ceramic NR 35","Panorama",2600000],["Ceramic IR 50","Panorama",3300000],["Crystalline CR BLK 60 / 50","Panorama",5700000]]}
+};
+var vnd=function(x){return x.toLocaleString("vi-VN")+"đ"};
+var panel=document.getElementById("dan-le"),cfg=document.getElementById("chon-gia-phim"),tA=document.getElementById("tab-tron-goi"),tB=document.getElementById("tab-dan-le");
+function pick(g){var d=D[g];document.getElementById("le-title").textContent=d.t;document.getElementById("le-note").textContent=d.n;document.getElementById("le-cta").textContent=d.c;
+ document.getElementById("le-list").innerHTML=d.o.map(function(o){return "<li><div><strong>"+o[0]+"</strong><span>"+o[1]+"</span></div><b>"+vnd(o[2])+"</b></li>"}).join("");
+ panel.querySelectorAll("[data-g]").forEach(function(e){var on=e.getAttribute("data-g")===g;if(e.tagName==="BUTTON")e.setAttribute("aria-pressed",on);else e.classList.toggle("is-on",on)})}
+function tab(le){tA.setAttribute("aria-selected",!le);tB.setAttribute("aria-selected",le);panel.hidden=!le;cfg.hidden=le;
+ if(!le){var r=document.querySelector('input[name="coverage"][value="full"]');if(r&&!r.checked){r.checked=true;r.dispatchEvent(new Event("change",{bubbles:true}))}}}
+tA.addEventListener("click",function(){tab(false)});tB.addEventListener("click",function(){tab(true)});
+panel.addEventListener("click",function(e){var el=e.target.closest("[data-g]");if(el)pick(el.getAttribute("data-g"))});
+document.addEventListener("click",function(e){var b=e.target.closest('[data-film-need="windshield"]');if(b){setTimeout(function(){tab(true);pick("kinh-lai")},0)}else if(e.target.closest('[data-film-need="full"],[data-film-need="night"]')){setTimeout(function(){tab(false)},0)}});
+pick("kinh-lai");
+})();
 </script>
 </body>
 </html>
