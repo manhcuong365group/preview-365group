@@ -2,7 +2,7 @@
 
 - **URL preview (giữ nguyên):** https://preview-365group.pages.dev/phim-cach-nhiet-o-to-3m-ceramic-hybrid/v3
 - **Trạng thái index:** `noindex,nofollow` (giữ nguyên)
-- **Commit:** `faf55cc0` · SHA-256 file v3.html: `183004cc3bf6ad014b89ce837f2a05a4368ee73dbb8cfd534beccd9532fca9ce`
+- **Commit:** `a0b6806e` · SHA-256 file v3.html: `1704742f4059d6b922baff6f92f5259fa89046fe33da6e98ace317fd9ebd65fb`
 - **Ngày sửa:** 10–11/12/2026 (dateModified 2026-12-11, "Cập nhật 11/12/2026")
 - **Kiểm duyệt chuyên môn:** anh Đặng Minh Hoàng đã duyệt lại toàn bộ câu chữ sửa ngày 10/12/2026 (lastReviewed 2026-12-10)
 
@@ -29,3 +29,5 @@ Thêm khối "⚡ Trả lời nhanh" (#tra_loi_nhanh) và câu "Trả lời nhan
 **Bổ sung 11/12/2026:** rút gọn nội dung trùng lặp giữa các mục và rút gọn 11 câu trả lời FAQ (hiển thị + FAQPage schema khớp nhau); trang còn khoảng 4.200 chữ, không đổi số liệu, giá, bố cục. Anh Đặng Minh Hoàng đã duyệt.
 
 **Bổ sung chiều 11/12/2026 (anh Đặng Minh Hoàng duyệt 11/12, lastReviewed 2026-12-11):** rà câu chữ (bỏ câu rỗng, bỏ "thế hệ mới", "đi đêm"; ô đo thông số sửa thành đo trước/sau, không so thẳng catalog); bảng giá gọn lại, carousel trên mobile; bảng phối theo dòng xe (6 dòng cùng 1 cách phối) thay bằng 3 cách phối theo nhu cầu, H2 "Gợi ý phối phim 3M Ceramic NR theo nhu cầu" (giữ id neo cũ).
+
+**Bổ sung cuối ngày 11/12/2026 (anh Đặng Minh Hoàng duyệt 11/12):** ẩn nhãn chữ đè trên ảnh (giữ alt); khung trích dẫn chuyên gia gọn, ảnh và tên cột trái; câu chữ 4 thẻ mã NR nhẹ hơn (bỏ "quá thấp", "mã tối vừa"); bỏ câu phụ dưới tiêu đề Xe thực tế; thẻ bảng giá nằm ngang, ảnh không bị cắt.
