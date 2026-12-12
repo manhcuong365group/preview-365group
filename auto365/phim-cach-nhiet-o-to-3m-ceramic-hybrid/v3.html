@@ -935,7 +935,7 @@ aside.xp{display:grid;grid-template-columns:260px 1fr;grid-template-areas:"by q"
   if(!f.consent.checked){msg.textContent='Vui lòng đồng ý để Auto365 liên hệ tư vấn.';return}
   if(f.website.value)return;
   var btn=f.querySelector('button');btn.disabled=true;msg.textContent='Đang gửi…';
-  var data={fullname:f.fullname.value,phone:phone,province:f.province.value,vehicle:f.vehicle.value,car_model:f.car_model.value,service:'Phim cách nhiệt 3M Ceramic NR',source_page:'Ceramic NR preview v3',filmmatch:window.__fm||'',interest:ctx,source_url:location.href};
+  var data={fullname:f.fullname.value,phone:phone,province:f.province.value,vehicle:f.vehicle.value,car_model:f.car_model.value,service:'Phim cách nhiệt 3M Ceramic NR',source_page:'Ceramic NR preview v3',filmmatch:window.__fm||'',interest:ctx,source_url:location.href,page_url:location.href,consent:true};
   fetch('/api/leads',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
    .then(function(r){return r.json()}).then(function(j){
     if(j&&j.success===true){msg.textContent='Đã gửi. Auto365 sẽ liên hệ bạn sớm.';f.reset()}
