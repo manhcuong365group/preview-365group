@@ -2,7 +2,7 @@
 
 - **URL preview (giữ nguyên):** https://preview-365group.pages.dev/phim-cach-nhiet-o-to-3m-ceramic-hybrid/v3
 - **Trạng thái index:** `noindex,nofollow` (giữ nguyên)
-- **Commit:** `6a5237ed` · SHA-256 file v3.html: `b54fca1287cff3b0191a7af8365cdd622a072f494f0012549e36ce99c7964aa8`
+- **Commit:** `6b194d58` · SHA-256 file v3.html: `5be74282fa40ef775e6ff9078b07b77963674e633f50da8d6ee06892a4530cf1`
 - **Ngày sửa:** 12/12/2026 (dateModified 2026-12-12, "Cập nhật 12/12/2026"); lastReviewed 2026-12-12 (anh Đặng Minh Hoàng duyệt 12/12)
 - **Phản hồi cho:** phiếu KD-143 v3 · Nguyễn Ngọc Trân · Web W1.1
 
@@ -32,3 +32,7 @@ Không đổi giá. Trang giữ: trọn xe Minicar 5.900.000đ, Sedan 7.900.000�
 ## Thay đổi câu chữ cùng đợt (anh Đặng Minh Hoàng duyệt 12/12/2026)
 
 4 tiêu đề thẻ mã NR đổi sang câu hỏi theo nhu cầu khách (giữ id neo live): "Kính lái nên dán mã 3M Ceramic NR nào?", "Kính sườn trước muốn vẫn sáng, chọn 3M Ceramic NR25 được không?", "Muốn khoang xe riêng tư hơn, có nên chọn 3M Ceramic NR15?", "Hàng ghế sau cần kín đáo, có nên dán 3M Ceramic NR5?"; câu trả lời mở đầu trả lời thẳng (Chọn NR35 / Được / Nên / Có, kèm "NR5 không dùng cho kính lái"). Không đổi số liệu, giá.
+
+## Kiểm form trên giao diện mobile (12/12/2026, không gửi lead)
+
+Giả lập 375px trên preview online: nút CTA mở modal đặt lịch, nhập được Họ tên, Số điện thoại, chọn Tỉnh/thành, Nhóm xe, Dòng xe, tick đồng ý. Ô nhập trên mobile chỉnh lên 16px để Safari iOS không tự phóng to khi chạm vào ô. Chưa bấm gửi để không tạo lead thật; test trên máy thật iOS/Android và kiểm tuyến nhận lead vẫn do Dev/QA thực hiện.
