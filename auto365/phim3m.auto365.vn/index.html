@@ -3159,7 +3159,7 @@ var CODES=[
  [[['IR 50',3.3]],[['IR 25',1.8],['IR 15',1.8]],[['IR 25',2.3],['IR 15',2.3]],[['IR 50',3.3],['IR 25',3.3],['IR 15',3.3]],[['IR 25',0.9],['IR 15',0.9]]],
  [[['NR 35',2.6]],[['NR 25',1.7],['NR 15',1.7],['NR 5',1.7]],[['NR 25',1.9],['NR 15',1.9],['NR 5',1.9]],[['NR 35',2.6],['NR 25',2.6],['NR 15',2.6],['NR 5',2.6]],[['NR 25',0.85],['NR 15',0.85],['NR 5',0.85]]]];
 var LINE=0,ST=RW.map(function(){return {on:false,c:0}}),rows=document.getElementById('vf-lc-rows'),lc=document.getElementById('vf-lc');
-function grp(){var r=document.querySelector('input[name="vehicle-group"]:checked');return r&&r.value==='suv'?1:0}
+function grp(){var r=document.querySelector('input[name="vehicle-group"]:checked');return r&&r.value==='sedan'?0:1}
 function drawDia(){var d=DIAP[grp()];dia.innerHTML='<img src="hinh/'+(grp()?'so-do-suv':'so-do-sedan')+'.webp" alt="" width="640" height="400"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">'+GL[grp()].map(function(p){return '<polygon class="lc-gl" points="'+p+'"/>'}).join('')+'<path d="'+LAB.map(function(l,k){return 'M'+l[0]+' '+l[1]+' L'+d[k][0]+' '+d[k][1]}).join(' ')+'"/></svg>'+d.map(function(p){return '<i class="vf-dot" style="left:'+p[0]+'%;top:'+p[1]+'%"></i>'}).join('')+LAB.map(function(l){return '<button type="button" class="vf-pin" style="left:'+l[0]+'%;top:'+l[1]+'%"><b>'+l[2]+'</b></button>'}).join('');hiDia()}
 function drawPz(){var sum=0,parts=[];
  rows.innerHTML=RW.map(function(r,i){var cs=CODES[LINE][r[2]],s=ST[i];if(s.c>=cs.length)s.c=0;var o=cs[s.c];if(s.on){sum+=o[1];parts.push(r[0]+' 3M '+o[0]+' '+vnd(o[1]))}
