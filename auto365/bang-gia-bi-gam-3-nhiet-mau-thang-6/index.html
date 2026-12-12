@@ -20,7 +20,7 @@ body{margin:0;background:#fff}.site-head{border-bottom:1px solid #e2e2e2;font:14
 .a365 .lead{font-size:19px;color:#3d434b}
 .a365 figure{margin:0}.a365 img{max-width:100%}
 .a365 .pic{margin:18px auto;max-width:720px}.a365 .pic img{display:block;width:100%;height:auto;border-radius:12px;background:#f1f2f4}.a365 .pic figcaption{font-size:13px;color:var(--muted);margin-top:6px;line-height:1.5}
-.a365 .hero-pic{max-width:460px}
+.a365 .hero-pic{max-width:none;width:100%}.a365 .hero-pic img{aspect-ratio:16/9;object-fit:cover;object-position:center bottom}
 .a365 .intro{border-left:3px solid var(--red);padding:10px 16px;background:var(--tint);margin:16px 0;border-radius:0 8px 8px 0}
 .a365 .sourcebox{padding:10px 16px;border:1px solid var(--line);border-radius:8px;margin:14px 0;font-size:14px;line-height:1.6;color:#3d434b}.a365 .sourcebox p{margin:2px 0;font-size:14px}
 .a365 .toc{display:flex;flex-wrap:wrap;gap:6px 16px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:14px;margin:16px 0}.a365 .toc strong{width:100%}
@@ -46,6 +46,7 @@ body{margin:0;background:#fff}.site-head{border-bottom:1px solid #e2e2e2;font:14
 .a365 .item .btn{font-size:13px;padding:8px 6px;width:100%}
 .a365 .btn:focus-visible,.a365 summary:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 .a365 .swipe{display:none;font-size:12px;color:var(--muted);margin:0 0 12px}
+/* thẻ thẳng hàng: các phần cùng hàng giữa 5 thẻ */.a365 .item h3{min-height:2.7em}.a365 .item .diff{min-height:4.5em}@supports (grid-template-rows:subgrid){@media(min-width:1001px){.a365 .product-grid{row-gap:0}.a365 .product-grid .item{display:grid;grid-row:span 7;grid-template-rows:subgrid;row-gap:0;margin-bottom:0}.a365 .product-grid .item>*{min-width:0}.a365 .product-grid .item h3,.a365 .product-grid .item .diff{min-height:0}.a365 .product-grid .tag{justify-self:start;align-self:start}.a365 .product-grid .actions{align-self:end}}}
 /* bảng */
 .a365 .table{overflow-x:auto;border:1px solid #dce0e5;border-radius:8px;margin:12px 0;-webkit-overflow-scrolling:touch}
 .a365 table{width:100%;min-width:860px;border-collapse:collapse;font-size:14px;line-height:1.5}
