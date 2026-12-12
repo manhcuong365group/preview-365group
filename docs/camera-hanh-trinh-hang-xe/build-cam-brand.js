@@ -9,7 +9,7 @@ const BCOPY = require("./brand-copy.js");
 const CIMG = JSON.parse(fs.readFileSync(path.join(__dirname, "case-images.json"), "utf8"));
 const ALL = JSON.parse(fs.readFileSync(path.join(__dirname, "cases.json"), "utf8"));
 const TODAY = "2026-12-12", TODAY_VN = "12/12/2026";
-const NEW12 = ["skoda", "geely", "lynk-co"];
+const NEW12 = ["skoda", "geely", "lynk-co", "honda", "hyundai", "mazda", "subaru"];
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;");
 const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]/g, "");
 const T = "https://auto365.vn/uploads/images/thumbnails/600x600xcrop/";
