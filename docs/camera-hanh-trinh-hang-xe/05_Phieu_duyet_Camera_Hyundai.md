@@ -14,7 +14,7 @@
 
 | Nội dung /30 | SEO /30 | GEO /25 | UX /15 | Tổng | Kết luận |
 |---|---|---|---|---|---|
-| 27.5 | 28.5 | 24.5 | 15 | **95,50** | QUA 3 ngưỡng – NỘP |
+| 27.75 | 28.75 | 24.5 | 15 | **96,00** | QUA 3 ngưỡng – NỘP |
 
 ## Phạm vi đã duyệt
 
@@ -33,6 +33,12 @@
 | cam-hyundai-01 | [Hyundai Elantra AT 2024 lắp camera hành trình Vietmap TS-2K Lite](https://auto365.vn/hyundai-elantra-at-2024-lap-camera-hanh-trinh-vietmap-ts-2k-lite) | 2026-11-13 | Nguyễn Quang Đạo | 2026-12-10 |
 | cam-hyundai-02 | [Hyundai Kona 2021 lắp Vietmap S720 trước–sau](https://auto365.vn/hyundai-kona-2021-lap-camera-hanh-trinh-vietmap-s720) | 2026-09-25 | Nguyễn Quang Đạo | 2026-12-10 |
 | cam-hyundai-03 | [Hyundai Custin 2024 lắp camera hành trình 70mai A510](https://auto365.vn/hyundai-custin-2024-lap-camera-hanh-trinh-70mai-a510) | 2026-09-14 | Nguyễn Quang Đạo | 2026-12-10 |
+
+## Chỉnh nội dung 12/12/2026
+
+- Cấy từ khoá "camera hành trình cho xe Hyundai" / "camera hành trình xe Hyundai" vào 6 tiêu đề H2 và thẻ kiểm tra.
+- Bỏ 2 thẻ lặp ý ở mục "gồm những gì" (thay bằng Đặt lịch, Bảo hành); gộp "Lưu ý riêng" vào mục "cần lưu ý gì".
+- Anh Đạo duyệt 12/12/2026. Chấm lại (G-K1): Nội dung +0,25, SEO +0,25 → tổng **96,00**.
 
 ## Chỉnh giao diện 11/12/2026
 

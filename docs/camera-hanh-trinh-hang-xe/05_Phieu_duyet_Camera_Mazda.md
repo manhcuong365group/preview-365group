@@ -14,7 +14,7 @@
 
 | Nội dung /30 | SEO /30 | GEO /25 | UX /15 | Tổng | Kết luận |
 |---|---|---|---|---|---|
-| 27.5 | 28.5 | 24.25 | 15 | **95,25** | QUA 3 ngưỡng – NỘP |
+| 27.75 | 28.75 | 24.25 | 15 | **95,75** | QUA 3 ngưỡng – NỘP |
 
 ## Phạm vi đã duyệt
 
@@ -33,6 +33,12 @@
 | cam-mazda-01 | [Mazda 3 Sedan 1.5L 2017 lắp camera hành trình 70mai A500S](https://auto365.vn/mazda-3-sedan-15l-2017-lap-camera-hanh-trinh-70mai-a500s) | 2026-10-07 | Nguyễn Quang Đạo | 2026-12-10 |
 | cam-mazda-02 | [Mazda CX-8 2022 Luxury lắp 70mai A800SE 2 kênh](https://auto365.vn/mazda-cx-8-2022-luxury-lap-camera-hanh-trinh-70mai-a800se) | 2026-09-10 | Nguyễn Quang Đạo | 2026-12-10 |
 | cam-mazda-03 | [Mazda CX-30 2024 Luxury lắp camera hành trình 70mai 4K A810 Lite](https://auto365.vn/mazda-cx-30-2024-luxury-lap-camera-hanh-trinh-70mai-4k-a810-lite) | 2026-09-03 | Nguyễn Quang Đạo | 2026-12-10 |
+
+## Chỉnh nội dung 12/12/2026
+
+- Cấy từ khoá "camera hành trình cho xe Mazda" / "camera hành trình xe Mazda" vào 6 tiêu đề H2 và thẻ kiểm tra.
+- Bỏ 2 thẻ lặp ý ở mục "gồm những gì" (thay bằng Đặt lịch, Bảo hành); gộp "Lưu ý riêng" vào mục "cần lưu ý gì".
+- Anh Đạo duyệt 12/12/2026. Chấm lại (G-K1): Nội dung +0,25, SEO +0,25 → tổng **95,75**.
 
 ## Chỉnh giao diện 11/12/2026
 

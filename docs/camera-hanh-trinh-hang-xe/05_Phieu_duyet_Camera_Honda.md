@@ -14,7 +14,7 @@
 
 | Nội dung /30 | SEO /30 | GEO /25 | UX /15 | Tổng | Kết luận |
 |---|---|---|---|---|---|
-| 28 | 28.5 | 24.25 | 15 | **95,75** | QUA 3 ngưỡng – NỘP |
+| 28.25 | 28.75 | 24.25 | 15 | **96,25** | QUA 3 ngưỡng – NỘP |
 
 ## Phạm vi đã duyệt
 
@@ -35,6 +35,12 @@
 | cam-honda-03 | [Honda City 1.5 TOP 2020 lắp camera hành trình 70mai A510](https://auto365.vn/honda-city-1-5-top-2020-lap-camera-hanh-trinh-70mai-a510) | 2026-09-17 | Nguyễn Quang Đạo | 2026-12-10 |
 | cam-honda-04 | [Honda Civic 2025 RS lắp Vietmap Speedmap M2 trước–sau](https://auto365.vn/honda-civic-lap-camera-hanh-trinh-vietmap-speedmap-m2) | 2026-09-14 | Nguyễn Quang Đạo | 2026-12-10 |
 | cam-honda-05 | [Honda City RS 2021 lắp camera hành trình 70mai T400 Set](https://auto365.vn/honda-city-rs-2021-lap-camera-hanh-trinh-70mai-t400-set) | 2026-09-05 | Nguyễn Quang Đạo | 2026-12-10 |
+
+## Chỉnh nội dung 12/12/2026
+
+- Cấy từ khoá "camera hành trình cho xe Honda" / "camera hành trình xe Honda" vào 6 tiêu đề H2 và thẻ kiểm tra.
+- Bỏ 2 thẻ lặp ý ở mục "gồm những gì" (thay bằng Đặt lịch, Bảo hành); gộp "Lưu ý riêng" vào mục "cần lưu ý gì".
+- Anh Đạo duyệt 12/12/2026. Chấm lại (G-K1): Nội dung +0,25, SEO +0,25 → tổng **96,25**.
 
 ## Chỉnh giao diện 11/12/2026
 
