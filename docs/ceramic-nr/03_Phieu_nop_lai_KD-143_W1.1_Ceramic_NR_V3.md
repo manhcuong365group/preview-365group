@@ -2,7 +2,7 @@
 
 - **URL preview (giữ nguyên):** https://preview-365group.pages.dev/phim-cach-nhiet-o-to-3m-ceramic-hybrid/v3
 - **Trạng thái index:** `noindex,nofollow` (giữ nguyên)
-- **Commit:** `6b194d58` · SHA-256 file v3.html: `5be74282fa40ef775e6ff9078b07b77963674e633f50da8d6ee06892a4530cf1`
+- **Commit:** `79b33fcd` · SHA-256 file v3.html: `be99a37fdb07b780114c1f7edad94d3ad040f237286cc56c5ad7ce3ef5ca3b1b`
 - **Ngày sửa:** 12/12/2026 (dateModified 2026-12-12, "Cập nhật 12/12/2026"); lastReviewed 2026-12-12 (anh Đặng Minh Hoàng duyệt 12/12)
 - **Phản hồi cho:** phiếu KD-143 v3 · Nguyễn Ngọc Trân · Web W1.1
 
@@ -36,3 +36,10 @@ Không đổi giá. Trang giữ: trọn xe Minicar 5.900.000đ, Sedan 7.900.000�
 ## Kiểm form trên giao diện mobile (12/12/2026, không gửi lead)
 
 Giả lập 375px trên preview online: nút CTA mở modal đặt lịch, nhập được Họ tên, Số điện thoại, chọn Tỉnh/thành, Nhóm xe, Dòng xe, tick đồng ý. Ô nhập trên mobile chỉnh lên 16px để Safari iOS không tự phóng to khi chạm vào ô. Chưa bấm gửi để không tạo lead thật; test trên máy thật iOS/Android và kiểm tuyến nhận lead vẫn do Dev/QA thực hiện.
+
+## Thử gửi lead (12/12/2026, user cho phép 1 lead test)
+
+- Gửi từ form trên preview: `POST /api/leads` trên preview-365group.pages.dev trả **405** (preview không có endpoint nhận lead; endpoint chỉ có trên auto365.vn). Form hiện thông báo "Chưa gửi được…" kèm hotline, đúng hành vi khi lỗi. **Không tạo lead nào.**
+- Gửi thẳng tới API auto365.vn: API hoạt động và kiểm dữ liệu, trả 400 cho dữ liệu test (lần đầu báo thiếu họ tên, có thể do mã hoá tên có dấu khi gửi bằng lệnh; lần sau chặn số dạng 0912345678). **Không tạo lead nào, không cần xoá.**
+- Đã đồng bộ dữ liệu gửi của form với các trang đang chạy (Trụ Sở Chính, Đà Nẵng, Đông Anh): thêm `consent:true` và `page_url` (commit `79b33fcd`). Form vẫn mở bình thường, không lỗi script.
+- Còn lại cho Dev/QA/IT: cấp số điện thoại test API chấp nhận để gửi 1 lead "TEST – xoá", hoặc test ngay trên auto365.vn sau khi đăng; kiểm lead về đúng bộ phận, không nhân đôi; test máy thật Safari iOS và Chrome Android.
