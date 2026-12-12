@@ -1482,6 +1482,7 @@ main>section.section#thu-phim{background:#191a1e}
 @media(max-width:1000px){#uu-dai .of2{grid-template-columns:minmax(0,1fr);gap:18px}#uu-dai .of2-img{min-height:0;aspect-ratio:16/9}#uu-dai .of2-body{padding:0}}
 @media(max-width:760px){#uu-dai .of2 .offers-list{grid-template-columns:1fr 1fr}#uu-dai .of2 .offers-list li{border-left:0!important;padding:14px 0!important}#uu-dai .of2 .offers-list li:nth-child(n+3){border-top:1px solid rgba(0,0,0,.08)!important}}
 @media(max-width:640px){#uu-dai .of2{padding:14px;border-radius:14px}#uu-dai .of2-body h2{font-size:23px}#uu-dai .of2 .offers-list{display:flex!important;margin:0 -14px 14px!important;padding:4px 14px 12px!important}#uu-dai .of2 .offers-list li{flex:0 0 72%!important;max-width:72%!important;background:#fff!important;border:1px solid rgba(0,0,0,.07)!important;border-radius:12px!important;padding:14px!important;flex-direction:column}#uu-dai .of2-cta{flex-direction:column;gap:10px}#uu-dai .of2-cta .button{min-width:0;width:100%}}
+.offer h3.offer-name{line-height:1.3;margin-top:0}
 </style>
 </head>
 <body class="premium-edition" data-service="film">
@@ -2410,7 +2411,7 @@ function tintPricing(tintPackage) {
   if (!number) {
     const vals = Object.values(tintPackage.prices).filter(Boolean);
     const lo = Math.min(...vals), hi = Math.max(...vals);
-    return { number: lo, range: true, scope: "Tùy nhóm xe: " + price(lo) + " – " + price(hi) + " · Gồm phim, công & VAT" };
+    return { number: lo, range: true, scope: "Đến " + price(hi) + " tùy nhóm xe · Gồm VAT" };
   }
   const scope = groupLabels[group] + " · Trọn xe · Gồm phim, công & VAT";
   return { number, scope };
@@ -2453,8 +2454,7 @@ function tintCard(tintPackage) {
   button.setAttribute("aria-label", label + " " + tintPackage.title);
 
   offer.append(
-    makeElement("p", "offer-kicker", tintPackage.position),
-    makeElement("h3", null, tintPackage.title),
+    makeElement("h3", "offer-name", "3M " + tintPackage.title),
     makeElement("p", current.number ? "offer-price" : "offer-price is-quote", current.number ? (current.range ? "Từ " : "") + price(current.number) : "Báo giá theo xe"),
     makeElement("p", "offer-coverage", current.scope),
     offerDesc(tintPackage.description),
