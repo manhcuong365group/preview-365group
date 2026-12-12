@@ -1413,7 +1413,7 @@ main>section.section#thu-phim{background:#191a1e}
 .proof-cert-pt{text-decoration:none;color:inherit}.proof-cert-pt u{color:#e8c9a0;font-weight:700}.proof-cert-pt:hover strong{color:#e8c9a0}
 
 
-@media(min-width:901px){#chon-gia-phim,#dan-le{min-height:566px;box-sizing:border-box}#chon-gia-phim{display:flex;flex-direction:column;justify-content:center}.lc-left .vf-dia{margin:auto 0 0!important}.lc-left .lc-tip{margin:12px 0 auto}}
+@media(min-width:901px){#dan-le{box-sizing:border-box}.lc-left .vf-dia{margin:auto 0 0!important}.lc-left .lc-tip{margin:12px 0 auto}}
 
 #danh-gia .visit-reviews{display:grid!important;grid-template-columns:260px 1fr;gap:20px;align-items:stretch!important;background:#fbf8f3!important;border:1px solid #ece4d8!important;border-radius:18px!important;padding:24px!important}
 #danh-gia .review-rating{display:flex;flex-direction:column;justify-content:center;gap:6px;padding-right:20px;border-right:1px solid #ece4d8}
@@ -1447,6 +1447,8 @@ main>section.section#thu-phim{background:#191a1e}
 @media(min-width:761px){.premium-proof .proof-items{grid-template-columns:repeat(4,1fr)}}
 
 @media(min-width:901px){.hero-media.hs{align-self:center!important;position:relative;aspect-ratio:4/3!important;height:auto!important}.hs .hs-track{position:absolute!important;inset:0;height:100%!important;aspect-ratio:auto!important}.hs .hs-slide{height:100%!important}.hs .hs-slide img{width:100%!important;height:100%!important;aspect-ratio:auto!important;object-fit:cover;object-position:center}}
+
+#chon-gia-phim .price-controls{display:none!important}#chon-gia-phim .price-status{margin-top:0!important;padding-top:0!important;border-top:0!important}
 </style>
 </head>
 <body class="premium-edition" data-service="film">
@@ -2360,7 +2362,12 @@ function tintPricing(tintPackage) {
     return { number: tintPackage.price, scope: "Chỉ kính lái · Xác nhận phạm vi và VAT" };
   }
   const number = tintPackage.prices[group];
-  const scope = number ? groupLabels[group] + " · Trọn xe · Gồm phim, công & VAT" : "Trọn xe · Cố vấn báo đúng nhóm xe";
+  if (!number) {
+    const vals = Object.values(tintPackage.prices).filter(Boolean);
+    const lo = Math.min(...vals), hi = Math.max(...vals);
+    return { number: lo, range: true, scope: "Tùy nhóm xe: " + price(lo) + " – " + price(hi) + " · Gồm phim, công & VAT" };
+  }
+  const scope = groupLabels[group] + " · Trọn xe · Gồm phim, công & VAT";
   return { number, scope };
 }
 
@@ -2403,7 +2410,7 @@ function tintCard(tintPackage) {
   offer.append(
     makeElement("p", "offer-kicker", tintPackage.position),
     makeElement("h3", null, tintPackage.title),
-    makeElement("p", current.number ? "offer-price" : "offer-price is-quote", current.number ? price(current.number) : "Báo giá theo xe"),
+    makeElement("p", current.number ? "offer-price" : "offer-price is-quote", current.number ? (current.range ? "Từ " : "") + price(current.number) : "Báo giá theo xe"),
     makeElement("p", "offer-coverage", current.scope),
     makeElement("p", "offer-description", tintPackage.description),
     button
