@@ -1467,6 +1467,7 @@ main>section.section#thu-phim{background:#191a1e}
 @media(max-width:640px){.offer-grid>*,.review-quotes>*,.press-links>*,.final-process>*{flex-basis:80%!important;max-width:80%!important}}
 @media(max-width:640px){.premium-proof .proof-items>.proof-point{flex:0 0 80%!important;width:80%!important;max-width:80%!important}.price-tabs button{font-size:14px!important;font-weight:600!important;white-space:nowrap;padding:0 6px!important}.choice-line .pill span{font-size:13px!important;font-weight:500!important;padding:6px 11px!important}.choice-line .pill input:checked+span{font-weight:600!important}}
 .hero-quote{background:transparent!important;color:#fff!important;border:1.5px solid rgba(255,255,255,.55)!important;cursor:pointer;font:inherit;font-weight:700}.hero-quote:hover{border-color:#fff!important;background:rgba(255,255,255,.08)!important}@media(max-width:640px){.hero-actions .button{flex:1 1 0!important;padding:0 10px!important;font-size:14.5px!important;white-space:nowrap}}
+.offer-spec{display:block}.offer-spec .os-row{display:flex;gap:10px;align-items:baseline;margin:0;padding:7px 0;border-bottom:1px dashed rgba(0,0,0,.12)}.offer-spec .os-row span{flex:0 0 78px;font-size:12.5px;color:#8a8378}.offer-spec .os-row b{font-size:14px;font-weight:600}.offer-spec .os-note{margin:8px 0 0;font-size:13px;opacity:.8}.offer.is-featured .os-row{border-color:rgba(255,255,255,.16)}.offer.is-featured .os-row span{color:#b5aea3}
 </style>
 </head>
 <body class="premium-edition" data-service="film">
@@ -2338,6 +2339,19 @@ function enableGtm() {
 // Call after the host site's tracking preferences allow this container.
 window.auto365EnableGtm = enableGtm;
 
+function offerDesc(text) {
+  const m = /^Kính lái (.+?)\. Kính sườn và kính sau (.+?)\.\s*(.*)$/.exec(text || "");
+  if (!m) return makeElement("p", "offer-description", text);
+  const box = makeElement("div", "offer-description offer-spec");
+  [["Kính lái", m[1]], ["Sườn & sau", m[2]]].forEach(function (r) {
+    const row = makeElement("p", "os-row");
+    row.append(makeElement("span", null, r[0]), makeElement("b", null, r[1]));
+    box.append(row);
+  });
+  if (m[3]) box.append(makeElement("p", "os-note", m[3]));
+  return box;
+}
+
 function makeElement(tag, className, content) {
   const element = document.createElement(tag);
   if (className) element.className = className;
@@ -2429,7 +2443,7 @@ function tintCard(tintPackage) {
     makeElement("h3", null, tintPackage.title),
     makeElement("p", current.number ? "offer-price" : "offer-price is-quote", current.number ? (current.range ? "Từ " : "") + price(current.number) : "Báo giá theo xe"),
     makeElement("p", "offer-coverage", current.scope),
-    makeElement("p", "offer-description", tintPackage.description),
+    offerDesc(tintPackage.description),
     button
   );
   return offer;
