@@ -1446,7 +1446,7 @@ main>section.section#thu-phim{background:#191a1e}
 
 @media(min-width:761px){.premium-proof .proof-items{grid-template-columns:repeat(4,1fr)}}
 
-@media(min-width:901px){.hero-media.hs{align-self:center!important;position:relative;aspect-ratio:3/2!important;height:auto!important}.hs .hs-track{position:absolute!important;inset:0;height:100%!important;aspect-ratio:auto!important}.hs .hs-slide{height:100%!important}.hs .hs-slide img{width:100%!important;height:100%!important;aspect-ratio:auto!important;object-fit:cover;object-position:center}}
+@media(min-width:901px){.hero-media.hs{align-self:stretch!important;position:relative;aspect-ratio:auto!important;min-height:340px;height:auto!important}.hs .hs-track{position:absolute!important;inset:0;height:100%!important;aspect-ratio:auto!important}.hs .hs-slide{height:100%!important}.hs .hs-slide{position:relative;overflow:hidden;background-size:cover;background-position:center}.hs .hs-slide::before{content:"";position:absolute;inset:-20px;background:inherit;filter:blur(16px) brightness(.55)}.hs .hs-slide img{position:relative;width:100%!important;height:100%!important;aspect-ratio:auto!important;object-fit:contain;object-position:center}}
 
 #chon-gia-phim .price-controls{display:none!important}#chon-gia-phim .price-status{margin-top:0!important;padding-top:0!important;border-top:0!important}
 
@@ -3178,5 +3178,6 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)play();t.addEventList
 })();
 </script>
 <script>document.addEventListener("click",function(e){var b=e.target.closest("[data-pk-need]");if(!b)return;window.auto365PkNeed=b.dataset.pkNeed;document.querySelectorAll("[data-pk-need]").forEach(function(x){x.setAttribute("aria-pressed",x===b)});document.getElementById("tab-tron-goi").click();var r=document.querySelector("input[name=vehicle-group]:checked");if(r)r.dispatchEvent(new Event("change",{bubbles:true}))});</script>
+<script>document.querySelectorAll(".hs-slide img").forEach(function(i){i.parentNode.style.backgroundImage="url("+i.getAttribute("src")+")"});</script>
 </body>
 </html>
