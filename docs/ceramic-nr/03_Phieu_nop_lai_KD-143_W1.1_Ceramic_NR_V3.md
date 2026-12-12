@@ -2,8 +2,8 @@
 
 - **URL preview (giữ nguyên):** https://preview-365group.pages.dev/phim-cach-nhiet-o-to-3m-ceramic-hybrid/v3
 - **Trạng thái index:** `noindex,nofollow` (giữ nguyên)
-- **Commit:** `523a1497` · SHA-256 file v3.html: `df1f097591e213e85d41a8ca8b1f96c15b3d82db99bf58665680166b0ac929f9`
-- **Ngày sửa:** 12/12/2026 (dateModified 2026-12-12, "Cập nhật 12/12/2026"); lastReviewed giữ 2026-12-11
+- **Commit:** `6a5237ed` · SHA-256 file v3.html: `b54fca1287cff3b0191a7af8365cdd622a072f494f0012549e36ce99c7964aa8`
+- **Ngày sửa:** 12/12/2026 (dateModified 2026-12-12, "Cập nhật 12/12/2026"); lastReviewed 2026-12-12 (anh Đặng Minh Hoàng duyệt 12/12)
 - **Phản hồi cho:** phiếu KD-143 v3 · Nguyễn Ngọc Trân · Web W1.1
 
 ## Đối chiếu 3 mục bắt buộc sửa
@@ -28,3 +28,7 @@ Không đổi giá. Trang giữ: trọn xe Minicar 5.900.000đ, Sedan 7.900.000�
 
 - Dev/QA test CTA và form trên Safari iOS, Chrome Android; xác minh tuyến nhận lead (trước khi đưa live/Ads).
 - Nếu dùng làm đích Ads Trụ Sở Chính: kiểm riêng tuyến nhận về Trụ Sở Chính.
+
+## Thay đổi câu chữ cùng đợt (anh Đặng Minh Hoàng duyệt 12/12/2026)
+
+4 tiêu đề thẻ mã NR đổi sang câu hỏi theo nhu cầu khách (giữ id neo live): "Kính lái nên dán mã 3M Ceramic NR nào?", "Kính sườn trước muốn vẫn sáng, chọn 3M Ceramic NR25 được không?", "Muốn khoang xe riêng tư hơn, có nên chọn 3M Ceramic NR15?", "Hàng ghế sau cần kín đáo, có nên dán 3M Ceramic NR5?"; câu trả lời mở đầu trả lời thẳng (Chọn NR35 / Được / Nên / Có, kèm "NR5 không dùng cho kính lái"). Không đổi số liệu, giá.
