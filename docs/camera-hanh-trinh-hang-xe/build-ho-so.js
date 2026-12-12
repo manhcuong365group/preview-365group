@@ -5,6 +5,7 @@ const ALL = JSON.parse(fs.readFileSync(path.join(__dirname, "cases.json"), "utf8
 const IMG = JSON.parse(fs.readFileSync(path.join(__dirname, "case-images.json"), "utf8"));
 const built = JSON.parse(fs.readFileSync(path.join(__dirname, "built.json"), "utf8")).filter(b => b.n > 0);
 const q = v => '"' + String(v).replace(/"/g, '""') + '"';
+const PEND2 = new Set(["skoda-kodiaq-style-2024-lap-vietmap-speedmap-m1-truoc-sau","geely-ex5-2025-lap-vietmap-speedmap-m1","lynk-co-06-2024-hyper-pro-lap-70mai-a800se"]);
 const PEND = new Set(["subaru-forester-20-i-s-eyesight-2020-lap-70mai-a500s", "subaru-outback-2017-2-5i-s-lap-vietmap-s720"]);
 const rows = [["Trang", "Hãng", "Mã ca", "Tiêu đề bài", "URL bài", "Ngày đăng", "Ngày lắp (nếu bài ghi)", "Nơi thi công", "Số ảnh thân bài", "Cấp bằng chứng", "Người xác nhận", "Ngày xác nhận", "SHA-256 trang"]];
 const sha = {};
@@ -15,7 +16,7 @@ for (const b of built) {
  ALL.filter(c => c.s.startsWith(pre) || c.h1.toLowerCase().startsWith(b.B.toLowerCase())).sort((x, y) => y.date.localeCompare(x.date)).forEach((c, i) => rows.push([
   "camera-hanh-trinh-" + b.slug, b.B, `cam-${b.slug}-${String(i + 1).padStart(2, "0")}`, c.h1.replace(/\s*\|\s*Auto365$/, ""), "https://auto365.vn/" + c.s,
   c.date.slice(0, 10), c.lap || "", c.loc === "HQ" ? "Auto365.vn – Trụ Sở Chính, TP.HCM (theo bài)" : "", (IMG[c.s] || []).length,
-  "A – bài ca đã đăng trên auto365.vn, có ảnh thân bài", "Nguyễn Quang Đạo", PEND.has(c.s) ? "2026-12-11" : "2026-12-10", sha[b.slug]]));
+  "A – bài ca đã đăng trên auto365.vn, có ảnh thân bài", "Nguyễn Quang Đạo", PEND2.has(c.s) ? "CHỜ XÁC NHẬN" : PEND.has(c.s) ? "2026-12-11" : "2026-12-10", sha[b.slug]]));
 }
 fs.writeFileSync(path.join(__dirname, "ho-so-ca-camera-hang-xe.csv"), "﻿" + rows.map(r => r.map(q).join(",")).join("\r\n"));
 

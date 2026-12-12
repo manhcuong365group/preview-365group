@@ -52,7 +52,7 @@
  {
   "slug": "geely",
   "B": "Geely",
-  "n": 0
+  "n": 1
  },
  {
   "slug": "haval",
@@ -112,7 +112,7 @@
  {
   "slug": "lynk-co",
   "B": "Lynk & Co",
-  "n": 0
+  "n": 1
  },
  {
   "slug": "mazda",
@@ -162,7 +162,7 @@
  {
   "slug": "skoda",
   "B": "Skoda",
-  "n": 0
+  "n": 1
  },
  {
   "slug": "ssangyong",
