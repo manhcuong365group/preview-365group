@@ -43,3 +43,5 @@ Giả lập 375px trên preview online: nút CTA mở modal đặt lịch, nhậ
 - Gửi thẳng tới API auto365.vn: API hoạt động và kiểm dữ liệu, trả 400 cho dữ liệu test (lần đầu báo thiếu họ tên, có thể do mã hoá tên có dấu khi gửi bằng lệnh; lần sau chặn số dạng 0912345678). **Không tạo lead nào, không cần xoá.**
 - Đã đồng bộ dữ liệu gửi của form với các trang đang chạy (Trụ Sở Chính, Đà Nẵng, Đông Anh): thêm `consent:true` và `page_url` (commit `79b33fcd`). Form vẫn mở bình thường, không lỗi script.
 - Còn lại cho Dev/QA/IT: cấp số điện thoại test API chấp nhận để gửi 1 lead "TEST – xoá", hoặc test ngay trên auto365.vn sau khi đăng; kiểm lead về đúng bộ phận, không nhân đôi; test máy thật Safari iOS và Chrome Android.
+
+**Cập nhật 12/12/2026:** phía Auto365 đã test form và báo **OK** (user xác nhận 12/12).
