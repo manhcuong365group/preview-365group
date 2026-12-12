@@ -3,7 +3,7 @@
 | Trường | Giá trị |
 |---|---|
 | Trang | `auto365/camera-hanh-trinh-subaru/` — preview https://preview-365group.pages.dev/camera-hanh-trinh-subaru/ |
-| Bản trình duyệt | Bản 11/12/2026 — SHA-256 `e7f2bfd5fa185e5ae31b1b83de15ea6799840cbf1a759f066ed3a57f243f19d7` |
+| Bản trình duyệt | Bản 11/12/2026 — SHA-256 `8f8ae643454c52a0c5b9432469a85c1d4ba5a7432aff2c3c8e9fd4f7e741b6e3` |
 | Kết quả | **ĐÃ DUYỆT 11/12/2026** (trang duyệt 10/12; 2 ca bổ sung xác nhận 11/12) |
 | Biên soạn | Team Content Auto365 |
 | Rà soát kỹ thuật nội dung | Nguyễn Quang Đạo — Giám đốc điều hành Auto365.vn – Trụ sở chính (`lastReviewed` 2026-12-11 — anh Đạo duyệt sapo + hero mới 11/12) |
