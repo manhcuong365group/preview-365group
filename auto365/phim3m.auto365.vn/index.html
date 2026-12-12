@@ -3156,10 +3156,10 @@ if (initialPackage) {
 
 </script>
 <script>
-(function(){var MOB=matchMedia('(max-width:640px)').matches,STEP=MOB?6:8,cf={loai:'',brand:''},shown=STEP,cards=[].slice.call(document.querySelectorAll('.h3m-case')),cnt=document.querySelector('.h3m-cfx__count'),moreC=document.querySelector('[data-more=cases]');if(!cards.length)return;
-function apply(){var m=cards.filter(function(c){return(!cf.loai||c.dataset.loai.split('|').indexOf(cf.loai)>-1)&&(!cf.brand||c.dataset.brand===cf.brand)});var g=cards[0].parentNode,cols=getComputedStyle(g).gridTemplateColumns.split(' ').length||1,lim=Math.ceil(shown/cols)*cols;cards.forEach(function(c){c.hidden=true});m.forEach(function(c,i){c.hidden=i>=lim});cnt.textContent=m.length?'':'Chưa có xe phù hợp bộ lọc.';cnt.hidden=!!m.length;moreC.hidden=m.length<=lim}
+(function(){var STEP=8,cf={loai:'',brand:''},shown=STEP,cards=[].slice.call(document.querySelectorAll('.h3m-case')),cnt=document.querySelector('.h3m-cfx__count'),moreC=document.querySelector('[data-more=cases]');if(!cards.length)return;
+function apply(){var m=cards.filter(function(c){return(!cf.loai||c.dataset.loai.split('|').indexOf(cf.loai)>-1)&&(!cf.brand||c.dataset.brand===cf.brand)});var g=cards[0].parentNode,cols=getComputedStyle(g).gridTemplateColumns.split(' ').length||1,lim=cols<2?Math.round(shown*.75):Math.ceil(shown/8*2)*cols;cards.forEach(function(c){c.hidden=true});m.forEach(function(c,i){c.hidden=i>=lim});cnt.textContent=m.length?'':'Chưa có xe phù hợp bộ lọc.';cnt.hidden=!!m.length;moreC.hidden=m.length<=lim}
 document.querySelectorAll('.h3m-cfx__chips').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;if(b.hasAttribute('data-plus')){g.querySelectorAll('.is-x').forEach(function(x){x.hidden=false});b.hidden=true;return}g.querySelectorAll('button').forEach(function(x){x.classList.toggle('is-on',x===b)});cf[g.dataset.f]=b.dataset.v;shown=STEP;apply()})});
-moreC.addEventListener('click',function(){shown+=STEP;apply()});apply()})();
+moreC.addEventListener('click',function(){shown+=STEP;apply()});var rz;addEventListener('resize',function(){clearTimeout(rz);rz=setTimeout(apply,150)});apply()})();
 </script>
 <script>
 (function(){
