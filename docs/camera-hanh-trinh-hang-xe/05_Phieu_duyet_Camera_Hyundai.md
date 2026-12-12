@@ -3,7 +3,7 @@
 | Trường | Giá trị |
 |---|---|
 | Trang | `auto365/camera-hanh-trinh-hyundai/` — preview https://preview-365group.pages.dev/camera-hanh-trinh-hyundai/ |
-| Bản trình duyệt | Bản 11/12/2026 — SHA-256 `cea1d9f00d143114ae4b3846ba081c98a96a29adc03239a975ca8cb754f361bb` |
+| Bản trình duyệt | Bản 11/12/2026 — SHA-256 `84a0295cb0e3380931a0e18a0334635a1b2b5163962e62145585a0790eeceda0` |
 | Kết quả | **ĐÃ DUYỆT 10/12/2026** |
 | Biên soạn | Team Content Auto365 |
 | Rà soát kỹ thuật nội dung | Nguyễn Quang Đạo — Giám đốc điều hành Auto365.vn – Trụ sở chính (`lastReviewed` 2026-12-11 — anh Đạo duyệt sapo + hero mới 11/12) |

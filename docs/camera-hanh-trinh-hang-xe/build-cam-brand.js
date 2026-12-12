@@ -8,7 +8,7 @@ const extraCss = VFGEN.match(/const extraCss = `([\s\S]*?)`;/)[1];
 const BCOPY = require("./brand-copy.js");
 const CIMG = JSON.parse(fs.readFileSync(path.join(__dirname, "case-images.json"), "utf8"));
 const ALL = JSON.parse(fs.readFileSync(path.join(__dirname, "cases.json"), "utf8"));
-const TODAY = "2026-12-11", TODAY_VN = "11/12/2026";
+const TODAY = "2026-12-12", TODAY_VN = "12/12/2026";
 const NEW12 = ["skoda", "geely", "lynk-co"];
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;");
 const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]/g, "");
@@ -255,7 +255,7 @@ ${extraCss}
  <p class="vf-sub">${NC ? "Chọn xe để gửi đúng dòng xe khi nhận tư vấn camera." : "Chọn xe để xem các ca đã lắp camera tại Auto365 và gửi đúng dòng xe khi nhận tư vấn."}</p>
  <div class="vf-pick vf-cam-pick"><div><div class="vf-models" id="vf-models" role="group" aria-label="Dòng xe ${B}">${models}</div></div>
 <div class="vf-side"><form class="vf-quote vf-quote--hero vf-lf" id="bao-gia" action="/api/leads" method="post" novalidate>
- <h2>Tư vấn camera cho xe ${B}</h2>
+ <h2>Tư vấn camera hành trình cho xe ${B}</h2>
  <p>Kỹ thuật viên gọi lại tư vấn mẫu camera và báo giá lắp theo xe.</p>
  ${formBody("f-car", "f-pk")}
 </form></div>
@@ -263,22 +263,22 @@ ${extraCss}
 </div></section>
 
 <section class="vf-sec" id="kiem-tra"><div class="vf-wrap">
- <h2 class="vf-h2">Kỹ thuật viên kiểm gì trên xe ${B} trước khi lắp</h2>
+ <h2 class="vf-h2">Lắp camera hành trình cho xe ${B}: kỹ thuật viên kiểm gì trước khi lắp</h2>
  <p class="vf-sub">${pick(3, [
   `Vị trí gương, cụm camera hỗ trợ lái và cách cấp nguồn khác nhau theo dòng xe và đời xe, nên kỹ thuật viên xem trực tiếp trên xe ${B} rồi mới chốt vị trí lắp.`,
   `${TOPM[0] || B} và ${TOPM[1] || "các dòng khác"} khác nhau về kính lái, nẹp trần và cách lấy nguồn; năm bước dưới đây được làm trên từng xe trước khi lắp.`,
   `Mỗi dòng ${B} (${GN}) có cách đi dây và vị trí gắn camera riêng. Kỹ thuật viên kiểm tra năm điểm sau ngay trên xe.`])}</p>
  <ul class="vf-chk">
-  <li>${kimg(0, `<img src="https://auto365.vn/uploads/images/pages/auto365vn-vinfast-vf3-70mai-4k-a810-lite-02-camera-truoc-img_6ab5f81165c290.21369568.webp" alt="Camera trước 70mai 4K A810 Lite gắn sau gương chiếu hậu tại Auto365" loading="lazy" width="800" height="450">`)}<b>Vị trí camera trước</b><span>Gắn sau gương chiếu hậu, trong vùng gạt mưa, không che cụm camera, cảm biến hỗ trợ lái nếu xe có.</span></li>
-  <li>${kimg(1, `<img src="https://auto365.vn/uploads/images/pages/ky-thuat-viebn-tien-hanh-lap-dat-camera-hanh-trinh-1791349247.webp" alt="Kỹ thuật viên Auto365 đi dây camera hành trình" loading="lazy" width="800" height="450">`)}<b>Đường đi dây</b><span>Đi dây âm theo nẹp trần, trụ A và gioăng cửa; không để dây lộ hay vướng túi khí rèm.</span></li>
+  <li>${kimg(0, `<img src="https://auto365.vn/uploads/images/pages/auto365vn-vinfast-vf3-70mai-4k-a810-lite-02-camera-truoc-img_6ab5f81165c290.21369568.webp" alt="Camera trước 70mai 4K A810 Lite gắn sau gương chiếu hậu tại Auto365" loading="lazy" width="800" height="450">`)}<b>Vị trí camera trước</b><span>Camera hành trình xe ${B} gắn sau gương chiếu hậu, trong vùng gạt mưa, không che cụm camera, cảm biến hỗ trợ lái nếu xe có.</span></li>
+  <li>${kimg(1, `<img src="https://auto365.vn/uploads/images/pages/ky-thuat-viebn-tien-hanh-lap-dat-camera-hanh-trinh-1791349247.webp" alt="Kỹ thuật viên Auto365 đi dây camera hành trình" loading="lazy" width="800" height="450">`)}<b>Đường đi dây</b><span>Dây camera đi âm theo nẹp trần, trụ A và gioăng cửa xe ${B}; không để dây lộ hay vướng túi khí rèm.</span></li>
   <li>${kimg(2, `<img src="https://auto365.vn/uploads/images/pages/ky-thuat-vien-lap-dat.webp" alt="Kỹ thuật viên Auto365 lắp camera hành trình Vietmap" loading="lazy" width="800" height="450">`)}<b>Nguồn điện</b><span>Kỹ thuật viên kiểm tra phương án cấp nguồn theo đời xe. Với Parking Mode, kỹ thuật viên xác nhận model và kit nguồn phù hợp trước khi lắp.</span></li>
-  <li>${kimg(3, `<img src="https://auto365.vn/uploads/images/pages/auto365vn-vinfast-vf3-70mai-4k-a810-lite-02-camera-sau-img_6ab5f81e007693.27269645.webp" alt="Camera sau 70mai A810 Lite gắn trên kính lưng" loading="lazy" width="800" height="450">`)}<b>Camera sau</b><span>Kiểm kính lưng, đường sấy kính và vị trí đi dây qua cốp để camera sau ghi hình rõ.</span></li>
-  <li>${kimg(4, `<img src="https://auto365.vn/uploads/images/pages/vinfast-vf8-2026-lap-camera-70mai-4k-a810-lite-truoc-sau-4.webp" alt="Kiểm tra video camera 70mai trên điện thoại khi bàn giao tại Auto365" loading="lazy" width="800" height="450">`)}<b>Bàn giao</b><span>Cài app, kiểm tra ghi hình ngày – đêm, hướng dẫn trích xuất video và chính sách bảo hành.</span></li>
+  <li>${kimg(3, `<img src="https://auto365.vn/uploads/images/pages/auto365vn-vinfast-vf3-70mai-4k-a810-lite-02-camera-sau-img_6ab5f81e007693.27269645.webp" alt="Camera sau 70mai A810 Lite gắn trên kính lưng" loading="lazy" width="800" height="450">`)}<b>Camera sau</b><span>Với camera hành trình trước sau cho xe ${B}, kỹ thuật viên kiểm kính lưng, đường sấy kính và vị trí đi dây qua cốp để camera sau ghi hình rõ.</span></li>
+  <li>${kimg(4, `<img src="https://auto365.vn/uploads/images/pages/vinfast-vf8-2026-lap-camera-70mai-4k-a810-lite-truoc-sau-4.webp" alt="Kiểm tra video camera 70mai trên điện thoại khi bàn giao tại Auto365" loading="lazy" width="800" height="450">`)}<b>Bàn giao</b><span>Bàn giao xe ${B}: cài app, kiểm tra ghi hình ngày – đêm, hướng dẫn trích xuất video và chính sách bảo hành.</span></li>
  </ul>
 </div></section>
 
 <section class="vf-sec" id="rieng-hang"><div class="vf-wrap">
- <h2 class="vf-h2">Lưu ý riêng khi lắp camera trên xe <em>${B}</em></h2>
+ <h2 class="vf-h2">Lưu ý riêng khi lắp camera hành trình trên xe <em>${B}</em></h2>
  <style>h1{font-size:clamp(24px,2.6vw,32px)!important;line-height:1.2!important}#rieng-hang .vf-w3{grid-template-columns:repeat(3,minmax(0,1fr))}#rieng-hang .vf-w3>div{display:flex!important;flex-direction:column;gap:6px;border-top:3px solid var(--red,#d71920)}@media(max-width:900px){#rieng-hang .vf-w3>div{flex:0 0 80%}}</style><div class="vf-w3">${BC.notes.map(([h, p]) => `<div><b>${h}</b><p>${p}</p></div>`).join("")}</div>
 </div></section>
 
@@ -306,7 +306,7 @@ ${OTHER.length ? `<section class="vf-sec" id="ca-xe-khac"><div class="vf-wrap">
 </div></section>
 
 ` : ""}<section class="vf-sec" id="theo-dong-xe"><div class="vf-wrap">
- <details class="vf-gdw" id="vf-gdw"><summary><span><h2 class="vf-h2">Chọn camera theo nhóm xe <em>${B}</em></h2><span class="vf-sub">Số kênh gợi ý, điểm kỹ thuật viên kiểm tra ${NC ? "" : "và các ca đã lắp "}theo ${nGr} nhóm xe.</span></span><i>Xem chi tiết</i></summary>
+ <details class="vf-gdw" id="vf-gdw"><summary><span><h2 class="vf-h2">Chọn camera hành trình theo nhóm xe <em>${B}</em></h2><span class="vf-sub">Số kênh gợi ý, điểm kỹ thuật viên kiểm tra ${NC ? "" : "và các ca đã lắp "}theo ${nGr} nhóm xe.</span></span><i>Xem chi tiết</i></summary>
  <p class="vf-sub">Parking Mode: cần camera hỗ trợ và kit nguồn phù hợp, kỹ thuật viên xác nhận model và kit theo đời xe.</p>
  <div class="vf-gds">
 ${guideRows}
@@ -325,7 +325,7 @@ ${guideRows}
 </div></section>
 
 <section class="vf-sec" id="luu-y"><div class="vf-wrap">
- <h2 class="vf-h2">Chọn camera cho xe ${B} cần <em>lưu ý</em> gì?</h2>
+ <h2 class="vf-h2">Chọn camera hành trình cho xe ${B} cần <em>lưu ý</em> gì?</h2>
  <div class="vf-w3">
   <div><span class="vf-w3i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg></span><b>1 kênh hay 2 kênh</b><p>${pick(7, [`1 kênh ghi phía trước, đủ cho xe đi phố. 2 kênh ghi thêm phía sau, phù hợp xe đi nhiều hoặc hay đỗ ngoài đường.`, `Đi phố là chính thì 1 kênh là đủ. Xe ${B} hay đi đường dài hoặc đỗ ngoài trời nên chọn 2 kênh để có thêm hình phía sau.`, `Camera trước ghi phần lớn sự cố. Camera sau giúp có thêm bằng chứng lúc bị va chạm phía đuôi xe.`])}</p></div>
   <div><span class="vf-w3i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15V9l2.5 3L12 9v6M15 9h2a2 2 0 0 1 0 6h-2z"/></svg></span><b>Độ phân giải</b><p>${pick(8, [`Bản 2K đủ đọc biển số ban ngày ở cự ly gần; bản 4K cho chi tiết tốt hơn khi cần trích xuất video sự cố.`, `2K phù hợp nhu cầu cơ bản; 4K giữ chi tiết tốt hơn khi phóng to đoạn video để xem biển số hay tình huống.`, `Độ phân giải cao giúp xem lại rõ hơn, nhưng cần thẻ nhớ dung lượng lớn hơn. Kỹ thuật viên tư vấn mức phù hợp.`])}</p></div>
@@ -337,7 +337,7 @@ ${guideRows}
 <section class="vf-sec"><div class="vf-wrap"><div class="vf-cta"><div>${pick(6, [`<b>Muốn xem mẫu camera thực tế trên xe ${B}?</b><span>Chủ xe có thể ghé chi nhánh Auto365 hoặc để lại số điện thoại để được gọi lại.</span>`, `<b>Xem camera trước khi lắp cho ${B}</b><span>Mẫu trưng bày có tại chi nhánh; gọi trước để kỹ thuật viên chuẩn bị theo dòng xe.</span>`, `<b>Đặt hẹn kiểm tra xe ${B}</b><span>Kỹ thuật viên xem vị trí gương, nguồn điện rồi gợi ý mẫu camera ngay tại xe.</span>`])}</div>${ctaBtns}</div></div></section>
 
 <section class="vf-sec" id="vi-sao"><div class="vf-wrap">
- <h2 class="vf-h2">Lắp camera hành trình tại <em>Auto365</em> gồm những gì?</h2>
+ <h2 class="vf-h2">Lắp camera hành trình xe ${B} tại <em>Auto365</em> gồm những gì?</h2>
  <div class="vf-w6">
   <article><span class="vf-w6m"><img src="${img2.img}" alt="${esc(img2.t)}" loading="lazy" width="300" height="200"></span><div><h3>${pick(11, [`Chọn mẫu theo đúng dòng xe ${B}`, `Tư vấn theo từng dòng ${B}`, `Mẫu camera hợp với xe ${B}`])}</h3><p>${pick(12, [`Kính lái, gương và cụm cảm biến khác nhau theo dòng xe và đời xe; kỹ thuật viên chọn mẫu và vị trí lắp theo từng xe.`, `Trang này có ${MODELS.filter(m => m.img).length} dòng ${B} để chọn; kỹ thuật viên gợi ý mẫu và vị trí gắn theo đúng xe.`, `${TOP} có kính lái và gương khác nhau, nên mẫu camera và vị trí gắn được chọn riêng cho từng xe.`])}</p><a href="#chon-xe">Chọn dòng xe →</a></div></article>
   <article><span class="vf-w6m"><img src="${A810[3]}" alt="Camera hành trình 70mai 4K A810 Lite chính hãng tại Auto365" loading="lazy" width="600" height="600"></span><div><h3>Camera chính hãng, bảo hành theo hãng</h3><p>Đại lý lắp đặt chính thức 70mai; Vietmap có nguồn gốc rõ ràng. Khui hộp trước mặt khách, bảo hành theo chính sách từng hãng.</p></div></article>
@@ -357,7 +357,7 @@ ${FAQ.map(([q, a]) => `  <details><summary>${q}</summary><p>${a}</p></details>`)
 <section class="vf-sec" id="dat-lich"><div class="vf-wrap"><div class="vf-cta vf-cta--end"><div><b>${pick(16, [`Đặt lịch lắp camera hành trình cho xe ${B}`, `Lắp camera hành trình cho ${B} tại Auto365`, `Nhận tư vấn camera cho xe ${B}`])}</b><span>✓ Tư vấn theo đúng dòng xe · ✓ Kiểm tra cấp nguồn theo đời xe · ✓ Bảo hành chính hãng</span></div>${ctaBtns}</div></div></section>
 
 <div class="vf-qm" id="vf-qm" hidden role="dialog" aria-modal="true" aria-labelledby="vf-qm-t"><div class="vf-qm__box"><button type="button" class="vf-qm__x" aria-label="Đóng">×</button><form class="vf-quote vf-quote--hero vf-lf" id="bao-gia-m" action="/api/leads" method="post" novalidate>
- <h2 id="vf-qm-t">Nhận báo giá camera cho xe ${B}</h2>
+ <h2 id="vf-qm-t">Nhận báo giá camera hành trình xe ${B}</h2>
  <p>Kỹ thuật viên gọi lại tư vấn mẫu camera và báo giá lắp theo xe.</p>
  ${formBody("f-car-m", "f-pk-m")}
 </form></div></div>
