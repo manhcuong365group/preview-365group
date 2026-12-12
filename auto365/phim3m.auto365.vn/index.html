@@ -13,8 +13,8 @@
        GTM dùng custom events từ dataLayer; chỉ generate_lead là lead đã được server xác nhận. -->
   <meta name="auto365-lead-endpoint" content="/api/leads">
   <link rel="canonical" href="https://phim3m.auto365.vn/">
-  <script>(function(){var l=0;function g(){if(l)return;l=1;var e=document.createElement("script");e.async=true;e.src="https://www.googletagmanager.com/gtag/js?id=G-F1LBTQXVVB";document.head.appendChild(e)}["pointerdown","keydown","scroll","touchstart"].forEach(function(t){addEventListener(t,g,{once:true,passive:true})});addEventListener("load",function(){setTimeout(g,4000)})})();</script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-F1LBTQXVVB');</script>
+  <script>(function(){if(!/(^|\.)auto365\.vn$/.test(location.hostname))return;var l=0;function g(){if(l)return;l=1;var e=document.createElement("script");e.async=true;e.src="https://www.googletagmanager.com/gtag/js?id=G-F1LBTQXVVB";document.head.appendChild(e)}["pointerdown","keydown","scroll","touchstart"].forEach(function(t){addEventListener(t,g,{once:true,passive:true})});addEventListener("load",function(){setTimeout(g,4000)})})();</script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}if(/(^|\.)auto365\.vn$/.test(location.hostname)){gtag('js',new Date());gtag('config','G-F1LBTQXVVB')}</script>
   <meta name="auto365-gtm-id" content="">
   <!-- Xem thử ưu đãi của Auto365 Trụ Sở Chính Hiệp Bình.
        Khi xưởng xác nhận chương trình, cập nhật điều kiện thực tế và tắt preview.
