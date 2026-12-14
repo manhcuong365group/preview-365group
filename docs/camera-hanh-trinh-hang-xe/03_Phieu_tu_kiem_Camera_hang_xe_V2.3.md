@@ -25,12 +25,12 @@
 | Mazda | [link](https://preview-365group.pages.dev/camera-hanh-trinh-mazda/) | 3 | 27.75 | 28.75 | 24.25 | 15 | **95,75** | QUA 3 ngưỡng – NỘP | `0d61669c701d…` |
 | Audi | [link](https://preview-365group.pages.dev/camera-hanh-trinh-audi/) | 1 | 27.75 | 28.75 | 24.5 | 15 | **96,00** | QUA 3 ngưỡng – NỘP | `6d00795f6a66…` |
 | Geely | [link](https://preview-365group.pages.dev/camera-hanh-trinh-geely/) | 1 | 27.75 | 28.75 | 24.5 | 15 | **96,00** | QUA 3 ngưỡng – NỘP | `350c7a19eb96…` |
-| Jeep | [link](https://preview-365group.pages.dev/camera-hanh-trinh-jeep/) | 1 | 27.75 | 28.75 | 24.5 | 15 | **96,00** | QUA 3 ngưỡng – NỘP | `0b94fc5c2f80…` |
+| Jeep | [link](https://preview-365group.pages.dev/camera-hanh-trinh-jeep/) | 1 | 27.75 | 28.75 | 24.75 | 15 | **96,25** | QUA 3 ngưỡng – NỘP | `6ba9e60b0629…` |
 | Lynk & Co | [link](https://preview-365group.pages.dev/camera-hanh-trinh-lynk-co/) | 1 | 27.75 | 28.75 | 24.5 | 15 | **96,00** | QUA 3 ngưỡng – NỘP | `bb6b9a9ec50f…` |
 | Mercedes-Benz | [link](https://preview-365group.pages.dev/camera-hanh-trinh-mercedes/) | 1 | 27.75 | 28.75 | 24.5 | 15 | **96,00** | QUA 3 ngưỡng – NỘP | `7c59025916c9…` |
 | Peugeot | [link](https://preview-365group.pages.dev/camera-hanh-trinh-peugeot/) | 1 | 27.75 | 28.75 | 24.5 | 15 | **96,00** | QUA 3 ngưỡng – NỘP | `f54635aaed53…` |
 | Skoda | [link](https://preview-365group.pages.dev/camera-hanh-trinh-skoda/) | 1 | 27.75 | 28.75 | 24.5 | 15 | **96,00** | QUA 3 ngưỡng – NỘP | `3555628ce0d3…` |
-| Suzuki | [link](https://preview-365group.pages.dev/camera-hanh-trinh-suzuki/) | 1 | 27.75 | 28.75 | 24.5 | 15 | **96,00** | QUA 3 ngưỡng – NỘP | `2c3288ab7c03…` |
+| Suzuki | [link](https://preview-365group.pages.dev/camera-hanh-trinh-suzuki/) | 1 | 27.75 | 28.75 | 24.75 | 15 | **96,25** | QUA 3 ngưỡng – NỘP | `a0cb24bd9640…` |
 
 ## Căn cứ chấm
 
@@ -48,7 +48,7 @@
 | G-V1 | Video: Toyota (Innova Cross), Kia (Carnival, Carens), Mitsubishi (Xpander), Hyundai (Kona), Jeep (Wrangler) có clip lắp đúng hãng (lấy từ sitemap-video auto365.vn); các trang khác là clip minh họa, đã gắn nhãn "Minh họa trên xe khác" | GEO −0,25 đến −0,5 |
 | G-R1 | Bài camera liên quan đúng hãng (ca camera 360/3 mắt, bài hướng dẫn theo dòng xe) hiển thị ở mục "Bài viết khác về camera": Ford, Hyundai, Kia, Mitsubishi, Toyota, Mazda, Suzuki (+ BYD, MG, Nissan hãng 0 ca) | GEO +0,25 |
 | G-M1 | Mazda: thêm ảnh thi công thật CX-5 (A510 trên CX-5 Luxury 2021, A810S trên CX-5 2026) lấy từ bài camera-hanh-trinh-mazda-cx5-gia-bao-nhieu; anh Đạo đã xác nhận 10/12 | GEO +0,25 |
-| G-S1 | Sapo dạng định nghĩa ("Camera hành trình cho xe X (dòng xe…) là thiết bị…", nêu cụm camera an toàn của hãng) cho Toyota, Ford, Mitsubishi, Kia, Honda, Hyundai, Mazda, Subaru; không ghi giá/số ca; anh Đạo duyệt 11/12/2026; Skoda, Geely, Lynk & Co duyệt 12/12; Audi, Mercedes-Benz, Peugeot duyệt 14/12/2026 | GEO +0,25 |
+| G-S1 | Sapo dạng định nghĩa ("Camera hành trình cho xe X (dòng xe…) là thiết bị…", nêu cụm camera an toàn của hãng) cho Toyota, Ford, Mitsubishi, Kia, Honda, Hyundai, Mazda, Subaru; không ghi giá/số ca; anh Đạo duyệt 11/12/2026; Skoda, Geely, Lynk & Co duyệt 12/12; Audi, Mercedes-Benz, Peugeot, Jeep, Suzuki duyệt 14/12/2026 | GEO +0,25 |
 | G-K1 | 12/12: từ khoá "camera hành trình (cho) xe [hãng]" trong 6 H2 + thẻ kiểm tra; bỏ 2 thẻ lặp ở mục "gồm những gì"; gộp "Lưu ý riêng" vào mục "cần lưu ý gì" (cả 41 trang); anh Đạo duyệt Honda/Hyundai/Mazda/Subaru 12/12 | Nội dung +0,25, SEO +0,25 |
 | G-X1 | Trang 1–2 ca: thêm mục "Ca lắp cùng mẫu camera trên xe hãng khác" (4 ca, ghi rõ xe hãng khác, link bài gốc) theo cách bù ca của hub phim theo hãng | GEO +0,75 |
 | G-A1 | Ảnh thẻ 3–4 mục "Lắp camera hành trình tại Auto365 gồm những gì?" lấy từ thân bài ca đúng hãng (trừ Jeep: bài gốc ít ảnh) | GEO +0,25 |
