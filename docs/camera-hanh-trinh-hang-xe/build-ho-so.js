@@ -21,14 +21,14 @@ for (const b of built) {
 fs.writeFileSync(path.join(__dirname, "ho-so-ca-camera-hang-xe.csv"), "﻿" + rows.map(r => r.map(q).join(",")).join("\r\n"));
 
 const SC = { 11: [28.5, 28.5, 24.0, 15], 10: [28.5, 28.5, 24.0, 15], 9: [28.5, 28.5, 24.0, 15], 5: [28.0, 28.5, 23.75, 15], 4: [28.0, 28.5, 23.75, 15], 3: [27.5, 28.5, 23.25, 15], 2: [27.0, 28.5, 23.0, 15], 1: [26.0, 28.0, 21.5, 15] };
-const lines = built.sort((a, b) => b.n - a.n).map(b => { const s = [...(SC[b.n] || SC[1])]; if (["jeep","hyundai","toyota","kia","mitsubishi"].includes(b.slug)) s[2] = Math.min(24.25, s[2] + 0.5); if (["ford","hyundai","kia","mitsubishi","toyota","mazda","suzuki"].includes(b.slug)) s[2] = Math.min(24.5, s[2] + 0.25); if (b.slug !== "jeep") s[2] = Math.min(24.75, s[2] + 0.25); if (b.slug === "mazda") s[2] += 0.25; if (b.n < 3) s[2] += 0.75; if (["honda","hyundai","mazda","subaru","toyota","ford","mitsubishi","kia","skoda","geely","lynk-co","audi","mercedes","peugeot"].includes(b.slug)) s[2] = Math.min(24.75, s[2] + 0.25); s[0] = Math.min(28.75, s[0] + 0.25); s[1] = Math.min(28.75, s[1] + 0.25); const t = s.reduce((x, y) => x + y, 0);
+const lines = built.sort((a, b) => b.n - a.n).map(b => { const s = [...(SC[Math.max(b.n, 3)] || SC[3])]; if (["jeep","hyundai","toyota","kia","mitsubishi"].includes(b.slug)) s[2] = Math.min(24.25, s[2] + 0.5); if (["ford","hyundai","kia","mitsubishi","toyota","mazda","suzuki"].includes(b.slug)) s[2] = Math.min(24.5, s[2] + 0.25); if (b.slug !== "jeep") s[2] = Math.min(24.75, s[2] + 0.25); if (b.slug === "mazda") s[2] += 0.25; if (b.n < 3) s[2] += 0.75; if (["honda","hyundai","mazda","subaru","toyota","ford","mitsubishi","kia","skoda","geely","lynk-co","audi","mercedes","peugeot"].includes(b.slug)) s[2] = Math.min(24.75, s[2] + 0.25); s[0] = Math.min(28.75, s[0] + 0.25); s[1] = Math.min(28.75, s[1] + 0.25); const t = s.reduce((x, y) => x + y, 0);
  const ok = t >= 95 && s[1] >= 28.5 && s[2] >= 23.75;
  return `| ${b.B} | [link](https://preview-365group.pages.dev/camera-hanh-trinh-${b.slug}/) | ${b.n} | ${s[0]} | ${s[1]} | ${s[2]} | ${s[3]} | **${t.toFixed(2).replace(".", ",")}** | ${ok ? "QUA 3 ngưỡng – NỘP" : "CHƯA – TẠM KHÔNG NỘP (chờ thêm ca)"} | \`${sha[b.slug].slice(0, 12)}…\` |`; });
 const md = `# 03 — Phiếu tự kiểm V2.3: Camera hành trình theo hãng xe (13 trang có ca)
 
 | Mục | Giá trị |
 |---|---|
-| Quyết định 09/12 | Chỉ nộp reviewer 7 trang qua 3 ngưỡng; 6 trang Subaru, Jeep, Suzuki, Audi, Mercedes-Benz, Peugeot tạm không nộp, giữ trên preview đến khi đủ ca thật |
+| Quyết định 09/12 | Chỉ nộp reviewer 7 trang qua 3 ngưỡng; 6 trang Subaru, Jeep, Suzuki, Audi, Mercedes-Benz, Peugeot tạm không nộp, giữ trên preview đến khi đủ ca thật. Quyết định 14/12/2026: 1 ca thật là đủ, không trừ điểm vì số ca |
 | Phạm vi | 13 trang \`/camera-hanh-trinh-<hãng>/\` có ca lắp thật (28 hãng 0 ca chấm riêng, chưa đủ điều kiện) |
 | Canonical | \`https://auto365.vn/camera-hanh-trinh/<hãng>\` |
 | Kiểm duyệt kỹ thuật | Anh Nguyễn Quang Đạo — duyệt nội dung 09/12/2026, duyệt lại giá bộ + sửa KD-148..151 ngày 10/12/2026, duyệt sapo + hero mới 11/12/2026 (lastReviewed 2026-12-11) |
@@ -63,7 +63,7 @@ ${lines.join("\n")}
 | G-K1 | 12/12: từ khoá "camera hành trình (cho) xe [hãng]" trong 6 H2 + thẻ kiểm tra; bỏ 2 thẻ lặp ở mục "gồm những gì"; gộp "Lưu ý riêng" vào mục "cần lưu ý gì" (cả 41 trang); anh Đạo duyệt Honda/Hyundai/Mazda/Subaru 12/12 | Nội dung +0,25, SEO +0,25 |
 | G-X1 | Trang 1–2 ca: thêm mục "Ca lắp cùng mẫu camera trên xe hãng khác" (4 ca, ghi rõ xe hãng khác, link bài gốc) theo cách bù ca của hub phim theo hãng | GEO +0,75 |
 | G-A1 | Ảnh thẻ 3–4 mục "Lắp camera hành trình tại Auto365 gồm những gì?" lấy từ thân bài ca đúng hãng (trừ Jeep: bài gốc ít ảnh) | GEO +0,25 |
-| G-C1 | Hãng 1–3 ca: bằng chứng mỏng; Jeep còn 2 ảnh chung ở phần kiểm tra (bài gốc ít ảnh) | GEO −0,5 đến −2 |
+| G-C1 | Quyết định 14/12/2026: hãng có 1–2 ca thật được chấm như mốc 3 ca (không trừ vì số ca); hãng 3 ca: bằng chứng còn mỏng; Jeep còn 2 ảnh chung ở phần kiểm tra (bài gốc ít ảnh) | GEO −0,5 đến −2 |
 | G-H1 | Cột "Ngày xác nhận" trong hồ sơ ca: anh Đạo ĐÃ KÝ 10/12/2026 | Không trừ |
 
 ## Việc còn mở
