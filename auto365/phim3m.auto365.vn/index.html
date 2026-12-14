@@ -1552,6 +1552,7 @@ main>section.section#thu-phim{background:#191a1e}
 #thu-phim .proof-actions .text-action{color:#e9e4dc!important;font-weight:500}
 @media(max-width:900px){#thu-phim .proof-photo img{min-height:0;aspect-ratio:16/10!important}#thu-phim .picture-copy h2{font-size:25px!important}#thu-phim .service-facts>div{padding-left:52px!important}#thu-phim .service-facts>div::before{font-size:24px}}
 .premium-proof .proof-point{display:grid!important;grid-template-columns:38px 1fr;column-gap:12px;align-items:center;padding:18px 22px!important}.premium-proof .pp-ic{grid-row:span 2;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:rgba(232,52,78,.12);color:#ff5a6e}.premium-proof .pp-ic svg{width:19px;height:19px}.premium-proof .proof-point strong{font-size:15px!important;font-weight:600!important;white-space:nowrap;margin:0!important;line-height:1.3}.premium-proof .proof-point span{font-size:13px!important;color:#a9a39a!important;white-space:nowrap;margin:2px 0 0!important;line-height:1.35}
+.offer.offer-click{cursor:pointer;transition:box-shadow .15s,transform .15s}.offer.offer-click:hover{box-shadow:0 8px 24px rgba(60,40,20,.12);transform:translateY(-2px)}
 </style>
 </head>
 <body class="premium-edition" data-service="film">
@@ -2524,6 +2525,8 @@ function tintCard(tintPackage) {
     offerDesc(tintPackage.description),
     button
   );
+  offer.classList.add("offer-click");
+  offer.addEventListener("click", (e) => { if (!e.target.closest("button,a")) button.click(); });
   return offer;
 }
 
