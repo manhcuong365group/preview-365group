@@ -1535,6 +1535,22 @@ main>section.section#thu-phim{background:#191a1e}
 @media(max-width:640px){#uu-dai .of2 .offers-list li,#uu-dai .of2 .offers-list li:nth-child(n+4),#uu-dai .of2 .offers-list li:last-child{grid-column:1/-1}#uu-dai .of2 .offers-list{grid-template-columns:1fr!important;grid-auto-rows:auto;gap:10px!important;margin:0 0 16px!important}#uu-dai .of2 .offers-list li,#uu-dai .of2 .offers-list li:nth-child(3n+1),#uu-dai .of2 .offers-list li:nth-child(n+4){padding:14px!important}#uu-dai .of2 .of-ic{flex-basis:40px!important;width:40px!important;height:40px!important}}
 #danh-gia .rv2-q{display:none!important}#danh-gia .review-quotes blockquote{box-shadow:none!important;border:1px solid #ece4d8!important;border-radius:12px!important;padding:18px 20px!important}#danh-gia .review-quotes p{font-style:normal!important;font-size:15.5px!important;color:#3a3732!important;margin:10px 0 14px!important}#danh-gia .review-quotes .rv2-st{font-size:15px!important;letter-spacing:1px}#danh-gia .rv2-av{width:34px!important;height:34px!important;font-size:14px!important}#danh-gia .review-quotes cite b{font-size:14px!important;font-weight:600!important}#danh-gia .review-quotes cite small{font-size:12.5px!important}#danh-gia .rv2-score .rv2-st{font-size:17px!important}#danh-gia .rv2-num strong{font-size:40px!important}#danh-gia .rv2-num span{font-size:18px!important}#danh-gia .rv2-g,#danh-gia .rv2-g b{font-size:22px!important}#danh-gia .rv2-btn{background:transparent!important;color:#c8102e!important;border:1px solid #e7b3bb;padding:8px 12px!important;font-size:13.5px!important}#danh-gia .rv2-btn:hover{background:#fdf1f2!important}#danh-gia .rv2-img{border-radius:10px!important}#danh-gia .rv2-pc{box-shadow:none!important;border:1px solid #ece4d8}#danh-gia .rv2-pc:hover{box-shadow:0 6px 18px rgba(60,40,20,.08)!important}
 #danh-gia .review-quotes{align-self:center;align-items:start!important}#danh-gia .review-quotes cite{margin-top:0!important}
+#thu-phim .proof-photo{position:relative;border:0!important;border-radius:18px!important;overflow:hidden;background:none!important;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+#thu-phim .proof-photo img{display:block;width:100%;height:100%!important;aspect-ratio:auto!important;object-fit:cover;min-height:420px}
+#thu-phim .proof-photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:48px 22px 18px!important;background:linear-gradient(180deg,transparent,rgba(0,0,0,.78))!important;color:#e9e4dc!important;font-size:13px!important;border:0!important;letter-spacing:.1px}
+#thu-phim .picture-copy{justify-content:center!important;gap:0}
+#thu-phim .tp-eyebrow{margin:0 0 10px;color:#e8344e;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+#thu-phim .picture-copy h2{font-size:32px!important;font-weight:600!important;letter-spacing:-.3px;line-height:1.2;margin:0 0 12px!important}
+#thu-phim .tp-lead{margin:0 0 26px;color:#b9b3aa;font-size:15px;line-height:1.6;max-width:480px}
+#thu-phim .service-facts{counter-reset:tp;margin:0 0 30px!important;display:grid;gap:0;border:0!important}
+#thu-phim .service-facts>div{counter-increment:tp;position:relative;padding:16px 0 16px 64px!important;border:0!important;border-top:1px solid rgba(255,255,255,.1)!important}
+#thu-phim .service-facts>div:last-child{border-bottom:1px solid rgba(255,255,255,.1)!important}
+#thu-phim .service-facts>div::before{content:'0' counter(tp);position:absolute;left:0;top:14px;font-size:30px;font-weight:300;line-height:1;color:#e8344e;letter-spacing:-.5px}
+#thu-phim .service-facts dt{font-size:15.5px!important;font-weight:600!important;color:#fff!important;margin-bottom:4px}
+#thu-phim .service-facts dd{margin:0!important;font-size:14px!important;color:#a9a39a!important;line-height:1.55}
+#thu-phim .proof-actions{display:flex;align-items:center;gap:22px;margin:0!important}#thu-phim .proof-actions .button{min-height:48px;padding:0 26px;border-radius:10px;font-weight:600}
+#thu-phim .proof-actions .text-action{color:#e9e4dc!important;font-weight:500}
+@media(max-width:900px){#thu-phim .proof-photo img{min-height:0;aspect-ratio:16/10!important}#thu-phim .picture-copy h2{font-size:25px!important}#thu-phim .service-facts>div{padding-left:52px!important}#thu-phim .service-facts>div::before{font-size:24px}}
 </style>
 </head>
 <body class="premium-edition" data-service="film">
@@ -1859,7 +1875,9 @@ main>section.section#thu-phim{background:#191a1e}
         </figure>
         <div class="picture-copy">
           
+          <p class="tp-eyebrow">Tại 3M Pro Shop &amp; 3M Training Center</p>
           <h2 id="test-film-title">Thử độ sáng và đo trên kính xe</h2>
+          <p class="tp-lead">Xem mẫu trên chính kính xe, đo bằng máy chuyên dụng rồi mới chốt mã phim.</p>
           <dl class="service-facts">
             <div><dt>So độ sáng theo thói quen lái</dt><dd>So các mã như CR BLK 60, CR BLK 50 hoặc IR 50 từ góc ngồi lái.</dd></div>
             <div><dt>Đo trước và kiểm tra khi bàn giao</dt><dd>Kết quả phản ánh chiếc kính và điều kiện đo tại thời điểm kiểm tra.</dd></div>
