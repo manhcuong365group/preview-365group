@@ -18,11 +18,16 @@ qua tìm kiếm `site:auto365.vn "bi gầm" bảng giá` — không gồm các t
 ```
 /bang-gia-do-den-bi-gam-thang-1-2025                        /nang-cap-anh-sang-bi-gam   301
 /bang-gia-bi-gam-thang-2-2025                                /nang-cap-anh-sang-bi-gam   301
-/bang-gia-bi-gam-3-mau-thang-4-2025                          /nang-cap-anh-sang-bi-gam   301
-/bang-gia-bi-gam-3-nhiet-mau-thang-6                         /nang-cap-anh-sang-bi-gam   301
+/bang-gia-bi-gam-3-mau-thang-4-2025                          /top-5-bi-gam-3-mau         301
+/bang-gia-bi-gam-3-nhiet-mau-thang-6                         /top-5-bi-gam-3-mau         301
+/bang-gia-do-den-bi-gam-3-nhiet-mau-moi-nhat-thang-12-2024   /top-5-bi-gam-3-mau         301
+/bang-gia-bi-gam-3-nhiet-mau-1-2025                          /top-5-bi-gam-3-mau         301
+/bang-gia-thay-den-bi-gam-3-mau-o-to-thang-11-2025           /top-5-bi-gam-3-mau         301
 /bang-gia-den-bi-gam-hot-nhat-thang-8-2024-tai-auto365       /nang-cap-anh-sang-bi-gam   301
 /bang-bao-gia-bi-gam-o-to-sieu-re-moi-nhat-tren-thi-truong   /nang-cap-anh-sang-bi-gam   301
 ```
+
+Ghi chú 15/12/2026: 5 bài bảng giá bi gầm 3 màu cũ trỏ về `/top-5-bi-gam-3-mau` theo owner chốt 14/12/2026 (xem README gói CMS_top-5-bi-gam-3-mau).
 
 ## Lưu ý trước khi áp dụng
 
