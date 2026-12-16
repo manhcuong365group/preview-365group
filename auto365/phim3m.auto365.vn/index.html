@@ -1618,6 +1618,7 @@ section.section{padding-top:18px!important;padding-bottom:18px!important}#danh-g
 @media(min-width:761px){.np-sheet.np2{width:min(800px,calc(100vw - 32px))!important;grid-template-columns:48% 1fr!important}.np2 .np-main{padding:26px 28px 18px!important}.np2 h3{font-size:25px!important;margin-bottom:10px!important}.np2 .np-bar{margin-bottom:10px}.np2 .np-main>p{font-size:14px!important;margin-bottom:14px!important}.np2 .np-g{gap:12px}.np2 .np-l{font-size:13px;margin-bottom:5px}.np2 .np-in input,.np2 .np-in select{height:42px;font-size:14px}.np2 .np-ok{font-size:13px;margin-top:12px}.np2 .np-sub{height:46px;margin-top:14px;font-size:16px}.np2 .np-foot{margin-top:14px;padding-top:12px}.np2 .np-hot b{font-size:18px}.np2 .np-dir{height:40px}}
 .np-sheet.np2{transform:translate(-50%,-46%) scale(.98)!important;transition:opacity .25s ease,transform .25s ease!important}.np-sheet.np2.is-on{transform:translate(-50%,-50%)!important}
 @media(min-width:641px){.sec-cta a.sec-cta-call[href^="tel:"]{font-size:0!important;width:48px;padding:0!important;justify-content:center;gap:0}.sec-cta a.sec-cta-call[href^="tel:"]::before{width:20px;height:20px}}
+@media(max-width:640px){#xe-thuc-te-phim .h3m-cases{grid-auto-columns:calc((100vw - 36px)/2.2)!important;gap:10px!important}#xe-thuc-te-phim .h3m-case{display:flex!important;flex-direction:column;grid-template-columns:none!important}#xe-thuc-te-phim .h3m-case__img{height:auto!important;aspect-ratio:16/9!important}#xe-thuc-te-phim .h3m-case__img img{height:100%!important}#xe-thuc-te-phim .h3m-case__b{padding:8px 9px 9px!important}#xe-thuc-te-phim .h3m-case__xe{font-size:13px!important}#xe-thuc-te-phim .h3m-case__xe img{width:18px!important}#xe-thuc-te-phim .h3m-case__b>em.h3m-tag{font-size:10px!important}#xe-thuc-te-phim .h3m-case__f{font-size:11px!important}}
 </style>
 </head>
 <body class="premium-edition" data-service="film">
@@ -2976,6 +2977,7 @@ requestForm.addEventListener("submit", async (event) => {
   };
   const payloadKey = JSON.stringify(lead);
   if (pendingLead?.payloadKey !== payloadKey) pendingLead = { payloadKey, id: crypto.randomUUID() };
+  if (!leadEndpoint) { requestStatus.textContent = "Bản xem thử: form hiển thị giống bản thật nhưng chưa gửi yêu cầu. Khi lên phim3m.auto365.vn sẽ gửi thẳng vào hệ thống."; requestStatus.hidden = false; return; }
   setRequestBusy(true);
   try {
     if (!await postLead(leadEndpoint, lead, pendingLead.id)) throw new Error("Lead not acknowledged");
@@ -3265,7 +3267,7 @@ function updateValueStack() {
 }
 
 function selectRequestMode(preferred) {
-  const callback = Boolean(leadEndpoint) && preferred !== "zalo";
+  const callback = preferred !== "zalo";
   requestForm.dataset.mode = callback ? "callback" : "zalo";
   for (const control of requestForm.querySelectorAll("[data-callback-only]")) control.hidden = !callback;
   submitButton.textContent = callback ? "Gửi yêu cầu" : "Soạn tin nhắn Zalo";
