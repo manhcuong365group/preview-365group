@@ -3352,7 +3352,7 @@ function close(){if(!open)return;var d=open;open=null;last=Date.now();d.classLis
 document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
 document.addEventListener('click',function(e){if(open&&open.contains(e.target))return;if(open){e.preventDefault();e.stopPropagation();close();return}if(e.target.closest('[data-request],a[href^="tel:"],a[href*="zalo.me"]')){st.done=1;save()}},true);
 var pr=document.getElementById('bang-gia-phim'),t=0,vis=false;if(pr&&'IntersectionObserver'in window){new IntersectionObserver(function(e){vis=e[0].isIntersecting},{threshold:.3}).observe(pr);setInterval(function(){if(vis&&!document.hidden){t++;if(t===12)show('gia','Đăng ký tư vấn phim 3M','Điền thông tin bên dưới, kỹ thuật viên sẽ gọi lại tư vấn gói phim phù hợp với xe của bạn.')}},1000)}
-document.addEventListener('change',function(e){var r=e.target;if(r.name!=='vehicle-group'||!e.isTrusted)return;var n=names[r.value];setTimeout(function(){show('xe','Nhận báo giá trọn gói'+(n?' cho xe '+n:' theo xe'),'Giá gồm phim, công dán và VAT.')},1500)});
+document.addEventListener('change',function(e){var r=e.target;if(r.name!=='vehicle-group'||!e.isTrusted)return;var n=names[r.value];setTimeout(function(){show('xe','Nhận báo giá chi tiết','Giá gồm phim, công dán và VAT.')},1500)});
 })();</script>
 <script>document.querySelectorAll(".h3m-case").forEach(function(c){var e=c.querySelector(".h3m-case__img>em"),b=c.querySelector(".h3m-case__b");if(e&&b){e.classList.add("h3m-tag");b.insertBefore(e,b.firstChild)}});</script>
 </body>
