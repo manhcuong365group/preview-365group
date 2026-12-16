@@ -2,8 +2,8 @@
 
 - **URL preview (giữ nguyên):** https://preview-365group.pages.dev/phim-cach-nhiet-o-to-3m-ceramic-hybrid/v3
 - **Trạng thái index:** `noindex,nofollow` (giữ nguyên)
-- **Commit:** `79b33fcd` · SHA-256 file v3.html: `be99a37fdb07b780114c1f7edad94d3ad040f237286cc56c5ad7ce3ef5ca3b1b`
-- **Ngày sửa:** 12/12/2026 (dateModified 2026-12-12, "Cập nhật 12/12/2026"); lastReviewed 2026-12-12 (anh Đặng Minh Hoàng duyệt 12/12)
+- **Commit:** `d411e90a` · SHA-256 file v3.html: `7a33bd77c8f308f4045d25a6910f3cd8850a873b189436a03d59569d9eb36a7c` (khớp bản đang chạy trên preview, kiểm 16/12)
+- **Ngày sửa:** 16/12/2026 (dateModified 2026-12-16, "Cập nhật 16/12/2026"); lastReviewed 2026-12-16 (anh Đặng Minh Hoàng duyệt 16/12). Lần sửa IRR: 12/12/2026, commit `523a1497`
 - **Phản hồi cho:** phiếu KD-143 v3 · Nguyễn Ngọc Trân · Web W1.1
 
 ## Đối chiếu 3 mục bắt buộc sửa
@@ -45,3 +45,10 @@ Giả lập 375px trên preview online: nút CTA mở modal đặt lịch, nhậ
 - Còn lại cho Dev/QA/IT: cấp số điện thoại test API chấp nhận để gửi 1 lead "TEST – xoá", hoặc test ngay trên auto365.vn sau khi đăng; kiểm lead về đúng bộ phận, không nhân đôi; test máy thật Safari iOS và Chrome Android.
 
 **Cập nhật 12/12/2026:** phía Auto365 đã test form và báo **OK** (user xác nhận 12/12).
+
+## Cập nhật 15–16/12/2026 (sau bản 79b33fcd, không đổi số liệu, giá)
+
+- Mục GPS/Bluetooth/ETC-VETC (`#ket-noi`): thêm câu mở đầu "Tùy từng xe và thiết bị."; phần còn lại giữ nguyên văn bản đã duyệt (lớp phủ kim loại theo catalog, ảnh hưởng phụ thuộc xe/thiết bị/vị trí anten, cần kiểm tra trên chính xe, gợi ý Ceramic IR hoặc Crystalline CR BLK). Anh Đặng Minh Hoàng duyệt 16/12.
+- Bỏ nút video GPS/VETC trùng trong `#ket-noi` (video vẫn có trong mục Video).
+- Giao diện: tiêu đề thẻ kết nối cùng hàng icon; ảnh 4 thẻ mã NR khung 1:1 (hết bị cắt); ô tick đồng ý trong form căn ngang hàng chữ.
+- Kiểm lại 16/12 trên preview online: `noindex,nofollow`; JSON-LD parse OK; FAQ 11 = FAQ schema 11; chú thích IRR tách riêng vẫn giữ; không còn câu ghép "kính xanh 6 mm" với IRR; giá, VAT, công dán không đổi; desktop 1280px và mobile 375px không tràn ngang.
