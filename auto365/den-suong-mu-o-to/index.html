@@ -23,13 +23,13 @@
 .a365{--ink:#0f172a;--tx:#1f2329;--mu:#5f6670;--bd:rgba(15,23,42,.1);--tint:#f6f7f9;--ac:#c41d30;--ac2:#a51627;--acT:#fff1f2;--sh:0 1px 2px rgba(0,0,0,.04),0 8px 24px rgba(15,23,42,.06);color:var(--tx);font:16px/1.7 Arial,Helvetica,sans-serif}
 .a365 *{box-sizing:border-box}.a365 a{color:var(--ac);text-decoration:none}.a365 a:hover{text-decoration:underline}
 .a365 h1{font-size:36px;line-height:1.25;letter-spacing:-.5px;margin:8px 0 10px;color:var(--ink);text-wrap:pretty}
-.a365 h2{font-size:28px;line-height:1.3;margin:0 0 10px;color:var(--ink);text-wrap:pretty}
+.a365 h2{font-size:28px;line-height:1.3;margin:0 0 12px;color:var(--ink);text-wrap:pretty}
 .a365 h3{font-size:19px;line-height:1.35;margin:18px 0 8px;color:var(--ink);text-wrap:pretty}
 .a365 p{margin:10px 0}.a365 ul,.a365 ol{padding-left:22px;margin:10px 0}.a365 li{margin:5px 0}
 .a365 .ey{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ac);margin:0 0 6px}
 .a365 .by{font-size:13px;color:var(--mu);margin:0 0 12px}
 .a365 .lead{font-size:18px;color:#3a4049;margin:0 0 16px}
-.a365 .sec{padding:40px 0;border-top:1px solid #eceef1}.a365 .sec.alt{background:var(--tint);border-top:0;padding:40px 24px;border-radius:16px}
+.a365 .sec{padding:24px 0;border-top:1px solid #eceef1}.a365 .sec.alt{background:var(--tint);border-top:0;padding:24px 24px;border-radius:16px}.a365 .sec>:last-child{margin-bottom:0}
 .a365 .intro{color:var(--mu);margin:0 0 16px}
 .a365 .hero-fig,.a365 .pic{margin:16px 0}.a365 .hero-fig img,.a365 .pic img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:16px;background:#eef0f2}
 .a365 .pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}.a365 .pair .pic{margin:0;min-width:0}@media(max-width:640px){.a365 .pair{grid-template-columns:1fr}}
@@ -55,7 +55,7 @@
 .a365 table{border-collapse:collapse;width:100%;font-size:14px}.a365 th,.a365 td{padding:11px 12px;text-align:left;vertical-align:top;border-bottom:1px solid #e8eaed}
 .a365 thead th{background:var(--ink);color:#fff;font-weight:700;white-space:nowrap}.a365 tbody tr:nth-child(even) td{background:#fafbfc}
 .a365 tbody tr:last-child td{border-bottom:0}.a365 td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:700;color:var(--ac)}
-.a365 table.wide{min-width:820px}.a365 table.mid{min-width:620px}
+.a365 table.wide{min-width:820px}.a365 table.mid{min-width:640px;table-layout:fixed}.a365 table.mid th,.a365 table.mid td{vertical-align:middle;padding:11px 14px}.a365 table.mid th:nth-child(1){width:28%}.a365 table.mid th:nth-child(2),.a365 table.mid th:nth-child(3){width:36%}.a365 table.mid.sit th:nth-child(1){width:30%}.a365 table.mid.sit th:nth-child(2){width:25%}.a365 table.mid.sit th:nth-child(3){width:45%}.a365 table.mid th{white-space:normal}
 .a365 table.stk th:first-child,.a365 table.stk td:first-child{position:sticky;left:0;z-index:1;min-width:130px;box-shadow:1px 0 #dcdfe3}.a365 table.stk td:first-child{background:#fff;font-weight:700}.a365 table.stk tbody tr:nth-child(even) td:first-child{background:#fafbfc}
 .a365 a[href^="tel:"]{white-space:nowrap}.a365 table.wide td:nth-child(2),.a365 table.wide td:nth-child(3),.a365 table.wide td:nth-child(4){white-space:nowrap}
 .a365 .tnote{font-size:13px;color:var(--mu);margin:6px 0 0}
@@ -109,7 +109,7 @@
 @media(max-width:900px){.a365 .g4{grid-template-columns:repeat(2,minmax(0,1fr))}.a365 .pg{grid-template-columns:repeat(2,minmax(0,1fr))}.a365 .rel{grid-template-columns:1fr}}
 @media(max-width:760px){
 .a365 h1{font-size:27px}.a365 h2{font-size:23px}.a365 h3{font-size:17px}.a365 .lead{font-size:16.5px}
-.a365 .sec{padding:32px 0}.a365 .sec.alt{padding:28px 14px;border-radius:12px}
+.a365 .sec{padding:16px 0}.a365 .sec.alt{padding:16px 14px;border-radius:12px}
 .a365 .toc ol{columns:1}.a365 .g2,.a365 .g3,.a365 .g4,.a365 .sw,.a365 .steps{grid-template-columns:1fr}
 .a365 .pg{display:flex;overflow-x:auto;scroll-snap-type:x proximity;gap:10px;padding:2px 2px 10px;-webkit-overflow-scrolling:touch}.a365 .pc{flex:0 0 78%;max-width:300px;scroll-snap-align:start}.a365 .pc:hover{transform:none}
 .a365 .swipe{display:block}.a365 .bar{grid-template-columns:1fr;gap:4px}.a365 .shop{padding:18px}.a365 .ctas .btn{flex:1 1 100%}
@@ -149,7 +149,7 @@
 <p class="by">Tác giả: Auto365 • Cập nhật 16/12/2026 • Kiểm duyệt kỹ thuật: <a href="https://auto365.vn/tac-gia/nguyen-quang-dao">Nguyễn Quang Đạo</a> (15/12/2026)</p>
 <!--/cms:skip-->
 <p class="lead">Mưa lớn, sương mù hay đường đèo không có đèn đường là lúc người lái khó nhìn vạch kẻ và mép đường dù đã bật đèn chiếu sáng phía trước. Đèn sương mù ô tô (còn gọi là đèn phá sương, hay đèn gầm vì đặt thấp ở cản trước) bổ sung ánh sáng ở tầm thấp cho những lúc đó. Bài viết giải thích đèn sương mù có tác dụng gì, ký hiệu trước và sau, cách bật, khi nào bật hoặc tắt, cách tự kiểm tra khi đèn không đủ sáng và checklist đèn trước chuyến đi xa.</p>
-<figure class="hero-fig"><img src="https://auto365.vn/uploads/images/tintuc/T12/den-suong-mu-o-to/den-suong-mu.jpg.webp" alt="Ảnh minh họa: xe SUV bật đèn pha và đèn sương mù (đèn gầm) màu vàng trên đường có sương mù" width="996" height="625" fetchpriority="high" decoding="async"/><figcaption>Ảnh minh họa: đèn sương mù khi trời sương, đèn chiếu sáng ở tầm thấp giúp nhìn rõ mặt đường phía trước.</figcaption></figure>
+<figure class="hero-fig"><img src="https://auto365.vn/uploads/images/tintuc/T12/den-suong-mu-o-to/den-suong-mu.jpg.webp" alt="Ảnh minh họa: xe SUV bật đèn pha và đèn sương mù (đèn gầm) màu vàng trên đường có sương mù" width="996" height="625" fetchpriority="high" decoding="async"/><figcaption>Ảnh minh họa: đèn sương mù chiếu thấp giúp nhìn rõ mặt đường.</figcaption></figure>
 <div class="quick" id="tra-loi-nhanh"><p><b>Trả lời nhanh:</b> Đèn sương mù trước chiếu thấp và rộng để người lái thấy mép đường, vạch kẻ khi tầm nhìn bị hạn chế. Bật cùng đèn chiếu gần (Cos) khi có sương, mưa lớn hoặc bụi; tắt khi trời quang để không gây chói. Đèn báo sương mù trước màu xanh lá, sương mù sau màu vàng hổ phách. Đèn không sáng hoặc yếu thì kiểm tra mặt đèn, bóng, cầu chì và góc chiếu trước khi nghĩ đến nâng cấp.</p>
 <ul class="chips"><li>Đèn báo sương mù trước: xanh lá</li><li>Đèn báo sương mù sau: vàng hổ phách</li><li>Bật cùng đèn chiếu gần (Cos)</li><li>Tắt khi trời quang</li></ul></div>
 
@@ -177,10 +177,10 @@
 <h2>Ký hiệu đèn sương mù trước và sau</h2>
 <p class="intro">Ký hiệu đèn sương mù in trên công tắc và hiện thành đèn báo trên đồng hồ khi đèn đang bật. Hai ký hiệu trông gần giống nhau, phân biệt bằng hướng của đèn, hướng các tia sáng và màu đèn báo.</p>
 <div class="sym">
-<figure class="sy"><div class="sy-i fr"><svg viewBox="0 0 48 48" width="64" height="64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Ký hiệu đèn sương mù trước: đèn quay sang trái, ba tia sáng chéo hướng xuống, cắt bởi đường lượn sóng"><path d="M24 10c11 0 11 28 0 28z"/><path d="M20 14 7 18M20 24 7 28M20 34 7 38"/><path d="M13.5 8c-2.5 3 2.5 6 0 9s2.5 6 0 9 2.5 6 0 9 2.5 5 0 8"/></svg></div><figcaption><b>Đèn sương mù trước</b><span>Đèn báo màu <b class="g">xanh lá</b>. Hình đèn quay về bên trái, các tia sáng chéo hướng xuống mặt đường, có đường lượn sóng (tượng trưng cho sương) cắt ngang các tia.</span></figcaption></figure>
-<figure class="sy"><div class="sy-i rr"><svg viewBox="0 0 48 48" width="64" height="64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Ký hiệu đèn sương mù sau: đèn quay sang phải, ba tia sáng nằm ngang, cắt bởi đường lượn sóng"><path d="M24 10c-11 0-11 28 0 28z"/><path d="M28 14h13M28 24h13M28 34h13"/><path d="M34.5 8c-2.5 3 2.5 6 0 9s2.5 6 0 9 2.5 6 0 9 2.5 5 0 8"/></svg></div><figcaption><b>Đèn sương mù sau</b><span>Đèn báo màu <b class="a">vàng hổ phách</b> (vàng cam). Hình đèn quay về bên phải, các tia sáng nằm ngang, cũng có đường lượn sóng cắt ngang.</span></figcaption></figure>
+<figure class="sy"><div class="sy-i fr"><svg viewBox="0 0 48 48" width="64" height="64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Ký hiệu đèn sương mù trước: đèn quay sang trái, ba tia sáng chéo hướng xuống, cắt bởi đường lượn sóng"><path d="M24 10c11 0 11 28 0 28z"/><path d="M20 14 7 18M20 24 7 28M20 34 7 38"/><path d="M13.5 8c-2.5 3 2.5 6 0 9s2.5 6 0 9 2.5 6 0 9 2.5 5 0 8"/></svg></div><figcaption>Ảnh minh họa: ký hiệu đèn sương mù trước, đèn báo xanh lá.</figcaption></figure>
+<figure class="sy"><div class="sy-i rr"><svg viewBox="0 0 48 48" width="64" height="64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Ký hiệu đèn sương mù sau: đèn quay sang phải, ba tia sáng nằm ngang, cắt bởi đường lượn sóng"><path d="M24 10c-11 0-11 28 0 28z"/><path d="M28 14h13M28 24h13M28 34h13"/><path d="M34.5 8c-2.5 3 2.5 6 0 9s2.5 6 0 9 2.5 6 0 9 2.5 5 0 8"/></svg></div><figcaption>Ảnh minh họa: ký hiệu đèn sương mù sau, đèn báo vàng cam.</figcaption></figure>
 </div>
-<figure class="pic wd md"><img src="hinh/den-suong-mu-o-to-den-bao-taplo-suong-mu-truoc-xanh-sau-vang.webp" alt="Ảnh minh họa: đèn báo trên đồng hồ taplo, đèn sương mù trước màu xanh lá và đèn sương mù sau màu vàng cam" width="1536" height="1024" loading="lazy" decoding="async"/><figcaption>Ảnh minh họa: đèn báo trên đồng hồ, đèn sương mù trước báo màu xanh lá (trái), đèn sương mù sau báo màu vàng cam (phải). Hình dạng và vị trí đèn báo có thể khác nhau tùy hãng xe.</figcaption></figure>
+<figure class="pic wd md"><img src="hinh/den-suong-mu-o-to-den-bao-taplo-suong-mu-truoc-xanh-sau-vang.webp" alt="Ảnh minh họa: đèn báo trên đồng hồ taplo, đèn sương mù trước màu xanh lá và đèn sương mù sau màu vàng cam" width="1536" height="1024" loading="lazy" decoding="async"/><figcaption>Ảnh minh họa: đèn báo xanh lá (trước) và vàng cam (sau) trên đồng hồ.</figcaption></figure>
 <p class="tnote">Hình vẽ minh họa do Auto365 thực hiện theo mô tả ký hiệu trong Quy chuẩn UN R121 (UNECE). Hình dáng chi tiết có thể khác nhẹ giữa các hãng xe.</p>
 <p>Màu đèn báo theo bảng ký hiệu của Quy chuẩn UN R121 về nhận biết công tắc và đèn báo: đèn sương mù trước báo màu xanh lá, đèn sương mù sau báo màu vàng hổ phách. Nếu ký hiệu đèn sương mù sau sáng khi trời quang, hãy tắt để không làm chói xe phía sau. Nếu bật công tắc mà đèn báo không sáng hoặc nhấp nháy, nên kiểm tra theo <a href="#khong-du-sang">phần kiểm tra và xử lý đèn không đủ sáng</a> và sách hướng dẫn sử dụng xe.</p>
 </section>
@@ -188,7 +188,7 @@
 <section class="sec alt" id="cach-bat">
 <h2>Cách bật đèn sương mù ô tô</h2>
 <p class="intro">Vị trí công tắc khác nhau theo hãng và đời xe. Ba kiểu dưới đây là các dạng thường gặp; cách thao tác chính xác cho từng xe nằm trong sách hướng dẫn sử dụng đi kèm xe.</p>
-<figure class="pic wd md"><img src="hinh/den-suong-mu-o-to-xoay-can-den-bat-den-suong-mu.webp" alt="Ảnh minh họa: tay xoay vòng xoay ký hiệu đèn sương mù trên cần điều khiển đèn bên trái vô lăng, đèn báo xanh lá sáng trên đồng hồ" width="1599" height="984" loading="lazy" decoding="async"/><figcaption>Ảnh minh họa: xoay vòng xoay có ký hiệu đèn sương mù trên cần đèn để bật đèn sương mù trước; đèn báo xanh lá sáng trên đồng hồ. Vị trí và ký hiệu khác nhau tùy xe.</figcaption></figure>
+<figure class="pic wd md"><img src="hinh/den-suong-mu-o-to-xoay-can-den-bat-den-suong-mu.webp" alt="Ảnh minh họa: tay xoay vòng xoay ký hiệu đèn sương mù trên cần điều khiển đèn bên trái vô lăng, đèn báo xanh lá sáng trên đồng hồ" width="1599" height="984" loading="lazy" decoding="async"/><figcaption>Ảnh minh họa: xoay vòng xoay trên cần đèn để bật đèn sương mù trước.</figcaption></figure>
 <div class="grid g3">
 <div class="card"><h3>Vòng xoay trên cần đèn</h3><p>Cần điều khiển đèn thường ở bên trái vô lăng. Trên nhiều xe, đèn sương mù là một vòng xoay riêng có in ký hiệu: xoay một nấc để bật đèn sương mù trước; xe có đèn sương mù sau thường cần xoay thêm một nấc nữa.</p></div>
 <div class="card"><h3>Nút bấm trên táp-lô</h3><p>Một số xe đặt nút bấm có ký hiệu đèn sương mù ở táp-lô, cạnh vô lăng hoặc gần cụm công tắc đèn. Bấm một lần để bật, bấm lại để tắt; đèn báo trên đồng hồ cho biết trạng thái.</p></div>
@@ -204,13 +204,13 @@
 <section class="sec" id="khi-nao-bat">
 <h2>Khi nào bật, khi nào tắt đèn sương mù?</h2>
 <p>Đèn sương mù trước bật cùng đèn chiếu gần (Cos), không thay thế đèn chính. Mục đích là bổ sung ánh sáng tầm thấp khi đèn chính không đủ để thấy mặt đường, không phải để xe sáng hơn trong mọi điều kiện.</p>
-<figure class="pic"><img src="https://auto365.vn/uploads/images/tintuc/T12/den-suong-mu-o-to/nhan-dien.jpg.webp" alt="Ảnh minh họa: các xe bật đèn trên đường đèo trong sương mù buổi tối" width="1600" height="938" loading="lazy" decoding="async"/><figcaption>Ảnh minh họa: đường đèo có sương mù buổi tối, tầm nhìn giảm rõ rệt; đây là lúc nên cân nhắc bật đèn sương mù.</figcaption></figure>
-<div class="tbl" tabindex="0" aria-label="Bảng tình huống bật tắt đèn sương mù, có thể cuộn ngang"><table class="mid stk"><thead><tr><th>Tình huống</th><th>Đèn sương mù trước</th><th>Lưu ý</th></tr></thead><tbody>
+<figure class="pic"><img src="https://auto365.vn/uploads/images/tintuc/T12/den-suong-mu-o-to/nhan-dien.jpg.webp" alt="Ảnh minh họa: các xe bật đèn trên đường đèo trong sương mù buổi tối" width="1600" height="938" loading="lazy" decoding="async"/><figcaption>Ảnh minh họa: đường đèo sương mù buổi tối, tầm nhìn giảm rõ rệt.</figcaption></figure>
+<div class="tbl" tabindex="0" aria-label="Bảng tình huống bật tắt đèn sương mù, có thể cuộn ngang"><table class="mid stk sit"><thead><tr><th>Tình huống</th><th>Đèn sương mù trước</th><th>Lưu ý</th></tr></thead><tbody>
 <tr><td>Mưa lớn, vạch kẻ khó nhìn</td><td>Bật cùng Cos</td><td>Giảm tốc, giữ khoảng cách; tắt khi mưa nhỏ lại và tầm nhìn tốt trở lại.</td></tr>
-<tr><td>Sương mù trên đèo, ven sông, vùng cao</td><td>Bật cùng Cos</td><td>Thường gặp vào sáng sớm hoặc tối. Không dùng Pha trong sương dày; đèn sương mù sau chỉ bật khi tầm nhìn rất kém.</td></tr>
-<tr><td>Đường đèo, đường không có đèn đường</td><td>Bật khi có sương, mưa hoặc bụi</td><td>Trời quang thì dùng Cos/Pha theo luật. Khi bật, đèn giúp thấy mép đường lúc vào cua; gặp xe ngược chiều ở khoảng gần mà đèn đang ở chế độ Pha thì tắt Pha.</td></tr>
+<tr><td>Sương mù trên đèo, ven sông, vùng cao</td><td>Bật cùng Cos</td><td>Thường gặp sáng sớm hoặc tối. Không dùng Pha trong sương dày; đèn sương mù sau chỉ bật khi tầm nhìn rất kém.</td></tr>
+<tr><td>Đường đèo, đường không có đèn đường</td><td>Bật khi có sương, mưa hoặc bụi</td><td>Trời quang dùng Cos/Pha theo luật. Khi bật, đèn giúp thấy mép đường lúc vào cua; gặp xe ngược chiều ở khoảng gần thì tắt Pha.</td></tr>
 <tr><td>Đi tỉnh ban đêm, trời quang</td><td>Thường không cần</td><td>Dùng Cos/Pha theo luật; bật đèn sương mù khi gặp đoạn mưa, sương hoặc bụi.</td></tr>
-<tr><td>Về quê dịp Tết, xuất phát sáng sớm</td><td>Bật khi gặp sương hoặc mưa phùn</td><td>Kiểm tra đèn theo <a href="#checklist">checklist trước chuyến đi xa</a> trước chuyến đi xa; xem thêm bài <a href="https://auto365.vn/den-pha-suong-di-deo-tet">đi đèo dịp Tết</a>.</td></tr>
+<tr><td>Về quê dịp Tết, xuất phát sáng sớm</td><td>Bật khi gặp sương hoặc mưa phùn</td><td>Kiểm tra đèn theo <a href="#checklist">checklist trước chuyến đi xa</a>; xem thêm bài <a href="https://auto365.vn/den-pha-suong-di-deo-tet">đi đèo dịp Tết</a>.</td></tr>
 <tr><td>Bụi, khói làm hạn chế tầm nhìn</td><td>Bật cùng Cos</td><td>Tắt khi ra khỏi đoạn đường bụi.</td></tr>
 <tr><td>Trong phố có hệ thống chiếu sáng</td><td>Tắt</td><td>Đèn chính đã đủ, đèn sương mù dễ gây chói người đi ngược chiều.</td></tr>
 <tr><td>Dừng chờ đèn đỏ sát xe phía trước</td><td>Tắt (điều kiện bình thường)</td><td>Ánh sáng thấp chiếu thẳng vào xe phía trước.</td></tr>
@@ -234,7 +234,7 @@
 </tbody></table></div>
 <p class="swipe" aria-hidden="true">Vuốt ngang để xem đủ bảng →</p>
 <p>Nếu xe đã có hốc đèn sương mù, bi gầm là phương án Auto365 thường tư vấn. Nếu xe không có hốc, xem thêm <a href="https://auto365.vn/den-gam-dang-roi-la-gi-nang-cap-anh-sang-giu-zin-cho-o-to-tai-auto365">đèn dạng rời là gì</a> trước khi chọn mẫu.</p>
-<figure class="pic wd md"><img src="hinh/den-suong-mu-o-to-mua-dem-chi-den-chieu-sang-va-them-den-suong-mu-vang.webp" alt="Ảnh minh họa: xe Toyota đi đường ướt ban đêm: bên trái chỉ bật đèn chiếu sáng, bên phải bật thêm đèn sương mù màu vàng" width="1448" height="1086" loading="lazy" decoding="async"/><figcaption>Ảnh minh họa: trời mưa ban đêm, bên trái chỉ bật đèn chiếu sáng, bên phải bật thêm đèn sương mù màu vàng chiếu thấp xuống mặt đường.</figcaption></figure>
+<figure class="pic wd md"><img src="hinh/den-suong-mu-o-to-mua-dem-chi-den-chieu-sang-va-them-den-suong-mu-vang.webp" alt="Ảnh minh họa: xe Toyota đi đường ướt ban đêm: bên trái chỉ bật đèn chiếu sáng, bên phải bật thêm đèn sương mù màu vàng" width="1448" height="1086" loading="lazy" decoding="async"/><figcaption>Ảnh minh họa: trời mưa ban đêm, bật thêm đèn sương mù vàng (phải).</figcaption></figure>
 </section>
 
 <section class="sec" id="khong-du-sang">
@@ -268,7 +268,7 @@
 </tbody></table></div>
 <p class="swipe" aria-hidden="true">Vuốt ngang để xem đủ bảng →</p>
 <div class="callout"><b>Nên đưa xe ra xưởng ngay khi:</b> cầu chì thay xong lại cháy; dây hoặc giắc nóng, chảy nhựa, có mùi khét; nước đọng trong cụm đèn; đèn lệch hoặc pát gãy sau va chạm; đồng hồ báo lỗi đèn liên tục; đèn đã lắp thêm hoặc nâng cấp mà sáng chập chờn. Tại xưởng, kỹ thuật viên đo điện áp tại giắc, kiểm tra relay, dây mát và căn chỉnh vùng sáng trên bảng test.</div>
-<figure class="pic md"><img src="hinh/den-suong-mu-o-to-ktv-lap-den.webp" alt="Kỹ thuật viên Auto365 lắp đèn sương mù cho Mitsubishi Outlander 2022" width="800" height="450" loading="lazy" decoding="async"/><figcaption>Kỹ thuật viên Auto365 lắp đèn sương mù cho Mitsubishi Outlander 2022 tại xưởng.</figcaption></figure>
+<figure class="pic md"><img src="hinh/den-suong-mu-o-to-ktv-lap-den.webp" alt="Kỹ thuật viên Auto365 lắp đèn sương mù cho Mitsubishi Outlander 2022" width="800" height="450" loading="lazy" decoding="async"/><figcaption>Kỹ thuật viên Auto365 lắp đèn sương mù cho Mitsubishi Outlander 2022.</figcaption></figure>
 <p>Nếu đã kiểm tra và xử lý các điểm trên mà vùng sáng vẫn không đáp ứng nhu cầu, chẳng hạn hay đi mưa, đi đèo, lúc đó mới nên cân nhắc nâng cấp (xem <a href="#nang-cap">phần khi nào nên nâng cấp</a>). Không nên chỉ cắm bóng LED vào chóa halogen khi chưa kiểm tra (xem lỗi số 2 bên dưới).</p>
 <h3 id="loi">Lỗi thường gặp khi dùng và lắp đèn phá sương</h3>
 <ol class="err">
@@ -322,8 +322,8 @@
 <div><i style="background:#dde5ee"></i><b>5500K–6500K · trắng</b><span>Hợp trời khô, đường có đèn; nên xem thử độ chói khi gặp sương.</span><span class="pc2"><em>Ưu:</em> màu mặt đường gần ban ngày khi trời khô. <em>Lưu ý:</em> có thể thấy chói hơn khi ánh sáng hắt lại từ sương.</span></div>
 </div>
 <p>Không có nhiệt màu nào luôn tốt hơn trong mọi điều kiện. Đèn hai hoặc ba màu cho phép đổi màu theo thời tiết; khi chọn, nên xem vùng sáng thực tế trên xe trước khi chốt.</p>
-<figure class="pic"><img src="hinh/den-suong-mu-o-to-cos-3000k-5500k-mat-duong.webp" alt="Vùng sáng Cos 3000K ánh sáng vàng và Cos 5500K ánh sáng trắng trên mặt đường ban đêm, bi gầm X-Light F10 2.0 New trên Kia Morning 2016" width="1280" height="720" loading="lazy" decoding="async"/><figcaption>Cos 3000K (trái, vàng) và 5500K (phải, trắng) trên mặt đường, ảnh từ ca <a href="https://auto365.vn/kia-morning-si-at-2016-lap-bi-gam-x-light-f10-20-new">Kia Morning 2016 lắp X-Light F10 2.0 New</a>. Ảnh chụp khi đường khô, hai khung cùng vị trí; dùng để so màu ánh sáng, không phải phép đo tầm nhìn khi mưa hay sương.</figcaption></figure>
-<figure class="pic"><img src="hinh/den-suong-mu-o-to-nhiet-mau-cos.webp" alt="Vùng sáng Cos ở ba nhiệt màu 3000K, 4300K và 5500K của bi gầm X-Light F10 2.0 New chiếu lên tường" width="1600" height="900" loading="lazy" decoding="async"/><figcaption>Cos 3000K, 4300K và 5500K của <a href="https://auto365.vn/den-bi-gam-x-light-f10-2-new">X-Light F10 2.0 New</a> chiếu lên tường (ảnh trang sản phẩm Auto365, ghép thành 1 ảnh; mẫu này không nằm trong 6 mẫu của bài). Ảnh minh họa màu ánh sáng, không phải phép đo tầm nhìn trong sương.</figcaption></figure>
+<figure class="pic"><img src="hinh/den-suong-mu-o-to-cos-3000k-5500k-mat-duong.webp" alt="Vùng sáng Cos 3000K ánh sáng vàng và Cos 5500K ánh sáng trắng trên mặt đường ban đêm, bi gầm X-Light F10 2.0 New trên Kia Morning 2016" width="1280" height="720" loading="lazy" decoding="async"/><figcaption>Ảnh minh họa: Cos 3000K và 5500K, ca <a href="https://auto365.vn/kia-morning-si-at-2016-lap-bi-gam-x-light-f10-20-new">Kia Morning 2016</a>.</figcaption></figure>
+<figure class="pic"><img src="hinh/den-suong-mu-o-to-nhiet-mau-cos.webp" alt="Vùng sáng Cos ở ba nhiệt màu 3000K, 4300K và 5500K của bi gầm X-Light F10 2.0 New chiếu lên tường" width="1600" height="900" loading="lazy" decoding="async"/><figcaption>Ảnh minh họa: Cos 3000K, 4300K, 5500K của <a href="https://auto365.vn/den-bi-gam-x-light-f10-2-new">X-Light F10 2.0 New</a>.</figcaption></figure>
 <h3>2. Đèn sương mù LED hay halogen?</h3>
 <div class="tbl" tabindex="0" aria-label="Bảng so sánh có thể cuộn ngang"><table class="mid stk"><thead><tr><th>Tiêu chí</th><th>Halogen</th><th>LED (cụm có thấu kính hoặc chóa LED)</th></tr></thead><tbody>
 <tr><td>Màu ánh sáng</td><td>Vàng ấm, cố định</td><td>Từ 3000K đến 6500K, tùy mẫu và phiên bản</td></tr>
@@ -366,7 +366,7 @@
 <section class="sec" id="lap-dat">
 <h2>Kiểm tra và nâng cấp đèn sương mù ô tô tại Auto365</h2>
 <p>Nếu đèn sương mù không đủ sáng, sáng chập chờn, bị lệch sau va chạm hoặc bạn muốn nâng cấp cho phù hợp cung đường hay đi, có thể đến Auto365 Trụ sở chính để kỹ thuật viên kiểm tra hệ thống chiếu sáng và tư vấn phương án.</p>
-<div class="hq"><figure class="pic"><img src="https://auto365.vn/assets/frontend/images/tru-so-chinh/can-chinh-den-bang-test.webp" alt="Cân chỉnh đèn trên bảng test tại Auto365 Trụ sở chính" width="1672" height="941" loading="lazy" decoding="async"/><figcaption>Cân chỉnh đèn trên bảng test tại Auto365 Trụ sở chính (ảnh thực tế từ trang trụ sở chính).</figcaption></figure>
+<div class="hq"><figure class="pic"><img src="https://auto365.vn/assets/frontend/images/tru-so-chinh/can-chinh-den-bang-test.webp" alt="Cân chỉnh đèn trên bảng test tại Auto365 Trụ sở chính" width="1672" height="941" loading="lazy" decoding="async"/><figcaption>Cân chỉnh đèn trên bảng test tại Auto365 Trụ sở chính.</figcaption></figure>
 <div class="hq-i"><h3>Auto365 – Trụ sở chính TP.HCM</h3><dl><dt>Địa chỉ</dt><dd>Số 4/4/1/7 Đường Số 3, P. Hiệp Bình, TP.HCM</dd><dt>Hotline đèn</dt><dd><a href="tel:0365365911">0365 365 911</a></dd><dt>Giờ làm việc</dt><dd>08:30–18:30, Thứ 2 – Thứ 7 (Chủ nhật nghỉ)</dd></dl><p><a class="lk44" href="https://auto365.vn/tru-so-chinh">Xem thông tin trụ sở chính Auto365 →</a></p><div class="ctas"><a class="btn" data-quote="" data-product="Chưa rõ, cần tư vấn" href="https://zalo.me/0365365911">Gửi thông tin tư vấn</a><a class="btn ghost" href="tel:0365365911">Gọi 0365 365 911</a></div></div></div>
 <h3>Đọc thêm</h3>
 <div class="rel">
