@@ -930,7 +930,8 @@ aside.xp{display:grid;grid-template-columns:260px 1fr;grid-template-areas:"by q"
  })});
  var f=document.getElementById('lead-form'),msg=document.getElementById('lead-msg');
  var lm=document.getElementById('lm'),home=f.parentNode,ctx='',last;
- function openLm(c){ctx=c||'';document.getElementById('lm-ctx').textContent=ctx?'Bạn quan tâm: '+ctx+'. Kỹ thuật viên sẽ gọi lại tư vấn và báo giá theo xe.':'Để lại số điện thoại, kỹ thuật viên Auto365 gọi lại tư vấn mã phim và báo giá theo xe.';
+ try{if(!sessionStorage.getItem("lmAuto"))setTimeout(function(){if(lm.hidden){sessionStorage.setItem("lmAuto","1");openLm("")}},3000)}catch(e){}
+function openLm(c){ctx=c||'';document.getElementById('lm-ctx').textContent=ctx?'Bạn quan tâm: '+ctx+'. Kỹ thuật viên sẽ gọi lại tư vấn và báo giá theo xe.':'Để lại số điện thoại, kỹ thuật viên Auto365 gọi lại tư vấn mã phim và báo giá theo xe.';
   document.getElementById('lm-slot').appendChild(f);msg.textContent='';lm.hidden=false;document.body.classList.add('lm-open');setTimeout(function(){f.phone.focus()},50);}
  function closeLm(){lm.hidden=true;document.body.classList.remove('lm-open');home.appendChild(f);if(last)last.focus();}
  document.addEventListener('click',function(e){var a=e.target.closest('a[href="#dat-lich"]');if(a){e.preventDefault();last=a;openLm(a.dataset.ctx||(window.__fm?'Cấu hình gợi ý: '+window.__fm:''));return}if(e.target.closest('[data-close]'))closeLm();});
