@@ -45,7 +45,10 @@ assert n == 1
 sub1('src="https://auto365.vn/uploads/images/news/phim-cach-nhiet-o-to-3m/xuong-mat-tien.webp"/>',
      'src="https://auto365.vn/uploads/images/news/phim-cach-nhiet-o-to-3m/xuong-mat-tien.webp" width="800" height="533"/>')
 sub1('<figcaption>Auto365.vn - Trụ Sở Chính. Ảnh từ trang dịch vụ Auto365.</figcaption>',
-     '<figcaption>Ảnh minh họa – Auto365.vn Trụ Sở Chính.</figcaption>')
+     '<figcaption>Ảnh minh họa – mặt tiền 3M Pro Shop.</figcaption>')
+sub1('alt="Khu vực Auto365.vn - Trụ Sở Chính"', 'alt="Mặt tiền 3M Pro Shop – ảnh minh họa"')
+# Bỏ câu ghi chú nội bộ đang hiện trên trang (owner 19/12)
+sub1('<p class="note">Ảnh xe thực tế, hình thi công và phản hồi khách hàng cần lấy từ hồ sơ Auto365 đã xác minh trước khi xuất bản.</p>', '')
 sub1('<strong>Dễ nhìn khi lái.<br/>Thoải mái khi đi xa.</strong>',
      '<strong><span class="ln">Dễ nhìn khi lái.</span> <span class="ln">Thoải mái khi đi xa.</span></strong>')
 sub1('trước khi quyết định.</p><div class="hero-buttons">',
