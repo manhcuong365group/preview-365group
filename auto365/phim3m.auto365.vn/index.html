@@ -2696,7 +2696,7 @@ function renderTint() {
   const offers = byId("tint-offers");
   offers.dataset.coverage = isFull ? "full" : "windshield";
   const PKN = {"tiet-kiem": ["ceramic-nr", "ceramic-ir", "hybrid"], "chong-nong": ["hybrid-pro", "cr-blk", "cr-blk-pro"], "lai-dem": ["ceramic-ir", "hybrid", "cr-blk"]}[window.auto365PkNeed || "tiet-kiem"];
-  offers.replaceChildren(...(isFull ? fullCarPackages.slice().sort((a, b) => a.prices.minicar - b.prices.minicar) : windshieldPackages).map(tintCard));
+  offers.replaceChildren(...(isFull ? fullCarPackages.filter((p) => PKN.includes(p.id)).sort((a, b) => a.prices.minicar - b.prices.minicar) : windshieldPackages).map(tintCard));
   byId("tint-more").hidden = true;
   byId("tint-extra").replaceChildren();
   byId("price-terms-copy").textContent = isFull
