@@ -2672,7 +2672,7 @@ function tintPhotoCard(p) {
   const h = makeElement("h3", "offer-name");
   h.append(makeElement("em", null, "3M"), document.createTextNode(" " + p.title.replace("Crystalline CR BLK", "CR BLK").replace("CR BLK Pro", "CR BLK PRO")));
   const m = /^Kính lái (.+?)\. Kính sườn và kính sau (.+?)\./.exec(p.description || "");
-  const spec = makeElement("p", "op-spec", m ? "Lái " + m[1].replace("Crystalline ", "") + " · Sườn/sau " + m[2].replace("Ceramic ", "") : "");
+  const spec = makeElement("p", "op-spec", m ? "Kính lái " + m[1].replace("Crystalline ", "").replace(/(\d+)\/(\d+)/, "$1 hoặc $2") + " · Kính sườn & sau " + m[2].replace("Ceramic ", "").replace(/(\d+)\/(\d+)\/(\d+)/, "$1, $2 hoặc $3").replace(/(\d+)\/(\d+)/, "$1 hoặc $2") : "");
   const grid = makeElement("div", "op-prices");
   [["minicar", "Minicar"], ["sedan", "Sedan"], ["suv", "SUV / MPV"]].forEach(function (g) {
     const c = makeElement("div", "op-p" + (g[0] === group ? " is-on" : ""));
