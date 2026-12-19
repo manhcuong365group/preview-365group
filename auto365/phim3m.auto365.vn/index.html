@@ -1671,6 +1671,8 @@ main .btn-zalo,main a.button-zalo[data-zalo-compose=visit]{font-size:0!important
 @media(min-width:761px){.np-sheet.np2{width:min(920px,calc(100vw - 32px))!important;grid-template-columns:47% 1fr!important}.np-sheet.np2 .np-side img{object-position:50% 50%!important}}
 @media(min-width:761px){.np-sheet.np2 .np-main{margin-left:0!important}}
 .premium-proof .ps-shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:8px;background:#fff;border-radius:18px;box-shadow:0 14px 40px rgba(0,0,0,.18);margin-top:-8px}.ps-shots a{display:flex;flex-direction:column;background:#fff;border:1px solid #e8e8e8;border-radius:12px;overflow:hidden;text-decoration:none;color:#1a1a1a}.ps-shots img{width:100%;aspect-ratio:16/10;height:auto;object-fit:cover;display:block}.ps-shots span{padding:9px 11px 10px;display:block}.ps-shots b{display:block;font-size:14px;font-weight:700}.ps-shots small{display:block;font-size:12px;color:#666;margin-top:2px}.premium-proof{background:transparent!important;border:0!important}@media(max-width:640px){.premium-proof .ps-shots{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:calc((100vw - 52px)/1.2);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 14px;padding:8px}.ps-shots a{scroll-snap-align:start}}
+#tint-offers[data-coverage=full]{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:16px!important}.offer.offer-photo{padding:0!important;background:#fff!important;color:#1a1a1a!important;border:1px solid #e6e6e6!important;border-radius:16px!important;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.05)}.offer-photo>img{width:100%;aspect-ratio:3/2;height:auto;object-fit:cover;display:block}.op-body{padding:12px 14px 14px}.offer-photo .offer-name{font-size:17px!important;margin:0!important;color:#1a1a1a!important;white-space:normal!important}.offer-photo .offer-name em{font-style:normal;color:#d0141f;font-weight:800}.op-spec{font-size:13px;color:#777;margin:6px 0 10px}.op-prices{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.op-p{background:#f6f7f9;border:1px solid #eceef1;border-radius:10px;padding:7px 4px;text-align:center}.op-p span{display:block;font-size:12px;color:#666}.op-p b{display:block;font-size:13.5px;margin-top:2px;color:#1a1a1a}.op-p.is-on{border-color:#d0141f;background:#fff5f5}.op-btn{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);border:0;padding:0}@media(max-width:900px){#tint-offers[data-coverage=full]{grid-template-columns:repeat(2,minmax(0,1fr))!important}}@media(max-width:640px){#tint-offers[data-coverage=full]{display:grid!important;grid-template-columns:none!important;grid-auto-flow:column;grid-auto-columns:calc((100vw - 64px)/1.17);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:12px!important}#tint-offers[data-coverage=full]>.offer.offer-photo{width:auto!important;flex:none!important;scroll-snap-align:start;padding:0!important}.op-p b{font-size:12.5px}}
+@media(max-width:640px){#tint-offers[data-coverage=full]{min-width:0!important;max-width:100%!important;width:100%!important}}
 </style>
 </head>
 <body class="premium-edition" data-service="film">
@@ -2630,6 +2632,7 @@ function renderExpert() {
 }
 
 function tintCard(tintPackage) {
+  if (tintPackage.prices && selectedValue("coverage") === "full") return tintPhotoCard(tintPackage);
   const offer = makeElement("article", "offer");
   offer.id = "goi-" + tintPackage.id;
   offer.classList.toggle("is-guide-selected", lastTintPackage?.id === tintPackage.id);
@@ -2655,6 +2658,33 @@ function tintCard(tintPackage) {
   return offer;
 }
 
+function tintPhotoCard(p) {
+  const offer = makeElement("article", "offer offer-photo offer-click");
+  offer.id = "goi-" + p.id;
+  const group = selectedValue("vehicle-group");
+  const img = document.createElement("img");
+  img.src = "hinh/goi/" + p.id + ".webp"; img.width = 960; img.height = 640; img.loading = "lazy";
+  img.alt = "Xe dán phim 3M " + p.title + " tại 3M Pro Shop";
+  const h = makeElement("h3", "offer-name");
+  h.append(makeElement("em", null, "3M"), document.createTextNode(" " + p.title.replace("Crystalline CR BLK", "CR BLK").replace("CR BLK Pro", "CR BLK PRO")));
+  const m = /^Kính lái (.+?)\. Kính sườn và kính sau (.+?)\./.exec(p.description || "");
+  const spec = makeElement("p", "op-spec", m ? "Lái " + m[1].replace("Crystalline ", "") + " · Sườn/sau " + m[2].replace("Ceramic ", "") : "");
+  const grid = makeElement("div", "op-prices");
+  [["minicar", "Minicar"], ["sedan", "Sedan"], ["suv", "SUV / MPV"]].forEach(function (g) {
+    const c = makeElement("div", "op-p" + (g[0] === group ? " is-on" : ""));
+    c.append(makeElement("span", null, g[1]), makeElement("b", null, price(p.prices[g[0]])));
+    grid.append(c);
+  });
+  const button = makeElement("button", "op-btn", "Chọn gói này");
+  button.type = "button"; button.dataset.request = "film-book"; button.dataset.package = p.id;
+  button.setAttribute("aria-label", "Chọn gói " + p.title);
+  const body = makeElement("div", "op-body");
+  body.append(h, spec, grid, button);
+  offer.append(img, body);
+  offer.addEventListener("click", (e) => { if (!e.target.closest("button,a")) button.click(); });
+  return offer;
+}
+
 function renderTint() {
   const isFull = selectedValue("coverage") === "full";
   const group = selectedValue("vehicle-group");
@@ -2665,7 +2695,7 @@ function renderTint() {
   const offers = byId("tint-offers");
   offers.dataset.coverage = isFull ? "full" : "windshield";
   const PKN = {"tiet-kiem": ["ceramic-nr", "ceramic-ir", "hybrid"], "chong-nong": ["hybrid-pro", "cr-blk", "cr-blk-pro"], "lai-dem": ["ceramic-ir", "hybrid", "cr-blk"]}[window.auto365PkNeed || "tiet-kiem"];
-  offers.replaceChildren(...(isFull ? fullCarPackages.filter((p) => PKN.includes(p.id)).sort((a, b) => a.prices.minicar - b.prices.minicar) : windshieldPackages).map(tintCard));
+  offers.replaceChildren(...(isFull ? fullCarPackages.slice().sort((a, b) => a.prices.minicar - b.prices.minicar) : windshieldPackages).map(tintCard));
   byId("tint-more").hidden = true;
   byId("tint-extra").replaceChildren();
   byId("price-terms-copy").textContent = isFull
