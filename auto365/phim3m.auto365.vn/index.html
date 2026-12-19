@@ -1701,6 +1701,7 @@ main .btn-zalo,main a.button-zalo[data-zalo-compose=visit]{font-size:0!important
 @media(min-width:641px){.premium-hero{padding-bottom:70px!important}.proof-bar.premium-proof{margin-top:-50px!important}}
 @media(min-width:901px){#dan-le .lc-left{justify-content:center!important}#dan-le .lc-left .vf-dia{flex:none!important}#dan-le .lc-left .lc-h{margin-bottom:auto!important}#dan-le .lc-tip{margin-bottom:auto!important}#dan-le .vf-lc{display:flex!important;flex-direction:column!important}#dan-le .vf-lc-rows{flex:1 1 auto!important;display:flex!important;flex-direction:column!important}#dan-le .vf-lc-rows>*{flex:1 1 auto}#dan-le .lc-foot{margin-top:0!important}}
 @media(max-width:640px){#bang-gia-phim>.shell{margin-left:12px!important;margin-right:12px!important}#tint-offers[data-coverage=full]>.offer.offer-photo{grid-template-columns:104px 1fr!important;padding:10px!important;column-gap:10px!important}.offer-photo>img{width:104px!important;height:70px!important}.offer-photo .offer-name{font-size:16px!important}.op-spec{font-size:12px!important}.op-prices{margin-top:8px!important}.op-p{padding:5px 2px!important}.op-short{font-size:14px!important}}
+@media(max-width:640px){#dan-le .lc-left{display:none!important}}
 </style>
 </head>
 <body class="premium-edition" data-service="film">
@@ -3401,7 +3402,7 @@ function drawPz(){var sum=0,parts=[];
   var dis=i>=4&&ST[9-i].on;return '<div class="vf-lr'+(s.on?' on':'')+(dis?' dis':'')+'" data-i="'+i+'"><label class="vf-lr-n"><input type="checkbox" data-k="on"'+(s.on?' checked':'')+(dis?' disabled':'')+'><span><b>'+r[0]+'</b><small>'+r[1]+'</small></span></label><div class="vf-lr-c" role="group" aria-label="Mã phim '+r[0]+'">'+cs.map(function(c,j){return '<button type="button" data-c="'+j+'" aria-pressed="'+(j===s.c)+'" title="3M '+c[0]+'">'+c[0].replace(/^(CR BLK|IR|NR) /,'')+'</button>'}).join('')+'</div><div class="vf-lr-p">'+(s.on?vnd(o[1]):'<s>'+vnd(o[1])+'</s>')+'</div></div>'}).join('');
  var n=parts.length,ln=['Crystalline CR BLK','Ceramic IR','Ceramic NR'][LINE];document.getElementById('vf-lc-colc').textContent='Mã '+['CR BLK','IR','NR'][LINE];
  document.getElementById('pz-total').textContent=vnd(sum);document.getElementById('pz-clr').hidden=!n;
- document.getElementById('pz-list').textContent=n?n+' vị trí · 3M '+ln+(ST[4].on||ST[5].on?' · cửa sổ trời: kỹ thuật viên kiểm xe trước khi báo giá':''):'Chưa chọn vị trí nào – tích ô hoặc bấm nhãn trên xe';
+ document.getElementById('pz-list').textContent=n?n+' vị trí · 3M '+ln+(ST[4].on||ST[5].on?' · cửa sổ trời: kỹ thuật viên kiểm xe trước khi báo giá':''):'Chưa chọn vị trí nào – tích ô vị trí cần dán';
  window.auto365LeNote=n?'Dán lẻ: '+parts.join('; ')+' · Tạm tính '+vnd(sum):'';hiDia()}
 function hiDia(){var on=[0,0,0,0,0];RW.forEach(function(r,i){if(ST[i].on)on[r[3]]=1});dia.querySelectorAll('.vf-pin').forEach(function(p,k){p.classList.toggle('on',!!on[k]);p.setAttribute('aria-pressed',!!on[k])});dia.querySelectorAll('.vf-dot').forEach(function(p,k){p.classList.toggle('on',!!on[k])});dia.querySelectorAll('.lc-gl').forEach(function(p,k){p.classList.toggle('on',!!on[k])})}
 lc.addEventListener('click',function(e){var t=e.target,r=t.closest('.vf-lr');
