@@ -1723,6 +1723,8 @@ main .btn-zalo,main a.button-zalo[data-zalo-compose=visit]{font-size:0!important
 #tai-sao-pro-shop .verify-panel .verify-actions{display:none!important}
 #quy-trinh-3m .pr8 li::after{display:none!important}#quy-trinh-3m .pr8 li{display:grid!important;grid-template-columns:36px 1fr;column-gap:6px;align-items:start;box-shadow:none!important;border:1px solid #ece6dd!important;border-radius:12px!important;padding:16px 16px 16px 14px!important}#quy-trinh-3m .pr8 li:hover{transform:none!important;box-shadow:none!important;border-color:#e6b8bf!important}#quy-trinh-3m .pr8-n{width:auto!important;height:auto!important;background:none!important;box-shadow:none!important;border-radius:0!important;color:#c8102e!important;font-size:20px!important;font-weight:800;line-height:1.2;margin:0!important;justify-content:flex-start!important}#quy-trinh-3m .pr8 h3{margin-top:2px!important}@media(max-width:640px){#quy-trinh-3m .pr8 li{grid-template-columns:1fr;padding:12px!important}#quy-trinh-3m .pr8-n{font-size:17px!important;margin-bottom:4px!important}}
 @media(max-width:640px){#quy-trinh-3m .pr8 li{display:flex!important;flex-direction:column!important;justify-content:flex-start!important}#quy-trinh-3m .pr8 li>div{margin:0!important}#quy-trinh-3m .pr8 h3{margin-top:0!important}}
+#thu-phim .tp-gal{margin-top:16px!important}#thu-phim .tp-gal figure{background:#fff;border-radius:12px;overflow:hidden}
+#thu-phim .shell.tp-gal{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:12px!important}#thu-phim .tp-gal img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;height:auto!important}#thu-phim .tp-gal figcaption{padding:10px 12px;font-size:14px;color:#333}@media(max-width:640px){#thu-phim .shell.tp-gal{grid-template-columns:none!important;grid-auto-flow:column;grid-auto-columns:72%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:10px!important}#thu-phim .tp-gal figure{scroll-snap-align:start}#thu-phim .tp-gal figcaption{font-size:13px;padding:8px 10px}}
 </style>
 </head>
 <body class="premium-edition" data-service="film">
@@ -2013,7 +2015,7 @@ main .btn-zalo,main a.button-zalo[data-zalo-compose=visit]{font-size:0!important
           </div>
         </div>
         </details>
-      <div class="dk-b"><h3 class="dk-h">Đo kiểm &amp; trải nghiệm phim 3M trước khi dán</h3><p class="dk-lead">Tại 3M Pro Shop – Auto365 Trụ Sở Chính, kỹ thuật viên có thể đo kiểm trên kính xe và mẫu phim để hỗ trợ so sánh trước khi chọn. Kết quả phụ thuộc thiết bị, điều kiện đo và kính thực tế; không thay thế bảng thông số kỹ thuật do hãng công bố.</p><div class="dk-g"><figure><img src="hinh/do-kiem/thi-cong.webp" alt="Kỹ thuật viên thi công phim cách nhiệt trong phòng dán phim tại 3M Pro Shop" width="800" height="450" loading="lazy"><figcaption>Thi công trong phòng dán phim</figcaption></figure><figure><img src="hinh/do-kiem/truoc-sau-cr-blk-40.webp" alt="So thông số kính lái trước và sau khi dán 3M CR BLK 40" width="800" height="533" loading="lazy"><figcaption>Trước &amp; sau khi dán CR BLK 40</figcaption></figure><figure><img src="hinh/do-kiem/phong-cho.webp" alt="Phòng chờ khách tại 3M Pro Shop &amp; 3M Training Center, Hiệp Bình" width="800" height="533" loading="lazy"><figcaption>Phòng chờ cho chủ xe tại 3M Pro Shop</figcaption></figure></div><div class="dk-f"><ul><li>Thử phim trên kính xe trước khi chọn</li><li>Bàn giao kèm thông số đo thực tế</li><li>Phòng chờ trong lúc thi công</li></ul><button type="button" class="button button-primary dk-btn" data-request="film-test">Đặt lịch trải nghiệm →</button></div></div>
+      
       </div>
     </section>
 
@@ -2039,6 +2041,7 @@ main .btn-zalo,main a.button-zalo[data-zalo-compose=visit]{font-size:0!important
           </div>
         </div>
       </div>
+      <div class="shell dk-g tp-gal"><figure><img src="hinh/do-kiem/thi-cong.webp" alt="Kỹ thuật viên thi công phim cách nhiệt trong phòng dán phim tại 3M Pro Shop" width="800" height="450" loading="lazy"><figcaption>Thi công trong phòng dán phim</figcaption></figure><figure><img src="hinh/do-kiem/truoc-sau-cr-blk-40.webp" alt="So thông số kính lái trước và sau khi dán 3M CR BLK 40" width="800" height="533" loading="lazy"><figcaption>Trước &amp; sau khi dán CR BLK 40</figcaption></figure><figure><img src="hinh/do-kiem/phong-cho.webp" alt="Phòng chờ khách tại 3M Pro Shop &amp; 3M Training Center, Hiệp Bình" width="800" height="533" loading="lazy"><figcaption>Phòng chờ cho chủ xe tại 3M Pro Shop</figcaption></figure></div>
       <div class="shell tint-simulator-shell" id="mo-phong-kinh" hidden>
         <div class="tint-simulator" id="tint-simulator" data-scene="night" aria-labelledby="sim-title">
           <div class="sim-controls">
@@ -2087,32 +2090,7 @@ main .btn-zalo,main a.button-zalo[data-zalo-compose=visit]{font-size:0!important
           </div>
         </div>
         <p class="pr8-lead">Thời gian thi công tham khảo cho cấu hình trọn xe khoảng 2–4 giờ với xe không cần xử lý đặc biệt.</p><ol class="pr8"><li><span class="pr8-n">01</span><div><h3>Kiểm tra xe</h3><p>Tiếp nhận xe tại Trụ Sở Chính, xem hiện trạng kính, phim cũ, cửa sổ trời.</p></div></li><li><span class="pr8-n">02</span><div><h3>Chốt nhu cầu</h3><p>Hỏi nhu cầu chống nóng, riêng tư, tầm nhìn và ngân sách.</p></div></li><li><span class="pr8-n">03</span><div><h3>Chọn mã phim</h3><p>Thử phim trên kính xe, đo cản nhiệt, độ xuyên sáng; chọn mã từng vị trí.</p></div></li><li><span class="pr8-n">04</span><div><h3>Chốt phạm vi</h3><p>Xác nhận vị trí dán, giá theo nhóm xe và giờ bàn giao.</p></div></li><li><span class="pr8-n">05</span><div><h3>Đối chiếu vật liệu</h3><p>Đối chiếu mã trên cuộn phim với cấu hình đã chốt trước khi cắt.</p></div></li><li><span class="pr8-n">06</span><div><h3>Thi công</h3><p>Dán trong phòng dán phim; tháo phim cũ miễn phí; chủ xe chờ tại phòng chờ.</p></div></li><li><span class="pr8-n">07</span><div><h3>Kiểm tra lại</h3><p>Kiểm tra mép phim, bề mặt kính; đo lại thông số sau khi dán.</p></div></li><li><span class="pr8-n">08</span><div><h3>Bàn giao &amp; eWarranty</h3><p>Bàn giao xe, kích hoạt bảo hành điện tử 3M theo biển số.</p></div></li></ol>
-        <div class="workshop-proof" id="anh-xuong-3m" aria-labelledby="workshop-title">
-          <div class="workshop-heading">
-            <h3 id="workshop-title">Phòng dán phim tại Auto365 Trụ Sở Chính</h3>
-            <p>Auto365.vn – Trụ Sở Chính · 4/4/1/7 Đường Số 3, P. Hiệp Bình</p>
-          </div>
-          <div class="workshop-grid">
-            <figure class="workshop-photo">
-              <img src="hinh/khu-thi-cong.webp" width="800" height="533" loading="lazy" decoding="async" alt="Khu thi công 3M Pro Shop tại Auto365 Trụ Sở Chính với nhiều xe đang chờ dán phim">
-              <figcaption>
-                <strong>Phòng dán phim</strong>
-                Phòng dán phim tiêu chuẩn, hạn chế bụi bám khi dán.
-              </figcaption>
-            </figure>
-            <figure class="workshop-photo">
-              <img src="hinh/anh-11.webp" width="1080" height="1080" loading="lazy" decoding="async" alt="Sảnh tiếp khách với kệ mẫu phim 3M Pro Shop tại Auto365 Trụ Sở Chính">
-              <figcaption>
-                <strong>Sảnh chờ và kệ mẫu phim</strong>
-                Anh/chị ngồi nghỉ và xem mẫu phim 3M trong lúc chờ xe.
-              </figcaption>
-            </figure>
-          </div>
-          <!-- Ảnh khoang dán từ hồ sơ Porsche Panamera của Auto365.vn – Trụ Sở Chính.
-               https://auto365.vn/dan-phim-cach-nhiet-3m-ceramic-nr-porsche-panamera
-               Ảnh sảnh từ trang Auto365.vn – Trụ Sở Chính.
-               https://auto365.vn/tru-so-chinh -->
-        </div>
+        
         <div class="process-check">
           <button type="button" class="text-action" data-open-cert>Xem chứng nhận cơ sở</button>
           <span>Xe lớn hoặc cần tháo phim cũ có thể lâu hơn, cố vấn sẽ báo trước giờ trả xe.</span>
