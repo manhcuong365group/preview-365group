@@ -14,7 +14,7 @@ const path = require('path');
     const r = await p.evaluate(() => {
       const de = document.documentElement;
       const ld = [...document.querySelectorAll('script[type="application/ld+json"]')].map(s => { try { JSON.parse(s.textContent); return 'ok'; } catch (e) { return 'ERR ' + e.message; } });
-      const over = [...document.querySelectorAll('body *')].filter(e => { const r = e.getBoundingClientRect(); return r.width && r.right > de.clientWidth + 1 && !e.closest('.table-wrap,.quicknav,.topic-tabs,.facts,.cards,.brands,.position,.metrics,.process,.r4-four,.r4-illustrations,.proof-grid,.place-grid,.r4-three,.cargrid,.credibility ol,.qf'); }).slice(0, 8).map(e => e.tagName + '.' + e.className);
+      const over = [...document.querySelectorAll('body *')].filter(e => { const r = e.getBoundingClientRect(); return r.width && r.right > de.clientWidth + 1 && !e.closest('.table-wrap,.quicknav,.topic-tabs,.facts,.cards,.brands,.position,.metrics,.process,.r4-four,.r4-illustrations,.proof-grid,.place-grid,.r4-three,.cargrid,.vf-cases,.credibility ol,.qf'); }).slice(0, 8).map(e => e.tagName + '.' + e.className);
       const heads = [...document.querySelectorAll('h1,h2')].map(h => { const lh = parseFloat(getComputedStyle(h).lineHeight); return h.tagName + ' ' + Math.round(h.getBoundingClientRect().height / lh) + 'L ' + h.textContent.trim().slice(0, 60); });
       const imgs = [...document.images].map(i => (i.naturalWidth ? 'ok ' : 'FAIL ') + i.src.slice(-50));
       return { scrollW: de.scrollWidth, clientW: de.clientWidth, ld, over, heads, imgs };

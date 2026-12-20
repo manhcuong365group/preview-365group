@@ -54,23 +54,95 @@ sub1('<strong>Dễ nhìn khi lái.<br/>Thoải mái khi đi xa.</strong>',
 sub1('trước khi quyết định.</p><div class="hero-buttons">',
      'trước khi quyết định.</p><p class="byline">Tác giả: Auto365 · Cập nhật 19/12/2026</p><div class="hero-buttons">')
 
-# 4. Thẻ hồ sơ xe: ảnh thật từ bài gốc trên auto365.vn, caption "Ảnh minh họa", bỏ <br>
-thumbs = [
-    ('VinFast VF 5<br/>Phối phim 3M', 'pages/vinfast-vf-5-dan-phim-cach-nhiet-3m-crystalline-cr-blk-va-ce-2.webp', 'Kính lái VinFast VF 5 trước và sau khi dán phim 3M'),
-    ('VinFast VF 5<br/>Chọn theo nhu cầu', 'pages/phim-cach-nhiet-3m-vinfast-vf-5-1.webp', 'VinFast VF 5 tại 3M Pro Shop Auto365'),
-    ('VinFast<br/>Cấu hình theo model', 'pages/phim-cach-nhiet-3m-vinfast-vf-5-2.webp', 'Kính sườn VinFast VF 5 trước và sau khi dán phim'),
+# 4. Khối xe thi công: đúng block thẻ ca (vf-case) của các hub phim theo hãng; 1 ca thật mới nhất/hãng,
+#    lấy nguyên từ auto365/phim-cach-nhiet-o-to/<hãng>/index.html (link bài + ảnh trên auto365.vn, đã kiểm 200 ngày 20/12/2026)
+CASES = [
+ {
+  "href": "https://auto365.vn/vinfast-vf-2-dan-phim-cach-nhiet-3m-crystalline-cr-blk-va-ceramic-ir",
+  "img": "https://auto365.vn/uploads/images/thumbnails/800x450xcrop/news/vinfast-vf-2-dan-phim-cach-nhiet-3m-crystalline-cr-blk-ceram.webp",
+  "alt": "VinFast VF 2 dán phim cách nhiệt 3M Crystalline CR BLK và Ceramic IR",
+  "xe": "VinFast VF2",
+  "t": "VinFast VF 2 dán phim cách nhiệt 3M Crystalline CR BLK và Ceramic IR",
+  "dt": "2026-11-10",
+  "d": "10/11/2026"
+ },
+ {
+  "href": "https://auto365.vn/toyota-alphard-dan-phim-cach-nhiet-3m-ceramic-ir",
+  "img": "https://auto365.vn/uploads/images/news/toyota-alphard-dan-phim-cach-nhiet-3m-ceramic-ir.webp",
+  "alt": "Toyota Alphard dán phim cách nhiệt 3M Ceramic IR: Cấu hình và bảng giá",
+  "xe": "Toyota Alphard",
+  "t": "Toyota Alphard dán phim cách nhiệt 3M Ceramic IR: Cấu hình và bảng giá",
+  "dt": "2026-11-13",
+  "d": "13/11/2026"
+ },
+ {
+  "href": "https://auto365.vn/kia-morning-dan-phim-cach-nhiet-3m-crystalline-cr-blk",
+  "img": "https://auto365.vn/uploads/images/news/kia-morning-dan-phim-cach-nhiet-3m-crystalline-cr-blk-1792476567.webp",
+  "alt": "Kia Morning dán phim cách nhiệt 3M Crystalline CR BLK: Giá và cấu hình",
+  "xe": "Kia Morning",
+  "t": "Kia Morning dán phim cách nhiệt 3M Crystalline CR BLK: Giá và cấu hình",
+  "dt": "2026-10-20",
+  "d": "20/10/2026"
+ },
+ {
+  "href": "https://auto365.vn/hyundai-santa-fe-2025-prestige-dan-phim-3m-cr-blk-cua-so-troi",
+  "img": "https://auto365.vn/uploads/images/news/hyundai-santa-fe-2025-prestige-dan-phim-3m-cr-blk-cua-so-tro-4.webp",
+  "alt": "Santa Fe 2025 Prestige dán 3M CR BLK 8 kính: Giá 20,2 triệu",
+  "xe": "Hyundai Santa Fe",
+  "t": "Santa Fe 2025 Prestige dán 3M CR BLK 8 kính: Giá 20,2 triệu",
+  "dt": "2026-11-18",
+  "d": "18/11/2026"
+ },
+ {
+  "href": "https://auto365.vn/mitsubishi-outlander-dan-phim-3m-cr-blk-40-cr-blk-35",
+  "img": "https://auto365.vn/uploads/images/news/mitsubishi-outlander-dan-phim-3m-cr-blk-40-cr-blk-35.webp",
+  "alt": "Mitsubishi Outlander dán phim 3M CR BLK 40 kết hợp CR BLK 35",
+  "xe": "Mitsubishi Outlander",
+  "t": "Mitsubishi Outlander dán phim 3M CR BLK 40 kết hợp CR BLK 35",
+  "dt": "2026-11-13",
+  "d": "13/11/2026"
+ },
+ {
+  "href": "https://auto365.vn/dan-phim-cach-nhiet-3m-crystalline-hybrid-pro-cho-ford-focus",
+  "img": "https://auto365.vn/uploads/images/news/auto365vn-dan-phim-cach-nhiet-3m-crystalline-hybrid-pro-cho-ford-focus-12-img_6a69a4bcef8cd8.93894703.png.webp",
+  "alt": "Dán phim cách nhiệt 3M Crystalline Hybrid Pro cho Ford Focus",
+  "xe": "Ford Focus",
+  "t": "Dán phim cách nhiệt 3M Crystalline Hybrid Pro cho Ford Focus",
+  "dt": "2026-07-29",
+  "d": "29/07/2026"
+ },
+ {
+  "href": "https://auto365.vn/mazda-cx5-2025-dan-phim-3m-cr-blk-50-15",
+  "img": "https://auto365.vn/uploads/images/news/mazda-cx5-2025-dan-3m-cr-blk-50-15.webp",
+  "alt": "Mazda CX-5 2025 dán phim 3M CR BLK 50 &amp; 15 trên 5 kính",
+  "xe": "Mazda CX-5",
+  "t": "Mazda CX-5 2025 dán phim 3M CR BLK 50 &amp; 15 trên 5 kính",
+  "dt": "2026-11-25",
+  "d": "25/11/2026"
+ },
+ {
+  "href": "https://auto365.vn/honda-cr-v-dan-phim-cach-nhiet-3m-cr-blk",
+  "img": "https://auto365.vn/uploads/images/news/honda-cr-v-dan-phim-cach-nhiet-3m-cr-blk.webp",
+  "alt": "Honda CR-V dán phim cách nhiệt 3M CR BLK: Nên chọn mã nào?",
+  "xe": "Honda CR-V",
+  "t": "Honda CR-V dán phim cách nhiệt 3M CR BLK: Nên chọn mã nào?",
+  "dt": "2026-11-24",
+  "d": "24/11/2026"
+ }
 ]
-for label, img, alt in thumbs:
-    a, b = label.split('<br/>')
-    sub1('<div class="proof-thumb">' + label + '</div>',
-         '<figure class="proof-thumb"><img src="https://auto365.vn/uploads/images/' + img + '" alt="' + alt +
-         '" width="1600" height="1066" loading="lazy" decoding="async"/><span class="pt-cap">Ảnh minh họa</span>'
-         '<figcaption><span class="ln">' + a + '</span> <span class="ln">' + b + '</span></figcaption></figure>')
+cards = ''.join(
+    '<a class="vf-case" href="' + c['href'] + '" target="_blank" rel="noopener"><span class="vf-case__img"><img src="' + c['img'] +
+    '" alt="' + c['alt'] + '" loading="lazy" width="800" height="450"/><em>Ảnh minh họa</em></span><span class="vf-case__b">'
+    '<span class="vf-case__k">Xe thực tế</span><span class="vf-case__xe">' + c['xe'] + '</span><span class="vf-case__t">' + c['t'] +
+    '</span><span class="vf-case__f"><time datetime="' + c['dt'] + '">' + c['d'] + '</time><strong>Xem chi tiết →</strong></span></span></a>'
+    for c in CASES)
+old_grid = re.search(r'(<section class="soft" id="tu-lieu-thuc-te">.*?)<div class="proof-grid">.*?</article></div>', s, flags=re.S)
+sub1(old_grid.group(0), old_grid.group(1) + '<div class="vf-cases">' + cards + '</div>')
 
 # 5. Hub theo hãng: trỏ về cụm phim-cach-nhiet-o-to/<hãng>
 s, n = re.subn(r'href="https://auto365\.vn/phim-cach-nhiet/(vinfast|toyota|kia|hyundai|mitsubishi|ford|mazda|honda)"',
                r'href="https://auto365.vn/phim-cach-nhiet-o-to/\1"', s)
-assert n == 9, n  # 8 thẻ hãng + 1 link hub VinFast trong hồ sơ xe
+assert n == 8, n  # 8 thẻ hãng
 
 # 6. Nút Tư vấn mở popup
 sub1('<a class="button" href="https://auto365.vn/chi-nhanh">Tìm chi nhánh tư vấn →</a></div>',
@@ -116,7 +188,7 @@ EXTRA = (
     '<p class="icStatus">Trạng thái: <strong>CHƯA DUYỆT</strong></p>'
     '<p>Bản dựng 19/12/2026 từ file owner gửi Auto365_Hub_Phim_Cach_Nhiet_V23_R5.html, thay bản hub cũ cùng slug /phim-cach-nhiet. '
     'Cần kiểm duyệt nội dung phim/giá và kỹ thuật trước khi xuất bản: khoảng giá 3M theo nhóm xe, mô tả công nghệ và chỉ số VLT/TSER/IRR/UVR, '
-    'thông tin 3M Pro Shop/Preferred Installer, hai địa chỉ thi công, ảnh minh họa thẻ hồ sơ xe.</p></div></aside>'
+    'thông tin 3M Pro Shop/Preferred Installer, hai địa chỉ thi công, 8 thẻ xe thi công (1 ca thật mới nhất mỗi hãng, lấy từ hub phim theo hãng).</p></div></aside>'
 )
 sub1('<div class="mobilebar">', EXTRA + '<div class="mobilebar">')
 
@@ -148,12 +220,18 @@ CSS = r"""
 /* Dựng 19/12/2026: byline, ảnh thẻ hồ sơ, form thật, popup, icon liên hệ, duyệt nội bộ, mobile cuộn ngang */
 .ln{display:block}.byline{font-size:13px;color:#aab4b8;margin:14px 0 0}
 .navlinks button.pill{font-size:14px}.consult-btn{width:100%;margin-top:10px;color:var(--ink)}
-figure.proof-thumb{position:relative;margin:0;padding:0;min-height:0;aspect-ratio:3/2;overflow:hidden;align-items:stretch;background:#1a2a33}
-.proof-thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.proof-thumb:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#0000 40%,#111b22d9)}
-.proof-thumb figcaption{position:absolute;left:18px;right:18px;bottom:14px;z-index:1;color:#fff;font-size:20px;line-height:1.18;font-weight:800}
-.pt-cap{position:absolute;top:8px;right:8px;z-index:1;font-size:11px;font-weight:600;color:#fff;background:#111b22b3;padding:3px 8px;border-radius:99px}
-#tu-lieu-thuc-te .proof-card{padding:0}@media(min-width:1001px){#tu-lieu-thuc-te .proof-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.vf-cases{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.vf-case{border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;background:#fff;display:flex;flex-direction:column;color:var(--ink)}
+.vf-case:hover{border-color:#b52b27}
+.vf-case__img{position:relative;display:block}.vf-case__img img{display:block;aspect-ratio:16/9;object-fit:cover;width:100%;height:auto;background:#111}
+.vf-case__img em{position:absolute;left:8px;bottom:8px;background:#fff;color:var(--ink);font-style:normal;font-size:12px;font-weight:600;padding:3px 8px;border-radius:6px}
+.vf-case__b{padding:12px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.vf-case__k{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;color:#15803d}
+.vf-case__xe{font-weight:650}
+.vf-case__t{font-size:14px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.vf-case__f{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:8px;font-size:12px;color:var(--muted)}
+.vf-case__f strong{color:var(--red);font-size:13px}
+@media(max-width:1000px){.vf-cases{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .consult-form .hp{position:absolute;left:-9999px}.consult-form .ck{display:flex;gap:8px;align-items:flex-start;font-size:13px;line-height:1.45}.consult-form .ck input{width:auto;margin-top:3px}.consult-form .ck a{color:#fff}
 .lead-form .msg{font-size:14px;font-weight:650}.consult-form .msg.ok{color:#d9f7e6}.consult-form .msg.err{color:#fff3c4}
 .qf{position:fixed;inset:0;z-index:1000;background:rgba(15,17,21,.55);display:flex;align-items:center;justify-content:center;padding:12px}.qf[hidden]{display:none}
@@ -173,8 +251,8 @@ figure.proof-thumb{position:relative;margin:0;padding:0;min-height:0;aspect-rati
 @media(max-width:500px){
 .mobilebar .button{padding:10px 6px}.r4-proof-link span{flex:none}.icChk{padding-bottom:90px}.fab{bottom:76px;right:12px}.fab a{width:44px;height:44px}
 .navlinks a.pill{display:none}
-.facts,.cards,.brands,.position,.metrics,.process,.r4-four,.r4-illustrations,.proof-grid,.place-grid,.r4-three,.cargrid,.credibility ol{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;gap:12px;padding-bottom:8px;scrollbar-width:thin}
-.facts>*,.cards>*,.brands>*,.position>*,.metrics>*,.process>*,.r4-four>*,.r4-illustrations>*,.proof-grid>*,.place-grid>*,.r4-three>*{flex:0 0 80%;scroll-snap-align:start;min-width:0}
+.facts,.cards,.brands,.position,.metrics,.process,.r4-four,.r4-illustrations,.proof-grid,.place-grid,.r4-three,.cargrid,.vf-cases,.credibility ol{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;gap:12px;padding-bottom:8px;scrollbar-width:thin}
+.facts>*,.cards>*,.brands>*,.position>*,.metrics>*,.process>*,.r4-four>*,.r4-illustrations>*,.proof-grid>*,.place-grid>*,.r4-three>*,.vf-cases>*{flex:0 0 80%;scroll-snap-align:start;min-width:0}
 .cargrid>*{flex:0 0 44%;scroll-snap-align:start}
 .credibility ol{list-style:none;padding-left:0}.credibility li{flex:0 0 80%;scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:6px;padding:12px}
 .facts,.metrics{background:none;border:0}.fact{border:1px solid var(--line)}
