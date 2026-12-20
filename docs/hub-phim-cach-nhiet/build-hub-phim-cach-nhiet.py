@@ -27,7 +27,8 @@ graph = [
      "description": "Phim cách nhiệt ô tô: so sánh công nghệ, tham khảo giá dán trọn xe, chọn theo từng kính và tìm nơi dán uy tín tại Auto365. Xem tư liệu và hướng dẫn nghiệm thu.",
      "inLanguage": "vi", "isPartOf": {"@id": "https://auto365.vn/#website"}, "breadcrumb": {"@id": U + "#breadcrumb"},
      "primaryImageOfPage": {"@type": "ImageObject", "url": "https://auto365.vn/uploads/images/news/phim-cach-nhiet-o-to-3m/xuong-mat-tien.webp", "width": 800, "height": 533},
-     "author": {"@id": org["@id"]}, "publisher": {"@id": org["@id"]}, "dateModified": "2026-12-19",
+     "author": {"@id": org["@id"]}, "publisher": {"@id": org["@id"]}, "dateModified": "2026-12-20",
+     "reviewedBy": {"@type": "Person", "name": "Đặng Minh Hoàng", "jobTitle": "Giám đốc điều hành 3M Pro Shop & 3M Training Center", "url": "https://auto365.vn/tac-gia/dang-minh-hoang", "worksFor": {"@id": org["@id"]}}, "lastReviewed": "2026-12-20",
      "mainEntity": {"@id": U + "#service"}},
     {"@type": "BreadcrumbList", "@id": U + "#breadcrumb", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://auto365.vn/"},
@@ -52,7 +53,7 @@ sub1('<p class="note">Ảnh xe thực tế, hình thi công và phản hồi kh�
 sub1('<strong>Dễ nhìn khi lái.<br/>Thoải mái khi đi xa.</strong>',
      '<strong><span class="ln">Dễ nhìn khi lái.</span> <span class="ln">Thoải mái khi đi xa.</span></strong>')
 sub1('trước khi quyết định.</p><div class="hero-buttons">',
-     'trước khi quyết định.</p><p class="byline">Tác giả: Auto365 · Cập nhật 19/12/2026</p><div class="hero-buttons">')
+     'trước khi quyết định.</p><p class="byline">Tác giả: Auto365 · Kiểm duyệt: <a href="https://auto365.vn/tac-gia/dang-minh-hoang" target="_blank" rel="noopener">Đặng Minh Hoàng</a> (20/12/2026) · Cập nhật 20/12/2026</p><div class="hero-buttons">')
 
 # 4. Khối xe thi công: đúng block thẻ ca (vf-case) của các hub phim theo hãng; 1 ca thật mới nhất/hãng,
 #    lấy nguyên từ auto365/phim-cach-nhiet-o-to/<hãng>/index.html (link bài + ảnh trên auto365.vn, đã kiểm 200 ngày 20/12/2026)
@@ -139,10 +140,9 @@ cards = ''.join(
 old_grid = re.search(r'(<section class="soft" id="tu-lieu-thuc-te">.*?)<div class="proof-grid">.*?</article></div>', s, flags=re.S)
 sub1(old_grid.group(0), old_grid.group(1) + '<div class="vf-cases">' + cards + '</div>')
 
-# 5. Hub theo hãng: trỏ về cụm phim-cach-nhiet-o-to/<hãng>
-s, n = re.subn(r'href="https://auto365\.vn/phim-cach-nhiet/(vinfast|toyota|kia|hyundai|mitsubishi|ford|mazda|honda)"',
-               r'href="https://auto365.vn/phim-cach-nhiet-o-to/\1"', s)
-assert n == 8, n  # 8 thẻ hãng
+# 5. Hub theo hãng: giữ link LIVE /phim-cach-nhiet/<hãng> như file nguồn (owner 20/12: link nội bộ phải là link live 200;
+#    /phim-cach-nhiet-o-to/<hãng> chỉ có trên preview, 404 production)
+assert len(re.findall(r'href="https://auto365\.vn/phim-cach-nhiet/(vinfast|toyota|kia|hyundai|mitsubishi|ford|mazda|honda)"', s)) == 8
 
 # 6. Nút Tư vấn mở popup
 sub1('<a class="button" href="https://auto365.vn/chi-nhanh">Tìm chi nhánh tư vấn →</a></div>',
@@ -185,10 +185,8 @@ EXTRA = (
     '<button type="submit">Gửi thông tin</button><p class="msg" role="status" aria-live="polite"></p></form></div></div>'
     '<aside id="internal-check" class="icChk" hidden="" aria-label="Duyệt nội bộ (chỉ preview)"><div class="container">'
     '<b>Duyệt nội bộ — chỉ hiện trên preview, xoá khi lên production</b>'
-    '<p class="icStatus">Trạng thái: <strong>CHƯA DUYỆT</strong></p>'
-    '<p>Bản dựng 19/12/2026 từ file owner gửi Auto365_Hub_Phim_Cach_Nhiet_V23_R5.html, thay bản hub cũ cùng slug /phim-cach-nhiet. '
-    'Cần kiểm duyệt nội dung phim/giá và kỹ thuật trước khi xuất bản: khoảng giá 3M theo nhóm xe, mô tả công nghệ và chỉ số VLT/TSER/IRR/UVR, '
-    'thông tin 3M Pro Shop/Preferred Installer, hai địa chỉ thi công, 8 thẻ xe thi công (1 ca thật mới nhất mỗi hãng, lấy từ hub phim theo hãng).</p></div></aside>'
+    '<p class="icStatus">Trạng thái: <strong>ĐÃ DUYỆT</strong> — anh Đặng Minh Hoàng, Giám đốc điều hành 3M Pro Shop &amp; 3M Training Center, ngày 20/12/2026 (theo xác nhận của owner).</p>'
+    '<p>Bản dựng 19/12/2026 từ file owner gửi Auto365_Hub_Phim_Cach_Nhiet_V23_R5.html, thay bản hub cũ cùng slug /phim-cach-nhiet; 20/12/2026 thêm khối 8 thẻ xe thi công (1 ca thật mới nhất mỗi hãng, lấy từ hub phim theo hãng). 20/12/2026 link hub hãng dùng URL live /phim-cach-nhiet/&lt;hãng&gt; (200 trên production).</p></div></aside>'
 )
 sub1('<div class="mobilebar">', EXTRA + '<div class="mobilebar">')
 
@@ -232,7 +230,7 @@ CSS = r"""
 .vf-case__f{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:8px;font-size:12px;color:var(--muted)}
 .vf-case__f strong{color:var(--red);font-size:13px}
 @media(max-width:1000px){.vf-cases{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.consult-form .hp{position:absolute;left:-9999px}.consult-form .ck{display:flex;gap:8px;align-items:flex-start;font-size:13px;line-height:1.45}.consult-form .ck input{width:auto;margin-top:3px}.consult-form .ck a{color:#fff}
+.consult-form .hp{position:absolute;left:-9999px}.consult-form .ck{display:flex;gap:8px;align-items:flex-start;font-size:13px;line-height:1.45}.consult-form .ck input{width:auto;margin-top:3px}.consult-form .ck a{color:#fff}.byline a{color:inherit}
 .lead-form .msg{font-size:14px;font-weight:650}.consult-form .msg.ok{color:#d9f7e6}.consult-form .msg.err{color:#fff3c4}
 .qf{position:fixed;inset:0;z-index:1000;background:rgba(15,17,21,.55);display:flex;align-items:center;justify-content:center;padding:12px}.qf[hidden]{display:none}
 .qf__box{position:relative;width:100%;max-width:480px;max-height:calc(100vh - 24px);overflow:auto;background:#fff;border-radius:12px;padding:20px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
@@ -247,7 +245,7 @@ CSS = r"""
 .fab a{width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.25)}
 .fab svg{width:26px;height:26px}.fab .fab-zalo svg{width:44px;height:44px}
 .fab-zalo{background:#0068ff}.fab-fb{background:#1877f2}.fab-tel{background:#34b233}
-.icChk{padding:18px 0;background:#fffbea;border-top:2px dashed #d9a400;font-size:13.5px;color:#333}.icChk p{margin:6px 0 0}.icStatus strong{color:#b42318}
+.icChk{padding:18px 0;background:#fffbea;border-top:2px dashed #d9a400;font-size:13.5px;color:#333}.icChk p{margin:6px 0 0}.icStatus strong{color:#18794e}
 @media(max-width:500px){
 .mobilebar .button{padding:10px 6px}.r4-proof-link span{flex:none}.icChk{padding-bottom:90px}.fab{bottom:76px;right:12px}.fab a{width:44px;height:44px}
 .navlinks a.pill{display:none}
