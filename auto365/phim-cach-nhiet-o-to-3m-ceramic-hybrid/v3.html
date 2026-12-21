@@ -1023,13 +1023,13 @@ document.body.appendChild(d);open=d;requestAnimationFrame(function(){d.classList
 d.querySelector('form').onsubmit=function(e){e.preventDefault();var F=e.target,er=F.querySelector('.np-err'),m='';var ph=F.p.value.replace(/[^0-9+]/g,'');
 if(!F.n.value.trim())m='Vui lòng nhập họ tên.';else if(!/^(\+?84|0)\d{9}$/.test(ph))m='Nhập số điện thoại Việt Nam hợp lệ.';else if(!F.c.value.trim())m='Nhập dòng xe để báo giá đúng.';else if(!F.a.value)m='Vui lòng chọn khu vực.';else if(!F.k.checked)m='Vui lòng đồng ý để Auto365 liên hệ.';
 if(m){er.textContent=m;er.hidden=false;return}var v={n:F.n.value,p:F.p.value,c:F.c.value,a:F.a.value};st.done=1;save();close();
-var lf=document.getElementById('lead-form');if(!lf)return;var t=document.createElement('a');t.href='#dat-lich';t.dataset.ctx=id==='gia'?'Popup báo giá (bảng giá)':'Popup tư vấn (thông số)';t.hidden=true;document.body.appendChild(t);t.click();t.remove();lf.fullname.value=v.n;lf.phone.value=v.p;lf.car_model.value=v.c;lf.province.value=v.a;lf.consent.checked=true;lf.requestSubmit();};
+var lf=document.getElementById('lead-form');if(!lf)return;var t=document.createElement('a');t.href='#dat-lich';t.dataset.ctx=id==='gia'?'Popup báo giá (bảng giá)':'Popup đặt lịch (dán tại Auto365)';t.hidden=true;document.body.appendChild(t);t.click();t.remove();lf.fullname.value=v.n;lf.phone.value=v.p;lf.car_model.value=v.c;lf.province.value=v.a;lf.consent.checked=true;lf.requestSubmit();};
 setTimeout(function(){var i=d.querySelector('input[name=n]');i&&i.focus({preventScroll:true})},350)}
 function close(){if(!open)return;var d=open;open=null;last=Date.now();d.classList.remove('is-on');setTimeout(function(){d.remove()},300)}
 document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
 document.addEventListener('click',function(e){if(open&&open.contains(e.target))return;if(open){e.preventDefault();e.stopPropagation();close();return}if(e.target.closest('[data-request],a[href^="tel:"],a[href*="zalo.me"]')){st.done=1;save()}},true);
 function watch(el,id,h,p){if(!el||!('IntersectionObserver'in window))return;var v=false,t=0;new IntersectionObserver(function(e){v=e[0].isIntersecting},{threshold:0,rootMargin:'0px 0px -35% 0px'}).observe(el);setInterval(function(){if(v&&!document.hidden){t++;if(t===4)show(id,h,p)}},500)}
-watch(document.getElementById('thong-so'),'thongso','Đăng ký <em>tư vấn phim 3M</em>','Kỹ thuật viên sẽ gọi lại tư vấn mã phim Ceramic NR hợp với xe.');
+watch(document.getElementById('vi-sao-auto365'),'thongso','Đặt lịch <em>dán 3M tại Auto365</em>','Kỹ thuật viên sẽ gọi lại tư vấn mã phim và hẹn lịch dán cho xe.');
 watch(document.getElementById('bang-gia'),'gia','Nhận <em>báo giá chi tiết</em>','Giá gồm phim, công dán và VAT.');
 })();</script>
 </body>
