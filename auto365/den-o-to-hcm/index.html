@@ -210,6 +210,8 @@ html{scroll-padding-top:68px}body{padding-bottom:64px}.lp-s{padding:16px 0}.lp-h
 @media(min-width:761px) and (max-width:1100px){.mk-lx{gap:18px}.mk-lx .bt button{grid-template-columns:28px 1fr;padding:10px 12px;gap:0 10px}.mk-lx .bt button::before{width:28px;height:28px}.mk-lx .bt small{font-size:13px}}
 @media(max-width:760px){.mk-ql.mk-ql{gap:16px 10px}.mk-ql .ph{border-radius:9px;margin-bottom:7px}.mk-ql.mk-ql li{font-size:13px}.mk-lx{grid-template-columns:minmax(0,1fr);gap:10px}.mk-lx__v{border-radius:10px}.mk-lx .bt{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.mk-lx .bt button{display:block;text-align:center;padding:9px 4px;border-radius:10px}.mk-lx .bt button::before{display:block;width:22px;height:22px;margin:0 auto 4px}.mk-lx .bt b{display:block;font-size:15px}.mk-lx .bt small{display:block;font-size:12.5px}.mk-lx .bt small i{display:none}.mk-lx .dn-btn{display:none}}
 @media(max-width:359px){#mf .dn-modal__act{display:grid;grid-template-columns:minmax(0,1fr)}}
+@media(min-width:761px){.lp-md.lp-md{grid-template-columns:330px minmax(0,1fr)}.lp-md>img{height:0;min-height:100%;object-position:40% 50%}}
+@media(max-width:760px){.lp-md.lp-md>img{height:128px;object-position:50% 66%}}
 </style>
 </head>
 <body>
@@ -280,7 +282,7 @@ html{scroll-padding-top:68px}body{padding-bottom:64px}.lp-s{padding:16px 0}.lp-h
 <div class="lp-ft__b"><a class="dn-btn dn-btn--red" href="tel:0365365911" data-track="call_footer">Gọi ngay</a><a class="dn-btn dn-btn--zalo" href="https://zalo.me/0365365911" target="_blank" rel="noopener">Zalo tư vấn</a><a class="dn-btn dn-btn--ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Auto365.vn+Tr%E1%BB%A5+S%E1%BB%9F+Ch%C3%ADnh&amp;destination_place_id=ChIJidnSDowpdTERwwtQPvQanoo" target="_blank" rel="noopener">Chỉ đường</a></div>
 <p class="lp-ft__m">Ở tỉnh khác? <a href="https://auto365.vn/chi-nhanh" target="_blank" rel="noopener">Xem chi nhánh gần bạn</a> · <a href="https://auto365.vn/chinh-sach-bao-mat-tai-auto365" target="_blank" rel="noopener">Chính sách bảo mật</a></p></div><div class="lp-map"><iframe title="Bản đồ Auto365.vn – Trụ Sở Chính, Hiệp Bình, TP.HCM" src="https://www.google.com/maps?q=Auto365.vn+Tr%E1%BB%A5+S%E1%BB%9F+Ch%C3%ADnh&amp;ll=10.8402348,106.7137664&amp;z=14&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen=""></iframe></div></div></div></footer>
 <nav class="lp-dock" aria-label="Liên hệ nhanh"><a class="dn-btn dn-btn--line" href="tel:0365365911" data-track="call_float">Gọi ngay</a><a class="dn-btn dn-btn--zalo" href="https://zalo.me/0365365911" target="_blank" rel="noopener" data-track="zalo_float">Zalo</a><button type="button" class="dn-btn dn-btn--red" data-open-lead="" data-track="cta_float">Nhận báo giá</button></nav>
-<dialog class="dn-modal" id="dn-modal" aria-labelledby="dn-modal-t"><button type="button" class="dn-modal__x" data-close="" aria-label="Đóng form tư vấn">×</button><div class="lp-md"><img src="hinh/tru-so-chinh.webp" alt="" loading="lazy">
+<dialog class="dn-modal" id="dn-modal" aria-labelledby="dn-modal-t"><button type="button" class="dn-modal__x" data-close="" aria-label="Đóng form tư vấn">×</button><div class="lp-md"><img src="hinh/popup-jeep.webp" alt="" loading="lazy">
  <form action="/api/leads" method="post" novalidate="" data-lead="popup" id="mf">
   
   <h2 class="full" id="dn-modal-t">Nhận tư vấn nâng cấp đèn</h2>
@@ -289,7 +291,7 @@ html{scroll-padding-top:68px}body{padding-bottom:64px}.lp-s{padding:16px 0}.lp-h
   <label>Họ và tên<input name="fullname" type="text" autocomplete="name" placeholder="Nhập họ tên" required=""></label>
   <label>Số điện thoại<input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="VD: 0912…" required=""></label>
   <label class="full">Khu vực<select name="province" id="dn-province"></select></label>
-  <select name="package_name" id="dn-product" hidden aria-hidden="true" tabindex="-1"></select>
+  <select name="package_name" id="dn-product" hidden="" aria-hidden="true" tabindex="-1"></select>
   <label class="full lp-nt">Nội dung cần tư vấn <small>(không bắt buộc)</small><textarea name="note" rows="2" placeholder="VD: đèn pha hiện tại yếu, muốn sáng hơn khi đi tỉnh…"></textarea></label>
   <input type="hidden" name="branch" value="Auto365.vn – Trụ Sở Chính (Hiệp Bình)">
   <input type="text" name="form-honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
