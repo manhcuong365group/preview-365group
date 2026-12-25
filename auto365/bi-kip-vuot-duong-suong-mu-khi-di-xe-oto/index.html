@@ -495,7 +495,7 @@ body{margin:0;background:#fff}.site-head{border-bottom:1px solid #e2e2e2;font:14
 <script id="ax-js">(function(){var root=document.querySelector('.a365x');if(!root)return;root.classList.add('ax-js');
 var qf=document.getElementById('qf'),f=document.getElementById('qf-form');if(!qf||!f)return;var msg=f.querySelector('.msg'),pk=document.getElementById('qf-pk'),last=null;
 function show(t,ok){msg.textContent=t;msg.className='msg '+(ok?'ok':'err')}
-function open(b){last=b;var p=b.getAttribute('data-product');if(p)pk.value=p;qf.hidden=false;document.body.style.overflow='hidden';show('');f.fullname.focus();if(window.gtag)gtag('event','open_quote_form',{form_id:'chuan_bi_suong_mu_popup'})}
+function open(b){last=b;var p=b.getAttribute('data-product');pk.value=p||pk.options[0].value;qf.hidden=false;document.body.style.overflow='hidden';show('');f.fullname.focus();if(window.gtag)gtag('event','open_quote_form',{form_id:'chuan_bi_suong_mu_popup'})}
 function close(){qf.hidden=true;document.body.style.overflow='';if(last)last.focus()}
 root.querySelectorAll('[data-quote]').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();open(b)})});
 qf.querySelector('.qf__x').addEventListener('click',close);qf.addEventListener('click',function(e){if(e.target===qf)close()});
