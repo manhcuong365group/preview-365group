@@ -125,8 +125,8 @@ function build(slug) {
  // ---- nhóm xe theo loại thân xe trên hub phim
  const types = Object.keys(GRP).filter(t => MODELS.some(m => m.t === t));
  const MG = Object.fromEntries(MODELS.map(m => [m.k, m.t]));
- const guideRows = types.map(g => { const [tt, ch, chk] = GRP[g], ks = MODELS.filter(m => m.t === g), cs = C.filter(c => M(c.k).t === g), no = ks.filter(m => !caseKeys.includes(m.k)).map(m => m.n);
-  return `<div class="vf-gd" data-g="${g}"><div class="vf-gd__h"><b>${tt}</b><span>${ks.map(m => m.n).join(", ")}</span><em>${ch}</em></div><div class="vf-gd__b"><p><strong>Điểm cần kiểm tra:</strong> ${chk}</p>${cs.length ? `<p><strong>Đã lắp tại Auto365:</strong></p><ul>${cs.map(c => `<li><a href="https://auto365.vn/${c.s}" target="_blank" rel="noopener">${c.t.slice(B.length + 1).replace(/^Benz /, "").replace(/ lắp .*/, "")} · ${c.cam[0]}${c.cam[1] ? (" " + casePrice(c.cam, c.t).replace(/\s*·\s*<b>.*<\/b>/, "")).trimEnd() : ""}</a></li>`).join("")}</ul>` : ""}${no.length ? `<p class="vf-gd__no">Chưa có ca đã đăng: ${no.join(", ")} – kỹ thuật viên kiểm tra tại xe.</p>` : ""}</div></div>`; }).join("\n");
+ const guideRows = types.map(g => { const [tt, ch, chk] = GRP[g], ks = MODELS.filter(m => m.t === g);
+  return `<div class="vf-gd" data-g="${g}"><div class="vf-gd__h"><b>${tt}</b><span>${ks.map(m => m.n).join(", ")}</span><em>${ch}</em></div><div class="vf-gd__b"><p><strong>Điểm cần kiểm tra:</strong> ${chk}</p></div></div>`; }).join("\n");
  const nGr = types.length;
  const SLOT = [/camera (trước|chính)|gần gương|sau gương|gương chiếu hậu/i, /dây|kỹ thuật viên|thi công|trụ A|nẹp|trần/i, /nguồn|cầu chì|kit|hộp|bộ sản phẩm|set/i, /camera sau|kính (hậu|lưng|sau)|cửa hậu/i, /ứng dụng|điện thoại|app|giao diện/i];
  const POOL = C.flatMap(c => (CIMG[c.s] || []).map(x => ({ ...x, alt: x.alt.replace(/^Hình \d+[.:]\s*/, "").trim(), c })));
@@ -242,7 +242,8 @@ function build(slug) {
  <input type="text" name="form-honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
  <label class="vf-ck"><input type="checkbox" name="consent" required><span>Tôi đồng ý để Auto365 sử dụng thông tin này để liên hệ tư vấn theo <a href="https://auto365.vn/chinh-sach-bao-mat-tai-auto365" target="_blank" rel="noopener">Chính sách bảo mật</a>.</span></label>
  <button class="vf-btn vf-btn--red" type="submit">Gửi thông tin tư vấn</button>
- <div class="vf-msg" role="status"></div>`;
+ <div class="vf-msg" role="status"></div>
+ <div class="vf-lf-alt"><a href="tel:0365365911">Gọi 0365 365 911</a><a href="https://zalo.me/0365365911" target="_blank" rel="noopener">Nhắn Zalo</a></div>`;
  const DM = def || MODELS.find(m => m.img); const img2 = DM ? { img: "hinh/" + DM.img + ".webp", t: B + " " + DM.n } : { img: "https://auto365.vn/uploads/images/pages/ky-thuat-viebn-tien-hanh-lap-dat-camera-hanh-trinh-1791349247.webp", t: "Kỹ thuật viên Auto365 lắp camera hành trình" }; let img3 = { img: "https://auto365.vn/uploads/images/pages/ky-thuat-viebn-tien-hanh-lap-dat-camera-hanh-trinh-1791349247.webp", t: "Kỹ thuật viên Auto365 đi dây camera hành trình" };
  const pickU = re => { const x = POOL.filter(p => !used.has(p.src) && re.test(p.alt))[0] || null; if (x) used.add(x.src); return x; };
  const k3 = pickU(/kỹ thuật viên|thi công|lắp đặt|căn chỉnh/i), k4 = pickU(/ứng dụng|điện thoại|app|màn hình|giao/i);
@@ -319,7 +320,29 @@ ${extraCss}
  </ul>
 </div></section>
 
-<style>h1{font-size:clamp(24px,2.6vw,32px)!important;line-height:1.2!important}@media(max-width:767px){.vf-chk>*,.vf-gds>*,.vf-vids>*,.vf-w3>*,.vf-w6>*{flex:0 0 78vw!important;width:78vw!important;max-width:none!important;min-width:0!important}.vf-gds>*{flex-basis:74vw!important;width:74vw!important}}</style>
+<style>.vf-lf.vf-quote--hero{padding:0 22px 20px;border:1px solid #e3e6eb;border-radius:16px;overflow:hidden;box-shadow:0 14px 36px rgba(20,22,27,.10)}
+.vf-lf.vf-quote--hero h2{margin:0 -22px;padding:20px 22px 4px;background:#15171c;color:#fff;font-size:19px;line-height:1.35;font-weight:700;border-top:4px solid #d71920}
+.vf-lf.vf-quote--hero h2+p{margin:0 -22px 18px;padding:0 22px 18px;background:#15171c;color:#c9cdd5;font-size:14px;line-height:1.5}
+.vf-lf .vf-lf-g{display:grid;grid-template-columns:1fr 1fr;gap:14px 12px;margin:0}
+.vf-lf .vf-lf-f{display:block;margin:0;font-size:13px;font-weight:600;color:#3a3f4a}
+.vf-lf .vf-lf-full{grid-column:1/-1}
+.vf-lf .vf-in{display:block;height:46px;margin:6px 0 0!important;padding:0 12px;background-color:#f6f7f9;border:1px solid #dfe2e8;border-radius:10px;font-size:15px;font-weight:500;color:#15171c;transition:border-color .15s,box-shadow .15s,background-color .15s}
+.vf-lf .vf-in::placeholder{color:#757b87;font-weight:400}
+.vf-lf select.vf-in{appearance:none;-webkit-appearance:none;padding-right:34px;text-overflow:ellipsis;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%235d6370' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center}
+.vf-lf .vf-in:hover{border-color:#b9bec8}
+.vf-lf .vf-in:focus{outline:0;background-color:#fff;border-color:#d71920;box-shadow:0 0 0 3px rgba(215,25,32,.14)}
+.vf-lf .vf-ck{display:flex;gap:10px;align-items:flex-start;margin:16px 0;font-size:13px;line-height:1.5;color:#5d6370}
+.vf-lf .vf-ck input{flex:none;width:18px;height:18px;margin:1px 0 0;accent-color:#d71920}
+.vf-lf .vf-ck a{color:#15171c;text-decoration:underline}
+.vf-lf button.vf-btn--red{height:50px;border-radius:10px;font-size:16px;box-shadow:0 6px 16px rgba(215,25,32,.24)}
+.vf-lf-alt{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.vf-lf-alt a{display:flex;align-items:center;justify-content:center;height:44px;border:1px solid #dfe2e8;border-radius:10px;font-size:14px;font-weight:600;color:#15171c;text-decoration:none;white-space:nowrap}
+.vf-lf-alt a+a{color:#0057d9;border-color:#bcd4fb;background:#f3f8ff}
+@media(max-width:400px){.vf-lf .vf-lf-g{grid-template-columns:1fr}.vf-lf.vf-quote--hero{padding:0 16px 18px}.vf-lf.vf-quote--hero h2{margin:0 -16px;padding:18px 16px 4px}.vf-lf.vf-quote--hero h2+p{margin:0 -16px 16px;padding:0 16px 16px}}
+.vf-lf .vf-in{min-width:0}
+.vf-lf select.vf-in{font-weight:400!important;padding:0 28px 0 11px!important;background-position:right 11px center!important;font-size:14.5px!important}
+.vf-qm__x{color:#fff!important;background:rgba(255,255,255,.16)!important;z-index:2}.vf-qm .vf-lf.vf-quote--hero h2{padding-right:56px}
+h1{font-size:clamp(24px,2.6vw,32px)!important;line-height:1.2!important}@media(max-width:767px){.vf-chk>*,.vf-gds>*,.vf-vids>*,.vf-w3>*,.vf-w6>*{flex:0 0 78vw!important;width:78vw!important;max-width:none!important;min-width:0!important}.vf-gds>*{flex-basis:74vw!important;width:74vw!important}}</style>
 
 ${NC ? refSec : `<section class="vf-sec vf-sec--g" id="xe-thuc-te"><div class="vf-wrap">
  <div class="vf-cx-hd"><div><h2 class="vf-h2">Xe <em>${B}</em> đã lắp camera hành trình tại Auto365</h2></div><a class="vf-btn vf-cx-all" href="https://auto365.vn/camera-hanh-trinh" target="_blank" rel="noopener">Xem tất cả camera hành trình →</a></div>
@@ -345,7 +368,7 @@ ${OTHER.length ? `<section class="vf-sec" id="ca-xe-khac"><div class="vf-wrap">
 </div></section>
 
 ` : ""}<section class="vf-sec" id="theo-dong-xe"><div class="vf-wrap">
- <details class="vf-gdw" id="vf-gdw"><summary><span><h2 class="vf-h2">Chọn camera hành trình theo nhóm xe <em>${B}</em></h2><span class="vf-sub">Số kênh gợi ý, điểm kỹ thuật viên kiểm tra ${NC ? "" : "và các ca đã lắp "}theo ${nGr} nhóm xe.</span></span><i>Xem chi tiết</i></summary>
+ <details class="vf-gdw" id="vf-gdw"><summary><span><h2 class="vf-h2">Chọn camera hành trình theo nhóm xe <em>${B}</em></h2><span class="vf-sub">Số kênh gợi ý và điểm kỹ thuật viên kiểm tra theo ${nGr} nhóm xe.</span></span><i>Xem chi tiết</i></summary>
  <p class="vf-sub">Parking Mode: cần camera hỗ trợ và kit nguồn phù hợp, kỹ thuật viên xác nhận model và kit theo đời xe.</p>
  <div class="vf-gds">
 ${guideRows}
