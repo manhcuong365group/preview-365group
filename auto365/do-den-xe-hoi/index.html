@@ -31,11 +31,11 @@ body{margin:0;background:#fff}.site-head{border-bottom:1px solid #e2e2e2;font:14
 .a365x .ax-sec--dark a{color:var(--warm)}
 .a365x .ax-wrap{max-width:1180px;margin:0 auto;padding:0 24px}
 .a365x .ax-read{max-width:720px}
-.a365x .ax-head{max-width:760px;margin-bottom:36px}
+.a365x .ax-head{margin-bottom:36px}
 .a365x .ax-eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--red)}
 .a365x .ax-eyebrow::before{content:"";width:22px;height:2px;background:currentColor;border-radius:2px}
 .a365x .ax-sec--dark .ax-eyebrow{color:var(--warm)}
-.a365x .ax-intro{font-size:18px;color:var(--muted);margin:0}
+.a365x .ax-intro{max-width:760px;font-size:18px;color:var(--muted);margin:0}
 .a365x .ax-sec--dark .ax-intro{color:#aab4c4}
 
 /* Nút */
@@ -61,11 +61,11 @@ body{margin:0;background:#fff}.site-head{border-bottom:1px solid #e2e2e2;font:14
 .a365x .ax-hero{position:relative;background:#060a13;color:#fff;overflow:hidden;isolation:isolate}
 .a365x .ax-hero__bg{position:absolute;inset:0;z-index:-1}
 .a365x .ax-hero__bg img{width:100%;height:100%;object-fit:cover;object-position:68% 50%}
-.a365x .ax-hero__bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,10,19,.97) 0%,rgba(6,10,19,.93) 34%,rgba(6,10,19,.62) 62%,rgba(6,10,19,.30) 100%),linear-gradient(0deg,rgba(6,10,19,.92) 0%,rgba(6,10,19,0) 42%)}
+.a365x .ax-hero__bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,10,19,.96) 0%,rgba(6,10,19,.9) 40%,rgba(6,10,19,.5) 60%,rgba(6,10,19,.12) 80%,rgba(6,10,19,.04) 100%),linear-gradient(0deg,rgba(6,10,19,.85) 0%,rgba(6,10,19,0) 30%)}
 .a365x .ax-hero__in{padding-top:28px;padding-bottom:40px}
 .a365x .ax-crumb{font-size:13px;color:#a3adbd;margin-bottom:56px}
 .a365x .ax-crumb a{color:#cbd3df}
-.a365x .ax-hero__txt{max-width:660px}
+.a365x .ax-hero__txt{max-width:780px}
 .a365x .ax-kicker{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:rgba(255,216,138,.12);border:1px solid rgba(255,216,138,.35);color:var(--warm);font-size:13px;font-weight:700;letter-spacing:.04em}
 .a365x .ax-kicker .ax-i{width:16px;height:16px}
 .a365x .ax-hero h1{font-size:48px;line-height:1.14;font-weight:800;letter-spacing:-.025em;margin:18px 0 16px}
@@ -86,9 +86,9 @@ body{margin:0;background:#fff}.site-head{border-bottom:1px solid #e2e2e2;font:14
 .a365x .ax-qa p{font-size:16px;line-height:1.65;margin:0}
 .a365x .ax-toc{display:flex;align-items:center;gap:14px;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
 .a365x .ax-toc__t{flex:0 0 auto;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.a365x .ax-toc ol{display:flex;flex-wrap:wrap;gap:8px;counter-reset:t}
+.a365x .ax-toc ol{flex:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;counter-reset:t}
 .a365x .ax-toc li{counter-increment:t}
-.a365x .ax-toc a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;background:var(--tint);border:1px solid var(--line);color:var(--ink2);font-size:14.5px;font-weight:600;white-space:nowrap;text-decoration:none;transition:border-color .18s ease,background-color .18s ease}
+.a365x .ax-toc a{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;background:var(--tint);border:1px solid var(--line);color:var(--ink2);font-size:14.5px;font-weight:600;white-space:nowrap;text-decoration:none;transition:border-color .18s ease,background-color .18s ease}
 .a365x .ax-toc a:hover{border-color:var(--red);background:#fff}
 .a365x .ax-toc a::before{content:counter(t,decimal-leading-zero);font-size:12px;font-weight:800;color:var(--red);font-variant-numeric:tabular-nums}
 
@@ -175,9 +175,9 @@ body{margin:0;background:#fff}.site-head{border-bottom:1px solid #e2e2e2;font:14
 .a365x .ax-beam dd{margin:2px 0 0;font-size:15px;line-height:1.5;color:#d5dbe5}
 .a365x .ax-ba{margin:40px 0 0}
 .a365x .ax-ba__g{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.a365x .ax-ba__i{position:relative;border-radius:14px;overflow:hidden;background:#0a0f1c}
-.a365x .ax-ba__i img{width:100%;aspect-ratio:16/9;object-fit:cover}
-.a365x .ax-ba__tag{position:absolute;left:12px;top:12px;padding:5px 10px;border-radius:8px;background:rgba(6,10,19,.82);color:#fff;font-size:13px;font-weight:700}
+.a365x .ax-ba__i{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.a365x .ax-ba__i img{display:block;width:100%;aspect-ratio:5/2;object-fit:cover;border-radius:14px;background:#0a0f1c}
+.a365x .ax-ba__tag{padding:5px 10px;border-radius:8px;background:rgba(6,10,19,.82);color:#fff;font-size:13px;font-weight:700}
 .a365x .ax-ba__tag--after{background:var(--warm);color:#1a1405}
 .a365x .ax-ba figcaption{font-size:14px;color:#9aa5b6;margin-top:12px;line-height:1.55;max-width:860px}
 
@@ -197,7 +197,7 @@ body{margin:0;background:#fff}.site-head{border-bottom:1px solid #e2e2e2;font:14
 .a365x .ax-case{display:flex;flex-direction:column;border-radius:16px;background:#fff;border:1px solid var(--line);box-shadow:var(--sh);overflow:hidden;transition:transform .18s ease,box-shadow .18s ease}
 .a365x .ax-case:hover{transform:translateY(-3px);box-shadow:var(--sh2)}
 .a365x .ax-case__img{position:relative;display:block}
-.a365x .ax-case__img img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.a365x .ax-case__img img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:50% 100%}
 .a365x .ax-case__type{position:absolute;left:10px;bottom:10px;padding:4px 10px;border-radius:8px;font-size:12.5px;font-weight:800;background:#fff;color:var(--ink)}
 .a365x .ax-case__b{display:flex;flex-direction:column;gap:8px;padding:16px 18px 18px;flex:1}
 .a365x .ax-case h3{font-size:17px}
@@ -212,7 +212,7 @@ body{margin:0;background:#fff}.site-head{border-bottom:1px solid #e2e2e2;font:14
 /* 8. Quy định */
 .a365x .ax-law{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .a365x .ax-lawc{display:flex;gap:16px;padding:24px;border-radius:16px;background:#fff;border:1px solid var(--line)}
-.a365x .ax-lawc .ax-ico{display:grid;place-items:center;flex:0 0 44px;height:44px;border-radius:12px;background:#eef1f5;color:var(--ink2)}
+.a365x .ax-lawc .ax-ico{display:grid;place-items:center;flex:0 0 44px;width:44px;height:44px;align-self:flex-start;border-radius:12px;background:#eef1f5;color:var(--ink2)}
 .a365x .ax-lawc h3{font-size:18px;margin-bottom:6px}
 .a365x .ax-lawc p{font-size:15.5px;line-height:1.65;color:var(--ink2);margin:0 0 8px}
 .a365x .ax-lawc .ax-src{font-size:14px;font-weight:600}
@@ -285,15 +285,17 @@ body{margin:0;background:#fff}.site-head{border-bottom:1px solid #e2e2e2;font:14
 .a365x .ax-eq{grid-template-columns:1fr auto 1fr;}
 .a365x .ax-eq__op:nth-of-type(4){display:none}
 .a365x .ax-faqw{grid-template-columns:1fr;gap:20px}
+.a365x .ax-toc{flex-direction:column;align-items:stretch;gap:10px}
+.a365x .ax-toc ol{grid-template-columns:repeat(2,minmax(0,1fr))}
 .a365x .ax-cta__in{grid-template-columns:1fr;gap:24px}
 .a365x .ax-cta__act{align-items:flex-start}
 }
 @container ax (max-width:760px){
 .a365x{font-size:16.5px}
 .a365x h2{font-size:26px}
-.a365x .ax-sec{padding:48px 0}
+.a365x .ax-sec{padding:40px 0}
 .a365x .ax-wrap{padding:0 16px}
-.a365x .ax-head{margin-bottom:24px}
+.a365x .ax-head{margin-bottom:20px}
 .a365x .ax-intro{font-size:16.5px}
 .a365x .ax-hero{display:flex;flex-direction:column}
 .a365x .ax-hero__bg{position:relative;inset:auto;z-index:0;aspect-ratio:16/10;order:-1}
@@ -309,7 +311,7 @@ body{margin:0;background:#fff}.site-head{border-bottom:1px solid #e2e2e2;font:14
 .a365x .ax-hero .ax-btns .ax-btn--pri,.a365x .ax-hero .ax-btns .ax-btn--light{flex:1 1 auto}
 .a365x .ax-lede p{font-size:16.5px}
 .a365x .ax-toc{flex-direction:column;align-items:flex-start;gap:10px;margin-top:28px}
-.a365x .ax-toc ol{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px 6px;align-self:stretch}
+.a365x .ax-toc ol{display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px 6px;align-self:stretch}
 .a365x .ax-toc ol::-webkit-scrollbar{display:none}
 .a365x.ax-js .ax-tabs,.a365x .ax-row,.a365x .ax-beams,.a365x .ax-cases{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -16px;padding:4px 16px 14px;scroll-padding:0 16px}
 .a365x.ax-js .ax-tabs::-webkit-scrollbar,.a365x .ax-row::-webkit-scrollbar,.a365x .ax-beams::-webkit-scrollbar,.a365x .ax-cases::-webkit-scrollbar{display:none}
@@ -320,8 +322,14 @@ body{margin:0;background:#fff}.site-head{border-bottom:1px solid #e2e2e2;font:14
 .a365x .ax-panel{grid-template-columns:1fr}
 .a365x .ax-panel__main,.a365x .ax-pick{padding:22px 18px}
 .a365x .ax-pick__price b{font-size:26px}
-.a365x .ax-eq{grid-template-columns:1fr;gap:6px}
-.a365x .ax-eq__op{display:grid!important;font-size:18px;line-height:1}
+.a365x .ax-eq{grid-template-columns:1fr;gap:0;margin-top:28px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--tint)}
+.a365x .ax-eq__op{display:none!important}
+.a365x .ax-eq__box{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 16px;border:0;border-radius:0;background:none;border-bottom:1px solid var(--line)}
+.a365x .ax-eq__box b{font-size:15px;flex:0 0 auto;max-width:48%}
+.a365x .ax-eq__box span{margin:0;font-size:13.5px;text-align:right}
+.a365x .ax-eq__box:not(:first-child):not(.ax-eq__box--sum) b::before{content:"+ ";color:var(--muted)}
+.a365x .ax-eq__box--sum{border-bottom:0;background:var(--dark)}
+.a365x .ax-eq__box--sum b::before{content:"= ";color:#aab4c4}
 .a365x .ax-strip,.a365x .ax-rain{flex-direction:column;align-items:flex-start}
 .a365x .ax-ba__g{grid-template-columns:1fr;gap:10px}
 .a365x .ax-steps{grid-template-columns:1fr;row-gap:0}
@@ -419,7 +427,7 @@ body{margin:0;background:#fff}.site-head{border-bottom:1px solid #e2e2e2;font:14
 <div class="ax-pick"><span class="ax-pick__lab">Gói gợi ý</span><span class="ax-pick__name">Bi LED + bi gầm</span>
 <span class="ax-pick__price"><b>Cộng giá hai bộ</b>giá sản phẩm/bộ trong bài, chưa VAT</span>
 <div class="ax-btns"><a class="ax-btn ax-btn--light ax-btn--sm" href="#goi-bi-led">Xem mẫu và giá</a><button type="button" class="ax-btn ax-btn--pri ax-btn--sm" data-quote data-product="Combo bi LED + bi gầm"><svg class="ax-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Tư vấn gói này</button></div>
-<p class="ax-pick__case">Ví dụ: <a href="https://auto365.vn/vinfast-vf-7-2025-plus-lap-combo-quantum-x-v2-va-f10-turbo-v2" target="_blank" rel="noopener">VF 7 2025 Plus lắp Quantum X V2 và F10 Turbo V2</a>, 19,5 triệu đồng cho hai cặp, chưa VAT.</p></div>
+<p class="ax-pick__case">Ví dụ: <a href="https://auto365.vn/toyota-fortuner-2011-2-7v-lap-combo-x5-ultra-va-x3-ultra" target="_blank" rel="noopener">Fortuner 2011 2.7V lắp X5 Ultra và X3 Ultra</a>, 16,5 triệu đồng cho hai cặp, chưa VAT.</p></div>
 </div>
 </div>
 </section>
@@ -483,7 +491,7 @@ body{margin:0;background:#fff}.site-head{border-bottom:1px solid #e2e2e2;font:14
 <h4><a href="https://auto365.vn/bi-led-gtr-limited-3-0-2024" style="color:inherit">Bi LED GTR Limited 3.0 2024</a></h4>
 <div class="ax-price">5.500.000đ <small>/bộ 2 đèn, chưa VAT</small></div>
 <ul class="ax-chips"><li>Lens 3.0 inch</li><li>5200K</li><li>Bảo hành 36 tháng</li></ul>
-<p class="ax-pcard__note">Nhiệt màu và công suất theo trang sản phẩm.</p>
+<p class="ax-pcard__note">Công suất khoảng 55W khi Cos, 65W khi Pha mỗi đèn; điện áp 12–16V.</p>
 <div class="ax-pcard__act"><a class="ax-btn ax-btn--line ax-btn--sm" href="https://auto365.vn/bi-led-gtr-limited-3-0-2024">Chi tiết</a><button type="button" class="ax-btn ax-btn--pri ax-btn--sm" data-quote data-product="Bi LED GTR Limited 3.0 2024">Tư vấn</button></div>
 </div></article></div>
 </div><div class="ax-shelf" id="goi-bi-gam">
@@ -537,8 +545,8 @@ body{margin:0;background:#fff}.site-head{border-bottom:1px solid #e2e2e2;font:14
 <dl><div><dt>Lắp ở</dt><dd>Hốc đèn gầm phía dưới cản trước</dd></div><div><dt>Mức can thiệp</dt><dd>Theo hốc và pát của từng xe</dd></div><div><dt>Vùng sáng</dt><dd>Bổ sung vùng gần và hai mép đường</dd></div><div><dt>Giá sản phẩm trong bài</dt><dd>4,3–6 triệu/bộ</dd></div></dl></div></article><article class="ax-beam"><svg viewBox="0 0 320 220" role="img" aria-label="Sơ đồ minh họa vùng sáng nhìn từ trên xuống"><defs><linearGradient id="hlcombo" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff6dc" stop-opacity=".85"/><stop offset="1" stop-color="#fff6dc" stop-opacity=".08"/></linearGradient><linearGradient id="fgcombo" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffcf70" stop-opacity=".8"/><stop offset="1" stop-color="#ffcf70" stop-opacity=".12"/></linearGradient></defs><rect width="320" height="220" fill="#0a0f1c"/><rect x="56" y="0" width="208" height="220" fill="#131b2c"/><path d="M56 0V220M264 0V220" stroke="#3b475d" stroke-width="2"/><path d="M160 6V214" stroke="#4a566c" stroke-width="2" stroke-dasharray="12 12"/><path d="M133 178C110 160 74 132 58 104H262C246 132 210 160 187 178Z" fill="url(#fgcombo)"/><path d="M140 168 100 46H170L230 30 182 168Z" fill="url(#hlcombo)"/><path d="M100 46H170L230 30" fill="none" stroke="#fff3cf" stroke-width="2"/><rect x="128" y="166" width="64" height="50" rx="12" fill="#2b354b" stroke="#5c6a83" stroke-width="1.5"/><rect x="138" y="182" width="44" height="16" rx="4" fill="#1a2234"/><circle cx="140" cy="169" r="4" fill="#fff6dc"/><circle cx="180" cy="169" r="4" fill="#fff6dc"/><circle cx="133" cy="178" r="3.5" fill="#ffcf70"/><circle cx="187" cy="178" r="3.5" fill="#ffcf70"/></svg><div class="ax-beam__b"><h3>Combo bi LED + bi gầm</h3>
 <dl><div><dt>Lắp ở</dt><dd>Cả đèn chính và đèn gầm</dd></div><div><dt>Mức can thiệp</dt><dd>Hai hạng mục, cân chỉnh cả hai</dd></div><div><dt>Vùng sáng</dt><dd>Đèn chính chiếu xa, bi gầm phủ vùng gần</dd></div><div><dt>Giá sản phẩm trong bài</dt><dd>Cộng giá hai bộ</dd></div></dl></div></article></div>
 <figure class="ax-ba"><div class="ax-ba__g">
-<div class="ax-ba__i"><img src="hinh/do-den-xe-hoi-innova-truoc-nang-cap.webp" alt="Vùng sáng đèn nguyên bản của Toyota Innova 2019 trên bảng test" width="800" height="450" loading="lazy" decoding="async"><span class="ax-ba__tag">Trước: đèn nguyên bản</span></div>
-<div class="ax-ba__i"><img src="hinh/do-den-xe-hoi-innova-sau-bi-led-v30-ultra.webp" alt="Vùng sáng Cos của Toyota Innova 2019 sau khi lắp bi LED X-Light V30 Ultra 2026" width="800" height="450" loading="lazy" decoding="async"><span class="ax-ba__tag ax-ba__tag--after">Sau: bi LED V30 Ultra 2026, Cos</span></div>
+<div class="ax-ba__i"><span class="ax-ba__tag">Trước: đèn nguyên bản</span><img src="hinh/do-den-xe-hoi-innova-truoc-nang-cap.webp" alt="Vùng sáng đèn nguyên bản của Toyota Innova 2019 trên bảng test" width="800" height="320" loading="lazy" decoding="async"></div>
+<div class="ax-ba__i"><span class="ax-ba__tag ax-ba__tag--after">Sau: bi LED V30 Ultra 2026, Cos</span><img src="hinh/do-den-xe-hoi-innova-sau-bi-led-v30-ultra.webp" alt="Vùng sáng Cos của Toyota Innova 2019 sau khi lắp bi LED X-Light V30 Ultra 2026" width="800" height="320" loading="lazy" decoding="async"></div>
 </div><figcaption>Toyota Innova 2019 2.0E tại Auto365 – Trụ sở chính, chụp trên cùng bảng test trước và sau khi lắp bi LED. Ảnh từ <a href="https://auto365.vn/toyota-innova-2019-2-0e-lap-bi-led-v30-ultra-2026" target="_blank" rel="noopener">bài xe thực tế</a>, dùng để quan sát, không phải kết quả đo.</figcaption></figure>
 </div>
 </section>
@@ -563,11 +571,11 @@ body{margin:0;background:#fff}.site-head{border-bottom:1px solid #e2e2e2;font:14
 <ul><li><svg class="ax-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Một cặp bi LED: 11.000.000đ, chưa VAT</span></li><li><svg class="ax-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Có điều chỉnh không gian chóa đèn khi lắp</span></li></ul>
 <div class="ax-case__f"><span>Đăng 08/10/2026</span><a class="ax-link" href="https://auto365.vn/toyota-innova-2019-2-0e-lap-bi-led-v30-ultra-2026">Xem bài<svg class="ax-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div></div></article><article class="ax-case"><a class="ax-case__img" href="https://auto365.vn/honda-civic-2021-rs-lap-bi-gam-x-light-f10-new-2025" tabindex="-1" aria-hidden="true"><img src="https://auto365.vn/uploads/images/pages/honda-civic-2021-rs-lap-bi-gam-x-light-f10-new-2025-6-1791532712.webp" alt="Honda Civic 2021 RS lắp Bi gầm X-Light F10 New 2025 tại Auto365" width="800" height="533" loading="lazy" decoding="async"><span class="ax-case__type">Bi gầm</span></a>
 <div class="ax-case__b"><h3><a href="https://auto365.vn/honda-civic-2021-rs-lap-bi-gam-x-light-f10-new-2025">Honda Civic 2021 RS</a></h3><p class="ax-case__m">Bi gầm X-Light F10 New 2025</p>
-<ul><li><svg class="ax-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Một cặp bi gầm: 4.300.000đ, chưa VAT</span></li><li><svg class="ax-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Không ghi nhận cắt khoét chi tiết nguyên bản</span></li></ul>
-<div class="ax-case__f"><span>Đăng 09/10/2026</span><a class="ax-link" href="https://auto365.vn/honda-civic-2021-rs-lap-bi-gam-x-light-f10-new-2025">Xem bài<svg class="ax-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div></div></article><article class="ax-case"><a class="ax-case__img" href="https://auto365.vn/vinfast-vf-7-2025-plus-lap-combo-quantum-x-v2-va-f10-turbo-v2" tabindex="-1" aria-hidden="true"><img src="https://auto365.vn/uploads/images/pages/vinfast-vf-7-2025-plus-lap-combo-quantum-x-v2-va-f10-turbo-v-1791620509.webp" alt="VinFast VF 7 2025 Plus lắp Quantum X V2 + F10 Turbo V2 4300K tại Auto365" width="800" height="533" loading="lazy" decoding="async"><span class="ax-case__type">Combo</span></a>
-<div class="ax-case__b"><h3><a href="https://auto365.vn/vinfast-vf-7-2025-plus-lap-combo-quantum-x-v2-va-f10-turbo-v2">VinFast VF 7 2025 Plus</a></h3><p class="ax-case__m">Quantum X V2 + F10 Turbo V2 4300K</p>
-<ul><li><svg class="ax-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Hai cặp đèn: 19.500.000đ, chưa VAT</span></li><li><svg class="ax-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Đèn gầm lắp mới ở hai bên cản trước</span></li></ul>
-<div class="ax-case__f"><span>Đăng 10/10/2026</span><a class="ax-link" href="https://auto365.vn/vinfast-vf-7-2025-plus-lap-combo-quantum-x-v2-va-f10-turbo-v2">Xem bài<svg class="ax-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div></div></article></div>
+<ul><li><svg class="ax-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Một cặp bi gầm: 4.300.000đ, chưa VAT</span></li><li><svg class="ax-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Tháo cản trước, lắp vào vị trí đèn gầm nguyên bản</span></li></ul>
+<div class="ax-case__f"><span>Đăng 09/10/2026</span><a class="ax-link" href="https://auto365.vn/honda-civic-2021-rs-lap-bi-gam-x-light-f10-new-2025">Xem bài<svg class="ax-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div></div></article><article class="ax-case"><a class="ax-case__img" href="https://auto365.vn/toyota-fortuner-2011-2-7v-lap-combo-x5-ultra-va-x3-ultra" tabindex="-1" aria-hidden="true"><img src="https://auto365.vn/uploads/images/pages/toyota-fortuner-2011-2-7v-lap-combo-x5-ultra-va-x3-ultra-1-1791364109.webp" alt="Toyota Fortuner 2011 2.7V lắp Bi LED X5 Ultra + bi gầm X3 Ultra tại Auto365" width="800" height="533" loading="lazy" decoding="async"><span class="ax-case__type">Combo</span></a>
+<div class="ax-case__b"><h3><a href="https://auto365.vn/toyota-fortuner-2011-2-7v-lap-combo-x5-ultra-va-x3-ultra">Toyota Fortuner 2011 2.7V</a></h3><p class="ax-case__m">Bi LED X5 Ultra + bi gầm X3 Ultra</p>
+<ul><li><svg class="ax-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Hai cặp đèn: 16.500.000đ, chưa VAT</span></li><li><svg class="ax-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>X3 Ultra thay đèn gầm halogen đã hỏng, tại vị trí nguyên bản</span></li></ul>
+<div class="ax-case__f"><span>Đăng 07/10/2026</span><a class="ax-link" href="https://auto365.vn/toyota-fortuner-2011-2-7v-lap-combo-x5-ultra-va-x3-ultra">Xem bài<svg class="ax-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div></div></article></div>
 <div class="ax-more"><a class="ax-link" href="https://auto365.vn/tin-tuc/xe-thuc-te-tai-auto365">Xem thêm xe thực tế tại Auto365<svg class="ax-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="ax-link" href="https://auto365.vn/nang-cap-anh-sang-bi-gam/theo-hang-xe">Bi gầm theo hãng xe: VinFast, Mazda, Mitsubishi…<svg class="ax-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
 </div>
 </section>
@@ -657,7 +665,7 @@ if(j&&j.success===true){show('Đã nhận thông tin. Kỹ thuật viên Auto365
 <li>Anh Đạo: sơ đồ vùng sáng 4 gói (hình minh họa vị trí, không phải đo) có gây hiểu nhầm không.</li>
 <li>Anh Đạo: câu "Bi gầm thay vào hốc đèn có sẵn khác với gá thêm đèn ở vị trí mới" và tóm tắt Điều 20 Luật 36/2024, điểm a khoản 3 Điều 13 NĐ 168/2024 (lấy theo bài Đèn sương mù ô tô đã duyệt).</li>
 <li>Kinh doanh: 9 mức giá trong bài theo trang sản phẩm ngày 25/12/2026; khoảng giá nhóm chỉ tính 3 mẫu mỗi nhóm trong bài.</li>
-<li>Media: ảnh hero (cân chỉnh đèn bảng test Trụ sở chính) và mặt tiền xưởng dùng ảnh có sẵn trên auto365.vn; cặp ảnh trước/sau Innova cắt 16:9 từ bài xe thực tế.</li>
+<li>Media: ảnh hero (cân chỉnh đèn bảng test Trụ sở chính) và mặt tiền xưởng dùng ảnh có sẵn trên auto365.vn; cặp ảnh trước/sau Innova cắt từ bài xe thực tế, bỏ dải logo phía trên. Thẻ ca combo dùng bài Fortuner 2011 (đèn gầm cũ đã hỏng, thay tại vị trí nguyên bản).</li>
 </ul></aside>
 <footer class="site-foot"><b>AUTO365</b> · <a href="https://auto365.vn">auto365.vn</a></footer>
 </body></html>
