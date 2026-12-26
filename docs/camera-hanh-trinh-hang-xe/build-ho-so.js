@@ -47,7 +47,7 @@ ${lines.join("\n")}
 
 | Tiêu chí | Căn cứ trên trang |
 |---|---|
-| C — Nội dung | Đoạn đầu trả lời thẳng (giá thiết bị từ 1.690.000đ, 1–3 kênh, nơi lắp); khối "Lưu ý riêng khi lắp camera trên xe <hãng>" (3 thẻ); 2 FAQ riêng hãng; nhóm xe theo thân xe từ hub phim; câu chữ trung tính, không claim |
+| C — Nội dung | Đoạn đầu trả lời thẳng (giá thiết bị từ 1.790.000đ, 1–3 kênh, nơi lắp); khối "Lưu ý riêng khi lắp camera trên xe <hãng>" (3 thẻ); 2 FAQ riêng hãng; nhóm xe theo thân xe từ hub phim; câu chữ trung tính, không claim |
 | S — SEO | 1 H1, title/meta riêng hãng, canonical về production, JSON-LD WebPage (description, speakable, reviewedBy, lastReviewed) + Breadcrumb + Service/OfferCatalog (chỉ mẫu có giá niêm yết) + FAQPage khớp FAQ hiển thị |
 | G — GEO/Tin cậy | Ca thật link về bài gốc auto365.vn, ghi nơi thi công + ngày; giá thiết bị theo trang sản phẩm; 5 ảnh phần kiểm tra lấy từ thân bài ca đúng hãng (alt mô tả đúng xe); người kiểm duyệt có trang tác giả |
 | U — UX | Chọn xe đồng bộ form + popup + bộ lọc ca + nhóm xe; mobile vuốt ngang; form POST /api/leads chỉ báo thành công khi success=true |
