@@ -8,6 +8,7 @@ const extraCss = VFGEN.match(/const extraCss = `([\s\S]*?)`;/)[1];
 const BCOPY = require("./brand-copy.js");
 const REFC = require("./ref-cases.js");
 const FIX8 = require("./fix-8-hang.js"); // vá theo phiếu 26/12/2026, 8 hãng chưa live
+const R8 = require("./fix-8-rieng.js"); // chữ riêng 8 hãng
 const CIMG = JSON.parse(fs.readFileSync(path.join(__dirname, "case-images.json"), "utf8"));
 const ALL = JSON.parse(fs.readFileSync(path.join(__dirname, "cases.json"), "utf8"));
 const TODAY = "2026-12-12", TODAY_VN = "12/12/2026";
@@ -142,7 +143,7 @@ function build(slug) {
   return { src: cand.src, alt }; });
  KI.forEach((k, i) => { if (k && k.re) { const c2 = POOL.filter(x => !used.has(x.src) && !/^Hình|trong bộ ảnh|trong hồ sơ/.test(x.alt)).sort((a, b) => (usedCase[a.c.s] || 0) - (usedCase[b.c.s] || 0))[0] || POOL.find(x => !used.has(x.src)); if (!c2) { KI[i] = null; return; } used.add(c2.src); usedCase[c2.c.s] = (usedCase[c2.c.s] || 0) + 1; KI[i] = { src: c2.src, alt: /Ford|Toyota|Kia|Honda|Hyundai|Mazda|Mitsubishi|Subaru|Audi|Jeep|Mercedes|Peugeot|Suzuki/.test(c2.alt) ? c2.alt : c2.alt + " – " + c2.c.t.replace(/ lắp .*/, "") }; } });
  const kimg = (i, def) => KI[i] ? `<img src="${KI[i].src}" alt="${esc(KI[i].alt)}" loading="lazy" width="800" height="450">` : def;
- const X = FIX8[slug];
+ const X = FIX8[slug], RR = R8[slug];
  const BC = X ? { ...BCOPY[slug], notes: BCOPY[slug].notes.map((v, i) => (X.notes || {})[i] || v), faq: BCOPY[slug].faq.map((v, i) => (X.faq || {})[i] || v) } : BCOPY[slug]; if (!BC) throw new Error("thiếu brand-copy: " + slug);
  const HS = [...slug].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
  const pick = (i, arr) => arr[(HS + i * 5) % arr.length];
@@ -178,6 +179,7 @@ function build(slug) {
   [`Giá camera hành trình cho xe ${B} bao nhiêu?`, `Giá thiết bị niêm yết trên auto365.vn (đối chiếu 26/12/2026) từ 1.790.000đ (70mai A210, chỉ camera trước; bộ trước – sau A210 2.190.000đ).${X ? " " + X.price : camList ? ` Các mẫu đã lắp trên xe ${B} tại Auto365: ${camList}.` : ""} Đây là giá thiết bị; công lắp và phụ kiện (kit Parking Mode, thẻ nhớ) báo theo xe khi tư vấn.`],
   [`Lắp camera hành trình cho xe ${B} ở đâu?`, `Chủ xe có thể đến Auto365.vn – Trụ Sở Chính, số 4/4/1/7 Đường Số 3, Phường Hiệp Bình, TP. Hồ Chí Minh (08:30–18:30 thứ Hai đến thứ Bảy, Chủ nhật nghỉ) hoặc tìm chi nhánh Auto365 theo tỉnh/thành. Hotline camera hành trình: 0365 365 911.`],
  ];
+ if (RR) RR.f.forEach((a, i) => { FAQ[i][1] = a; });
  FAQ.unshift(...BC.faq);
  const sents = BC.intro.match(/[^.]+\./g).map(x => x.trim());
  const FACT = sents.find(x => !/Auto365/.test(x)) || sents[0];
@@ -259,8 +261,8 @@ function build(slug) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Camera hành trình cho xe ${B} – Chọn mẫu theo dòng xe | Auto365</title>
-<meta name="description" content="Chọn camera hành trình theo dòng xe ${B}. ${NC ? "Xem" : "Xem ca lắp thực tế tại Auto365,"} mẫu camera phù hợp và lưu ý nguồn điện, camera sau, Parking Mode trước khi đặt lịch.">
+<title>${RR ? esc(RR.title) : `Camera hành trình cho xe ${B} – Chọn mẫu theo dòng xe | Auto365`}</title>
+<meta name="description" content="${RR ? esc(RR.desc) : `Chọn camera hành trình theo dòng xe ${B}. ${NC ? "Xem" : "Xem ca lắp thực tế tại Auto365,"} mẫu camera phù hợp và lưu ý nguồn điện, camera sau, Parking Mode trước khi đặt lịch.`}">
 <meta name="robots" content="noindex,nofollow">
 <link rel="canonical" href="${URL}">
 <meta property="og:type" content="website">
@@ -310,16 +312,16 @@ ${extraCss}
 
 <section class="vf-sec" id="kiem-tra"><div class="vf-wrap">
  <h2 class="vf-h2">Lắp camera hành trình cho xe ${B}: kỹ thuật viên kiểm gì trước khi lắp</h2>
- <p class="vf-sub">${pick(3, [
+ <p class="vf-sub">${RR ? RR.sub : pick(3, [
   `Vị trí gương, cụm camera hỗ trợ lái và cách cấp nguồn khác nhau theo dòng xe và đời xe, nên kỹ thuật viên xem trực tiếp trên xe ${B} rồi mới chốt vị trí lắp.`,
   `${TOPM[0] || B} và ${TOPM[1] || "các dòng khác"} khác nhau về kính lái, nẹp trần và cách lấy nguồn; năm bước dưới đây được làm trên từng xe trước khi lắp.`,
   `Mỗi dòng ${B} (${GN}) có cách đi dây và vị trí gắn camera riêng. Kỹ thuật viên kiểm tra năm điểm sau ngay trên xe.`])}</p>
  <ul class="vf-chk">
-  <li>${kimg(0, `<img src="https://auto365.vn/uploads/images/pages/auto365vn-vinfast-vf3-70mai-4k-a810-lite-02-camera-truoc-img_6ab5f81165c290.21369568.webp" alt="Camera trước 70mai 4K A810 Lite gắn sau gương chiếu hậu tại Auto365" loading="lazy" width="800" height="450">`)}<b>Vị trí camera trước</b><span>Camera hành trình xe ${B} gắn sau gương chiếu hậu, trong vùng gạt mưa, không che tầm nhìn người lái.</span></li>
-  <li>${kimg(1, `<img src="https://auto365.vn/uploads/images/pages/ky-thuat-viebn-tien-hanh-lap-dat-camera-hanh-trinh-1791349247.webp" alt="Kỹ thuật viên Auto365 đi dây camera hành trình" loading="lazy" width="800" height="450">`)}<b>Đường đi dây</b><span>Dây camera đi âm theo nẹp trần, trụ A và gioăng cửa xe ${B}; không để dây lộ hay vướng túi khí rèm.</span></li>
-  <li>${kimg(2, `<img src="https://auto365.vn/uploads/images/pages/ky-thuat-vien-lap-dat.webp" alt="Kỹ thuật viên Auto365 lắp camera hành trình Vietmap" loading="lazy" width="800" height="450">`)}<b>Nguồn điện</b><span>Kỹ thuật viên kiểm tra phương án cấp nguồn theo đời xe. Với Parking Mode, kỹ thuật viên xác nhận model và kit nguồn phù hợp trước khi lắp.</span></li>
-  <li>${kimg(3, `<img src="https://auto365.vn/uploads/images/pages/auto365vn-vinfast-vf3-70mai-4k-a810-lite-02-camera-sau-img_6ab5f81e007693.27269645.webp" alt="Camera sau 70mai A810 Lite gắn trên kính lưng" loading="lazy" width="800" height="450">`)}<b>Camera sau</b><span>Với camera hành trình trước sau cho xe ${B}, kỹ thuật viên kiểm kính lưng, đường sấy kính và vị trí đi dây qua cốp để camera sau ghi hình rõ.</span></li>
-  <li>${kimg(4, `<img src="https://auto365.vn/uploads/images/pages/vinfast-vf8-2026-lap-camera-70mai-4k-a810-lite-truoc-sau-4.webp" alt="Kiểm tra video camera 70mai trên điện thoại khi bàn giao tại Auto365" loading="lazy" width="800" height="450">`)}<b>Bàn giao</b><span>Bàn giao xe ${B}: cài app, kiểm tra ghi hình ngày – đêm, hướng dẫn trích xuất video và chính sách bảo hành.</span></li>
+  <li>${kimg(0, `<img src="https://auto365.vn/uploads/images/pages/auto365vn-vinfast-vf3-70mai-4k-a810-lite-02-camera-truoc-img_6ab5f81165c290.21369568.webp" alt="Camera trước 70mai 4K A810 Lite gắn sau gương chiếu hậu tại Auto365" loading="lazy" width="800" height="450">`)}<b>Vị trí camera trước</b><span>${RR ? RR.chk[0] : `Camera hành trình xe ${B} gắn sau gương chiếu hậu, trong vùng gạt mưa, không che tầm nhìn người lái.`}</span></li>
+  <li>${kimg(1, `<img src="https://auto365.vn/uploads/images/pages/ky-thuat-viebn-tien-hanh-lap-dat-camera-hanh-trinh-1791349247.webp" alt="Kỹ thuật viên Auto365 đi dây camera hành trình" loading="lazy" width="800" height="450">`)}<b>Đường đi dây</b><span>${RR ? RR.chk[1] : `Dây camera đi âm theo nẹp trần, trụ A và gioăng cửa xe ${B}; không để dây lộ hay vướng túi khí rèm.`}</span></li>
+  <li>${kimg(2, `<img src="https://auto365.vn/uploads/images/pages/ky-thuat-vien-lap-dat.webp" alt="Kỹ thuật viên Auto365 lắp camera hành trình Vietmap" loading="lazy" width="800" height="450">`)}<b>Nguồn điện</b><span>${RR ? RR.chk[2] : `Kỹ thuật viên kiểm tra phương án cấp nguồn theo đời xe. Với Parking Mode, kỹ thuật viên xác nhận model và kit nguồn phù hợp trước khi lắp.`}</span></li>
+  <li>${kimg(3, `<img src="https://auto365.vn/uploads/images/pages/auto365vn-vinfast-vf3-70mai-4k-a810-lite-02-camera-sau-img_6ab5f81e007693.27269645.webp" alt="Camera sau 70mai A810 Lite gắn trên kính lưng" loading="lazy" width="800" height="450">`)}<b>Camera sau</b><span>${RR ? RR.chk[3] : `Với camera hành trình trước sau cho xe ${B}, kỹ thuật viên kiểm kính lưng, đường sấy kính và vị trí đi dây qua cốp để camera sau ghi hình rõ.`}</span></li>
+  <li>${kimg(4, `<img src="https://auto365.vn/uploads/images/pages/vinfast-vf8-2026-lap-camera-70mai-4k-a810-lite-truoc-sau-4.webp" alt="Kiểm tra video camera 70mai trên điện thoại khi bàn giao tại Auto365" loading="lazy" width="800" height="450">`)}<b>Bàn giao</b><span>${RR ? RR.chk[4] : `Bàn giao xe ${B}: cài app, kiểm tra ghi hình ngày – đêm, hướng dẫn trích xuất video và chính sách bảo hành.`}</span></li>
  </ul>
 </div></section>
 
@@ -349,7 +351,7 @@ h1{font-size:clamp(24px,2.6vw,32px)!important;line-height:1.2!important}@media(m
 
 ${NC ? refSec : `<section class="vf-sec vf-sec--g" id="xe-thuc-te"><div class="vf-wrap">
  <div class="vf-cx-hd"><div><h2 class="vf-h2">Xe <em>${B}</em> đã lắp camera hành trình tại Auto365</h2></div><a class="vf-btn vf-cx-all" href="https://auto365.vn/camera-hanh-trinh-o-to" target="_blank" rel="noopener">Xem tất cả camera hành trình →</a></div>
- ${slug === "kia" ? `<p class="vf-sub">Sedona là tên Kia dùng cho dòng MPV này tại Việt Nam trước khi đổi sang Carnival; bộ lọc gộp “Carnival/Sedona”, còn thẻ ca giữ đúng tên và đời xe. Trang bị hỗ trợ lái khác nhau giữa các đời, kỹ thuật viên kiểm tra theo từng xe trước khi lắp.</p>` : ""}<div class="vf-cx-f"><span>Dòng xe:</span><div class="vf-cx-chips" id="vf-chips">${chips}</div></div>
+${RR ? ` <p class="vf-sub" style="margin-top:10px">${RR.ca}</p>\n` : ""} ${slug === "kia" ? `<p class="vf-sub">Sedona là tên Kia dùng cho dòng MPV này tại Việt Nam trước khi đổi sang Carnival; bộ lọc gộp “Carnival/Sedona”, còn thẻ ca giữ đúng tên và đời xe. Trang bị hỗ trợ lái khác nhau giữa các đời, kỹ thuật viên kiểm tra theo từng xe trước khi lắp.</p>` : ""}<div class="vf-cx-f"><span>Dòng xe:</span><div class="vf-cx-chips" id="vf-chips">${chips}</div></div>
  <div class="vf-cases" id="vf-cases">
   ${cases}
  </div>
@@ -392,10 +394,10 @@ ${guideRows}
 <section class="vf-sec" id="luu-y"><div class="vf-wrap">
  <h2 class="vf-h2">Chọn camera hành trình cho xe ${B} cần <em>lưu ý</em> gì?</h2>
  <div class="vf-w3">
-  <div><span class="vf-w3i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg></span><b>1 kênh hay 2 kênh</b><p>${pick(7, [`1 kênh ghi phía trước, đủ cho xe đi phố. 2 kênh ghi thêm phía sau, phù hợp xe đi nhiều hoặc hay đỗ ngoài đường.`, `Đi phố là chính thì 1 kênh là đủ. Xe ${B} hay đi đường dài hoặc đỗ ngoài trời nên chọn 2 kênh để có thêm hình phía sau.`, `Camera trước ghi phần lớn sự cố. Camera sau giúp có thêm bằng chứng lúc bị va chạm phía đuôi xe.`])}</p></div>
-  <div><span class="vf-w3i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15V9l2.5 3L12 9v6M15 9h2a2 2 0 0 1 0 6h-2z"/></svg></span><b>Độ phân giải</b><p>${pick(8, [`Bản 2K đủ đọc biển số ban ngày ở cự ly gần; bản 4K cho chi tiết tốt hơn khi cần trích xuất video sự cố.`, `2K phù hợp nhu cầu cơ bản; 4K giữ chi tiết tốt hơn khi phóng to đoạn video để xem biển số hay tình huống.`, `Độ phân giải cao giúp xem lại rõ hơn, nhưng cần thẻ nhớ dung lượng lớn hơn. Kỹ thuật viên tư vấn mức phù hợp.`])}</p></div>
-  <div><span class="vf-w3i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 17V8h4a3 3 0 0 1 0 6H9"/></svg></span><b>Giám sát đỗ xe</b><p>${pick(9, [`Cần camera hỗ trợ Parking Mode. Chế độ này vẫn tiêu thụ điện, nên cần kit ngắt điện theo ngưỡng để hạn chế xả ắc quy.`, `Muốn ghi hình khi xe tắt máy, cần camera có Parking Mode và kit nguồn tự ngắt khi điện áp ắc quy xuống thấp.`, `Parking Mode giúp ghi lại va chạm lúc đỗ; kit nguồn đi kèm ngắt điện ở ngưỡng cài đặt để bảo vệ ắc quy.`])}</p></div>
-  <div><span class="vf-w3i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M12 16v4M9 20h6"/></svg></span><b>Dạng lắp</b><p>${pick(10, [`Camera nhỏ gắn sau gương gọn trong khoang lái; camera dạng gương (S410, R440) thay màn hình gương; N500 lắp ẩn theo xe.`, `Có ba kiểu: thân nhỏ sau gương, dạng gương có màn hình (S410, R440) và lắp ẩn theo xe (N500).`, `Muốn gọn chọn camera sau gương; muốn có màn hình xem lùi chọn dạng gương; muốn kín đáo chọn bản lắp ẩn.`])}</p></div>
+  <div><span class="vf-w3i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg></span><b>1 kênh hay 2 kênh</b><p>${RR ? RR.k[0] : pick(7, [`1 kênh ghi phía trước, đủ cho xe đi phố. 2 kênh ghi thêm phía sau, phù hợp xe đi nhiều hoặc hay đỗ ngoài đường.`, `Đi phố là chính thì 1 kênh là đủ. Xe ${B} hay đi đường dài hoặc đỗ ngoài trời nên chọn 2 kênh để có thêm hình phía sau.`, `Camera trước ghi phần lớn sự cố. Camera sau giúp có thêm bằng chứng lúc bị va chạm phía đuôi xe.`])}</p></div>
+  <div><span class="vf-w3i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15V9l2.5 3L12 9v6M15 9h2a2 2 0 0 1 0 6h-2z"/></svg></span><b>Độ phân giải</b><p>${RR ? RR.k[1] : pick(8, [`Bản 2K đủ đọc biển số ban ngày ở cự ly gần; bản 4K cho chi tiết tốt hơn khi cần trích xuất video sự cố.`, `2K phù hợp nhu cầu cơ bản; 4K giữ chi tiết tốt hơn khi phóng to đoạn video để xem biển số hay tình huống.`, `Độ phân giải cao giúp xem lại rõ hơn, nhưng cần thẻ nhớ dung lượng lớn hơn. Kỹ thuật viên tư vấn mức phù hợp.`])}</p></div>
+  <div><span class="vf-w3i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 17V8h4a3 3 0 0 1 0 6H9"/></svg></span><b>Giám sát đỗ xe</b><p>${RR ? RR.k[2] : pick(9, [`Cần camera hỗ trợ Parking Mode. Chế độ này vẫn tiêu thụ điện, nên cần kit ngắt điện theo ngưỡng để hạn chế xả ắc quy.`, `Muốn ghi hình khi xe tắt máy, cần camera có Parking Mode và kit nguồn tự ngắt khi điện áp ắc quy xuống thấp.`, `Parking Mode giúp ghi lại va chạm lúc đỗ; kit nguồn đi kèm ngắt điện ở ngưỡng cài đặt để bảo vệ ắc quy.`])}</p></div>
+  <div><span class="vf-w3i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M12 16v4M9 20h6"/></svg></span><b>Dạng lắp</b><p>${RR ? RR.k[3] : pick(10, [`Camera nhỏ gắn sau gương gọn trong khoang lái; camera dạng gương (S410, R440) thay màn hình gương; N500 lắp ẩn theo xe.`, `Có ba kiểu: thân nhỏ sau gương, dạng gương có màn hình (S410, R440) và lắp ẩn theo xe (N500).`, `Muốn gọn chọn camera sau gương; muốn có màn hình xem lùi chọn dạng gương; muốn kín đáo chọn bản lắp ẩn.`])}</p></div>
   ${BC.notes.map(([h, p]) => `<div><span class="vf-w3i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16V11l2-5h10l2 5v5"/><path d="M3 16h18v2H3z"/><circle cx="7.5" cy="13" r="1"/><circle cx="16.5" cy="13" r="1"/></svg></span><b>${h}</b><p>${p}</p></div>`).join("\n  ")}
  </div>
 </div></section>
