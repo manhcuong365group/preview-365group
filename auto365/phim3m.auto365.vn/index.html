@@ -1303,6 +1303,7 @@ main>section.section:nth-of-type(even){background:#f6f4f0}
 .price-top .price-tabs{margin:0}
 .price-top #vehicle-choices{margin:0;padding:0;border:0;min-width:0}
 .price-top #vehicle-choices .choice-line{margin:0}
+#bang-gia-phim:has(#tab-dan-le[aria-selected=true]) #vehicle-choices{display:none!important}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 @media(max-width:760px){.price-top{flex-direction:column;align-items:stretch}}
 
@@ -1858,7 +1859,7 @@ html body main #bang-gia-phim#bang-gia-phim .need-choice.need-choice{width:auto!
 html body main #bang-gia-phim#bang-gia-phim .need-choice.need-choice[aria-pressed=true]{border-color:#c8102e!important;background:#fdf1f2!important}
 html body main #bang-gia-phim#bang-gia-phim .need-choice>span{display:none!important}
 html body main #bang-gia-phim#bang-gia-phim .need-choice strong{margin:0!important;font-size:15px!important;color:#17181b!important}html body main #bang-gia-phim#bang-gia-phim .need-choice[aria-pressed=true] strong{color:#c8102e!important}
-html body main #bang-gia-phim:has(#tab-tron-goi[aria-selected=true]) #vehicle-choices,html body main #bang-gia-phim:has(#tab-dan-le[aria-selected=true]) .pricing-advisor{display:none!important}
+html body main #bang-gia-phim:has(#tab-tron-goi[aria-selected=true]) #vehicle-choices,html body main #bang-gia-phim:has(#tab-dan-le[aria-selected=true]) .pricing-advisor,html body main #bang-gia-phim:has(#tab-dan-le[aria-selected=true]) #vehicle-choices{display:none!important}
 html body main #bang-gia-phim#bang-gia-phim .configurator.configurator{padding:0!important;border:0!important;background:none!important;box-shadow:none!important}
 html body main #bang-gia-phim .offer-photo .op-p{cursor:pointer;min-height:48px}
 html body main #bang-gia-phim#bang-gia-phim .offer-photo.offer-photo .op-btn.op-btn,html body main #bang-gia-phim#bang-gia-phim .offer-photo.offer-photo .op-zl{display:flex!important;align-items:center;justify-content:center;position:static!important;width:auto!important;height:44px!important;min-height:44px!important;margin:0!important;padding:0 8px!important;border:0!important;border-radius:10px!important;background:#c8102e!important;color:#fff!important;font-size:15px!important;font-weight:700!important;text-decoration:none!important;opacity:1!important;clip-path:none!important}
@@ -2870,6 +2871,8 @@ function tintPhotoCard(p) {
   return offer;
 }
 
+function isLeTab() { return byId("tab-dan-le").getAttribute("aria-selected") === "true"; }
+
 function renderTint() {
   const isFull = selectedValue("coverage") === "full";
   const group = selectedValue("vehicle-group");
@@ -2989,7 +2992,7 @@ function requestContext(kind, tintPackage) {
   const lines = pricing
     ? [pricing.scope, pricing.number ? "Giá niêm yết " + price(pricing.number) : ""]
     : [
-        selectedValue("coverage") === "full" ? "Trọn xe · " + groupLabels[selectedValue("vehicle-group")] : "Chỉ kính lái",
+        isLeTab() ? "Dán lẻ từng kính" : selectedValue("coverage") === "full" ? "Trọn xe · " + groupLabels[selectedValue("vehicle-group")] : "Chỉ kính lái",
         "Auto365.vn – Trụ Sở Chính, Hiệp Bình"
       ];
   const hasQuoteOnly = pricing && !pricing.number;
@@ -3180,7 +3183,7 @@ async function postLead(endpoint, lead, requestId) {
     d.set("service", "Phim cách nhiệt 3M");
     d.set("branch", "Auto365.vn – Trụ Sở Chính (Hiệp Bình)");
     d.set("package_name", pk ? pk.title : "");
-    d.set("note", [window.auto365LeNote || "", groupLabels[lead.vehicle_group] || "", lead.scope === "windshield" ? "Chỉ kính lái" : "Trọn xe", lead.requested_date ? "Ngày ghé: " + lead.requested_date : "", lead.requested_time || ""].filter(Boolean).join(" · "));
+    d.set("note", [window.auto365LeNote || "", ...(isLeTab() ? [] : [groupLabels[lead.vehicle_group] || "", lead.scope === "windshield" ? "Chỉ kính lái" : "Trọn xe"]), lead.requested_date ? "Ngày ghé: " + lead.requested_date : "", lead.requested_time || ""].filter(Boolean).join(" · "));
     d.set("consent", "on");
     d.set("source_page", "Landing Ads phim 3M – " + lead.request_type);
     d.set("source_url", location.href);
