@@ -98,6 +98,13 @@
 @media(max-width:850px){.a365 .brand-grid,.a365 .why-layout{gap:24px}.a365 .wide{gap:24px}}
 @media(max-width:600px){.a365 .place-grid,.a365 .svc-grid,.a365 .case-grid{padding-bottom:0}}
 .a365 section[id],.a365 .place-detail,.a365 #gioi-thieu{scroll-margin-top:84px}
+/* tinh chỉnh 29/12 (b) */
+.a365 .svc-head{display:block}.a365 .svc-head>p{margin-top:12px;max-width:none}
+.a365 .svc-body details{margin-top:auto;border-bottom:0}.a365 .svc-link{margin-top:0}
+.a365 .case-card{display:flex;flex-direction:column}.a365 .case-card>div{flex:1;display:flex;flex-direction:column}.a365 .case-card>div>span{margin-top:auto}
+.a365 .places-top p{max-width:none}
+@media(min-width:851px){.a365 .why-layout{align-items:stretch}.a365 .why-picture{min-height:0}.a365 .why-picture img{position:absolute;inset:0;height:100%;min-height:0}.a365 .why-list{align-content:stretch}}
+@media(max-width:600px){.a365 .place-panels>.place-detail[hidden]{max-height:880px;overflow:hidden}}
 @media(prefers-reduced-motion:reduce){.a365 .place-card{transition:none}.a365{scroll-behavior:auto}}
 
 </style>
@@ -180,7 +187,7 @@ show(cards[0].dataset.place,false);
 var mp=R.querySelector('.qn-map');if(mp){var LJS='https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js',LCSS='https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css';
 function go(id){var c=R.querySelector('[data-place="'+id+'"]');if(!c)return;show(id,false);var el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth',block:'start'})}
 function init(){if(!window.L)return;var P=JSON.parse(mp.getAttribute('data-pins')),mob=L.Browser.mobile;
-var m=L.map(mp,{scrollWheelZoom:false,dragging:!mob,touchZoom:true,tap:false,zoomSnap:.25});
+var MB=L.latLngBounds([[20.3,105.8],[22.1,108.7]]);var m=L.map(mp,{scrollWheelZoom:false,dragging:!mob,touchZoom:true,tap:false,zoomSnap:.25,maxBounds:MB,maxBoundsViscosity:1});
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'}).addTo(m);
 var ic=L.divIcon({className:'',html:'<div class="qn-pin"></div>',iconSize:[18,18],iconAnchor:[9,18],popupAnchor:[0,-16],tooltipAnchor:[0,-8]}),bs=[];
 P.forEach(function(p){var mk=L.marker([p.lat,p.lng],{icon:ic,title:p.n,alt:p.n,riseOnHover:true}).addTo(m);bs.push([p.lat,p.lng]);
@@ -189,7 +196,7 @@ var box=document.createElement('div');box.className='qn-pop-map';var st=document
 var ac=document.createElement('div'),a=document.createElement('a');a.href=p.m;a.target='_blank';a.rel='noopener';a.textContent='Chỉ đường';
 var bt=document.createElement('button');bt.type='button';bt.textContent='Xem cơ sở';bt.addEventListener('click',function(){m.closePopup();fit();go(p.id)});
 ac.appendChild(a);ac.appendChild(bt);box.appendChild(st);box.appendChild(ad);box.appendChild(ac);mk.bindPopup(box,{maxWidth:240,autoPanPaddingTopLeft:[56,12],autoPanPaddingBottomRight:[12,12]})});
-function fit(){m.fitBounds(bs,{paddingTopLeft:[30,30],paddingBottomRight:[30,24]})}fit();mp.classList.add('is-on');
+function fit(){m.setMinZoom(0);m.fitBounds(bs,{paddingTopLeft:[30,30],paddingBottomRight:[30,24]});m.setMinZoom(Math.min(m.getZoom(),m.getBoundsZoom(MB)))}fit();mp.classList.add('is-on');
 var t;window.addEventListener('resize',function(){clearTimeout(t);t=setTimeout(function(){m.invalidateSize();fit()},200)})}
 function load(){if(mp.dataset.l)return;mp.dataset.l='1';var c=document.createElement('link');c.rel='stylesheet';c.href=LCSS;c.integrity='sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=';c.crossOrigin='';document.head.appendChild(c);
 var j=document.createElement('script');j.src=LJS;j.integrity='sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=';j.crossOrigin='';j.onload=function(){try{init()}catch(e){}};document.head.appendChild(j)}
