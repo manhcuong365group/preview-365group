@@ -218,10 +218,10 @@ function build(slug) {
   "skoda": "Camera hành trình cho xe Skoda là thiết bị gắn trên kính lái để ghi hình khi xe chạy, và khi đỗ nếu có Parking Mode. Với Kodiaq, Karoq, Slavia, Kushaq, nên chọn thân máy gọn gắn sau gương, tránh cụm camera hỗ trợ lái (nếu xe có). Dây đi âm theo nẹp trần, trụ A, nguồn lấy từ hộp cầu chì theo từng đời xe.",
   "geely": "Camera hành trình cho xe Geely là thiết bị gắn trên kính lái để ghi hình khi xe chạy, và khi đỗ nếu có Parking Mode. Với Coolray, Monjaro, Okavango, EX5, nên chọn thân máy gọn gắn sau gương, tránh cụm camera hỗ trợ lái (nếu xe có). Dây đi âm theo nẹp trần, trụ A; EX5 thuần điện lấy nguồn từ hệ thống 12V.",
   "lynk-co": "Camera hành trình cho xe Lynk & Co là thiết bị gắn trên kính lái để ghi hình khi xe chạy, và khi đỗ nếu có Parking Mode. Với 01, 05, 06, 08, 09, nên chọn thân máy gọn gắn sau gương, tránh cụm camera hỗ trợ lái (nếu xe có). Dây đi âm theo nẹp trần, trụ A; bản PHEV lấy nguồn từ hệ thống 12V, không can thiệp phần điện cao áp.",
-  toyota: "Camera hành trình cho xe Toyota (Vios, Yaris, Corolla Cross, Veloz, Innova, Fortuner, Camry) là thiết bị ghi hình hỗ trợ giám sát hành trình và bảo vệ xe khi đỗ, ưu tiên thân máy gọn sau gương và gắn lệch ngoài vùng quan sát của cụm camera Toyota Safety Sense (nếu xe có). Hệ thống đi dây âm theo nẹp trần, trụ A và cấp nguồn theo từng đời xe.",
-  ford: "Camera hành trình cho xe Ford (Ranger, Everest, Territory, Transit, EcoSport) là thiết bị ghi hình hỗ trợ giám sát hành trình và bảo vệ xe khi đỗ, ưu tiên thân máy gọn sau gương và gắn lệch ngoài vùng quan sát của cụm camera Ford Co-Pilot360 (nếu xe có). Hệ thống đi dây âm theo nẹp trần, trụ A và cấp nguồn theo từng đời xe.",
-  mitsubishi: "Camera hành trình cho xe Mitsubishi (Xpander, Xforce, Attrage, Outlander, Pajero Sport, Triton) là thiết bị ghi hình hỗ trợ giám sát hành trình và bảo vệ xe khi đỗ, ưu tiên thân máy gọn sau gương; với xe chạy gia đình hoặc dịch vụ như Xpander, chủ xe thường chọn bộ 2 kênh trước sau. Hệ thống đi dây âm theo nẹp trần, trụ A và cấp nguồn theo từng đời xe.",
-  kia: "Camera hành trình cho xe Kia (Morning, K3, Sonet, Seltos, Sorento, Carens, Carnival) là thiết bị ghi hình hỗ trợ giám sát hành trình và bảo vệ xe khi đỗ, ưu tiên thân máy gọn sau gương; với MPV đông chỗ như Carens, Carnival, nhiều chủ xe chọn bộ 2 kênh hoặc 3 kênh có camera cabin. Hệ thống đi dây âm theo nẹp trần, trụ A và cấp nguồn theo từng đời xe.",
+  toyota: "Camera hành trình cho xe Toyota tại Auto365.vn gồm loại 1 kênh, 2 kênh trước – sau hoặc 3 kênh có cabin, chọn theo dòng xe và nhu cầu ghi hình khi đỗ.",
+  ford: "Camera hành trình cho xe Ford tại Auto365.vn gồm loại 1 kênh, 2 kênh trước – sau hoặc 3 kênh có cabin, chọn theo dòng xe và nhu cầu ghi hình khi đỗ.",
+  mitsubishi: "Camera hành trình cho xe Mitsubishi tại Auto365.vn gồm loại 1 kênh, 2 kênh trước – sau hoặc 3 kênh có cabin, chọn theo dòng xe và nhu cầu ghi hình khi đỗ.",
+  kia: "Camera hành trình cho xe Kia tại Auto365.vn gồm loại 1 kênh, 2 kênh trước – sau hoặc 3 kênh có cabin, chọn theo dòng xe và nhu cầu ghi hình khi đỗ.",
   honda: "Camera hành trình cho xe Honda (City, Civic, CR-V, HR-V, BR-V) là thiết bị ghi hình hỗ trợ giám sát hành trình và bảo vệ xe khi đỗ, ưu tiên thiết kế gọn sau gương và gắn lệch ngoài vùng quan sát của cụm Honda Sensing (nếu xe có). Hệ thống đi dây âm theo nẹp trần, trụ A và cấp nguồn theo từng đời xe.",
   hyundai: "Camera hành trình cho xe Hyundai (Accent, Grand i10, Elantra, Creta, Kona, Tucson, Santa Fe, Custin) là thiết bị ghi hình hỗ trợ giám sát hành trình và bảo vệ xe khi đỗ, ưu tiên thân máy gọn sau gương và gắn lệch ngoài vùng quan sát của cụm camera Hyundai SmartSense (nếu xe có). Hệ thống đi dây âm theo nẹp trần, trụ A và cấp nguồn theo từng đời xe.",
   mazda: "Camera hành trình cho xe Mazda (Mazda2, Mazda3, CX-3, CX-5, CX-30, CX-8) là thiết bị ghi hình hỗ trợ giám sát hành trình và bảo vệ xe khi đỗ, ưu tiên thân máy gọn sau gương và gắn lệch ngoài vùng quan sát của cụm camera i-Activsense (nếu xe có). Hệ thống đi dây âm theo nẹp trần, trụ A và cấp nguồn theo từng đời xe.",
@@ -230,7 +230,7 @@ function build(slug) {
  const LEAD = (X && X.lead) || LEAD_X[slug] || `Chọn camera hành trình cho xe ${B} theo dòng xe, vị trí gắn và nhu cầu ghi hình khi đỗ. ${FACT.length > 130 ? FACT.split(/;\s*/)[0].replace(/\.?$/, ".") : FACT} ${NC ? `Kỹ thuật viên kiểm tra xe trước khi tư vấn mẫu, lắp tại Trụ Sở Chính TP.HCM và hơn 90 chi nhánh.` : `Auto365 tư vấn và lắp camera hành trình cho xe ${B} tại Trụ Sở Chính TP.HCM và hơn 90 chi nhánh, kèm ảnh thi công các ca thực tế.`}`;
  const URL = "https://auto365.vn/camera-hanh-trinh/" + slug;
  const ld = { "@context": "https://schema.org", "@graph": [
-  { "@type": "WebPage", "name": "Lắp camera hành trình cho xe " + B, "url": URL, "description": LEAD, "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".vf-lead", "#faq summary"] }, "inLanguage": "vi", "datePublished": ["toyota", "ford", "mitsubishi", "kia"].includes(slug) ? "2026-12-10" : NEW14.includes(slug) ? "2026-12-14" : TODAY, "dateModified": "2026-12-26", "lastReviewed": NEW22.includes(slug) ? "2026-12-25" : NEW22B.includes(slug) ? "2026-12-26" : NEW14B.includes(slug) ? "2026-12-14" : NEW14.includes(slug) ? "2026-12-14" : NEW12.includes(slug) ? "2026-12-12" : "2026-12-11", "reviewedBy": { "@type": "Person", "@id": "https://auto365.vn/tac-gia/nguyen-quang-dao#person", "name": "Nguyễn Quang Đạo", "url": "https://auto365.vn/tac-gia/nguyen-quang-dao", "jobTitle": "Giám đốc điều hành Auto365.vn – Trụ sở chính" }, "publisher": { "@type": "Organization", "name": "Auto365", "url": "https://auto365.vn/" }, "primaryImageOfPage": HERO.img },
+  { "@type": "WebPage", "name": "Lắp camera hành trình cho xe " + B, "url": URL, "description": LEAD, "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".vf-lead", "#faq summary"] }, "inLanguage": "vi", "datePublished": ["toyota", "ford", "mitsubishi", "kia"].includes(slug) ? "2026-12-10" : NEW14.includes(slug) ? "2026-12-14" : TODAY, "dateModified": "2026-12-29", "lastReviewed": NEW22.includes(slug) ? "2026-12-25" : NEW22B.includes(slug) ? "2026-12-26" : NEW14B.includes(slug) ? "2026-12-14" : NEW14.includes(slug) ? "2026-12-14" : NEW12.includes(slug) ? "2026-12-12" : "2026-12-11", "reviewedBy": { "@type": "Person", "@id": "https://auto365.vn/tac-gia/nguyen-quang-dao#person", "name": "Nguyễn Quang Đạo", "url": "https://auto365.vn/tac-gia/nguyen-quang-dao", "jobTitle": "Giám đốc điều hành Auto365.vn – Trụ sở chính" }, "publisher": { "@type": "Organization", "name": "Auto365", "url": "https://auto365.vn/" }, "primaryImageOfPage": HERO.img },
   { "@type": "BreadcrumbList", "itemListElement": [{ "@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://auto365.vn/" }, { "@type": "ListItem", "position": 2, "name": "Camera hành trình ô tô", "item": "https://auto365.vn/camera-hanh-trinh-o-to" }, { "@type": "ListItem", "position": 3, "name": B, "item": URL }] },
   { "@type": "Service", "name": "Lắp camera hành trình cho xe " + B, "serviceType": "Lắp đặt camera hành trình ô tô", "areaServed": "VN", "provider": { "@type": "AutoRepair", "name": "Auto365", "url": "https://auto365.vn/", "telephone": "+84365365911" },
    "hasOfferCatalog": { "@type": "OfferCatalog", "name": "Camera hành trình cho " + B, "itemListElement": camsP.flatMap(p => { const o = (pr, cfg) => ({ "@type": "Offer", "price": pr.replace(/\./g, ""), "priceCurrency": "VND", "priceSpecification": { "@type": "PriceSpecification", "price": pr.replace(/\./g, ""), "priceCurrency": "VND", "valueAddedTaxIncluded": true }, "description": "Giá thiết bị tham khảo " + cfg + ", đã gồm VAT; công lắp, bộ kit và thẻ nhớ báo giá riêng.", "url": "https://auto365.vn/" + p[2], "itemOffered": { "@type": "Product", "name": "Camera hành trình " + p[0] + " (" + cfg + ")", "image": p[3] } }); if (p[0] === "70mai T400") return [o(p[1], "bộ trước/sau/cabin")]; if (FR[p[0]]) return [o(p[1], "camera trước"), o(FR[p[0]], "bộ trước – sau")]; return [o(p[1], "theo cấu hình trên trang sản phẩm")]; }) } },
@@ -286,7 +286,7 @@ ${extraCss}
  <nav class="vf-bc" aria-label="Breadcrumb"><a href="https://auto365.vn">Trang chủ</a> › <a href="https://auto365.vn/camera-hanh-trinh-o-to">Camera hành trình</a> › <span>${B}</span></nav>
  <h1>Camera hành trình cho xe <em>${B}</em></h1>
  <p class="vf-lead">${LEAD}</p>
- <p class="vf-upd">Cập nhật 26/12/2026 · Kiểm duyệt kỹ thuật: <a href="https://auto365.vn/tac-gia/nguyen-quang-dao" rel="noopener">anh Nguyễn Quang Đạo</a> ·${NC ? "" : " " + C.length + " ca lắp thực tế tại Auto365 ·"} Giá thiết bị theo niêm yết trên auto365.vn</p>
+ <p class="vf-upd">Cập nhật 29/12/2026 · Kiểm duyệt kỹ thuật: <a href="https://auto365.vn/tac-gia/nguyen-quang-dao" rel="noopener">anh Nguyễn Quang Đạo</a> ·${NC ? "" : " " + C.length + " ca lắp thực tế tại Auto365 ·"} Giá thiết bị theo niêm yết trên auto365.vn</p>
  <ul class="vf-ico">
   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg><span>Ghi hình<br>2K – 4K</span></li>
   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M8 8l-4 4 4 4M16 8l4 4-4 4"/></svg><span>Ghi trước<br>và sau</span></li>
@@ -304,7 +304,7 @@ ${extraCss}
  <div class="vf-pick vf-cam-pick"><div><div class="vf-models" id="vf-models" role="group" aria-label="Dòng xe ${B}">${models}</div></div>
 <div class="vf-side"><form class="vf-quote vf-quote--hero vf-lf" id="bao-gia" action="/api/leads" method="post" novalidate>
  <h2>Tư vấn camera hành trình cho xe ${B}</h2>
- <p>Kỹ thuật viên gọi lại tư vấn mẫu camera và báo giá lắp theo xe.</p>
+ <p>Kỹ thuật viên liên hệ lại tư vấn mẫu camera và báo giá lắp theo xe.</p>
  ${formBody("f-car", "f-pk")}
 </form></div>
 </div>
@@ -381,7 +381,7 @@ ${guideRows}
  </details>
 </div></section>
 
-<section class="vf-sec"><div class="vf-wrap"><div class="vf-cta"><div>${pick(4, [`<b>Chưa chọn được mẫu camera cho xe?</b><span>Gửi dòng xe và nhu cầu, kỹ thuật viên Auto365 tư vấn mẫu phù hợp và báo giá lắp.</span>`, `<b>Phân vân giữa 1 kênh và 2 kênh cho ${B}?</b><span>Để lại dòng xe, kỹ thuật viên gợi ý mẫu theo cách chủ xe sử dụng xe.</span>`, `<b>Cần báo giá camera cho xe ${B}?</b><span>Báo dòng xe và đời xe, Auto365 gọi lại với mẫu gợi ý và chi phí lắp.</span>`])}</div>${ctaBtns}</div></div></section>
+<section class="vf-sec"><div class="vf-wrap"><div class="vf-cta"><div>${pick(4, [`<b>Chưa chọn được mẫu camera cho xe?</b><span>Gửi dòng xe và nhu cầu, kỹ thuật viên Auto365 tư vấn mẫu phù hợp và báo giá lắp.</span>`, `<b>Phân vân giữa 1 kênh và 2 kênh cho ${B}?</b><span>Để lại dòng xe, kỹ thuật viên gợi ý mẫu theo cách chủ xe sử dụng xe.</span>`, `<b>Cần báo giá camera cho xe ${B}?</b><span>Báo dòng xe và đời xe, Auto365 liên hệ lại với mẫu gợi ý và chi phí lắp.</span>`])}</div>${ctaBtns}</div></div></section>
 
 <section class="vf-sec" id="video"><div class="vf-wrap">
  <h2 class="vf-h2">Video lắp đặt &amp; trải nghiệm camera</h2>
@@ -402,7 +402,7 @@ ${guideRows}
  </div>
 </div></section>
 
-<section class="vf-sec"><div class="vf-wrap"><div class="vf-cta"><div>${pick(6, [`<b>Muốn xem mẫu camera thực tế trên xe ${B}?</b><span>Chủ xe có thể ghé chi nhánh Auto365 hoặc để lại số điện thoại để được gọi lại.</span>`, `<b>Xem camera trước khi lắp cho ${B}</b><span>Mẫu trưng bày có tại chi nhánh; gọi trước để kỹ thuật viên chuẩn bị theo dòng xe.</span>`, `<b>Đặt hẹn kiểm tra xe ${B}</b><span>Kỹ thuật viên xem vị trí gương, nguồn điện rồi gợi ý mẫu camera ngay tại xe.</span>`])}</div>${ctaBtns}</div></div></section>
+<section class="vf-sec"><div class="vf-wrap"><div class="vf-cta"><div>${pick(6, [`<b>Muốn xem mẫu camera thực tế trên xe ${B}?</b><span>Chủ xe có thể ghé chi nhánh Auto365 hoặc để lại số điện thoại để được liên hệ lại.</span>`, `<b>Xem camera trước khi lắp cho ${B}</b><span>Mẫu trưng bày có tại chi nhánh; gọi trước để kỹ thuật viên chuẩn bị theo dòng xe.</span>`, `<b>Đặt hẹn kiểm tra xe ${B}</b><span>Kỹ thuật viên xem vị trí gương, nguồn điện rồi gợi ý mẫu camera ngay tại xe.</span>`])}</div>${ctaBtns}</div></div></section>
 
 <section class="vf-sec" id="vi-sao"><div class="vf-wrap">
  <h2 class="vf-h2">Lắp camera hành trình xe ${B} tại <em>Auto365</em> gồm những gì?</h2>
@@ -426,7 +426,7 @@ ${FAQ.map(([q, a]) => `  <details><summary>${q}</summary><p>${a}</p></details>`)
 
 <div class="vf-qm" id="vf-qm" hidden role="dialog" aria-modal="true" aria-labelledby="vf-qm-t"><div class="vf-qm__box"><button type="button" class="vf-qm__x" aria-label="Đóng">×</button><form class="vf-quote vf-quote--hero vf-lf" id="bao-gia-m" action="/api/leads" method="post" novalidate>
  <h2 id="vf-qm-t">Nhận báo giá camera hành trình xe ${B}</h2>
- <p>Kỹ thuật viên gọi lại tư vấn mẫu camera và báo giá lắp theo xe.</p>
+ <p>Kỹ thuật viên liên hệ lại tư vấn mẫu camera và báo giá lắp theo xe.</p>
  ${formBody("f-car-m", "f-pk-m")}
 </form></div></div>
 <footer class="vf-foot"><div class="vf-wrap"><b>Auto365 – thuộc 365Group</b> · Hotline camera <a href="tel:0365365911">0365 365 911</a> · <a href="https://auto365.vn/camera-hanh-trinh-o-to">Tất cả camera hành trình</a></div></footer>
@@ -467,7 +467,7 @@ f.addEventListener('submit',function(e){e.preventDefault();
  ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','gclid','gbraid','wbraid','fbclid'].forEach(function(k){d.set(k,q.get(k)||'')});
  var btn=$('button[type=submit]',f);btn.disabled=true;
  fetch(f.action,{method:'POST',body:d}).then(function(r){return r.json()}).then(function(j){
-  if(j&&j.success===true){show('Đã nhận thông tin. Kỹ thuật viên Auto365 sẽ gọi lại tư vấn camera cho '+f.car_model.value+'. Cần gấp: gọi 0365 365 911.',true);if(window.gtag)gtag('event','generate_lead',{form_id:'camera_${slug.replace(/-/g, "_")}'+(id==='#bao-gia'?'':'_popup')});f.reset()}else throw 0;
+  if(j&&j.success===true){show('Đã nhận thông tin. Kỹ thuật viên Auto365 sẽ liên hệ lại tư vấn camera cho '+f.car_model.value+'. Cần gấp: gọi 0365 365 911.',true);if(window.gtag)gtag('event','generate_lead',{form_id:'camera_${slug.replace(/-/g, "_")}'+(id==='#bao-gia'?'':'_popup')});f.reset()}else throw 0;
  }).catch(function(){show('Chưa gửi được. Vui lòng gọi 0365 365 911 hoặc nhắn Zalo.')}).then(function(){btn.disabled=false});
 });
 });
