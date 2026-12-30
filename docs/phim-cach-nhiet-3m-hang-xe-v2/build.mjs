@@ -33,7 +33,7 @@ const ld = {
 };
 
 const carBtn = ([group, model, g, label, file, w, h, variants, note]) =>
-  `<button type="button" class="car" data-group="${group}" data-model="${esc(model)}" data-g="${g}" data-note="${esc(note)}" data-variants="${esc(variants)}" aria-pressed="false"><img src="hinh/${file}" width="${w}" height="${h}" alt="${esc(B.brand + ' ' + model)}" loading="lazy" decoding="async"><span class="carinfo"><strong>${esc(model)}</strong><small>${label}</small></span></button>`;
+  `<button type="button" class="car" data-group="${group}" data-model="${esc(model)}" data-g="${g}" data-note="${esc(note)}" data-variants="${esc(variants)}" aria-pressed="false"><img src="hinh/${file}" width="${w}" height="${h}" alt="${esc(B.brand + ' ' + model)}" loading="lazy" decoding="async"><span class="carinfo"><strong>${esc(model)}</strong></span></button>`;
 
 const priceRows = S.PACKAGES.map(([name, link, ws, side, a, b, c]) =>
   `<tr><th scope="row">${link ? `<a href="${link}">${name}</a>` : name}</th><td data-l="Kính lái">${ws}</td><td data-l="Sườn, lưng">${side}</td><td data-l="Minicar">${a}</td><td data-l="Sedan">${b}</td><td data-l="SUV/MPV">${c}</td></tr>`).join('');

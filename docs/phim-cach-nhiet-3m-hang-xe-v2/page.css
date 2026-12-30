@@ -34,3 +34,5 @@
 .cargrid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:10px;overflow:visible;padding:0}.car{min-width:0}
 @media(max-width:1199px){.cargrid{grid-template-columns:repeat(7,minmax(0,1fr))}}@media(max-width:800px){.cargrid{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media(max-width:600px){.cargrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.car img{height:56px}.carinfo{padding:6px 1px}.carinfo strong{font-size:12px}.cartabs button{flex:0 1 auto}}
+.carinfo{flex:1;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px}.carinfo strong{line-height:1.2}
+@media(max-width:600px){.carinfo{padding:6px 2px}}
