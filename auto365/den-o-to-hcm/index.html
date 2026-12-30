@@ -373,27 +373,104 @@ if(R.hang){t.textContent='Nâng cấp đèn cho xe '+R.brand;b.textContent='Nh�
 
 <p class="lp-ft__m">Ở tỉnh khác? <a href="https://auto365.vn/chi-nhanh" target="_blank" rel="noopener">Xem chi nhánh gần bạn</a> · <a href="https://auto365.vn/chinh-sach-bao-mat-tai-auto365" target="_blank" rel="noopener">Chính sách bảo mật</a></p></div><div class="lp-map"><iframe title="Bản đồ Auto365.vn – Trụ Sở Chính, Hiệp Bình, TP.HCM" data-map-src="https://www.google.com/maps?q=Auto365.vn+Tr%E1%BB%A5+S%E1%BB%9F+Ch%C3%ADnh&amp;ll=10.8402348,106.7137664&amp;z=14&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen=""></iframe></div></div></div></footer>
 <nav class="lp-dock" aria-label="Liên hệ nhanh"><a class="dn-btn dn-btn--line" href="tel:0365365911" data-track="call_float">Gọi ngay</a><a class="dn-btn dn-btn--zalo" href="https://zalo.me/0365365911" target="_blank" rel="noopener" data-track="zalo_float">Zalo</a><button type="button" class="dn-btn dn-btn--red" data-open-lead="" data-track="cta_float">Nhận báo giá</button></nav>
-<dialog class="dn-modal" id="dn-modal" aria-labelledby="dn-modal-t"><button type="button" class="dn-modal__x" data-close="" aria-label="Đóng form tư vấn">×</button><div class="lp-md"><div class="lp-pi"><ul><li><b>★ 5,0</b>28 đánh giá Google</li><li><b>24–36 tháng</b>Bảo hành theo mẫu</li><li><b>90+ chi nhánh</b>33 tỉnh thành</li></ul><img src="hinh/hero-jeep-den-gam.webp" alt="" loading="lazy"></div>
+<dialog class="dn-modal np3" id="dn-modal" aria-labelledby="dn-modal-t"><button type="button" class="dn-modal__x" data-close="" aria-label="Đóng form tư vấn">×</button><div class="lp-md"><div class="lp-pi"><img src="hinh/hero-jeep-den-gam.webp" alt="" loading="lazy"></div>
  <div class="ok-p" id="ok-p" tabindex="-1" hidden><h2>Đã nhận thông tin</h2><p id="ok-t" hidden></p><p>Auto365 sẽ liên lạc với quý khách sớm nhất.</p><div class="ok-b"><a class="dn-btn dn-btn--red" href="tel:0365365911" data-track="call_success">Gọi 0365 365 911</a><a class="dn-btn dn-btn--zalo" href="https://zalo.me/0365365911" target="_blank" rel="noopener" data-track="zalo_success">Nhắn Zalo</a><a class="dn-btn dn-btn--line" href="https://www.google.com/maps/place/?q=place_id:ChIJidnSDowpdTERwwtQPvQanoo" target="_blank" rel="noopener" data-track="map_success">Chỉ đường</a></div></div>
  <form action="/api/leads" method="post" novalidate="" data-lead="popup" id="mf">
-  
-  <h2 class="full" id="dn-modal-t">Nhận tư vấn nâng cấp đèn</h2>
+  <h2 class="full" id="dn-modal-t">Nhận tư vấn nâng cấp đèn</h2><i class="np3-bar full" aria-hidden="true"></i>
   <p class="dn-modal__sla full">Auto365 sẽ liên lạc với quý khách sớm nhất.</p>
   <p class="dn-modal__pk full" id="dn-modal-pk" hidden=""></p>
-  <label class="full">Dòng xe, đời xe<input name="car_model" type="text" placeholder="Dòng xe, VD: Everest 2025" maxlength="80" required=""><small class="er"></small></label>
-  <label>Số điện thoại<input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="Nhập số điện thoại" maxlength="16" required=""><small class="er"></small></label>
-  <label>Nhu cầu<select name="need" id="dn-need"><option value="">Chưa rõ loại đèn, nhờ tư vấn</option><option value="bi-gam">Bi gầm</option><option value="bi-led">Bi LED</option><option value="bi-laser">Bi Laser</option><option value="bong-led">Bóng LED</option><option value="combo">Combo pha và gầm</option></select></label>
-  <label class="h9">Họ tên <i>(tùy chọn)</i><input name="fullname" type="text" autocomplete="name" placeholder="Nhập họ tên" maxlength="60"></label>
-  <label class="h9">Khu vực <i>(tùy chọn)</i><select name="province" id="dn-province"></select></label>
+  <div class="np3-g full">
+  <label><span class="np3-l">Họ tên <i>(tùy chọn)</i></span><span class="np3-in"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg><input name="fullname" type="text" autocomplete="name" placeholder="Nhập họ tên" data-ph-m="Họ tên" maxlength="60"></span></label>
+  <label><span class="np3-l">Số điện thoại</span><span class="np3-in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h3.5l1.6 4.4-2.2 1.4a11 11 0 0 0 5.3 5.3l1.4-2.2L19 13.5V17a2 2 0 0 1-2 2A15 15 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="Nhập số điện thoại" data-ph-m="Số điện thoại" maxlength="16" required=""></span><small class="er"></small></label>
+  <label><span class="np3-l">Dòng xe, đời xe</span><span class="np3-in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15l1.6-5A2 2 0 0 1 6.5 8.5h11a2 2 0 0 1 1.9 1.5L21 15v3h-2.5M5.5 18H3v-3h18"/><circle cx="7.5" cy="16.5" r="1.6"/><circle cx="16.5" cy="16.5" r="1.6"/></svg><input name="car_model" type="text" placeholder="VD: Everest 2025" data-ph-m="Dòng xe" maxlength="80" required=""></span><small class="er"></small></label>
+  <label><span class="np3-l">Khu vực <i>(tùy chọn)</i></span><span class="np3-in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg><select name="province" id="dn-province"></select></span></label>
+  </div>
+  <select name="need" id="dn-need" hidden="" aria-hidden="true" tabindex="-1"><option value="">Chưa rõ loại đèn, nhờ tư vấn</option><option value="bi-gam">Bi gầm</option><option value="bi-led">Bi LED</option><option value="bi-laser">Bi Laser</option><option value="bong-led">Bóng LED</option><option value="combo">Combo pha và gầm</option></select>
   <select name="package_name" id="dn-product" hidden="" aria-hidden="true" tabindex="-1"></select>
-  <label class="full lp-nt h9">Nội dung cần tư vấn <small>(không bắt buộc)</small><textarea name="note" rows="2" placeholder="VD: đèn pha hiện tại yếu, muốn sáng hơn khi đi tỉnh…"></textarea></label>
+  <textarea name="note" hidden="" aria-hidden="true" tabindex="-1"></textarea>
   <input type="hidden" name="branch" value="Auto365.vn – Trụ Sở Chính (Hiệp Bình)">
   <input type="text" name="form-honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
   <label class="ck full"><input type="checkbox" name="consent" required=""> Tôi đồng ý để Auto365 liên hệ tư vấn theo <a href="https://auto365.vn/chinh-sach-bao-mat-tai-auto365" target="_blank" rel="noopener">Chính sách bảo mật</a>.<small class="er"></small></label>
-  <div class="dn-modal__act full"><button class="dn-btn dn-btn--red" type="submit">Nhận báo giá theo xe</button><a class="dn-btn dn-btn--line" href="tel:0365365911"><span class="lg9">Gọi 0365 365 911</span><span class="z9s">Gọi ngay</span></a><a class="dn-btn z9" href="https://zalo.me/0365365911" target="_blank" rel="noopener" data-track="zalo_popup">Nhắn Zalo</a></div>
+  <button class="dn-btn dn-btn--red np3-sub full" type="submit">Nhận báo giá theo xe</button>
+  <div class="np3-foot full"><a class="np3-hot" href="tel:0365365911"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h3.5l1.6 4.4-2.2 1.4a11 11 0 0 0 5.3 5.3l1.4-2.2L19 13.5V17a2 2 0 0 1-2 2A15 15 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span class="lg9">0365 365 911</span><span class="z9s">Gọi ngay</span></a><a class="np3-zl" href="https://zalo.me/0365365911" target="_blank" rel="noopener" data-track="zalo_popup"><span class="np3-zi" aria-hidden="true">Zalo</span>Chat Zalo</a><a class="np3-dir" href="https://www.google.com/maps/place/?q=place_id:ChIJidnSDowpdTERwwtQPvQanoo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>Chỉ đường</a></div>
   <p class="dn-msg full" role="status" aria-live="polite"></p>
  </form>
 </div></dialog>
+<style>/* popup kieu trang phim 3M (np3) */
+html #dn-modal.np3 .np3-in{position:relative;display:block}
+html #dn-modal.np3 .np3-in svg{position:absolute;top:50%;width:18px;height:18px;transform:translateY(-50%);fill:none;stroke:#8a857c;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+html #dn-modal.np3 #mf{display:block}
+html #dn-modal.np3 #mf h2{position:static;height:auto;white-space:normal;color:#14161a;font-weight:700;padding:0}
+html #dn-modal.np3 #mf label{display:block;min-width:0;margin:0;color:#1a1b1d;font-weight:500;line-height:1.55}
+html #dn-modal.np3 #mf .np3-l i{font-style:normal;font-weight:400;color:var(--m);font-size:12px}
+html #dn-modal.np3 #mf .np3-in input,html #dn-modal.np3 #mf .np3-in select{display:block;width:100%;box-sizing:border-box;margin:0;border:1px solid #ddd6cb;border-radius:10px;background-color:#fff;color:#1a1b1d;font-weight:400;line-height:1.3}
+html #dn-modal.np3 #mf .np3-in select{-webkit-appearance:none;appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%2346484d' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 11px center/12px 8px;text-overflow:ellipsis}
+html #dn-modal.np3 #mf .np3-in input:focus,html #dn-modal.np3 #mf .np3-in select:focus{outline:none;border-color:var(--r);box-shadow:0 0 0 3px rgba(198,23,44,.12)}
+html #dn-modal.np3 #mf .np3-in [aria-invalid=true]{border-color:var(--r)}
+html #dn-modal.np3 #mf label .er{font-size:12.5px;line-height:1.4;margin-top:4px;font-weight:400}
+html #dn-modal.np3 #mf .ck{position:relative;display:block;padding:0 0 0 28px;color:#3d3f44;font-weight:400;line-height:1.5}
+html #dn-modal.np3 #mf .ck input{position:absolute;left:0;top:1px;width:18px;height:18px;min-height:0;margin:0;accent-color:var(--r)}
+html #dn-modal.np3 #mf .ck a{color:var(--r)}
+html #dn-modal.np3 #mf .np3-sub{display:flex;width:100%;min-height:0;padding:0 12px;color:#fff;background:var(--r);border:0}
+html #dn-modal.np3 #mf .np3-foot{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+html #dn-modal.np3 #mf .np3-foot a{display:flex;align-items:center;justify-content:center;gap:6px;height:44px;padding:0 6px;border-radius:10px;font-size:13.5px;font-weight:600;text-decoration:none;white-space:nowrap;min-width:0}
+html #dn-modal.np3 #mf .np3-foot svg{width:18px;height:18px;flex:none}
+html #dn-modal.np3 #mf .np3-hot{border:1px solid #e7b3bb;color:#1a1b1d;font-size:15px;font-weight:700;background:#fff}
+html #dn-modal.np3 #mf .np3-hot svg{fill:var(--r)}
+html #dn-modal.np3 #mf .np3-zl{background:#0068ff;color:#fff;border:0}
+html #dn-modal.np3 #mf .np3-zi{display:inline-block;padding:1px 6px;border-radius:999px;background:#fff;color:#0068ff;font-size:11px;font-weight:700;line-height:1.4}
+html #dn-modal.np3 #mf .np3-dir{border:1px solid var(--r);color:var(--r);background:#fff}
+html #dn-modal.np3 #mf .np3-dir svg{fill:none;stroke:var(--r);stroke-width:1.8;stroke-linejoin:round}
+html #dn-modal.np3 #mf .dn-msg:empty{display:none}html #dn-modal.np3 #mf .dn-msg{margin:10px 0 0}
+@media(min-width:761px){
+html #dn-modal.np3{width:min(920px,calc(100vw - 32px));max-width:none;max-height:92vh;border-radius:24px;overflow:auto;box-shadow:0 30px 70px rgba(0,0,0,.35)}
+html #dn-modal.np3::backdrop{background:rgba(15,18,24,.55)}
+html #dn-modal.np3 .lp-md{grid-template-columns:47% minmax(0,1fr)}
+html #dn-modal.np3 .lp-pi{order:0;position:relative;height:auto;background:#0c0d0f}
+html #dn-modal.np3 .lp-pi::after{display:none}
+html #dn-modal.np3 .lp-pi img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:50% 60%;-webkit-mask-image:none;mask-image:none}
+html #dn-modal.np3 #mf,html #dn-modal.np3 .ok-p{padding:26px 28px 18px}
+html #dn-modal.np3 #mf h2{margin:0 36px 10px 0;font-size:25px;line-height:1.2}
+html #dn-modal.np3 .np3-bar{display:block;width:56px;height:3px;border-radius:2px;background:var(--r);margin:0 0 10px}
+html #dn-modal.np3 #mf .dn-modal__sla{margin:0 0 14px;font-size:14px;line-height:1.6;color:#3d3f44}
+html #dn-modal.np3 #mf .dn-modal__pk{margin:0 0 12px}
+html #dn-modal.np3 .np3-g{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+html #dn-modal.np3 #mf label{font-size:13px}
+html #dn-modal.np3 .np3-l{display:block;margin-bottom:5px}
+html #dn-modal.np3 .np3-in svg{left:13px}
+html #dn-modal.np3 #mf .np3-in input,html #dn-modal.np3 #mf .np3-in select{height:44px;min-height:44px;padding:0 14px 0 40px;font-size:14px}
+html #dn-modal.np3 #mf .np3-in select{padding-right:30px}
+html #dn-modal.np3 #mf .ck{margin:16px 0 0;font-size:13px}
+html #dn-modal.np3 #mf .np3-sub{height:46px;margin:20px 0 0;border-radius:12px;font-size:15px;font-weight:600;box-shadow:0 10px 22px rgba(198,23,44,.25)}
+html #dn-modal.np3 #mf .np3-foot{margin:14px 0 0;padding:12px 0 0;border-top:1px solid #ece4d8}
+html #dn-modal.np3 .z9s{display:none}html #dn-modal.np3 .lg9{display:inline}
+html #dn-modal.np3 .dn-modal__x{top:16px;right:16px;width:34px;height:34px;padding:0;font-size:26px;line-height:1;color:#222;background:rgba(255,255,255,.92);box-shadow:0 1px 4px rgba(0,0,0,.25)}
+}
+@media(max-width:760px){
+html #dn-modal.np3 .lp-pi{display:none}
+html #dn-modal.np3 #mf#mf{padding:18px 16px calc(14px + env(safe-area-inset-bottom))}
+html #dn-modal.np3 #mf h2{margin:0 46px 0 0;font-size:21px;line-height:1.3}
+html #dn-modal.np3 .np3-bar{display:none}
+html #dn-modal.np3 #mf .dn-modal__sla{margin:6px 0 12px;font-size:14.5px;line-height:1.45;color:#4a4d53}
+html #dn-modal.np3 #mf .dn-modal__pk{margin:0 0 10px}
+html #dn-modal.np3 .np3-g{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px}
+html #dn-modal.np3 #mf label:not(.ck){font-size:14px;line-height:1.4}
+html #dn-modal.np3 .np3-l{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+html #dn-modal.np3 .np3-in svg{left:11px}
+html #dn-modal.np3 #mf .np3-in input,html #dn-modal.np3 #mf .np3-in select{height:46px;min-height:46px;padding:0 8px 0 36px;font-size:16px}
+html #dn-modal.np3 #mf .np3-in select{padding-right:26px;background-position:right 9px center}
+html #dn-modal.np3 #mf .ck{margin:12px 0 0;font-size:14px}
+html #dn-modal.np3 #mf .np3-sub{height:50px;margin:14px 0 0;border-radius:10px;font-size:16px;font-weight:700}
+html #dn-modal.np3 #mf .np3-foot{grid-template-columns:1fr 1fr;gap:10px;margin:10px 0 0}
+html #dn-modal.np3 #mf .np3-foot a{font-size:15px;font-weight:700}
+html #dn-modal.np3 #mf .np3-hot{border-color:#e6b8bf;color:var(--r)}
+html #dn-modal.np3 #mf .np3-zl{background:#fff;border:1px solid #a9cbff;color:#0057d9}
+html #dn-modal.np3 #mf .np3-zi,html #dn-modal.np3 #mf .np3-foot a.np3-dir{display:none}
+html #dn-modal.np3 .lg9{display:none}html #dn-modal.np3 .z9s{display:inline}
+html #dn-modal.np3 .dn-modal__x{top:8px;right:8px;width:44px;height:44px;font-size:22px;color:#17181b;background:#f1efeb;box-shadow:none}
+}
+</style>
+
 <dialog class="dn-lb" id="dn-lb" aria-label="Xem ảnh lớn"><button type="button" aria-label="Đóng ảnh">×</button><img alt=""></dialog>
 <script>(function(){
 var U='https://auto365.vn/uploads/images/';
@@ -522,4 +599,5 @@ var d=new FormData(f),q=new URLSearchParams(location.search),b=f.querySelector('
 d.set('lead_id',f._id||(f._id=window.__leadId()));d.set('note','Xe: '+f.car_model.value.trim());b.disabled=true;say('');fetch(f.action,{method:'POST',body:d}).then(function(r){return r.json()}).then(function(j){if(!j||j.success!==true)throw 0;say('Đã nhận thông tin. Auto365 sẽ liên lạc với quý khách sớm nhất.',true);window.__track('lead_submit_success',{lead_id:f._id,form_id:'landing_den_hcm_nhanh',cta:f.dataset.q});f._id='';f.reset()}).catch(function(){say('Chưa gửi được. Vui lòng gọi 0365 365 911 hoặc nhắn Zalo.')}).then(function(){b.disabled=false})})})})();</script>
 <script>/* ban do Google: chi tai khi ban do nam trong man hinh va da ngung cuon, tranh JS Maps chay luc dang luot */(function(){var f=[].slice.call(document.querySelectorAll("iframe[data-map-src]"));if(!f.length)return;function go(x){x.src=x.getAttribute("data-map-src");x.removeAttribute("data-map-src")}if(!("IntersectionObserver"in window)){f.forEach(go);return}var last=0;addEventListener("scroll",function(){last=Date.now()},{passive:true});
 function wait(x){x._t=setTimeout(function(){if(Date.now()-last<400)return wait(x);io.unobserve(x);go(x)},450)}var io=new IntersectionObserver(function(es){es.forEach(function(e){clearTimeout(e.target._t);if(e.isIntersecting)wait(e.target)})},{threshold:.2});f.forEach(function(x){io.observe(x)})})();</script>
+<script>/* popup: chu goi y ngan tren dien thoai de 2 cot khong bi cat */(function(){var o=document.querySelector("#dn-province option[value='TP.HCM']");if(o)o.textContent="TP.HCM";if(!matchMedia("(max-width:760px)").matches)return;[].forEach.call(document.querySelectorAll("#mf [data-ph-m]"),function(i){i.placeholder=i.getAttribute("data-ph-m")})})();</script>
 </body></html>
