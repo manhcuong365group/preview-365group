@@ -16,7 +16,7 @@ for (const b of built) {
  ALL.filter(c => c.s.startsWith(pre) || c.h1.toLowerCase().startsWith(b.B.toLowerCase())).sort((x, y) => y.date.localeCompare(x.date)).forEach((c, i) => rows.push([
   "camera-hanh-trinh-" + b.slug, b.B, `cam-${b.slug}-${String(i + 1).padStart(2, "0")}`, c.h1.replace(/\s*\|\s*Auto365$/, ""), "https://auto365.vn/" + c.s,
   c.date.slice(0, 10), c.lap || "", c.loc === "HQ" ? "Auto365.vn – Trụ Sở Chính, TP.HCM (theo bài)" : "", (IMG[c.s] || []).length,
-  "A – bài ca đã đăng trên auto365.vn, có ảnh thân bài", c.add ? "CHỜ – Nguyễn Quang Đạo" : "Nguyễn Quang Đạo", c.add ? "" : PEND2.has(c.s) ? "2026-12-12" : PEND.has(c.s) ? "2026-12-11" : "2026-12-10", sha[b.slug]]));
+  "A – bài ca đã đăng trên auto365.vn, có ảnh thân bài", "Nguyễn Quang Đạo", c.add || PEND2.has(c.s) ? "2026-12-12" : PEND.has(c.s) ? "2026-12-11" : "2026-12-10", sha[b.slug]]));
 }
 fs.writeFileSync(path.join(__dirname, "ho-so-ca-camera-hang-xe.csv"), "﻿" + rows.map(r => r.map(q).join(",")).join("\r\n"));
 
@@ -31,7 +31,7 @@ const md = `# 03 — Phiếu tự kiểm V2.3: Camera hành trình theo hãng xe
 | Quyết định 09/12 | Chỉ nộp reviewer 7 trang qua 3 ngưỡng; 6 trang Subaru, Jeep, Suzuki, Audi, Mercedes-Benz, Peugeot tạm không nộp, giữ trên preview đến khi đủ ca thật. Quyết định 14/12/2026: 1 ca thật là đủ, không trừ điểm vì số ca |
 | Phạm vi | 13 trang \`/camera-hanh-trinh-<hãng>/\` có ca lắp thật (28 hãng 0 ca chấm riêng, chưa đủ điều kiện) |
 | Canonical | \`https://auto365.vn/camera-hanh-trinh/<hãng>\` |
-| Kiểm duyệt kỹ thuật | Anh Nguyễn Quang Đạo — duyệt nội dung 09/12/2026, duyệt lại giá bộ + sửa KD-148..151 ngày 10/12/2026, duyệt sapo + hero mới 11/12/2026 (lastReviewed 2026-12-11); 8 hãng Audi, Mercedes-Benz, Peugeot, Jeep, Suzuki, Skoda, Geely, Lynk & Co: duyệt lại bản vá theo phiếu v2.3 ngày 26/12/2026 (lastReviewed 2026-12-26); phần chữ riêng từng hãng (fix-8-rieng.js) viết thêm sau đó, anh Đạo duyệt cùng ngày 26/12/2026; sapo một câu của 11 hãng: duyệt 29/12/2026 (lastReviewed 2026-12-29) |
+| Kiểm duyệt kỹ thuật | Anh Nguyễn Quang Đạo — duyệt nội dung 09/12/2026, duyệt lại giá bộ + sửa KD-148..151 ngày 10/12/2026, duyệt sapo + hero mới 11/12/2026 (lastReviewed 2026-12-11); 8 hãng Audi, Mercedes-Benz, Peugeot, Jeep, Suzuki, Skoda, Geely, Lynk & Co: duyệt lại bản vá theo phiếu v2.3 ngày 26/12/2026 (lastReviewed 2026-12-26); phần chữ riêng từng hãng (fix-8-rieng.js) viết thêm sau đó, anh Đạo duyệt cùng ngày 26/12/2026; sapo một câu của 11 hãng: duyệt 29/12/2026 (lastReviewed 2026-12-29); sapo mới 17 hãng + 38 ca bổ sung: duyệt 30/12/2026 (lastReviewed 2026-12-30) |
 | Test máy thật | PASS 09/12/2026; test lại máy thật sau sửa KD-148..151 (gồm 17 trang sửa bộ chọn dòng xe) PASS 10/12/2026 (người phụ trách xác nhận) + kiểm tự động 375px cả 41 trang: không tràn, không ảnh lỗi, FAQ schema khớp |
 | Chuẩn | Auto365 V2.3; ngưỡng: Tổng ≥95 · SEO ≥28,50/30 · GEO ≥23,75/25 |
 | Hồ sơ ca | [ho-so-ca-camera-hang-xe.csv](ho-so-ca-camera-hang-xe.csv) — mỗi ca: mã ca, URL bài, ngày, nơi thi công, số ảnh, cấp bằng chứng, người/ngày xác nhận, SHA-256 trang |
@@ -59,9 +59,9 @@ ${lines.join("\n")}
 | G-V1 | Video: Toyota (Innova Cross), Kia (Carnival, Carens), Mitsubishi (Xpander), Hyundai (Kona), Jeep (Wrangler) có clip lắp đúng hãng (lấy từ sitemap-video auto365.vn); các trang khác là clip minh họa, đã gắn nhãn "Minh họa trên xe khác" | GEO −0,25 đến −0,5 |
 | G-R1 | Bài camera liên quan đúng hãng (ca camera 360/3 mắt, bài hướng dẫn theo dòng xe) hiển thị ở mục "Bài viết khác về camera": Ford, Hyundai, Kia, Mitsubishi, Toyota, Mazda, Suzuki (+ BYD, MG, Nissan hãng 0 ca) | GEO +0,25 |
 | G-M1 | Mazda: thêm ảnh thi công thật CX-5 (A510 trên CX-5 Luxury 2021, A810S trên CX-5 2026) lấy từ bài camera-hanh-trinh-mazda-cx5-gia-bao-nhieu; anh Đạo đã xác nhận 10/12 | GEO +0,25 |
-| G-S2 | 30/12/2026: sapo 17 hãng có ca viết lại hai câu (lợi ích + dòng xe phổ biến + cách lắp riêng hãng, không ghi giá), thay bản G-S0; nguồn sapo-17.js; chờ anh Đạo duyệt | Nội dung |
-| G-S0 | 29/12/2026: Toyota, Ford, Mitsubishi, Kia, Honda, Hyundai, Mazda, Subaru, Skoda, Geely, Lynk & Co đổi sapo còn một câu, không ghi giá (owner chốt, thay bản G-S1; anh Đạo duyệt 29/12/2026, lastReviewed 2026-12-29). 30/12/2026: Audi, Mercedes-Benz, Peugeot, Jeep, Suzuki, MG đổi theo cùng câu sapo (chờ anh Đạo duyệt). Form 41 trang: "gọi lại" đổi thành "liên hệ lại" | Nội dung |
-| G-C2 | 30/12/2026: rà lại sitemap blog, bổ sung 38 ca thật đã đăng (đều tại Trụ Sở Chính): Toyota 16 ca, Ford 14, Hyundai 12, Mazda 11, Kia 9, Honda 8, Mitsubishi 7, MG 1 (MG5, ca đầu tiên). Chờ anh Đạo duyệt | GEO tăng, chờ chấm lại |
+| G-S2 | 30/12/2026: sapo 17 hãng có ca viết lại hai câu (lợi ích + dòng xe phổ biến + cách lắp riêng hãng, không ghi giá), thay bản G-S0; nguồn sapo-17.js; anh Đạo duyệt 30/12/2026 (lastReviewed 2026-12-30) | Nội dung |
+| G-S0 | 29/12/2026: Toyota, Ford, Mitsubishi, Kia, Honda, Hyundai, Mazda, Subaru, Skoda, Geely, Lynk & Co đổi sapo còn một câu, không ghi giá (owner chốt, thay bản G-S1; anh Đạo duyệt 29/12/2026, lastReviewed 2026-12-29). 30/12/2026: Audi, Mercedes-Benz, Peugeot, Jeep, Suzuki, MG đổi theo cùng câu sapo (đã thay bằng G-S2). Form 41 trang: "gọi lại" đổi thành "liên hệ lại" | Nội dung |
+| G-C2 | 30/12/2026: rà lại sitemap blog, bổ sung 38 ca thật đã đăng (đều tại Trụ Sở Chính): Toyota 16 ca, Ford 14, Hyundai 12, Mazda 11, Kia 9, Honda 8, Mitsubishi 7, MG 1 (MG5, ca đầu tiên). Anh Đạo duyệt 30/12/2026 | GEO tăng, chờ chấm lại |
 | G-U2 | 30/12/2026 (41 trang): bỏ các câu dẫn dưới tiêu đề (chọn xe, kiểm tra, chi nhánh, bài khác), câu tóm tắt ca và câu giá dưới thẻ ca theo yêu cầu owner; ý "đã gồm VAT" chuyển vào FAQ giá; giữ ghi chú "xe hãng khác". Sửa vạch trắng ở đầu form (Audi, Mercedes-Benz, Hyundai, Nissan) | UX |
 | G-S1 | Sapo dạng định nghĩa ("Camera hành trình cho xe X (dòng xe…) là thiết bị…", nêu cụm camera an toàn của hãng) cho Toyota, Ford, Mitsubishi, Kia, Honda, Hyundai, Mazda, Subaru; không ghi giá/số ca; anh Đạo duyệt 11/12/2026; Skoda, Geely, Lynk & Co duyệt 12/12; Audi, Mercedes-Benz, Peugeot, Jeep, Suzuki duyệt 14/12/2026; 33 hãng chưa lên web (8 hãng có ca + 25 hãng 0 ca) viết lại sapo 3 ý ngắn: là gì, nên chọn loại nào, lắp và lấy nguồn; anh Đạo duyệt 22/12/2026 | GEO +0,25 |
 | G-K1 | 12/12: từ khoá "camera hành trình (cho) xe [hãng]" trong 6 H2 + thẻ kiểm tra; bỏ 2 thẻ lặp ở mục "gồm những gì"; gộp "Lưu ý riêng" vào mục "cần lưu ý gì" (cả 41 trang); anh Đạo duyệt Honda/Hyundai/Mazda/Subaru 12/12 | Nội dung +0,25, SEO +0,25 |
@@ -75,7 +75,7 @@ ${lines.join("\n")}
 | Việc | Người | Trạng thái |
 |---|---|---|
 | Ký xác nhận 44 ca trong hồ sơ CSV (đúng xe, đúng camera, thi công tại Trụ Sở Chính) | Anh Nguyễn Quang Đạo | ĐÃ KÝ 10/12/2026 |
-| Ký xác nhận 38 ca bổ sung 30/12/2026 (Toyota, Ford, Mitsubishi, Kia, Honda, Hyundai, Mazda, MG5), bài đã đăng trên auto365.vn | Anh Nguyễn Quang Đạo | CHỜ |
+| Ký xác nhận 38 ca bổ sung 30/12/2026 (Toyota, Ford, Mitsubishi, Kia, Honda, Hyundai, Mazda, MG5), bài đã đăng trên auto365.vn | Anh Nguyễn Quang Đạo | ĐÃ DUYỆT 30/12/2026 |
 | Video lắp camera quay đúng hãng (ưu tiên Ford, Toyota, Honda) | Media | CHỜ |
 | Production: route \`/camera-hanh-trinh/<hãng>\`, test form endpoint production | IT | CHỜ |
 `;
