@@ -53,7 +53,6 @@ export default {
 
   // Khối 1: mã nên xem trước (thay bảng 12 mã)
   picksTitle: 'Mã phim 3M nên xem trước cho xe VinFast',
-  picksIntro: 'Bốn mã nên xem trước với xe VinFast, mỗi mã gắn với một kiểu xe hoặc vị trí kính.',
   picks: [
     ['CR BLK 60', 'Kính lái', 'Giữ kính lái sáng cho VF 6 Plus, VF 7, VF 8 và VF 9, các bản có HUD. Bật HUD và nhìn qua mẫu phim trước khi dán.'],
     ['IR50', 'Kính lái', 'Dòng Ceramic IR không kim loại theo tài liệu 3M, hợp với xe dịch vụ Green thường dùng thẻ thu phí ePass.'],
@@ -62,7 +61,6 @@ export default {
   ],
 
   // Khối ca xe thật (chỉ ca có thật; nơi làm ghi đúng)
-  casesIntro: 'Các xe dưới đây thi công tại Auto365 Trụ Sở Chính, TP.HCM, thuộc hệ thống 365 Group.',
   casesMore: { href: 'https://3m.365group.com.vn/hinh-dan-phim-3m.html', label: 'Thư viện thi công' },
   cases: [
     ['https://auto365.vn/vinfast-vf3-dan-phim-3m-ceramic-hybrid', 'hinh/ca-vf3.webp', 'VinFast VF 3 đã dán phim 3M Ceramic NR', 'VF 3: Ceramic NR', 'Kính lái NR35, sườn trước NR25 để dễ nhìn gương, sườn sau NR5 và kính lưng NR15.'],
@@ -72,7 +70,6 @@ export default {
   ],
 
   glassTitle: 'Kính xe VinFast cần lưu ý gì khi dán phim?',
-  glassIntro: 'Trang bị kính khác nhau theo dòng xe và phiên bản Eco hay Plus, nên báo đúng phiên bản khi hỏi đại lý.',
   glass: [
     ['VF 5', 'Kính chắn gió chống tia UV', 'VinFast cho biết kính chắn gió VF 5 có khả năng chống tia UV. Khi chọn phim, phần cần so thêm là độ sáng và mức cản nhiệt.'],
     ['VF 6, VF 7', 'HUD, trần kính tùy chọn', 'VF 7 và VF 6 Plus có HUD, nên thử hình hiển thị qua mẫu phim. VF 7 Plus có thêm tùy chọn trần kính toàn cảnh.'],
@@ -81,7 +78,6 @@ export default {
   ],
 
   dealerTitle: 'Tìm đại lý dán phim 3M cho xe VinFast',
-  dealerText: 'Gọi trước để hẹn giờ, xem mẫu phim trên kính xe và nhận báo giá theo đúng phiên bản VinFast.',
 
   faq: [
     ['Mỗi dòng VinFast hợp với gói phim 3M nào?', 'Tùy dòng xe. Các bản có HUD như VF 6 Plus, VF 7, VF 8, VF 9 nên giữ kính lái sáng, chẳng hạn CR BLK 60 trong gói Crystalline CR BLK, và thử HUD qua mẫu phim. Xe dịch vụ Green thường dùng thẻ thu phí có thể xem Ceramic IR, dòng không kim loại. VF 2, VF 3 cần tiết kiệm chi phí thì gói Ceramic NR có giá thấp hơn 5 gói còn lại.'],
