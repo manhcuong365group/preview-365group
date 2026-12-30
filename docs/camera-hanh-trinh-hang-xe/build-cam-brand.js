@@ -232,7 +232,7 @@ function build(slug) {
  };
  // Sapo một câu, không ghi giá (owner chốt 29/12/2026)
  const SAPO1 = ["toyota","ford","mitsubishi","kia","honda","hyundai","mazda","subaru","skoda","geely","lynk-co"];
- const SAPO2 = ["audi","mercedes","peugeot","jeep","suzuki"]; // đổi sapo 30/12/2026
+ const SAPO2 = ["audi","mercedes","peugeot","jeep","suzuki","mg"]; // đổi sapo 30/12/2026
  const LEAD = SAPO1.concat(SAPO2).includes(slug) ? `Camera hành trình cho xe ${B} tại Auto365.vn gồm loại 1 kênh, 2 kênh trước – sau hoặc 3 kênh có cabin, chọn theo dòng xe và nhu cầu ghi hình khi đỗ.` : (X && X.lead) || LEAD_X[slug] || `Chọn camera hành trình cho xe ${B} theo dòng xe, vị trí gắn và nhu cầu ghi hình khi đỗ. ${FACT.length > 130 ? FACT.split(/;\s*/)[0].replace(/\.?$/, ".") : FACT} ${NC ? `Kỹ thuật viên kiểm tra xe trước khi tư vấn mẫu, lắp tại Trụ Sở Chính TP.HCM và hơn 90 chi nhánh.` : `Auto365 tư vấn và lắp camera hành trình cho xe ${B} tại Trụ Sở Chính TP.HCM và hơn 90 chi nhánh, kèm ảnh thi công các ca thực tế.`}`;
  const URL = "https://auto365.vn/camera-hanh-trinh/" + slug;
  const ld = { "@context": "https://schema.org", "@graph": [
