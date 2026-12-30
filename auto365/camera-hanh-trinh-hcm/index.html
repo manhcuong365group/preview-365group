@@ -272,6 +272,52 @@ html body #dau-trang .lp-h.lp-h{font-size:22px;line-height:1.25;letter-spacing:-
 @media(max-width:760px){html body #dau-trang .mk-in h1.h1{font-size:24px;line-height:1.28}html body #dau-trang .lp-h.lp-h{font-size:19px;line-height:1.35}.qe h2{font-size:19px;font-weight:600}}
 .hx{display:inline}@media(max-width:760px){.hx{display:none}html body #dau-trang h1,html body #dau-trang .lp-h.lp-h{text-wrap:wrap}}
 </style>
+<style>/* popup 30-12: cung khung popup trang phim 3M (anh trai desktop, bottom sheet 2x2 mobile) */
+#dn-modal.pp-dlg{border:0;padding:0;margin:auto;width:min(920px,calc(100vw - 32px));max-width:none;max-height:calc(100vh - 32px);overflow:hidden;border-radius:24px;background:#fff;color:#201f20;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+#dn-modal.pp-dlg[open]{display:grid;grid-template-columns:47% minmax(0,1fr);animation:pp-in .25s ease}
+#dn-modal.pp-dlg::backdrop{background:rgba(15,18,24,.55)}
+@keyframes pp-in{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
+#dn-modal .pp-side{position:relative;background:#1d2a38;min-height:100%}#dn-modal .pp-side img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+#dn-modal .pp-main{position:relative;padding:26px 28px 18px;overflow:auto;max-height:calc(100vh - 32px);box-sizing:border-box}
+#dn-modal .pp-x{position:absolute;top:16px;right:16px;z-index:2;width:34px;height:34px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.92);color:#222;font-size:26px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.25)}
+#dn-modal h2{margin:0 30px 10px 0;padding:0;font-size:25px;line-height:30px;font-weight:700;color:#14161a}#dn-modal h2 em{font-style:normal;color:var(--r)}
+#dn-modal .pp-bar{display:block;width:56px;height:3px;border-radius:2px;background:var(--r);margin:0 0 10px}
+#dn-modal .pp-sla{margin:0 0 14px;font-size:14px;line-height:1.6;color:#3d3f44}
+#dn-modal .dn-modal__pk{margin:-6px 0 12px;font-size:13.5px;color:#3d3f44}
+#dn-modal .pp-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+#dn-modal .pp-g label{display:block;margin:0;min-width:0}#dn-modal .pp-l{display:block;margin:0 0 5px;font-size:13px;line-height:1.55;font-weight:500;color:#1a1b1d}
+#dn-modal .pp-in{position:relative;display:block}#dn-modal .pp-in svg{position:absolute;left:13px;top:50%;width:18px;height:18px;transform:translateY(-50%);fill:none;stroke:#8a857c;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+#dn-modal .pp-in input,#dn-modal .pp-in select{display:block;width:100%;height:44px;min-height:0;margin:0;padding:0 14px 0 40px;border:1px solid #cfd3d9;border-radius:10px;background:#fff;color:#1a1b1d;font:inherit;font-size:14px;box-sizing:border-box;text-overflow:ellipsis}
+#dn-modal .pp-in select{-webkit-appearance:none;appearance:none;padding-right:30px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%2346484d' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 11px center/12px 8px}
+#dn-modal .pp-in input:focus,#dn-modal .pp-in select:focus{outline:none;border-color:#14161a;box-shadow:0 0 0 3px rgba(20,22,26,.08)}
+#dn-modal .pp-ok{position:relative;display:block;margin:16px 0 0;padding:0 0 0 28px;font-size:13px;line-height:1.5;color:#3d3f44}#dn-modal .pp-ok input{position:absolute;left:0;top:1px;width:18px;height:18px;min-height:0;margin:0;accent-color:var(--r)}#dn-modal .pp-ok a{color:var(--r)}
+#dn-modal .dn-msg{margin:8px 0 0;font-size:14px;line-height:1.5}
+#dn-modal .pp-sub{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;height:46px;margin:20px 0 0;border:0;border-radius:12px;background:var(--r);color:#fff;font:inherit;font-size:15px;font-weight:600;cursor:pointer;box-shadow:0 10px 22px rgba(198,23,44,.25)}#dn-modal .pp-sub:disabled{opacity:.7}
+#dn-modal .pp-sub svg{width:20px;height:20px;fill:#fff;stroke:#fff;stroke-width:1.2;stroke-linejoin:round}#dn-modal .pp-sub span{font-size:22px;line-height:1}
+#dn-modal .pp-foot{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0 0;padding:12px 0 0;border-top:1px solid #ece4d8}
+#dn-modal .pp-foot a{display:flex;align-items:center;justify-content:center;gap:6px;height:44px;padding:0 6px;border-radius:10px;font-size:13.5px;font-weight:600;text-decoration:none;white-space:nowrap;box-sizing:border-box;min-width:0}
+#dn-modal .pp-hot{border:1px solid #e7b3bb;color:var(--r)}#dn-modal .pp-hot svg{width:16px;height:16px;fill:var(--r);flex:none}#dn-modal .pp-hot b{font-weight:600}#dn-modal .pp-hot span{display:none}
+#dn-modal .pp-zl{background:#0068ff;color:#fff}#dn-modal .pp-zl .zl-ic{background:#fff;color:#0068ff;font-size:11px;font-weight:700;line-height:1.2;padding:3px 6px;border-radius:6px}
+#dn-modal .pp-dir{border:1px solid var(--r);color:var(--r)}#dn-modal .pp-dir svg{width:16px;height:16px;fill:none;stroke:var(--r);stroke-width:2;flex:none}
+@media(max-width:767px){
+#dn-modal.pp-dlg{inset:auto 0 0;margin:0;width:100%;max-height:calc(100dvh - 40px);border-radius:20px 20px 0 0;overflow:auto;overscroll-behavior:contain}
+#dn-modal.pp-dlg[open]{display:block;animation:sh9 .3s cubic-bezier(.22,.61,.36,1)}
+#dn-modal .pp-side,#dn-modal .pp-bar,#dn-modal .pp-l,#dn-modal .pp-sub svg,#dn-modal .pp-sub span,#dn-modal .pp-foot .pp-dir,#dn-modal .pp-hot b,#dn-modal .pp-zl .zl-ic{display:none}
+#dn-modal .pp-main{padding:18px 16px calc(14px + env(safe-area-inset-bottom));max-height:none;overflow:visible}
+#dn-modal .pp-x{top:8px;right:8px;width:44px;height:44px;font-size:22px;background:#f1efeb;color:#17181b;box-shadow:none}
+#dn-modal h2{margin:0 46px 0 0;font-size:21px;line-height:1.3;color:#17181b}
+#dn-modal .pp-sla{margin:6px 0 12px;font-size:14.5px;line-height:1.45;color:#4a4d53}
+#dn-modal .pp-g{gap:10px 8px}
+#dn-modal .pp-in input,#dn-modal .pp-in select{height:46px;font-size:16px;padding:0 8px 0 36px;border-color:#d9d4cb}#dn-modal .pp-in select{padding-right:26px;background-position:right 9px center}#dn-modal .pp-in svg{left:11px}
+#dn-modal .pp-ok{margin:12px 0 0;font-size:14px}
+#dn-modal .pp-sub{height:50px;margin-top:14px;border-radius:10px;box-shadow:none;font-size:16px;font-weight:700}
+#dn-modal .pp-foot{grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;padding:0;border:0}
+#dn-modal .pp-foot a{font-size:15px;font-weight:700;gap:8px;background:#fff}
+#dn-modal .pp-hot{border-color:#e6b8bf}#dn-modal .pp-hot svg{width:18px;height:18px}#dn-modal .pp-hot span{display:inline}
+#dn-modal .pp-zl{border:1px solid #a9cbff;color:#0057d9}
+}
+@media(prefers-reduced-motion:reduce){#dn-modal.pp-dlg[open]{animation:none}}
+</style>
 </head>
 <body>
 <header class="lp-top"><div class="lp-w"><a class="lp-brand" href="#dau-trang" aria-label="Auto365.vn – Trụ Sở Chính"><img src="hinh/logo-auto365.png" alt="Auto365" width="906" height="84"><span>Lắp camera hành trình</span></a>
@@ -331,23 +377,19 @@ html body #dau-trang .lp-h.lp-h{font-size:22px;line-height:1.25;letter-spacing:-
 
 <p class="lp-ft__m">Ở tỉnh khác? <a href="https://auto365.vn/chi-nhanh" target="_blank" rel="noopener">Xem chi nhánh gần bạn</a> · <a href="https://auto365.vn/chinh-sach-bao-mat-tai-auto365" target="_blank" rel="noopener">Chính sách bảo mật</a></p></div><div class="lp-map"><iframe title="Bản đồ Auto365.vn – Trụ Sở Chính, Hiệp Bình, TP.HCM" src="https://www.google.com/maps?q=Auto365.vn+Tr%E1%BB%A5+S%E1%BB%9F+Ch%C3%ADnh&amp;ll=10.8402348,106.7137664&amp;z=14&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen=""></iframe></div></div></div></footer>
 <nav class="lp-dock" aria-label="Liên hệ nhanh"><a class="dn-btn dn-btn--line" href="tel:0365365911" data-track="call_float">Gọi ngay</a><a class="dn-btn dn-btn--zalo" href="https://zalo.me/0365365911" target="_blank" rel="noopener" data-track="zalo_float">Zalo</a><button type="button" class="dn-btn dn-btn--red" data-open-lead="" data-track="cta_float">Nhận báo giá</button></nav>
-<dialog class="dn-modal" id="dn-modal" aria-labelledby="dn-modal-t"><button type="button" class="dn-modal__x" data-close="" aria-label="Đóng form tư vấn">×</button><div class="lp-md"><div class="lp-pi"><ul><li><b>★ 5,0</b>28 đánh giá Google</li><li><b>12 tháng</b>Bảo hành hãng</li><li><b>70mai, Vietmap</b>Đại lý lắp đặt</li></ul><img src="hinh/hero-camera-trong-xe.webp" alt="" loading="lazy"></div>
+<dialog class="pp-dlg" id="dn-modal" aria-labelledby="dn-modal-t"><button type="button" class="pp-x" data-close="" aria-label="Đóng form tư vấn">×</button><div class="pp-side"><img src="hinh/hero-camera-trong-xe.webp" alt="" width="1400" height="933" loading="lazy" decoding="async"></div><div class="pp-main">
  <form action="/api/leads" method="post" novalidate="" data-lead="popup" id="mf">
-  
-  <h2 class="full" id="dn-modal-t">Nhận tư vấn lắp camera</h2>
-  <p class="dn-modal__sla full">Auto365 sẽ liên lạc với quý khách sớm nhất.</p>
-  <p class="dn-modal__pk full" id="dn-modal-pk" hidden=""></p>
-  <label>Dòng xe, đời xe<input name="car_model" type="text" placeholder="Dòng xe, VD: Everest 2025" maxlength="80" required=""></label>
-  <label>Số điện thoại<input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="Nhập số điện thoại" maxlength="16" required=""></label>
-  <label class="h9">Họ tên (tùy chọn)<input name="fullname" type="text" autocomplete="name" placeholder="Nhập họ tên" maxlength="60"></label>
-  <label class="h9">Khu vực<select name="province" id="dn-province"></select></label>
+  <h2 id="dn-modal-t">Nhận tư vấn <em>lắp camera</em></h2><i class="pp-bar"></i>
+  <p class="pp-sla">Auto365 sẽ liên lạc với quý khách sớm nhất.</p>
+  <p class="dn-modal__pk" id="dn-modal-pk" hidden=""></p>
+  <div class="pp-g"><label><span class="pp-l">Họ và tên</span><span class="pp-in"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg><input name="fullname" type="text" autocomplete="name" placeholder="Nhập họ tên" maxlength="60"></span></label><label><span class="pp-l">Số điện thoại</span><span class="pp-in"><svg viewBox="0 0 24 24"><path d="M5 3h3.5l1.6 4.4-2.2 1.4a11 11 0 0 0 5.3 5.3l1.4-2.2L19 13.5V17a2 2 0 0 1-2 2A15 15 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="Nhập số điện thoại" maxlength="16" required=""></span></label><label><span class="pp-l">Dòng và đời xe</span><span class="pp-in"><svg viewBox="0 0 24 24"><path d="M3 15l1.6-5A2 2 0 0 1 6.5 8.5h11a2 2 0 0 1 1.9 1.5L21 15v3h-2.5M5.5 18H3v-3h18"/><circle cx="7.5" cy="16.5" r="1.6"/><circle cx="16.5" cy="16.5" r="1.6"/></svg><input name="car_model" type="text" placeholder="Ví dụ: Everest 2025" maxlength="80" required=""></span></label><label><span class="pp-l">Khu vực</span><span class="pp-in"><svg viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg><select name="province" id="dn-province"></select></span></label></div>
   <select name="package_name" id="dn-product" hidden="" aria-hidden="true" tabindex="-1"></select>
-  <label class="full lp-nt h9">Nội dung cần tư vấn <small>(không bắt buộc)</small><textarea name="note" rows="2" placeholder="VD: cần ghi cả trước và sau, có ghi khi đỗ xe…"></textarea></label>
   <input type="hidden" name="branch" value="Auto365.vn – Trụ Sở Chính (Hiệp Bình)">
   <input type="text" name="form-honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
-  <label class="ck full"><input type="checkbox" name="consent" required=""> Tôi đồng ý để Auto365 liên hệ tư vấn theo <a href="https://auto365.vn/chinh-sach-bao-mat-tai-auto365" target="_blank" rel="noopener">Chính sách bảo mật</a>.</label>
-  <div class="dn-modal__act full"><button class="dn-btn dn-btn--red" type="submit">Gửi thông tin tư vấn</button><a class="dn-btn dn-btn--line" href="tel:0365365911"><span class="lg9">Gọi 0365 365 911</span><span class="z9s">Gọi ngay</span></a><a class="dn-btn z9" href="https://zalo.me/0365365911" target="_blank" rel="noopener" data-track="zalo_popup">Nhắn Zalo</a></div>
-  <p class="dn-msg full" role="status" aria-live="polite"></p>
+  <label class="pp-ok"><input type="checkbox" name="consent" required=""> Tôi đồng ý để Auto365 liên hệ tư vấn theo <a href="https://auto365.vn/chinh-sach-bao-mat-tai-auto365" target="_blank" rel="noopener">Chính sách bảo mật</a>.</label>
+  <p class="dn-msg" role="status" aria-live="polite"></p>
+  <button class="pp-sub" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 3 10.5l7 2.5 2.5 7z"/><path d="m10 13 4.5-4.5"/></svg>Gửi thông tin tư vấn<span aria-hidden="true">›</span></button>
+  <div class="pp-foot"><a class="pp-hot" href="tel:0365365911" aria-label="Gọi 0365 365 911"><svg viewBox="0 0 24 24"><path d="M5 3h3.5l1.6 4.4-2.2 1.4a11 11 0 0 0 5.3 5.3l1.4-2.2L19 13.5V17a2 2 0 0 1-2 2A15 15 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><b>0365 365 911</b><span>Gọi ngay</span></a><a class="pp-zl" href="https://zalo.me/0365365911" target="_blank" rel="noopener" data-track="zalo_popup"><span class="zl-ic" aria-hidden="true">Zalo</span>Chat Zalo</a><a class="pp-dir" href="https://www.google.com/maps/dir/?api=1&amp;destination=Auto365.vn+Tr%E1%BB%A5+S%E1%BB%9F+Ch%C3%ADnh&amp;destination_place_id=ChIJidnSDowpdTERwwtQPvQanoo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>Chỉ đường</a></div>
  </form>
 </div></dialog>
 <dialog class="dn-lb" id="dn-lb" aria-label="Xem ảnh lớn"><button type="button" aria-label="Đóng ảnh">×</button><img alt=""></dialog>
@@ -362,8 +404,9 @@ var want=(new URLSearchParams(location.search).get('loai')||'').toLowerCase();if
 tabs.addEventListener('click',function(e){var b=e.target.closest('.dn-tab');if(!b)return;[].forEach.call(tabs.children,function(x){var on=x===b;x.classList.toggle('is-on',on);x.setAttribute('aria-selected',on)});CAT.forEach(function(c){document.getElementById('pk-'+c.id).hidden=c.id!==b.dataset.cat;if(c.id===b.dataset.cat)guide.innerHTML=c.g});if(window.gtag)gtag('event','select_category',{category:b.dataset.cat})});
 
 // form selects
+if(matchMedia('(max-width:767px)').matches)[['fullname','Họ tên'],['phone','Số điện thoại'],['car_model','Dòng xe']].forEach(function(x){var e=document.querySelector('#mf [name='+x[0]+']');if(e)e.placeholder=x[1]});
 var pv=document.getElementById('dn-province'),Q=['TP. Thủ Đức','Quận 1','Quận 3','Quận 4','Quận 5','Quận 6','Quận 7','Quận 8','Quận 10','Quận 11','Quận 12','Bình Thạnh','Gò Vấp','Phú Nhuận','Tân Bình','Tân Phú','Bình Tân','Hóc Môn','Củ Chi','Bình Chánh','Nhà Bè','Cần Giờ'];
-pv.innerHTML='<optgroup label="TP.HCM – theo quận/huyện cũ (trước 07/2025)"><option value="TP.HCM">TP.HCM – chưa chọn khu vực</option>'+Q.map(function(q){return '<option value="TP.HCM – '+q+'">'+q+'</option>'}).join('')+'</optgroup><optgroup label="Tỉnh lân cận – tên tỉnh cũ"><option>Bình Dương</option><option>Đồng Nai</option><option>Long An / Tây Ninh</option><option>Bà Rịa – Vũng Tàu</option><option>Tỉnh/thành khác</option></optgroup>';
+pv.innerHTML='<optgroup label="TP.HCM – theo quận/huyện cũ (trước 07/2025)"><option value="TP.HCM">'+(matchMedia('(max-width:767px)').matches?'Khu vực':'Chọn khu vực')+'</option>'+Q.map(function(q){return '<option value="TP.HCM – '+q+'">'+q+'</option>'}).join('')+'</optgroup><optgroup label="Tỉnh lân cận – tên tỉnh cũ"><option>Bình Dương</option><option>Đồng Nai</option><option>Long An / Tây Ninh</option><option>Bà Rịa – Vũng Tàu</option><option>Tỉnh/thành khác</option></optgroup>';
 var ps=document.getElementById('dn-product');
 ps.innerHTML='<option value="">Cần tư vấn</option>'+CAT.map(function(c){return '<optgroup label="'+esc(c.n)+'">'+c.items.map(function(k){return '<option>'+esc(k.n)+'</option>'}).join('')+'<option value="'+esc(c.n)+' – nhờ tư vấn mẫu">'+esc(c.n)+' – nhờ tư vấn mẫu</option></optgroup>'}).join('')+'<optgroup label="Khác"><option>Camera 4G/LTE xem từ xa</option><option>Chưa biết chọn – nhờ tư vấn theo xe</option></optgroup>';
 
@@ -382,7 +425,7 @@ f.addEventListener('submit',function(e){
  if(!/^0(3|5|7|8|9)\d{8}$/.test(phone))return show('Số điện thoại chưa đúng (vd: 0365 365 911).');
  if(!f.consent.checked)return show('Vui lòng xác nhận đồng ý để Auto365 liên hệ.');
  var d=new FormData(f),q=new URLSearchParams(location.search);
- d.set('phone',phone);d.set('car_model',car);d.set('fullname',f.fullname.value.trim()||'Khách để số trên landing');d.set('note',['Xe: '+car,f.note.value.trim()].filter(Boolean).join(' | '));d.set('service','Camera hành trình');d.set('province',d.get('province')||'TP.HCM');
+ d.set('phone',phone);d.set('car_model',car);d.set('fullname',f.fullname.value.trim()||'Khách để số trên landing');d.set('note',['Xe: '+car,f.note?f.note.value.trim():''].filter(Boolean).join(' | '));d.set('service','Camera hành trình');d.set('province',d.get('province')||'TP.HCM');
  d.set('source_page','Landing Camera HCM – '+f.dataset.lead);d.set('source_url',location.href);d.set('referrer',document.referrer||'');
  ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','gclid','gbraid','wbraid','fbclid'].forEach(function(k){d.set(k,q.get(k)||'')});
  var pk=String(d.get('package_name')||''),btn=f.querySelector('button[type=submit]');btn.disabled=true;
@@ -414,11 +457,11 @@ if(e.target===d||e.target.closest('#dn-lb button'))d.close()})})();
 var t=document.querySelector('.lp-track');[].forEach.call(document.querySelectorAll('.lp-nv'),function(b){b.addEventListener('click',function(){var w=t.clientWidth,m=t.scrollWidth-w,x=t.scrollLeft+(b.classList.contains('is-n')?w:-w);t.scrollTo({left:x>m+4?0:x<-4?m:x,behavior:'smooth'})})});
 var K='lp365'+location.pathname,st={n:0,seen:[],done:0};try{if(/(github\.io|pages\.dev)$/.test(location.hostname))sessionStorage.removeItem(K);st=JSON.parse(sessionStorage.getItem(K))||st}catch(e){}
 function save(){try{sessionStorage.setItem(K,JSON.stringify(st))}catch(e){}}
-var d=document.getElementById('dn-modal'),h=document.getElementById('dn-modal-t'),h0=h.textContent,last=0,ps=document.getElementById('dn-product');
-d.addEventListener('close',function(){last=Date.now();h.textContent=h0});
+var d=document.getElementById('dn-modal'),h=document.getElementById('dn-modal-t'),h0=h.innerHTML,last=0,ps=document.getElementById('dn-product');
+d.addEventListener('close',function(){last=Date.now();h.innerHTML=h0});
 document.addEventListener('click',function(e){if(e.target.closest('.qf button,[data-open-lead],a[href^="tel:"],a[href*="zalo.me"]')){st.done=1;save()}},true);
-function show(id,tx){if(st.done||st.n>=2||st.seen.indexOf(id)>=0||document.querySelector('dialog[open]')||(document.activeElement&&document.activeElement.closest('.qf'))||Date.now()-last<15000||!d.showModal)return;st.n++;st.seen.push(id);save();h.textContent=tx;ps.value='';ps.dispatchEvent(new Event('change'));d.showModal();if(window.gtag)gtag('event','popup_lead_form',{source:id})}
-if('IntersectionObserver'in window)[[["mau-noi-bat"],"gia","Đăng ký tư vấn lắp camera"],[["quy-trinh","faq"],"duoi","Nhận báo giá camera theo xe"]].forEach(function(p){var els=p[0].map(function(i){return document.getElementById(i)}).filter(Boolean),on=[],n=0;var io=new IntersectionObserver(function(x){x.forEach(function(q){var k=on.indexOf(q.target);if(q.isIntersecting&&k<0)on.push(q.target);if(!q.isIntersecting&&k>=0)on.splice(k,1)})},{rootMargin:'-35% 0px -35% 0px'});els.forEach(function(e){io.observe(e)});setInterval(function(){if(on.length&&!document.hidden&&++n>=3)show(p[1],p[2])},1000)})})();</script>
+function show(id,tx){if(st.done||st.n>=2||st.seen.indexOf(id)>=0||document.querySelector('dialog[open]')||(document.activeElement&&document.activeElement.closest('.qf'))||Date.now()-last<15000||!d.showModal)return;st.n++;st.seen.push(id);save();h.innerHTML=tx;ps.value='';ps.dispatchEvent(new Event('change'));d.showModal();if(window.gtag)gtag('event','popup_lead_form',{source:id})}
+if('IntersectionObserver'in window)[[["mau-noi-bat"],"gia","Đăng ký <em>tư vấn lắp camera</em>"],[["quy-trinh","faq"],"duoi","Nhận <em>báo giá camera</em> theo xe"]].forEach(function(p){var els=p[0].map(function(i){return document.getElementById(i)}).filter(Boolean),on=[],n=0;var io=new IntersectionObserver(function(x){x.forEach(function(q){var k=on.indexOf(q.target);if(q.isIntersecting&&k<0)on.push(q.target);if(!q.isIntersecting&&k>=0)on.splice(k,1)})},{rootMargin:'-35% 0px -35% 0px'});els.forEach(function(e){io.observe(e)});setInterval(function(){if(on.length&&!document.hidden&&++n>=3)show(p[1],p[2])},1000)})})();</script>
 <script>(function(){var m=matchMedia("(max-width:760px)");if(!m.matches)return;var a=document.querySelector(".mk-act");if(a&&"IntersectionObserver"in window)new IntersectionObserver(function(e){document.body.classList.toggle("is-top",e[0].isIntersecting)}).observe(a);
 var p=document.querySelector("#phap-ly .lp-pn");if(p){p.classList.add("is-c");var h=p.querySelector("h3");h.tabIndex=0;h.setAttribute("role","button");h.setAttribute("aria-expanded","false");var t=function(){h.setAttribute("aria-expanded",p.classList.toggle("is-op"))};h.addEventListener("click",t);h.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();t()}})}})();</script>
 
