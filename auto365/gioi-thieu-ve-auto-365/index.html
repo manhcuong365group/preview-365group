@@ -356,13 +356,14 @@ body{margin:0}
 var mp=R.querySelector('.vn-map');if(mp){var LJS='https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js',LCSS='https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css';
 function init(){if(!window.L)return;var P=JSON.parse(mp.getAttribute('data-pins')),mob=L.Browser.mobile;
 var m=L.map(mp,{scrollWheelZoom:false,dragging:!mob,touchZoom:true,tap:false,zoomSnap:.25,zoomControl:true});
+m.on("popupopen",function(){var d=mp.querySelector(".bd");if(d)d.style.visibility="hidden"});m.on("popupclose",function(){var d=mp.querySelector(".bd");if(d)d.style.visibility=""});
 L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Ocean/World_Ocean_Base/MapServer/tile/{z}/{y}/{x}',{maxZoom:13,maxNativeZoom:10,attribution:'Nền bản đồ &copy; Esri'}).addTo(m);
 
 var bs=[];P.forEach(function(p){var hq=/Trụ Sở Chính/.test(p.n),ic=L.divIcon({className:'',html:'<div class="pin'+(hq?' hq':'')+'"></div>',iconSize:hq?[20,20]:[16,16],iconAnchor:hq?[10,20]:[8,16],popupAnchor:[0,-14]});
 var mk=L.marker([p.lat,p.lng],{icon:ic,title:p.n,alt:p.n,riseOnHover:true,zIndexOffset:hq?1000:0}).addTo(m);bs.push([p.lat,p.lng]);
 var box=document.createElement('div');box.className='map-pop';var st=document.createElement('strong');st.textContent=p.n;var ad=document.createElement('p');ad.textContent=p.a;
 var ac=document.createElement('div'),a=document.createElement('a');a.className='go';a.href=p.u;a.textContent='Xem chi nhánh';var d=document.createElement('a');d.className='dir';d.href=p.m;d.target='_blank';d.rel='noopener';d.textContent='Chỉ đường';
-ac.appendChild(a);ac.appendChild(d);box.appendChild(st);box.appendChild(ad);box.appendChild(ac);mk.bindPopup(box,{maxWidth:240,autoPanPadding:[16,16]})});
+ac.appendChild(a);ac.appendChild(d);box.appendChild(st);box.appendChild(ad);box.appendChild(ac);mk.bindPopup(box,{maxWidth:240,autoPanPaddingTopLeft:[56,56],autoPanPaddingBottomRight:[16,16]})});
 var All=L.Control.extend({options:{position:'topright'},onAdd:function(){var b=L.DomUtil.create('button','map-all');b.type='button';b.textContent='Xem tất cả';L.DomEvent.disableClickPropagation(b);L.DomEvent.on(b,'click',function(){m.closePopup();fit()});return b}});new All().addTo(m);
 function fit(){if(!mp.clientWidth||!mp.clientHeight)return;m.setMinZoom(0);m.fitBounds(bs,{paddingTopLeft:[28,34],paddingBottomRight:[28,22],animate:false});m.setMinZoom(m.getZoom());place()}
 function place(){var bd=mp.querySelector('.bd');if(!bd)return;var H=mp.clientHeight,h=bd.offsetHeight,ps=[].map.call(mp.querySelectorAll('.pin'),function(x){return x.getBoundingClientRect()});for(var y=56;y<=H-h-24;y+=8){bd.style.top=y+'px';var b=bd.getBoundingClientRect();if(!ps.some(function(r){return r.left<b.right+4&&r.right>b.left-4&&r.top<b.bottom+4&&r.bottom>b.top-4}))return}bd.style.top='56px'}
