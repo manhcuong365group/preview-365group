@@ -35,6 +35,7 @@ module.exports = {
    [["2008", "408"], "2008, 408", "Đi phố hằng ngày, thỉnh thoảng đi xa.", "Khoảng trống sau gương, góc nhìn camera sau qua kính cốp dốc.", "1 kênh hoặc bộ trước – sau, chốt sau khi kiểm tra xe."],
   ] },
  jeep: {
+  tail: "Công lắp báo theo xe khi tư vấn.",
   lead: "Camera hành trình cho xe Jeep là thiết bị gắn trên kính lái để ghi hình khi xe chạy, và khi đỗ nếu có Parking Mode. Với Wrangler, Grand Cherokee, Gladiator, nên chọn thân máy gọn gắn sau gương và chỉnh góc theo kính lái dựng đứng. Trên Wrangler, vị trí camera sau cần kiểm theo loại mui; nguồn lấy theo từng đời xe.",
   cfg: "1 kênh trước", pk: "chưa xác nhận trên ca này",
   price: "Ca Jeep Wrangler Rubicon 2023 dùng Vietmap TS-C9P 1 kênh trước, giá thiết bị 1.990.000đ đã gồm VAT, kèm thẻ microSD 128GB và sạc ô tô; bộ nguồn ghi hình khi đỗ báo riêng.",
@@ -89,5 +90,18 @@ module.exports = {
    [["08"], "08", "Xe gia đình, hay đỗ ngoài trời.", "Hệ truyền động của phiên bản, phương án nguồn phụ, điều kiện dùng Parking Mode.", "Chốt mẫu camera sau khi xác nhận nguồn."],
    [["09"], "09", "Xe cỡ lớn chở nhiều người.", "Đời xe và hệ truyền động, đường dây dài qua trần, vị trí camera cabin nếu chọn 3 kênh.", "2 hoặc 3 kênh, chốt sau khi kiểm tra xe."],
    [["01", "05"], "01, 05", "Đi phố và đi xa cuối tuần.", "Cụm camera, cảm biến sau gương (nếu có); điểm lấy nguồn theo đời xe.", "1 kênh hoặc bộ trước – sau, chốt sau khi kiểm tra xe."],
+  ] },
+ // MG thêm 30/12/2026, dữ kiện từ bài ca mg5-luxury-2025-lap-70mai-a800se-hai-kenh
+ mg: {
+  cfg: "bộ trước – sau", pk: "chưa kích hoạt, xe chưa lắp bộ nguồn riêng",
+  price: "Ca MG5 Luxury 2025 dùng 70mai A800SE bộ trước – sau, giá thiết bị 3.590.000đ đã gồm VAT (bản chỉ camera trước 3.190.000đ).",
+  notes: { 0: ["MG4 EV chạy điện", "Phương án nguồn 12V và điều kiện dùng Parking Mode được kiểm tra theo phiên bản trước khi chọn mẫu camera."], 1: ["MG5 sedan", "MG5 Luxury 2025 đã lắp camera trước sau kính lái và camera sau trên kính lưng, thẻ nhớ microSD 128GB."], 2: ["Xe có MG Pilot", "Camera hành trình gắn lệch khỏi cụm camera sau gương (nếu xe có), không che vùng quan sát của cụm này."] },
+  faq: { 0: ["MG5 đã lắp camera hành trình nào tại Auto365.vn?", "MG5 Luxury 2025 đã lắp 70mai A800SE bộ trước – sau, camera trước 4K, camera sau Full HD. Khi bàn giao, hai camera hiển thị, ghi hình và xem lại được. Xe chưa có bộ nguồn riêng nên chế độ ghi hình khi đỗ chưa được kích hoạt."],
+         1: ["MG4 EV lắp camera hành trình lấy nguồn ở đâu?", "Camera hành trình dùng nguồn 12V. Kỹ thuật viên kiểm tra điểm lấy nguồn theo phiên bản MG4 EV rồi mới chốt mẫu camera và bộ nguồn khi đỗ. Auto365.vn chưa đăng ca lắp trên MG4 EV."] },
+  cards: [
+   [["MG5"], "MG5", "Ghi trước – sau trên sedan đi phố và đi xa.", "Vị trí sau gương; đường dây camera sau lên kính lưng, tránh dây sấy kính.", "MG5 Luxury 2025 đã lắp 70mai A800SE bộ trước – sau; bộ nguồn cho Parking Mode chọn thêm.", 1],
+   [["ZS", "HS", "RX5"], "ZS, HS, RX5", "SUV đi gia đình, cần ghi cả đầu xe và đuôi xe.", "Cụm camera MG Pilot sau gương (nếu có); chỗ gắn camera sau trên kính cốp.", "Bộ trước – sau, chốt sau khi kiểm tra xe."],
+   [["MG4 EV"], "MG4 EV", "Xe điện, cần ghi hình khi chạy và khi đỗ.", "Điểm lấy nguồn 12V theo phiên bản, mức điện dùng khi đỗ xe.", "Chốt mẫu camera sau khi xác nhận nguồn."],
+   [["G50"], "G50", "Xe nhiều chỗ, có thể cần ghi thêm trong cabin.", "Đường dây dài tới kính sau; vị trí camera cabin nếu chọn 3 kênh.", "2 hoặc 3 kênh, chốt sau khi kiểm tra xe."],
   ] },
 };

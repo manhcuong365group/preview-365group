@@ -82,4 +82,12 @@ module.exports = {
   f: ["Tùy phiên bản và phương án nguồn. Trên xe Lynk & Co, kỹ thuật viên xác định hệ truyền động, kiểm điểm lấy nguồn phụ rồi mới nối camera. Chủ xe nên hỏi đại lý Lynk & Co về điều kiện bảo hành khi lắp thêm thiết bị điện.",
    "06 Hyper Pro 2024 đã lắp 2 kênh. Xe chủ yếu đi phố, ít đỗ ngoài đường có thể dùng 1 kênh. Với 09, chủ xe cho biết có cần ghi cabin hay không để kỹ thuật viên kiểm phương án 3 kênh.",
    "Có, nếu camera hỗ trợ Parking Mode và có bộ nguồn tương thích. A800SE trên ca Lynk & Co 06 có tính năng này, nhưng ca đã đăng chưa xác nhận đã kích hoạt. Bản PHEV cần kiểm nguồn phụ trước; bộ nguồn báo giá riêng."] },
+ mg: {
+  title: "Camera hành trình cho xe MG5, ZS, HS | Auto365.vn",
+  desc: "Chọn camera hành trình cho xe MG: ca MG5 Luxury 2025 đã lắp trước – sau, điểm cần kiểm trên ZS, HS, RX5, G50 và nguồn điện cho MG4 EV.",
+  chk: ["Ngồi thử vị trí lái để chọn chỗ gắn sau gương, tránh cụm camera MG Pilot (nếu xe có).", "Dây đi âm theo nẹp trần, trụ A. G50 có thân xe dài nên cần tính trước chiều dài dây tới kính sau.", "Xem hộp cầu chì theo đời xe MG. MG4 EV cần xác nhận điểm lấy nguồn 12V trước khi chọn mẫu.", "MG5 gắn camera sau trên kính lưng, tránh dây sấy; ZS, HS, RX5 xem đường dây tới cửa cốp.", "Xem lại file của từng camera, kiểm tra thẻ nhớ, cài ứng dụng và hướng dẫn chủ xe tải video."],
+  k: ["Xe MG chủ yếu đi phố có thể dùng camera trước. Bộ trước – sau ghi thêm diễn biến phía đuôi xe, như ca MG5 đã lắp.", "Ca MG5 dùng camera trước 4K, camera sau Full HD. Đọc được biển số hay không còn tùy ánh sáng, thời tiết, tốc độ và kính xe.", "Cần camera có Parking Mode và bộ nguồn tương thích. Ca MG5 chưa lắp bộ nguồn này nên chế độ khi đỗ chưa kích hoạt.", "Thân máy gọn sau gương hợp với MG5, ZS; ngoài ra có dạng gương màn hình (S410, R440)."],
+  f: ["Còn tùy cách lấy nguồn cho camera. Xe xăng như MG5, ZS được xem hộp cầu chì và tải điện trước khi đấu nối; MG4 EV cần kiểm riêng nguồn 12V. Nếu xe còn bảo hành hãng, chủ xe nên hỏi trước đại lý MG về việc lắp thêm thiết bị.",
+   "MG5, MG3 đi phố có thể bắt đầu với 1 kênh trước. ZS, HS, RX5 hay đi xa hoặc đỗ ngoài đường nên xem bộ trước – sau. G50 nhiều chỗ có thể xem thêm loại 3 kênh có cabin.",
+   "Có, nếu máy có Parking Mode và xe được lắp thêm bộ nguồn tương thích. Ca MG5 Luxury 2025 chưa kích hoạt chế độ này vì xe chưa có bộ nguồn trực tiếp. Chế độ này dùng điện khi xe tắt máy, vì vậy ắc quy được kiểm trước khi chọn bộ nguồn; giá bộ nguồn tính riêng."] },
 };

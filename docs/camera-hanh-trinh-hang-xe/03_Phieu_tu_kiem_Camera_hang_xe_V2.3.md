@@ -25,10 +25,10 @@
 | Subaru | [link](https://preview-365group.pages.dev/camera-hanh-trinh-subaru/) | 4 | 28.25 | 28.75 | 24.25 | 15 | **96,25** | QUA 3 ngưỡng – NỘP | `f58a92ef643d…` |
 | Audi | [link](https://preview-365group.pages.dev/camera-hanh-trinh-audi/) | 1 | 27.75 | 28.75 | 24.5 | 15 | **96,00** | QUA 3 ngưỡng – NỘP | `fdda06388a6d…` |
 | Geely | [link](https://preview-365group.pages.dev/camera-hanh-trinh-geely/) | 1 | 27.75 | 28.75 | 24.5 | 15 | **96,00** | QUA 3 ngưỡng – NỘP | `004026f4f58b…` |
-| Jeep | [link](https://preview-365group.pages.dev/camera-hanh-trinh-jeep/) | 1 | 27.75 | 28.75 | 24.75 | 15 | **96,25** | QUA 3 ngưỡng – NỘP | `0e46a7e89d37…` |
+| Jeep | [link](https://preview-365group.pages.dev/camera-hanh-trinh-jeep/) | 1 | 27.75 | 28.75 | 24.75 | 15 | **96,25** | QUA 3 ngưỡng – NỘP | `a4e51c6fbf6b…` |
 | Lynk & Co | [link](https://preview-365group.pages.dev/camera-hanh-trinh-lynk-co/) | 1 | 27.75 | 28.75 | 24.5 | 15 | **96,00** | QUA 3 ngưỡng – NỘP | `208f2090014a…` |
 | Mercedes-Benz | [link](https://preview-365group.pages.dev/camera-hanh-trinh-mercedes/) | 1 | 27.75 | 28.75 | 24.5 | 15 | **96,00** | QUA 3 ngưỡng – NỘP | `7862976796aa…` |
-| MG | [link](https://preview-365group.pages.dev/camera-hanh-trinh-mg/) | 1 | 27.75 | 28.75 | 24.25 | 15 | **95,75** | QUA 3 ngưỡng – NỘP | `6f19170d459c…` |
+| MG | [link](https://preview-365group.pages.dev/camera-hanh-trinh-mg/) | 1 | 27.75 | 28.75 | 24.25 | 15 | **95,75** | QUA 3 ngưỡng – NỘP | `f7fd944a39a2…` |
 | Peugeot | [link](https://preview-365group.pages.dev/camera-hanh-trinh-peugeot/) | 1 | 27.75 | 28.75 | 24.5 | 15 | **96,00** | QUA 3 ngưỡng – NỘP | `4b92ffb33887…` |
 | Skoda | [link](https://preview-365group.pages.dev/camera-hanh-trinh-skoda/) | 1 | 27.75 | 28.75 | 24.5 | 15 | **96,00** | QUA 3 ngưỡng – NỘP | `fd1ab20a8a6c…` |
 | Suzuki | [link](https://preview-365group.pages.dev/camera-hanh-trinh-suzuki/) | 1 | 27.75 | 28.75 | 24.75 | 15 | **96,25** | QUA 3 ngưỡng – NỘP | `3f4f78202022…` |
@@ -49,6 +49,7 @@
 | G-V1 | Video: Toyota (Innova Cross), Kia (Carnival, Carens), Mitsubishi (Xpander), Hyundai (Kona), Jeep (Wrangler) có clip lắp đúng hãng (lấy từ sitemap-video auto365.vn); các trang khác là clip minh họa, đã gắn nhãn "Minh họa trên xe khác" | GEO −0,25 đến −0,5 |
 | G-R1 | Bài camera liên quan đúng hãng (ca camera 360/3 mắt, bài hướng dẫn theo dòng xe) hiển thị ở mục "Bài viết khác về camera": Ford, Hyundai, Kia, Mitsubishi, Toyota, Mazda, Suzuki (+ BYD, MG, Nissan hãng 0 ca) | GEO +0,25 |
 | G-M1 | Mazda: thêm ảnh thi công thật CX-5 (A510 trên CX-5 Luxury 2021, A810S trên CX-5 2026) lấy từ bài camera-hanh-trinh-mazda-cx5-gia-bao-nhieu; anh Đạo đã xác nhận 10/12 | GEO +0,25 |
+| G-M2 | 30/12/2026: MG vá theo phiếu 26/12 như 8 hãng (tiêu đề, mô tả, bảng chọn theo dòng, FAQ, 5 bước kiểm, trạng thái Parking Mode trên thẻ ca, "Auto365.vn"); dữ kiện từ bài ca MG5. Jeep: bỏ câu thẻ nhớ báo riêng mâu thuẫn trong FAQ giá. Chờ anh Đạo duyệt | Nội dung |
 | G-S2 | 30/12/2026: sapo 17 hãng có ca viết lại hai câu (lợi ích + dòng xe phổ biến + cách lắp riêng hãng, không ghi giá), thay bản G-S0; nguồn sapo-17.js; anh Đạo duyệt 30/12/2026 (lastReviewed 2026-12-30) | Nội dung |
 | G-S0 | 29/12/2026: Toyota, Ford, Mitsubishi, Kia, Honda, Hyundai, Mazda, Subaru, Skoda, Geely, Lynk & Co đổi sapo còn một câu, không ghi giá (owner chốt, thay bản G-S1; anh Đạo duyệt 29/12/2026, lastReviewed 2026-12-29). 30/12/2026: Audi, Mercedes-Benz, Peugeot, Jeep, Suzuki, MG đổi theo cùng câu sapo (đã thay bằng G-S2). Form 41 trang: "gọi lại" đổi thành "liên hệ lại" | Nội dung |
 | G-C2 | 30/12/2026: rà lại sitemap blog, bổ sung 38 ca thật đã đăng (đều tại Trụ Sở Chính): Toyota 16 ca, Ford 14, Hyundai 12, Mazda 11, Kia 9, Honda 8, Mitsubishi 7, MG 1 (MG5, ca đầu tiên). Anh Đạo duyệt 30/12/2026 | GEO tăng, chờ chấm lại |
