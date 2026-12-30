@@ -573,8 +573,18 @@ tabs.addEventListener('click',function(e){if(!lock&&e.target.closest('.dn-tab'))
 document.querySelector('[data-combo-cases]').addEventListener('click',function(){window.__cases({st:{loai:'combo'}});document.getElementById('xe-thuc-te').scrollIntoView({behavior:'smooth'})});
 // trước/sau
 function ts(k){['everest','innova','s450'].forEach(function(x){document.getElementById('ts-'+x).hidden=x!==k})}
-var cp=[].slice.call(document.querySelectorAll("[data-cp9]"));cp.forEach(function(b){b.addEventListener("click",function(){document.getElementById("truoc-sau").dataset.cp=b.dataset.cp9;cp.forEach(function(x){x.setAttribute("aria-pressed",x===b)})})});
-var k9=[].slice.call(document.querySelectorAll(".cp3 [data-k]"));k9.forEach(function(b){b.addEventListener("click",function(){document.getElementById("anh-sang-thuc-te").dataset.k9=b.dataset.k;k9.forEach(function(x){x.setAttribute("aria-pressed",x===b)})})});
+/* doi anh nhanh 30-12: tai+decode truoc khi dung cuon, giu anh cu den khi anh moi san sang */
+(function(){var TS=document.getElementById("truoc-sau"),AS=document.getElementById("anh-sang-thuc-te");
+function rdy(i){if(!i||i._ok)return 0;if(i.loading==="lazy")i.loading="eager";var p=i.complete?Promise.resolve():new Promise(function(r){i.addEventListener("load",r,{once:true});i.addEventListener("error",r,{once:true})});return p.then(function(){return i.decode?i.decode().catch(function(){}):0}).then(function(){i._ok=1})}
+function tsImg(v){var p=TS.querySelector(".ts-p:not([hidden]) .ts-g");return p&&p.querySelector("figure:nth-child("+(v==="pha"?3:2)+") img")}
+function asImg(k){return AS.querySelector(".as-g figure:nth-child("+({"3000":1,"4300":2,"5500":3}[k]||1)+") img")}
+function sw(btns,key,box,prop,get){var n=0;btns.forEach(function(b){b.addEventListener("click",function(){var v=b.dataset[key],m=++n;btns.forEach(function(x){x.setAttribute("aria-pressed",x===b)});function go(){if(m===n)box.dataset[prop]=v}var r=rdy(get(v));r?r.then(go):go()})})}
+sw([].slice.call(TS.querySelectorAll("[data-cp9]")),"cp9",TS,"cp",tsImg);
+sw([].slice.call(AS.querySelectorAll(".cp3 [data-k]")),"k",AS,"k9",asImg);
+var t,q=null;function run(){if(!q)return;var i=q.shift();if(!i){q=null;return}Promise.resolve(rdy(i)).then(function(){t=setTimeout(run,60)})}
+function arm(){clearTimeout(t);t=setTimeout(run,400)}
+addEventListener("scroll",function(){if(q)arm()},{passive:true});
+if("IntersectionObserver"in window){var io=new IntersectionObserver(function(es){if(!es.some(function(e){return e.isIntersecting}))return;io.disconnect();q=[tsImg("cos"),tsImg("pha"),asImg("3000"),asImg("4300"),asImg("5500")];arm()},{rootMargin:"600px 0px"});io.observe(TS);io.observe(AS)}})();
 // tuyến quảng cáo
 var RT=window.__route||{};if(RT.loai){lock=1;tabs.querySelector('[data-cat="'+RT.loai+'"]').click();lock=0;ts({'bi-gam':'everest','bi-laser':'s450'}[RT.loai]||'innova')}
 if(RT.den&&RT.den!=='gtr'){var g0=document.getElementById('pk-'+RT.loai),mt=[].filter.call(g0.children,function(c){return(c.dataset.product||'').toLowerCase().indexOf(RT.den)>=0});mt.reverse().forEach(function(c){g0.insertBefore(c,g0.firstChild)})}
