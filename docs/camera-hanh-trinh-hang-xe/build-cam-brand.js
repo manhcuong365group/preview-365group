@@ -11,6 +11,8 @@ const FIX8 = require("./fix-8-hang.js"); // vá theo phiếu 26/12/2026, 8 hãng
 const R8 = require("./fix-8-rieng.js"); // chữ riêng 8 hãng
 const CIMG = JSON.parse(fs.readFileSync(path.join(__dirname, "case-images.json"), "utf8"));
 const ALL = JSON.parse(fs.readFileSync(path.join(__dirname, "cases.json"), "utf8"));
+// Trang sửa 30/12/2026: 5 hãng đổi sapo + 8 hãng thêm ca
+const UPD30 = ["audi","mercedes","peugeot","jeep","suzuki","toyota","ford","mitsubishi","kia","honda","hyundai","mazda","mg"];
 const TODAY = "2026-12-12", TODAY_VN = "12/12/2026";
 const NEW14 = ["audi", "mercedes", "peugeot"];
 const NEW14B = ["jeep", "suzuki"];
@@ -27,6 +29,7 @@ const U = "https://auto365.vn/uploads/images/";
 // [tên, giá ("" = không niêm yết), slug sản phẩm, ảnh]
 const P = [
  ["70mai 4K A810 Lite","2.790.000","camera-hanh-trinh-70mai-4k-a810-lite",T+"products/auto365vn-camera-hanh-trinh-70mai-4k-a810-lite-11jpg-img_6a1aa781334ab3.43724906_auto365vn-1780131713-0.jpg.webp"],
+ ["70mai 4K A810S","4.290.000","camera-hanh-trinh-70mai-4k-a810s",U+"products/anh-cat/6218-n25.webp"],
  ["70mai A510","2.690.000","camera-hanh-trinh-70mai-a510",T+"products/camera-hanh-trinh-70mai-a510-1793001016.webp"],
  ["70mai A210","1.790.000","camera-hanh-trinh-70mai-a210",T+"products/auto365vn-anh-dai-dien-img_6a67310c4aa3f7.64974820.jpg.webp"],
  ["70mai T400","3.690.000","camera-hanh-trinh-70mai-t400",T+"products/70mai/camera-hanh-trinh-70mai-t400-01-20261107.png.webp"],
@@ -45,7 +48,7 @@ const camOf = h1 => { const n = norm(h1).replace("70mai4ka810", "70maia810"); le
   for (const p of P) { const k = norm(p[0]).replace("70mai4ka810", "70maia810"); if (n.includes(k) && (!best || k.length > norm(best[0]).length)) best = p; }
   return best; };
 // Giá bộ trước – sau niêm yết trên PDP (đối chiếu 26/12/2026)
-const FR = { "70mai 4K A810 Lite": "3.190.000", "70mai A510": "2.990.000", "70mai A210": "2.190.000" };
+const FR = { "70mai 4K A810S": "4.890.000", "70mai 4K A810 Lite": "3.190.000", "70mai A510": "2.990.000", "70mai A210": "2.190.000" };
 const isFR = t => /trước\s*[–-]\s*sau|trước sau|trước và sau|2 kênh/i.test(t);
 const casePrice = (cam, t) => { if (!cam[1]) return ""; if (cam[0] === "70mai T400") return "bộ trước/sau/cabin · <b>3.690.000đ</b>"; if (isFR(t) && FR[cam[0]]) return "bộ trước – sau · <b>" + FR[cam[0]] + "đ</b>"; if (!FR[cam[0]]) return "· <b>" + cam[1] + "đ</b>"; return "camera trước · <b>" + cam[1] + "đ</b>"; };
 const priceTxt = p => p && p[1] ? p[1] + "đ" : "";
@@ -109,7 +112,7 @@ function build(slug) {
   return { k: m.k, t, cam, s: c.s, img: c.img, d: c.lap ? "Lắp " + c.lap : "Đăng " + vnDate(c.date) };
  });
  const myCams = new Set(C.map(c => c.cam[0]));
- const OTHER = C.length && C.length < 3 ? ALL.filter(c => !norm(c.s).startsWith(prefix) && !norm(c.h1).startsWith(prefix) && !/^vinfast/.test(c.s)).map(c => ({ ...c, t: c.h1.replace(/s*|s*Auto365$/, "").replace(/s*tại Auto365$/, ""), cm: c.cam ? P.find(p => p[0] === c.cam) : camOf(c.h1) })).filter(c => c.cm).sort((x, y) => (myCams.has(y.cm[0]) - myCams.has(x.cm[0])) || y.date.localeCompare(x.date)).slice(0, 4) : [];
+ const OTHER = C.length && C.length < 3 ? ALL.filter(c => !norm(c.s).startsWith(prefix) && !norm(c.h1).startsWith(prefix) && !/^vinfast/.test(c.s) && (!c.add || slug === "mg")).map(c => ({ ...c, t: c.h1.replace(/s*|s*Auto365$/, "").replace(/s*tại Auto365$/, ""), cm: c.cam ? P.find(p => p[0] === c.cam) : camOf(c.h1) })).filter(c => c.cm).sort((x, y) => (myCams.has(y.cm[0]) - myCams.has(x.cm[0])) || y.date.localeCompare(x.date)).slice(0, 4) : [];
  const sameN = OTHER.filter(c => myCams.has(c.cm[0])).length, SAME = sameN === OTHER.length;
  const NC = !C.length;
  const RC = NC ? REFC(slug, ALL).map(c => { const t = c.h1.replace(/\s*\|\s*Auto365$/, "").replace(/\s*tại Auto365$/, "").replace(/–/g, " – ").replace(/ +/g, " ").replace(/trước-sau/g, "trước – sau"); return { ...c, t, d: c.lap ? "Lắp " + c.lap : "Đăng " + vnDate(c.date) }; }) : [];
@@ -154,7 +157,7 @@ function build(slug) {
  // ---- markup
  const logo = hasLogo ? `<img src="hinh/logo.webp" alt="" width="40" height="20">` : "";
  const models = MODELS.filter(m => m.img).map(m => `<button type="button" class="vf-model" data-name="${esc(m.n)}" data-m="${m.k}" aria-pressed="${m === def}">${caseKeys.includes(m.k) ? "<i>Đã lắp camera</i>" : ""}<img src="hinh/${m.img}.webp" alt="${esc(B + " " + m.n)}" loading="lazy" width="300" height="200"><span><b>${m.n}</b></span></button>`).join("");
- const cases = C.map(c => `<a class="vf-case" data-m="${c.k}" href="https://auto365.vn/${c.s}" target="_blank" rel="noopener"><span class="vf-case__img"><img src="${c.img}" alt="${esc(c.t)} tại Auto365" loading="lazy" width="800" height="450"></span><span class="vf-case__b"><span class="vf-case__xe">${logo}${B} ${/sedona/i.test(c.t) ? "Sedona" : /carnival/i.test(c.t) ? "Carnival" : M(c.k).n}</span><span class="vf-case__t">${c.t}</span><span class="vf-case__loc">Trụ Sở Chính, TP.HCM · ${c.d}</span><span class="vf-case__f"><span class="vf-case__p"${X ? ` style="white-space:normal"` : ""}>${c.cam[1] ? c.cam[0] + " " + casePrice(c.cam, c.t).replace(/\s*·\s*<b>.*<\/b>/, "") : c.cam[0]}${X && !/trước/.test(c.cam[1] ? casePrice(c.cam, c.t) : "") ? " " + X.cfg : ""}</span>${X ? `<span class="vf-case__loc" style="white-space:normal">Parking Mode: ${X.pk}</span>` : ""}<strong>Xem chi tiết →</strong></span></span></a>`).join("\n  ");
+ const cases = C.map(c => `<a class="vf-case" data-m="${c.k}" href="https://auto365.vn/${c.s}" target="_blank" rel="noopener"><span class="vf-case__img"><img src="${c.img}" alt="${esc(c.t)} tại Auto365" loading="lazy" width="800" height="450"></span><span class="vf-case__b"><span class="vf-case__xe">${logo}${M(c.k).n.startsWith(B) ? "" : B + " "}${/sedona/i.test(c.t) ? "Sedona" : /carnival/i.test(c.t) ? "Carnival" : M(c.k).n}</span><span class="vf-case__t">${c.t}</span><span class="vf-case__loc">Trụ Sở Chính, TP.HCM · ${c.d}</span><span class="vf-case__f"><span class="vf-case__p"${X ? ` style="white-space:normal"` : ""}>${c.cam[1] ? c.cam[0] + " " + casePrice(c.cam, c.t).replace(/\s*·\s*<b>.*<\/b>/, "") : c.cam[0]}${X && !/trước/.test(c.cam[1] ? casePrice(c.cam, c.t) : "") ? " " + X.cfg : ""}</span>${X ? `<span class="vf-case__loc" style="white-space:normal">Parking Mode: ${X.pk}</span>` : ""}<strong>Xem chi tiết →</strong></span></span></a>`).join("\n  ");
  const chips = ["", ...caseKeys].map(k => `<button type="button" data-v="${k}" aria-pressed="${!k}">${k ? M(k).n : "Tất cả"}</button>`).join("");
  const bre = new RegExp(B.split("-")[0], "i");
  const VL = [...(VB[slug] || []), ...V.filter(v => !(VB[slug] || []).some(x => x[0] === v[0]))].slice(0, 3);
@@ -171,7 +174,7 @@ function build(slug) {
  if (/0365 ?365 ?365|phim 3M/i.test(branch)) throw new Error("branch còn nội dung phim " + slug);
  const css = src.match(/<style>[\s\S]*?<\/style>\n<style id="vf-tap">[\s\S]*?<\/style>/)[0];
  // ---- FAQ
- const camList = camsP.map(p => p[0] + (p[0]==="70mai T400" ? " bộ trước/sau/cabin " : FR[p[0]] ? " camera trước " + p[1] + "đ, bộ trước – sau " + FR[p[0]] : " " + p[1]) + "đ").join(", ");
+ const camList = camsP.map(p => p[0] + (p[0]==="70mai T400" ? " bộ trước/sau/cabin " + p[1] : FR[p[0]] ? " camera trước " + p[1] + "đ, bộ trước – sau " + FR[p[0]] : " " + p[1]) + "đ").join(", ");
  const FAQ = [
   [`Lắp camera hành trình có ảnh hưởng hệ thống điện xe ${B} không?`, `Kỹ thuật viên đi dây âm theo nẹp trần và trụ A, kiểm tra phương án cấp nguồn theo đời xe và phiên bản trước khi lắp. Với xe có camera, cảm biến hỗ trợ lái sau gương, vị trí gắn camera hành trình được chọn để không che vùng quan sát của cụm cảm biến. Chủ xe nên hỏi thêm đại lý ${B} về chính sách bảo hành của xe mình.`],
   [`Nên chọn camera 1 kênh hay 2 kênh cho xe ${B}?`, pick(17, [`Với xe ${B}, camera 1 kênh ghi hình phía trước, phù hợp đi phố hằng ngày.`, `Camera 1 kênh chỉ ghi phía trước, phù hợp xe ${B} chủ yếu đi phố.`]) + ` Camera 2 kênh ghi cả trước và sau, phù hợp xe đi nhiều, hay đỗ ngoài đường hoặc cần bằng chứng khi bị va chạm từ phía sau. Xe nhiều chỗ có thể cân nhắc 3 kênh có cabin. Kỹ thuật viên tư vấn theo dòng xe và nhu cầu thực tế.`],
@@ -233,7 +236,7 @@ function build(slug) {
  const LEAD = SAPO1.concat(SAPO2).includes(slug) ? `Camera hành trình cho xe ${B} tại Auto365.vn gồm loại 1 kênh, 2 kênh trước – sau hoặc 3 kênh có cabin, chọn theo dòng xe và nhu cầu ghi hình khi đỗ.` : (X && X.lead) || LEAD_X[slug] || `Chọn camera hành trình cho xe ${B} theo dòng xe, vị trí gắn và nhu cầu ghi hình khi đỗ. ${FACT.length > 130 ? FACT.split(/;\s*/)[0].replace(/\.?$/, ".") : FACT} ${NC ? `Kỹ thuật viên kiểm tra xe trước khi tư vấn mẫu, lắp tại Trụ Sở Chính TP.HCM và hơn 90 chi nhánh.` : `Auto365 tư vấn và lắp camera hành trình cho xe ${B} tại Trụ Sở Chính TP.HCM và hơn 90 chi nhánh, kèm ảnh thi công các ca thực tế.`}`;
  const URL = "https://auto365.vn/camera-hanh-trinh/" + slug;
  const ld = { "@context": "https://schema.org", "@graph": [
-  { "@type": "WebPage", "name": "Lắp camera hành trình cho xe " + B, "url": URL, "description": LEAD, "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".vf-lead", "#faq summary"] }, "inLanguage": "vi", "datePublished": ["toyota", "ford", "mitsubishi", "kia"].includes(slug) ? "2026-12-10" : NEW14.includes(slug) ? "2026-12-14" : TODAY, "dateModified": SAPO2.includes(slug) ? "2026-12-30" : "2026-12-29", "lastReviewed": SAPO1.includes(slug) ? "2026-12-29" : NEW22.includes(slug) ? "2026-12-25" : NEW22B.includes(slug) ? "2026-12-26" : NEW14B.includes(slug) ? "2026-12-14" : NEW14.includes(slug) ? "2026-12-14" : NEW12.includes(slug) ? "2026-12-12" : "2026-12-11", "reviewedBy": { "@type": "Person", "@id": "https://auto365.vn/tac-gia/nguyen-quang-dao#person", "name": "Nguyễn Quang Đạo", "url": "https://auto365.vn/tac-gia/nguyen-quang-dao", "jobTitle": "Giám đốc điều hành Auto365.vn – Trụ sở chính" }, "publisher": { "@type": "Organization", "name": "Auto365", "url": "https://auto365.vn/" }, "primaryImageOfPage": HERO.img },
+  { "@type": "WebPage", "name": "Lắp camera hành trình cho xe " + B, "url": URL, "description": LEAD, "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".vf-lead", "#faq summary"] }, "inLanguage": "vi", "datePublished": ["toyota", "ford", "mitsubishi", "kia"].includes(slug) ? "2026-12-10" : NEW14.includes(slug) ? "2026-12-14" : TODAY, "dateModified": UPD30.includes(slug) ? "2026-12-30" : "2026-12-29", "lastReviewed": SAPO1.includes(slug) ? "2026-12-29" : NEW22.includes(slug) ? "2026-12-25" : NEW22B.includes(slug) ? "2026-12-26" : NEW14B.includes(slug) ? "2026-12-14" : NEW14.includes(slug) ? "2026-12-14" : NEW12.includes(slug) ? "2026-12-12" : "2026-12-11", "reviewedBy": { "@type": "Person", "@id": "https://auto365.vn/tac-gia/nguyen-quang-dao#person", "name": "Nguyễn Quang Đạo", "url": "https://auto365.vn/tac-gia/nguyen-quang-dao", "jobTitle": "Giám đốc điều hành Auto365.vn – Trụ sở chính" }, "publisher": { "@type": "Organization", "name": "Auto365", "url": "https://auto365.vn/" }, "primaryImageOfPage": HERO.img },
   { "@type": "BreadcrumbList", "itemListElement": [{ "@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://auto365.vn/" }, { "@type": "ListItem", "position": 2, "name": "Camera hành trình ô tô", "item": "https://auto365.vn/camera-hanh-trinh-o-to" }, { "@type": "ListItem", "position": 3, "name": B, "item": URL }] },
   { "@type": "Service", "name": "Lắp camera hành trình cho xe " + B, "serviceType": "Lắp đặt camera hành trình ô tô", "areaServed": "VN", "provider": { "@type": "AutoRepair", "name": "Auto365", "url": "https://auto365.vn/", "telephone": "+84365365911" },
    "hasOfferCatalog": { "@type": "OfferCatalog", "name": "Camera hành trình cho " + B, "itemListElement": camsP.flatMap(p => { const o = (pr, cfg) => ({ "@type": "Offer", "price": pr.replace(/\./g, ""), "priceCurrency": "VND", "priceSpecification": { "@type": "PriceSpecification", "price": pr.replace(/\./g, ""), "priceCurrency": "VND", "valueAddedTaxIncluded": true }, "description": "Giá thiết bị tham khảo " + cfg + ", đã gồm VAT; công lắp, bộ kit và thẻ nhớ báo giá riêng.", "url": "https://auto365.vn/" + p[2], "itemOffered": { "@type": "Product", "name": "Camera hành trình " + p[0] + " (" + cfg + ")", "image": p[3] } }); if (p[0] === "70mai T400") return [o(p[1], "bộ trước/sau/cabin")]; if (FR[p[0]]) return [o(p[1], "camera trước"), o(FR[p[0]], "bộ trước – sau")]; return [o(p[1], "theo cấu hình trên trang sản phẩm")]; }) } },
@@ -277,7 +280,7 @@ function build(slug) {
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 ${css}
 ${extraCss}
-</head>
+${["honda","hyundai","peugeot"].includes(slug) ? "<style>@media(max-width:767px){.vf-case__xe{flex-wrap:wrap}.vf-case__xe img{width:auto;max-width:64px;object-fit:contain}}</style>\n" : ""}</head>
 <body>
 <header class="vf-top"><div class="vf-wrap vf-top__in">
  <a class="vf-logo" href="https://auto365.vn">AUTO<b>365</b></a>
@@ -289,7 +292,7 @@ ${extraCss}
  <nav class="vf-bc" aria-label="Breadcrumb"><a href="https://auto365.vn">Trang chủ</a> › <a href="https://auto365.vn/camera-hanh-trinh-o-to">Camera hành trình</a> › <span>${B}</span></nav>
  <h1>Camera hành trình cho xe <em>${B}</em></h1>
  <p class="vf-lead">${LEAD}</p>
- <p class="vf-upd">Cập nhật ${SAPO2.includes(slug) ? "30" : "29"}/12/2026 · Kiểm duyệt kỹ thuật: <a href="https://auto365.vn/tac-gia/nguyen-quang-dao" rel="noopener">anh Nguyễn Quang Đạo</a> ·${NC ? "" : " " + C.length + " ca lắp thực tế tại Auto365 ·"} Giá thiết bị theo niêm yết trên auto365.vn</p>
+ <p class="vf-upd">Cập nhật ${UPD30.includes(slug) ? "30" : "29"}/12/2026 · Kiểm duyệt kỹ thuật: <a href="https://auto365.vn/tac-gia/nguyen-quang-dao" rel="noopener">anh Nguyễn Quang Đạo</a> ·${NC ? "" : " " + C.length + " ca lắp thực tế tại Auto365 ·"} Giá thiết bị theo niêm yết trên auto365.vn</p>
  <ul class="vf-ico">
   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg><span>Ghi hình<br>2K – 4K</span></li>
   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M8 8l-4 4 4 4M16 8l4 4-4 4"/></svg><span>Ghi trước<br>và sau</span></li>

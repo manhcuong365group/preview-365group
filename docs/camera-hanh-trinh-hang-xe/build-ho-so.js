@@ -16,12 +16,12 @@ for (const b of built) {
  ALL.filter(c => c.s.startsWith(pre) || c.h1.toLowerCase().startsWith(b.B.toLowerCase())).sort((x, y) => y.date.localeCompare(x.date)).forEach((c, i) => rows.push([
   "camera-hanh-trinh-" + b.slug, b.B, `cam-${b.slug}-${String(i + 1).padStart(2, "0")}`, c.h1.replace(/\s*\|\s*Auto365$/, ""), "https://auto365.vn/" + c.s,
   c.date.slice(0, 10), c.lap || "", c.loc === "HQ" ? "Auto365.vn – Trụ Sở Chính, TP.HCM (theo bài)" : "", (IMG[c.s] || []).length,
-  "A – bài ca đã đăng trên auto365.vn, có ảnh thân bài", "Nguyễn Quang Đạo", PEND2.has(c.s) ? "2026-12-12" : PEND.has(c.s) ? "2026-12-11" : "2026-12-10", sha[b.slug]]));
+  "A – bài ca đã đăng trên auto365.vn, có ảnh thân bài", c.add ? "CHỜ – Nguyễn Quang Đạo" : "Nguyễn Quang Đạo", c.add ? "" : PEND2.has(c.s) ? "2026-12-12" : PEND.has(c.s) ? "2026-12-11" : "2026-12-10", sha[b.slug]]));
 }
 fs.writeFileSync(path.join(__dirname, "ho-so-ca-camera-hang-xe.csv"), "﻿" + rows.map(r => r.map(q).join(",")).join("\r\n"));
 
 const SC = { 11: [28.5, 28.5, 24.0, 15], 10: [28.5, 28.5, 24.0, 15], 9: [28.5, 28.5, 24.0, 15], 5: [28.0, 28.5, 23.75, 15], 4: [28.0, 28.5, 23.75, 15], 3: [27.5, 28.5, 23.25, 15], 2: [27.0, 28.5, 23.0, 15], 1: [26.0, 28.0, 21.5, 15] };
-const lines = built.sort((a, b) => b.n - a.n).map(b => { const s = [...(SC[Math.max(b.n, 3)] || SC[3])]; if (["jeep","hyundai","toyota","kia","mitsubishi"].includes(b.slug)) s[2] = Math.min(24.25, s[2] + 0.5); if (["ford","hyundai","kia","mitsubishi","toyota","mazda","suzuki"].includes(b.slug)) s[2] = Math.min(24.5, s[2] + 0.25); if (b.slug !== "jeep") s[2] = Math.min(24.75, s[2] + 0.25); if (b.slug === "mazda") s[2] += 0.25; if (b.n < 3) s[2] += 0.75; if (["honda","hyundai","mazda","subaru","toyota","ford","mitsubishi","kia","skoda","geely","lynk-co","audi","mercedes","peugeot","jeep","suzuki"].includes(b.slug)) s[2] = Math.min(24.75, s[2] + 0.25); s[0] = Math.min(28.75, s[0] + 0.25); s[1] = Math.min(28.75, s[1] + 0.25); const t = s.reduce((x, y) => x + y, 0);
+const lines = built.sort((a, b) => b.n - a.n).map(b => { const s = [...(SC[Math.max(...Object.keys(SC).map(Number).filter(k => k <= Math.max(b.n, 3)))])]; if (["jeep","hyundai","toyota","kia","mitsubishi"].includes(b.slug)) s[2] = Math.min(24.25, s[2] + 0.5); if (["ford","hyundai","kia","mitsubishi","toyota","mazda","suzuki"].includes(b.slug)) s[2] = Math.min(24.5, s[2] + 0.25); if (b.slug !== "jeep") s[2] = Math.min(24.75, s[2] + 0.25); if (b.slug === "mazda") s[2] += 0.25; if (b.n < 3) s[2] += 0.75; if (["honda","hyundai","mazda","subaru","toyota","ford","mitsubishi","kia","skoda","geely","lynk-co","audi","mercedes","peugeot","jeep","suzuki"].includes(b.slug)) s[2] = Math.min(24.75, s[2] + 0.25); s[0] = Math.min(28.75, s[0] + 0.25); s[1] = Math.min(28.75, s[1] + 0.25); const t = s.reduce((x, y) => x + y, 0);
  const ok = t >= 95 && s[1] >= 28.5 && s[2] >= 23.75;
  return `| ${b.B} | [link](https://preview-365group.pages.dev/camera-hanh-trinh-${b.slug}/) | ${b.n} | ${s[0]} | ${s[1]} | ${s[2]} | ${s[3]} | **${t.toFixed(2).replace(".", ",")}** | ${ok ? "QUA 3 ngưỡng – NỘP" : "CHƯA – TẠM KHÔNG NỘP (chờ thêm ca)"} | \`${sha[b.slug].slice(0, 12)}…\` |`; });
 const md = `# 03 — Phiếu tự kiểm V2.3: Camera hành trình theo hãng xe (13 trang có ca)
@@ -60,6 +60,7 @@ ${lines.join("\n")}
 | G-R1 | Bài camera liên quan đúng hãng (ca camera 360/3 mắt, bài hướng dẫn theo dòng xe) hiển thị ở mục "Bài viết khác về camera": Ford, Hyundai, Kia, Mitsubishi, Toyota, Mazda, Suzuki (+ BYD, MG, Nissan hãng 0 ca) | GEO +0,25 |
 | G-M1 | Mazda: thêm ảnh thi công thật CX-5 (A510 trên CX-5 Luxury 2021, A810S trên CX-5 2026) lấy từ bài camera-hanh-trinh-mazda-cx5-gia-bao-nhieu; anh Đạo đã xác nhận 10/12 | GEO +0,25 |
 | G-S0 | 29/12/2026: Toyota, Ford, Mitsubishi, Kia, Honda, Hyundai, Mazda, Subaru, Skoda, Geely, Lynk & Co đổi sapo còn một câu, không ghi giá (owner chốt, thay bản G-S1; anh Đạo duyệt 29/12/2026, lastReviewed 2026-12-29). 30/12/2026: Audi, Mercedes-Benz, Peugeot, Jeep, Suzuki đổi theo cùng câu sapo (chờ anh Đạo duyệt). Form 41 trang: "gọi lại" đổi thành "liên hệ lại" | Nội dung |
+| G-C2 | 30/12/2026: rà lại sitemap blog, bổ sung 38 ca thật đã đăng (đều tại Trụ Sở Chính): Toyota 16 ca, Ford 14, Hyundai 12, Mazda 11, Kia 9, Honda 8, Mitsubishi 7, MG 1 (MG5, ca đầu tiên). Chờ anh Đạo duyệt | GEO tăng, chờ chấm lại |
 | G-S1 | Sapo dạng định nghĩa ("Camera hành trình cho xe X (dòng xe…) là thiết bị…", nêu cụm camera an toàn của hãng) cho Toyota, Ford, Mitsubishi, Kia, Honda, Hyundai, Mazda, Subaru; không ghi giá/số ca; anh Đạo duyệt 11/12/2026; Skoda, Geely, Lynk & Co duyệt 12/12; Audi, Mercedes-Benz, Peugeot, Jeep, Suzuki duyệt 14/12/2026; 33 hãng chưa lên web (8 hãng có ca + 25 hãng 0 ca) viết lại sapo 3 ý ngắn: là gì, nên chọn loại nào, lắp và lấy nguồn; anh Đạo duyệt 22/12/2026 | GEO +0,25 |
 | G-K1 | 12/12: từ khoá "camera hành trình (cho) xe [hãng]" trong 6 H2 + thẻ kiểm tra; bỏ 2 thẻ lặp ở mục "gồm những gì"; gộp "Lưu ý riêng" vào mục "cần lưu ý gì" (cả 41 trang); anh Đạo duyệt Honda/Hyundai/Mazda/Subaru 12/12 | Nội dung +0,25, SEO +0,25 |
 | G-X1 | Trang 1–2 ca: thêm mục "Ca lắp cùng mẫu camera trên xe hãng khác" (4 ca, ghi rõ xe hãng khác, link bài gốc) theo cách bù ca của hub phim theo hãng | GEO +0,75 |
@@ -72,6 +73,7 @@ ${lines.join("\n")}
 | Việc | Người | Trạng thái |
 |---|---|---|
 | Ký xác nhận 44 ca trong hồ sơ CSV (đúng xe, đúng camera, thi công tại Trụ Sở Chính) | Anh Nguyễn Quang Đạo | ĐÃ KÝ 10/12/2026 |
+| Ký xác nhận 38 ca bổ sung 30/12/2026 (Toyota, Ford, Mitsubishi, Kia, Honda, Hyundai, Mazda, MG5), bài đã đăng trên auto365.vn | Anh Nguyễn Quang Đạo | CHỜ |
 | Video lắp camera quay đúng hãng (ưu tiên Ford, Toyota, Honda) | Media | CHỜ |
 | Production: route \`/camera-hanh-trinh/<hãng>\`, test form endpoint production | IT | CHỜ |
 `;
