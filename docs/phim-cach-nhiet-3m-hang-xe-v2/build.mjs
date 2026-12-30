@@ -67,9 +67,9 @@ ${css}
 </style></head>
 <body><div class="top"><div class="wrap"><span>Nhà phân phối phim ô tô 3M tại Việt Nam · 365 Group</span><a href="tel:${S.HOTLINE.tel}">Hotline ${S.HOTLINE.label}</a></div></div>
 <header class="nav"><div class="wrap"><a class="brand" href="${S.SITE}/" aria-label="3M 365 Group"><img src="${S.LOGO}" width="240" height="30" alt=""></a><nav class="navlinks"><a href="#xe">Chọn xe</a><a href="#case">Xe thực tế</a><a href="#gia">Bảng giá</a><a href="${S.WARRANTY_URL}">Bảo hành</a></nav><a class="btn red" href="#dai-ly">Tìm đại lý ↗</a></div></header>
-<main class="wrap"><div class="crumb"><a href="${S.SITE}/">Trang chủ</a> / <a href="${S.SITE}/phim-cach-nhiet-3m">Phim cách nhiệt</a> / ${B.brand}</div>
-<section class="hero"><div class="hero-copy"><div class="eyebrow">3M Auto Film · 365 Group</div><h1>${esc(B.h1)}</h1><p>${esc(B.lead)}</p><div class="actions"><a class="btn red" href="#xe">Chọn dòng xe ↓</a><a class="btn light" href="#dai-ly">Tìm đại lý</a></div><p class="by">Biên soạn: 365 Group · Cập nhật <time datetime="${B.dateModified}">${fmtDate(B.dateModified)}</time></p></div><img class="hero-image" src="${B.hero.src}" width="${B.hero.w}" height="${B.hero.h}" alt="${esc(B.hero.alt)}" fetchpriority="high" decoding="async"></section>
-<div class="trust"><div><span class="tick">✓</span> Nguồn gốc chính hãng</div><div><span class="tick">✓</span> Hệ thống đại lý toàn quốc</div><div><span class="tick">✓</span> Bảo hành điện tử 3M 10 năm</div></div>
+<main><section class="hero"><picture><source media="(max-width:800px)" srcset="${B.hero.mobile.src}" width="${B.hero.mobile.w}" height="${B.hero.mobile.h}"><img class="hero-image" src="${B.hero.src}" width="${B.hero.w}" height="${B.hero.h}" alt="${esc(B.hero.alt)}" fetchpriority="high" decoding="async"></picture><div class="hero-copy wrap"><div class="eyebrow">3M Auto Film · 365 Group</div><h1>${esc(B.h1)}</h1><p>${esc(B.lead)}</p><div class="actions"><a class="btn red" href="#xe">Chọn dòng xe ↓</a><a class="btn light" href="#dai-ly">Tìm đại lý</a></div></div></section>
+<div class="stats"><div class="wrap"><div><b>10 năm</b>Bảo hành điện tử 3M</div><div><b>${S.PACKAGES.length} gói</b>Phim 3M chính hãng</div><div><b>${B.cars.length} dòng xe</b>${B.brand} có gói phim và giá</div><div><b>${S.PROVINCES.length} tỉnh, thành</b>Có đại lý phim 3M</div></div></div>
+<div class="wrap"><div class="crumb"><div><a href="${S.SITE}/">Trang chủ</a> / <a href="${S.SITE}/phim-cach-nhiet-3m">Phim cách nhiệt</a> / ${B.brand}</div><div>Biên soạn: 365 Group · Cập nhật <time datetime="${B.dateModified}">${fmtDate(B.dateModified)}</time></div></div>
 <section id="xe" class="section"><div class="head"><div><h2>Chọn dòng xe ${B.brand}</h2><p>Bấm vào xe để xem gói phim phù hợp, giá trọn xe và lưu ý về kính của dòng xe đó.</p></div><label class="searchbox"><span aria-hidden="true">⌕</span><input id="model-search" type="search" placeholder="Tìm dòng xe..." aria-label="Tìm dòng xe"></label></div>
 <div class="cartabs" role="group" aria-label="Nhóm xe">${B.tabs.map(([k, l], i) => `<button data-tab="${k}" aria-pressed="${i === 0}">${esc(l)}</button>`).join('')}</div><div class="cargrid" id="car-grid">${B.cars.map(carBtn).join('')}</div><div class="carfooter"><span id="car-count" aria-live="polite"></span></div></section>
 <section class="section" id="tu-van"><div class="head"><div><h2>Chọn phim theo xe và nhu cầu</h2><p>Chọn nhóm xe và điều cần ưu tiên, bảng bên dưới đổi theo.</p></div></div>
@@ -90,7 +90,7 @@ ${B.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${faqHtml(a)}</
 </section>
 <div class="sources"><strong>Nguồn:</strong> ${B.sources.map(([l, h]) => `<a href="${h}">${esc(l)}</a>`).join(' · ')}</div>
 ${review}
-</main><footer class="foot"><div class="wrap"><div><div class="brand"><img src="${S.LOGO_DARK}" width="240" height="30" alt="3M 365 Group" loading="lazy"></div><small>Nhà phân phối ủy quyền phim cách nhiệt ô tô 3M · Hotline ${S.HOTLINE.label}</small></div><a class="btn light" href="${S.SITE}/">Về website 3M.365 Group ↗</a></div></footer>
+</div></main><footer class="foot"><div class="wrap"><div><div class="brand"><img src="${S.LOGO_DARK}" width="240" height="30" alt="3M 365 Group" loading="lazy"></div><small>Nhà phân phối ủy quyền phim cách nhiệt ô tô 3M · Hotline ${S.HOTLINE.label}</small></div><a class="btn light" href="${S.SITE}/">Về website 3M.365 Group ↗</a></div></footer>
 <div class="mobilebar"><a class="btn outline" href="tel:${S.HOTLINE.tel}">Gọi tư vấn</a><a class="btn red" href="#dai-ly">Tìm đại lý</a></div>
 <script>
 const BRAND=${JSON.stringify(B.brand)},DEALER=${JSON.stringify(S.DEALER_URL)};
@@ -107,7 +107,7 @@ fs.writeFileSync(path.join(outDir, 'index.html'), html);
 if (cms) {
   const src = path.join(root, 'auto365/3m.365group.com.vn', B.outDir, 'hinh');
   fs.mkdirSync(path.join(outDir, 'hinh'), { recursive: true });
-  const used = new Set([B.hero.src, ...B.cars.map((c) => 'hinh/' + c[4]), ...B.cases.map((c) => c[1])].map((p) => p.replace(/^hinh\//, '')));
+  const used = new Set([B.hero.src, B.hero.mobile.src, ...B.cars.map((c) => 'hinh/' + c[4]), ...B.cases.map((c) => c[1])].map((p) => p.replace(/^hinh\//, '')));
   for (const f of used) fs.copyFileSync(path.join(src, f), path.join(outDir, 'hinh', f));
   console.log('CMS:', outDir, used.size, 'ảnh');
 } else console.log('Preview:', path.join(outDir, 'index.html'));

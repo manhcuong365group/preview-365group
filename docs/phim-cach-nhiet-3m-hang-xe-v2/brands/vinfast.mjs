@@ -12,12 +12,12 @@ export default {
   slug: 'phim-cach-nhiet-3m-vinfast', // canonical giữ nguyên
   outDir: 'phim-cach-nhiet-3m-vinfast-v2', // thư mục preview
   datePublished: '2026-12-29',
-  dateModified: '2026-12-29',
+  dateModified: '2026-12-30',
   title: 'Phim cách nhiệt 3M cho xe VinFast: mã phim, giá và đại lý',
   meta: 'Chọn phim cách nhiệt 3M cho xe VinFast theo dòng xe và nhu cầu: mã phim từng vị trí kính, bảng giá 6 gói, xe đã dán thực tế và đại lý toàn quốc.',
   h1: 'Phim cách nhiệt 3M cho xe VinFast',
   lead: 'Từ VF 3 đến VF 9, xe VinFast khác nhau ở HUD trên kính lái, trần kính và số hàng ghế. Chọn dòng xe để xem gói phim 3M, mã cho từng vị trí kính và giá trọn xe.',
-  hero: { src: 'hinh/hero-dan-xe-vinfast.webp', w: 1600, h: 902, alt: 'Các dòng xe điện VinFast' },
+  hero: { src: 'hinh/hero-dan-xe-vinfast.webp', w: 1600, h: 902, alt: 'Dàn xe điện VinFast VF 6, VF 7, VF 3, VF 8, VF 9, VF 5 và VF e34', mobile: { src: 'hinh/hero-dan-xe-vinfast-mobile.webp', w: 900, h: 600 } },
 
   tabs: [['personal', 'Xe điện cá nhân'], ['service', 'Xe dịch vụ & thương mại'], ['legacy', 'Xe đời trước']],
   // g: nhóm giá 0 Minicar, 1 Sedan, 2 SUV/MPV (giữ như V2; chỗ nghi sai ghi ở review)
