@@ -1,7 +1,7 @@
-const $=s=>document.querySelector(s);let model='',note='',tab='personal',variant='',g=0,n=0;
+const $=s=>document.querySelector(s);let model='',note='',tab='all',variant='',g=0,n=0;
 const cars=[...document.querySelectorAll('.car')],search=$('#model-search'),version=$('#version'),roof=$('#roof');
 const normalize=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g,'');
-function filterCars(){const q=normalize(search.value);let c=0;cars.forEach(b=>{const ok=q?normalize(b.dataset.model+' '+b.dataset.variants).includes(q):b.dataset.group===tab;b.hidden=!ok;c+=ok});$('#car-count').textContent=c?c+' dòng xe':'Chưa tìm thấy dòng xe này, gọi 1900 9365 để được tư vấn.';document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-pressed',String(!q&&b.dataset.tab===tab)))}
+function filterCars(){const q=normalize(search.value);let c=0;cars.forEach(b=>{const ok=q?normalize(b.dataset.model+' '+b.dataset.variants).includes(q):tab==='all'||b.dataset.group===tab;b.hidden=!ok;c+=ok});$('#car-count').textContent=c?c+' dòng xe':'Chưa tìm thấy dòng xe này, gọi 1900 9365 để được tư vấn.';document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-pressed',String(!q&&b.dataset.tab===tab)))}
 function render(){[...$('.groups').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===g));[...$('.needs').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===n));const x=N[n];
 $('.for').textContent=model?'Gói phù hợp cho '+BRAND+' '+(variant||model)+' · nhóm '+G[g][0]:'Gói phù hợp cho nhóm '+G[g][0];$('#result-title').textContent=x[1];$('.why').textContent=x[3];$('.price').textContent=x[2][g];
 $('.gn').textContent=(model?note:G[g][3])+(roof.checked?' Kính nóc tính riêng: trần kính toàn cảnh bằng giá một kính lái, cửa sổ trời nhỏ bằng giá một kính sườn.':'');
