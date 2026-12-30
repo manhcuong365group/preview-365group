@@ -12,3 +12,7 @@
 /dan-phim-cach-nhiet-vinfast/*  /phim-cach-nhiet-o-to/vinfast/:splat  301
 /phim-cach-nhiet/vinfast  /phim-cach-nhiet-o-to/vinfast/  301
 /phim-cach-nhiet/vinfast/*  /phim-cach-nhiet-o-to/vinfast/:splat  301
+/top-5-bi-gam-cho-nguoi-thuong-xuyen-di-tinh-duong-dai  /top-5-bi-gam-di-tinh/  301
+/top-5-bi-gam-cho-nguoi-thuong-xuyen-di-tinh-duong-dai/*  /top-5-bi-gam-di-tinh/:splat  301
+/top-5-bi-gam-cho-nguoi-thuong-xuyen-lai-xe-ban-dem  /top-5-bi-gam-di-dem/  301
+/top-5-bi-gam-cho-nguoi-thuong-xuyen-lai-xe-ban-dem/*  /top-5-bi-gam-di-dem/:splat  301
