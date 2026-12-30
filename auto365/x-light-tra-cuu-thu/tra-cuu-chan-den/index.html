@@ -52,7 +52,7 @@ document.addEventListener('DOMContentLoaded',function(){if(window.jQuery)jQuery.
         <script src="../tep/libs/js.cookie.min.js"></script>
         <script src="../tep/libs/sticky-sidebar/sticky-sidebar.js"></script>
         <script type="text/javascript">let base_url = 'https://x-light.vn';</script>
-        <link rel="stylesheet" href="../tep/build/assets/app-DIlqQaZC.css"><script type="module" src="../tep/build/assets/app-C3NIXp35.js" defer></script>
+        <link rel="stylesheet" href="../tep/build/assets/app-DIlqQaZC.css"><script type="module" src="../tep/build/assets/app-Brtp-QQ7.js" defer></script>
     </head>
     <body><p id="ban-thu" role="status" style="margin:0;padding:8px 16px;background:#fff3cd;color:#4a3a00;font:14px/1.5 Arial,sans-serif">Bản xem thử X-Light, chưa lên web thật.</p>
         <div id="app">
@@ -408,6 +408,7 @@ document.addEventListener('DOMContentLoaded',function(){if(window.jQuery)jQuery.
         </div>
     </div>
     <p x-cloak x-show="error" role="alert" class="xl-lamp-note">Chưa tải được bảng của <span x-text="brand"></span>. <a :href="url">Mở bảng của hãng</a> hoặc chọn lại hãng xe.</p>
+    <p x-cloak x-show="missed" role="status" class="xl-lamp-note">Một số dòng xe chưa tra được ở đây, <a :href="url">xem bảng đầy đủ</a>.</p>
     <p role="status" class="xl-lamp-sum" x-text="summary"></p>
     <p x-cloak x-show="rows.length && model.twin" class="xl-lamp-note">Bài gốc có hai bảng cùng tên dòng xe này nhưng số liệu khác nhau. Gọi 1900 9365 để được tư vấn.</p>
     <ul x-cloak x-show="rows.length" x-ref="list" class="xl-lamp-list">
