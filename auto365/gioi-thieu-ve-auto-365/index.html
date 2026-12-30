@@ -164,6 +164,15 @@ body{margin:0}
 .a365 .pcard img{width:100%;aspect-ratio:3/2;object-fit:cover}
 .a365 .pcard>div{padding:14px 16px 16px}.a365 .pcard time{display:block;font-size:13px;font-weight:600;color:var(--red);margin-bottom:4px}
 .a365 .pcard h3{margin-bottom:6px}.a365 .pcard p{font-size:14.5px;color:var(--body)}.a365 .pcard a{color:var(--red)}
+.a365 .tn-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px;align-items:stretch}
+.a365 .tn-main{margin:0;display:flex;flex-direction:column}.a365 .tn-main img{width:100%;flex:1 1 0;height:0;min-height:260px;object-fit:cover;border-radius:12px}
+.a365 .tn-main figcaption{margin-top:10px;font-size:14.5px;color:var(--body);line-height:1.5}.a365 .tn-main time,.a365 .tn-card time{display:block;font-size:13px;font-weight:600;color:var(--red);margin-bottom:2px}
+.a365 .tn-main b{color:var(--ink)}.a365 #thien-nguyen a{color:var(--red)}
+.a365 .tn-side{display:grid;grid-template-rows:repeat(3,auto);gap:12px}
+.a365 .tn-card{display:grid;grid-template-columns:140px minmax(0,1fr);gap:14px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.a365 .tn-card img{width:100%;height:100%;min-height:118px;object-fit:cover}.a365 .tn-card>div{padding:12px 14px 12px 0}
+.a365 .tn-card h3{margin-bottom:4px}.a365 .tn-card p{font-size:14px;color:var(--body)}
+.a365 .tn-more{margin-top:16px;font-size:14.5px;color:var(--body)}
 /* hành trình gộp */
 .a365 .jr-left{display:flex;flex-direction:column;gap:20px}.a365 .jr-left .tl{flex:1 1 auto;gap:18px;justify-content:flex-start}
 .a365 .tl li{grid-template-columns:104px minmax(0,1fr)}
@@ -276,7 +285,7 @@ body{margin:0}
 }
 @media(max-width:1023px){
 .a365 .hero{grid-template-columns:1fr}
-.a365 .coop{flex-direction:column;align-items:flex-start}.a365 .svc6{grid-template-columns:repeat(2,minmax(0,1fr))}.a365 .people2{grid-template-columns:1fr 1fr}
+.a365 .coop{flex-direction:column;align-items:flex-start}.a365 .tn-grid{grid-template-columns:1fr}.a365 .tn-main img{flex:none;height:auto;aspect-ratio:3/2}.a365 .svc6{grid-template-columns:repeat(2,minmax(0,1fr))}.a365 .people2{grid-template-columns:1fr 1fr}
 .a365 .facts{grid-template-columns:repeat(2,minmax(0,1fr))}.a365 .facts div:nth-child(3){border-left:0}.a365 .facts div:nth-child(n+3){border-top:1px solid rgba(255,255,255,.12)}
 .a365 .tl-grid,.a365 .split,.a365 .stage,.a365 .stage.rev,.a365 .duo,.a365 .split.act{grid-template-columns:1fr}.a365 .stage.rev>figure{order:0}.a365 .steps{grid-template-columns:repeat(2,minmax(0,1fr))}.a365 .split.eq figure img{height:auto;aspect-ratio:3/2}
 .a365 .tl{gap:14px}.a365 .tl-map{width:100%;max-width:520px;margin:0 auto}
@@ -288,12 +297,12 @@ body{margin:0}
 .a365 .card{padding:18px 16px;border-radius:12px}
 .a365 h2{font-size:20px}.a365 .band h2{font-size:20px}.a365 #chuan-chung .grid4{grid-template-columns:1fr;gap:10px}.a365 .std{display:grid;grid-template-columns:26px minmax(0,1fr);column-gap:12px;padding:14px}.a365 .std svg{grid-row:1/3;margin:0}.a365 .tl li{display:block;padding-left:24px}.a365 .tl time{display:block;line-height:1.4}.a365 .tl h3{line-height:1.35}.a365 .tl{gap:12px}
 .a365 .hero h1{font-size:24px}
-.a365 .steps,.a365 .cols2,.a365 .faq{grid-template-columns:1fr}.a365 .steps{gap:8px}.a365 .steps li{display:grid;grid-template-columns:26px minmax(0,1fr);column-gap:12px;padding:12px 14px}.a365 .steps li:before{grid-row:1/3;margin:0}.a365 .faq-col+.faq-col{border-top:0}.a365 .stage{gap:14px}.a365 .events li{grid-template-columns:1fr;gap:2px}.a365 #con-nguoi .events{grid-template-columns:1fr}.a365 #con-nguoi .events li:nth-last-child(2){border-bottom:1px solid var(--line)}.a365 .coop{padding:16px}.a365 .coop .acts{display:grid;grid-template-columns:1fr;gap:8px;width:100%}.a365 .quote{padding:16px 18px}.a365 .quote p{font-size:16px}
+.a365 .steps,.a365 .cols2,.a365 .faq{grid-template-columns:1fr}.a365 .steps{gap:8px}.a365 .steps li{display:grid;grid-template-columns:26px minmax(0,1fr);column-gap:12px;padding:12px 14px}.a365 .steps li:before{grid-row:1/3;margin:0}.a365 .faq-col+.faq-col{border-top:0}.a365 .stage{gap:14px}.a365 .events li{grid-template-columns:1fr;gap:2px}.a365 .tn-card{grid-template-columns:1fr;gap:0}.a365 .tn-card img{aspect-ratio:3/2;height:auto}.a365 .tn-card>div{padding:12px 14px 14px}.a365 #con-nguoi .events{grid-template-columns:1fr}.a365 #con-nguoi .events li:nth-last-child(2){border-bottom:1px solid var(--line)}.a365 .coop{padding:16px}.a365 .coop .acts{display:grid;grid-template-columns:1fr;gap:8px;width:100%}.a365 .quote{padding:16px 18px}.a365 .quote p{font-size:16px}
 .a365 .hero .acts{display:grid;grid-template-columns:1fr 1fr;gap:8px}.a365 .hero .acts .btn:first-child{grid-column:1/-1}
 .a365 .facts div{padding:14px}.a365 .facts div:nth-child(3){border-left:0}.a365 .facts div:nth-child(n+3){border-top:1px solid rgba(255,255,255,.12)}.a365 .facts strong{font-size:26px}.a365 .facts span{font-size:13px}
 .a365 .top nav{display:none}
 /* hàng cuộn ngang */
-.a365 .row-x{display:grid!important;grid-template-columns:none!important;grid-auto-flow:column;grid-auto-columns:80%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;padding-bottom:6px;scrollbar-width:thin}
+.a365 .row-x{display:grid!important;grid-template-columns:none!important;grid-template-rows:none!important;grid-auto-flow:column;grid-auto-columns:80%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;padding-bottom:6px;scrollbar-width:thin}
 .a365 .row-x>*{scroll-snap-align:start;min-width:0}
 .a365 .brands{grid-template-columns:repeat(2,minmax(0,1fr))}
 .a365 .band{padding:18px 16px}.a365 .band .acts{display:grid;grid-template-columns:1fr;gap:8px;width:100%}
@@ -311,7 +320,7 @@ body{margin:0}
 <div class="wrap">
 <section class="card" aria-labelledby="h1"><div class="hero"><div>
 <h1 id="h1">Auto365.vn: hệ thống nâng cấp ô&nbsp;tô toàn quốc từ&nbsp;2016</h1>
-<p class="lead">Năm 2016, Auto365 mở cửa ở Thủ Đức với hai người: anh Bùi Hùng Việt và một kỹ thuật viên. Mười năm sau, hệ thống do 365Group vận hành có hơn 90 điểm tại 33 tỉnh, thành, cùng làm đèn, phim cách nhiệt, PPF và camera hành trình cho chủ xe.</p>
+<p class="lead">Năm 2016, Auto365.vn mở cửa ở Thủ Đức với hai người: anh Bùi Hùng Việt và một kỹ thuật viên. Mười năm sau, hệ thống do 365Group vận hành có hơn 90 điểm tại 33 tỉnh, thành, cùng làm đèn, phim cách nhiệt, PPF và camera hành trình cho chủ xe.</p>
 <ul class="tags"><li><a href="https://auto365.vn/nang-cap-anh-sang">Độ đèn ô tô</a></li><li><a href="https://auto365.vn/phim-cach-nhiet">Phim cách nhiệt</a></li><li><a href="https://auto365.vn/ppf-o-to">PPF</a></li><li><a href="https://auto365.vn/camera-hanh-trinh-o-to">Camera hành trình</a></li></ul>
 <div class="acts"><a class="btn red" href="#ban-do">Tìm chi nhánh gần nhất</a><button type="button" class="btn line js-tv">Nhận tư vấn</button><a class="btn zalo" href="https://zalo.me/0365365365" target="_blank" rel="noopener"><span class="ic-zalo" aria-hidden="true">Zalo</span>Nhắn Zalo</a></div>
 <p class="byline">Tác giả: Auto365 · Cập nhật 30/12/2026</p>
@@ -321,7 +330,7 @@ body{margin:0}
 <div class="facts"><div><strong>2016</strong><span>Cửa hàng đầu tiên, 2 người, ở Thủ Đức</span></div><div><strong>90+</strong><span>Điểm trong hệ thống chi nhánh</span></div><div><strong>33</strong><span>Tỉnh, thành có chi nhánh</span></div><div><strong>06/2026</strong><span>Mở 3M Pro Shop &amp; 3M Training Center</span></div></div>
 </section>
 </div>
-<nav class="toc" aria-label="Mục lục trang"><div class="wrap"><a href="#gioi-thieu">Auto365.vn là ai</a><a href="#hanh-trinh">Hành trình</a><a href="#dich-vu">Dịch vụ</a><a href="#quy-trinh">Quy trình</a><a href="#con-nguoi">Con người</a><a href="#tru-so-chinh">Trụ Sở Chính</a><a href="#chung-nhan">Chứng nhận</a><a href="#hoi-dap">Hỏi đáp</a></div></nav>
+<nav class="toc" aria-label="Mục lục trang"><div class="wrap"><a href="#gioi-thieu">Auto365.vn là ai</a><a href="#hanh-trinh">Hành trình</a><a href="#dich-vu">Dịch vụ</a><a href="#quy-trinh">Quy trình</a><a href="#con-nguoi">Con người</a><a href="#thien-nguyen">Thiện nguyện</a><a href="#tru-so-chinh">Trụ Sở Chính</a><a href="#chung-nhan">Chứng nhận</a><a href="#hoi-dap">Hỏi đáp</a></div></nav>
 <div class="wrap">
 
 <section class="card" id="gioi-thieu"><div class="split eq"><div class="prose">
@@ -370,6 +379,16 @@ body{margin:0}
 <h2>Đội ngũ Auto365.vn: học nghề, nhận giải và cùng nhau đi xa</h2>
 <p class="lead">Kỹ thuật viên các chi nhánh được đào tạo lại khi có công nghệ mới, và cùng nhau đi qua những dịp đáng nhớ của hệ thống.</p>
 <div class="pcards grid4 row-x"><article class="pcard"><img src="hinh/3m-pro-workshop-2025.webp" width="1000" height="666" loading="lazy" decoding="async" alt="Kỹ thuật viên và đối tác 365Group nhận chứng nhận tại 3M PRO Workshop"><div><time>05/2025 – 10/2025</time><h3>Học và thi tay nghề cùng 3M</h3><p><a href="https://auto365.vn/hanh-trinh-3m-pro-workshop">Hơn 100 kỹ thuật viên và đối tác dự 3M PRO Workshop</a>; đội ngũ hoàn thành khóa <a href="https://auto365.vn/dao-tao-ppf-3m">3M PPF Preferred Installer</a> và <a href="https://365group.com.vn/365group-hoan-thanh-khoa-dao-tao-3m-cr-blk-tai-thai-lan-2025">3M CR BLK tại Thái Lan, nơi kỹ thuật viên Trần Thanh Hòa đạt 97/100</a>.</p></div></article><article class="pcard"><img src="hinh/vinh-danh-auto365-nha-trang-3m-2025.webp" width="900" height="600" loading="lazy" decoding="async" alt="Auto365 Nha Trang (Hoa Mai Auto) được vinh danh đại lý PPF xuất sắc tại hội nghị đại lý 3M"><div><time>2025</time><h3>Giải thưởng từ 3M</h3><p>Auto365 Nha Trang (Hoa Mai Auto) vào <a href="https://365group.com.vn/3m-personal-auto-dealer-conference">Top 10 Master PPF Dealer của 3M</a>.</p></div></article><article class="pcard"><img src="hinh/chuyen-di-dubai-3m-365group-2023.webp" width="900" height="505" loading="lazy" decoding="async" alt="Ảnh mở đầu chuyến đi Dubai của 3M AutoFilm và 365Group tháng 12/2023"><div><time>12/2023</time><h3>Chuyến đi Dubai</h3><p>3M và 365Group đưa <a href="https://365group.com.vn/gioi-thieu">gần 50 thành viên hệ thống đi Dubai</a>.</p></div></article><article class="pcard"><img src="hinh/giai-bong-da-nganh-xe-mien-nam-2023.webp" width="750" height="422" loading="lazy" decoding="async" alt="Đại diện nhận kỷ niệm chương tại lễ tổng kết giải bóng đá ngành xe miền Nam"><div><time>07/2023</time><h3>Giải bóng đá ngành xe</h3><p>Nhà tài trợ Kim Cương và có đội bóng ở <a href="https://auto365.vn/auto365-tro-thanh-nha-tai-tro-kim-cuong-cho-giai-bong-da-nganh-xe-mien-nam">giải ngành xe miền Nam</a>.</p></div></article></div>
+</section>
+
+<section class="card" id="thien-nguyen">
+<h2>Thiện nguyện cùng Auto365.vn: từ đèn cho chuyến xe 0 đồng đến quà Tết cho bà con</h2>
+<p class="lead">Vào dịp Vu Lan, dịp Tết hay giữa năm, sân trước Trụ Sở Chính lại xếp đầy quà. 365Group cùng khu phố và phường Hiệp Bình trao quà cho các hộ gia đình có hoàn cảnh khó khăn; ở các tỉnh, chi nhánh Auto365.vn nâng cấp đèn miễn phí cho những chuyến xe chuyển bệnh từ thiện.</p>
+<div class="tn-grid">
+<figure class="tn-main"><img src="hinh/chia-se-yeu-thuong-365group-09-2026.webp" width="1400" height="933" loading="lazy" decoding="async" alt="Quà xếp trước văn phòng 365Group trong chương trình Chia Sẻ Yêu Thương tháng 09/2026"><figcaption><time>18/09/2026</time><b>Chia Sẻ Yêu Thương</b> 365Group chuẩn bị quà cho các hộ gia đình có hoàn cảnh khó khăn, cùng UBND phường Hiệp Bình và khu phố 13 (<a href="https://www.facebook.com/365group.com.vn/posts/pfbid02gdTXG9PiKdmAbfrU8iap51tVPkzNJxkmKUJineVJ6PBxdWjFk6zBFsA7mJ4xYoDol" target="_blank" rel="noopener">bài trên trang 365Group</a>).</figcaption></figure>
+<div class="tn-side row-x"><article class="tn-card"><img src="hinh/xuan-yeu-thuong-2026-auto365.webp" width="900" height="600" loading="lazy" decoding="async" alt="Quà Tết xếp trước Trụ Sở Chính Auto365.vn trong chương trình Xuân Yêu Thương 2026"><div><time>06/02/2026</time><h3>Xuân Yêu Thương 2026</h3><p>365Group trao quà Tết cho bà con có hoàn cảnh khó khăn ngay tại gara Trụ Sở Chính Auto365.vn.</p></div></article><article class="tn-card"><img src="hinh/vu-lan-2024-qua-thien-nguyen.webp" width="600" height="491" loading="lazy" decoding="async" alt="Các thùng quà và bao quà xếp tại Trụ Sở Chính cho chương trình Lan tỏa yêu thương mùa Vu Lan 2024"><div><time>24/08/2024</time><h3>Lan tỏa yêu thương mùa Vu Lan</h3><p>Chương trình trao quà cho các gia đình khó khăn trên địa bàn, cùng Ban Công tác Mặt trận khu phố.</p></div></article><article class="tn-card"><img src="hinh/auto365-an-giang-chuyen-xe-0-dong-2022.webp" width="960" height="720" loading="lazy" decoding="async" alt="Auto365 An Giang trao đèn cho xe chuyển bệnh từ thiện"><div><time>2022</time><h3>Đèn cho “chuyến xe 0 đồng”</h3><p>Các chi nhánh nâng cấp đèn miễn phí cho xe chuyển bệnh từ thiện; riêng <a href="https://auto365.vn/auto365-an-giang-dong-hanh-cung-nhung-chuyen-xe-0-dong">Auto365 An Giang làm cho 5 xe</a>.</p></div></article></div>
+</div>
+<p class="tn-more">Các đợt khác: Gian hàng “Chia sẻ yêu thương” cùng khu phố 31 (05/2024), Xuân Yêu Thương 2025 (11/01/2025), trao quà tại gara Auto365.vn (11/10/2025) và <a href="https://365group.com.vn/giang-sinh-dieu-ky-trao-yeu-thuong-gieo-nu-cuoi-cung-365group">Giáng Sinh Diệu Kỳ cho các em nhỏ trong khu phố</a> (12/2025).</p>
 </section>
 
 <section class="card" id="tru-so-chinh">
