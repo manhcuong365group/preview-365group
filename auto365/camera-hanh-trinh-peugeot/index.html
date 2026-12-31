@@ -372,7 +372,7 @@ section[id]{scroll-margin-top:64px}.vf-ptbl{margin-top:10px;border:1px solid var
 @media(max-width:960px){.vf-hero__in.vf-cam{grid-template-columns:1fr}}
 </style>
 <style>@media(max-width:767px){.vf-case__xe{flex-wrap:wrap}.vf-case__xe img{width:auto;max-width:64px;object-fit:contain}}</style>
-<style>#vf-models.is-fit{grid-template-columns:repeat(3,minmax(0,1fr))!important;position:relative;align-content:start;padding:0;margin:0}#vf-models.is-fit .vf-model{display:flex;flex-direction:column;min-height:0;height:100%;box-sizing:border-box}#vf-models.is-fit .vf-model img{flex:1 1 0;min-height:0;aspect-ratio:auto;object-fit:contain;background:#fff}#vf-models.is-fit .vf-model span{flex:none;padding:7px 12px 9px}#vf-models.is-fit.is-scroll{overflow-x:hidden!important;overflow-y:scroll!important;padding-right:8px;scrollbar-width:thin;scrollbar-color:#9aa0aa #eceef2}</style>
+<style>#vf-models.is-fit{grid-template-columns:repeat(4,minmax(0,1fr))!important;position:relative;align-content:start;padding:0;margin:0}#vf-models.is-fit .vf-model{display:flex;flex-direction:column;min-height:0;height:100%;box-sizing:border-box}#vf-models.is-fit .vf-model img{flex:1 1 0;min-height:0;aspect-ratio:auto;object-fit:contain;background:#fff}#vf-models.is-fit .vf-model span{flex:none;padding:7px 12px 9px}#vf-models.is-fit.is-scroll{overflow-x:hidden!important;overflow-y:scroll!important;padding-right:8px;scrollbar-width:thin;scrollbar-color:#9aa0aa #eceef2}</style>
 <style>.vf-cases--gom{margin-top:14px}.vf-cases--gom .vf-case__b{height:100%}.vf-cases--gom .vf-case__f{margin-top:auto}</style>
 </head>
 <body>
@@ -586,7 +586,7 @@ var BR="Peugeot",VF_MG={"P5008":"u","P408":"u","P208":"s","P508":"s","P308":"s",
 var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
 var cxAll=false;function filterCases(){}
 var mBox=$('#vf-models'),mForm=$('#bao-gia');
-function fitCars(){mBox.classList.remove('is-fit','is-scroll');mBox.style.maxHeight=mBox.style.gridAutoRows='';if(innerWidth<768||mForm.getBoundingClientRect().left<mBox.getBoundingClientRect().right-4)return;var n=mBox.children.length,all=Math.ceil(n/3),rows=Math.min(3,all);mBox.classList.add('is-fit');var H=mForm.offsetHeight,g=parseFloat(getComputedStyle(mBox).rowGap)||0;mBox.style.gridAutoRows=(H-g*(rows-1))/rows+'px';mBox.style.maxHeight=H+'px';if(all>rows)mBox.classList.add('is-scroll')}
+function fitCars(){mBox.classList.remove('is-fit','is-scroll');mBox.style.maxHeight=mBox.style.gridAutoRows='';if(innerWidth<768||mForm.getBoundingClientRect().left<mBox.getBoundingClientRect().right-4)return;var n=mBox.children.length,all=Math.ceil(n/4),rows=Math.min(4,all);mBox.classList.add('is-fit');var H=mForm.offsetHeight,g=parseFloat(getComputedStyle(mBox).rowGap)||0;mBox.style.gridAutoRows=(H-g*(rows-1))/rows+'px';mBox.style.maxHeight=H+'px';if(all>rows)mBox.classList.add('is-scroll')}
 function seeCar(b){if(b&&mBox.classList.contains('is-scroll'))mBox.scrollTop+=b.getBoundingClientRect().top-mBox.getBoundingClientRect().top}
 fitCars();addEventListener('load',fitCars);addEventListener('resize',function(){var y=mBox.scrollTop;fitCars();mBox.scrollTop=y});
 function setCar(nm){['#f-car','#f-car-m'].forEach(function(i){var c=$(i);if(c&&c.value!==nm)c.value=nm})}

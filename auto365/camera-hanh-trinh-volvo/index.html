@@ -578,7 +578,7 @@ var BR="Volvo",VF_MG={"XC60":"u","XC90":"u","S60":"s","S90":"s","V60":"s","V90":
 var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
 var cxAll=false;function filterCases(){}
 var mBox=$('#vf-models'),mForm=$('#bao-gia');
-function fitCars(){mBox.classList.remove('is-fit','is-scroll');mBox.style.maxHeight=mBox.style.gridAutoRows='';if(innerWidth<768||mForm.getBoundingClientRect().left<mBox.getBoundingClientRect().right-4)return;var n=mBox.children.length,all=Math.ceil(n/3),rows=Math.min(3,all);mBox.classList.add('is-fit');var H=mForm.offsetHeight,g=parseFloat(getComputedStyle(mBox).rowGap)||0;mBox.style.gridAutoRows=(H-g*(rows-1))/rows+'px';mBox.style.maxHeight=H+'px';if(all>rows)mBox.classList.add('is-scroll')}
+function fitCars(){mBox.classList.remove('is-fit','is-scroll');mBox.style.maxHeight=mBox.style.gridAutoRows='';if(innerWidth<768||mForm.getBoundingClientRect().left<mBox.getBoundingClientRect().right-4)return;var n=mBox.children.length,all=Math.ceil(n/3),rows=Math.min(4,all);mBox.classList.add('is-fit');var H=mForm.offsetHeight,g=parseFloat(getComputedStyle(mBox).rowGap)||0;mBox.style.gridAutoRows=(H-g*(rows-1))/rows+'px';mBox.style.maxHeight=H+'px';if(all>rows)mBox.classList.add('is-scroll')}
 function seeCar(b){if(b&&mBox.classList.contains('is-scroll'))mBox.scrollTop+=b.getBoundingClientRect().top-mBox.getBoundingClientRect().top}
 fitCars();addEventListener('load',fitCars);addEventListener('resize',function(){var y=mBox.scrollTop;fitCars();mBox.scrollTop=y});
 function setCar(nm){['#f-car','#f-car-m'].forEach(function(i){var c=$(i);if(c&&c.value!==nm)c.value=nm})}
