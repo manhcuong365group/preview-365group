@@ -3642,8 +3642,8 @@ mk('pn-prev','\u2039','Bài trước',-1);mk('pn-next','\u203A','Bài tiếp',1)
 var t=null,ok=!matchMedia('(prefers-reduced-motion: reduce)').matches;function start(){if(ok&&!t)t=setInterval(function(){go(1)},4000)}function stop(){clearInterval(t);t=null}
 w.addEventListener('mouseenter',stop);w.addEventListener('mouseleave',start);p.addEventListener('touchstart',stop,{passive:true});
 if('IntersectionObserver'in window)new IntersectionObserver(function(e){e[0].isIntersecting?start():stop()}).observe(p);else start();})();</script>
-<script>(function(){var K='np365',st;/* moi khach 1 lan trong 24 gio; them ?popup=1 de xem lai */try{if(/[?&]popup=1/.test(location.search))localStorage.removeItem(K);st=JSON.parse(localStorage.getItem(K));if(!st||Date.now()-st.t>864e5)st=null}catch(e){}st=st||{n:0,seen:[],done:0};var T0=Date.now();
-function save(){st.t=Date.now();try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}}var last=0,open=null,MAX=1,GAP=15000;
+<script>(function(){var K='np365b',st={n:0,seen:[],done:0};/* moi lan mo trang 1 lan; khach da bam goi, Zalo, bao gia thi thoi trong phien do; ?popup=1 de xem lai */try{if(/[?&]popup=1/.test(location.search))sessionStorage.removeItem(K);st.done=sessionStorage.getItem(K)==='1'?1:0}catch(e){}var T0=Date.now();
+function save(){if(st.done)try{sessionStorage.setItem(K,'1')}catch(e){}}var last=0,open=null,MAX=1,GAP=15000;
 var names={minicar:'Minicar',sedan:'Sedan',suv:'SUV / MPV',unknown:''};
 function can(id){return !st.done&&st.n<MAX&&st.seen.indexOf(id)<0&&!open&&Date.now()-last>GAP&&!document.querySelector('dialog[open]')}
 function show(id,h,p,car){if(!can(id))return;st.n++;st.seen.push(id);save();last=Date.now();var d=document.createElement('div');d.className='np-sheet np2';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');d.setAttribute('aria-label',h.replace(/<[^>]+>/g,''));

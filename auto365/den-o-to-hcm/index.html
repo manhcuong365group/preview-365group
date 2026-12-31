@@ -606,8 +606,8 @@ apply();matchMedia("(max-width:760px)").addEventListener("change",function(e){PA
 <script>(function(){var d=document.getElementById('dn-lb');if(!d||!d.showModal)return;var im=d.querySelector('img');document.addEventListener('click',function(e){var a=e.target.closest('a[data-zoom]');if(a){e.preventDefault();var t=a.querySelector('img');im.src=a.getAttribute('href');im.alt=t?t.alt:'';d.showModal();return}if(e.target===d||e.target.closest('#dn-lb button'))d.close()})})();</script>
 <script>(function(){var r=document.querySelector('.lp-rt');if(r&&matchMedia('(max-width:760px)').matches)r.open=false;
 var t=document.querySelector('.lp-track');[].forEach.call(document.querySelectorAll('.lp-nv'),function(b){b.addEventListener('click',function(){var w=t.clientWidth,m=t.scrollWidth-w,x=t.scrollLeft+(b.classList.contains('is-n')?w:-w);t.scrollTo({left:x>m+4?0:x<-4?m:x,behavior:'smooth'})})});
-var K='lp365'+location.pathname,st={n:0,seen:[],done:0};/* moi khach 1 lan trong 24 gio; them ?popup=1 de xem lai */try{if(/[?&]popup=1/.test(location.search))localStorage.removeItem(K);var s0=JSON.parse(localStorage.getItem(K));if(s0&&Date.now()-s0.t<864e5)st=s0}catch(e){}var T0=Date.now();
-function save(){st.t=Date.now();try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}}
+var K='lp365b'+location.pathname,st={n:0,seen:[],done:0};/* moi lan mo trang 1 lan; khach da bam goi, Zalo, bao gia thi thoi trong phien do; ?popup=1 de xem lai */try{if(/[?&]popup=1/.test(location.search))sessionStorage.removeItem(K);st.done=sessionStorage.getItem(K)==='1'?1:0}catch(e){}var T0=Date.now();
+function save(){if(st.done)try{sessionStorage.setItem(K,'1')}catch(e){}}
 var d=document.getElementById('dn-modal'),h=document.getElementById('dn-modal-t'),h0=h.textContent,last=0,ps=document.getElementById('dn-product');
 d.addEventListener('close',function(){last=Date.now();h.textContent=h0});
 document.addEventListener('click',function(e){if(e.target.closest('.qf button,[data-open-lead],a[href^="tel:"],a[href*="zalo.me"]')){st.done=1;save()}},true);
