@@ -30,9 +30,9 @@ const busy=()=>Date.now()-act<4000||/^(INPUT|SELECT|TEXTAREA)$/.test((document.a
 function vv(){const v=window.visualViewport;lp.style.bottom=v&&matchMedia('(max-width:600px)').matches?Math.max(0,innerHeight-v.height-v.offsetTop)+'px':''}
 function show(from){if(!lp.hidden)return;mark();opener=from||document.activeElement;
 lp.querySelector('.lp-ctx').textContent=$('.kg .for').textContent+' · '+$('#result-title').textContent+' · '+$('.kg-price').textContent;
-F.car_model.value=$('.kg .for').textContent;err.hidden=true;done.hidden=true;F.hidden=false;
+F.car_model.value=$('.kg .for').textContent;err.hidden=true;F.querySelectorAll('[aria-invalid]').forEach(x=>x.removeAttribute('aria-invalid'));done.hidden=true;F.hidden=false;
 y=scrollY;document.body.style.top=-y+'px';document.documentElement.classList.add('lp-open');lp.hidden=bk.hidden=false;vv();
-requestAnimationFrame(()=>{lp.classList.add('on');bk.classList.add('on')});setTimeout(()=>(matchMedia('(pointer:coarse)').matches?lp.querySelector('.lp-x'):F.full_name).focus({preventScroll:true}),60)}
+requestAnimationFrame(()=>{lp.classList.add('on');bk.classList.add('on')});setTimeout(()=>(matchMedia('(pointer:coarse)').matches?lp:F.full_name).focus({preventScroll:true}),60)}
 function close(){if(lp.hidden)return;lp.classList.remove('on');bk.classList.remove('on');lp.hidden=bk.hidden=true;document.documentElement.classList.remove('lp-open');document.body.style.top='';scrollTo({top:y,behavior:'instant'});opener&&opener.focus&&opener.focus({preventScroll:true})}
 lp.querySelector('.lp-x').onclick=close;bk.onclick=close;
 document.addEventListener('keydown',e=>{if(lp.hidden)return;if(e.key==='Escape'){e.preventDefault();close()}else if(e.key==='Tab'){const f=[...lp.querySelectorAll('button,input:not(.lp-hp),select,a[href]')].filter(x=>x.offsetParent),a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}});
@@ -41,8 +41,9 @@ lp.addEventListener('focusin',e=>{if(e.target.matches('input,select'))setTimeout
 $('.kg-cta').addEventListener('click',e=>{e.preventDefault();show(e.currentTarget)});
 document.querySelectorAll('a[href^="tel:"]').forEach(a=>a.addEventListener('click',mark));
 F.addEventListener('submit',async e=>{e.preventDefault();const ph=F.phone.value.replace(/[^0-9+]/g,'');let m='';
-if(!F.full_name.value.trim())m='Vui lòng nhập họ tên.';else if(!/^(\+?84|0)\d{9}$/.test(ph))m='Vui lòng nhập số điện thoại hợp lệ.';else if(!F.province.value)m='Vui lòng chọn khu vực.';
-if(m){err.textContent=m;err.hidden=false;return}err.hidden=true;
+let bad=null;F.querySelectorAll('[aria-invalid]').forEach(x=>x.removeAttribute('aria-invalid'));
+if(!F.full_name.value.trim()){m='Vui lòng nhập họ tên.';bad=F.full_name}else if(!/^(\+?84|0)\d{9}$/.test(ph)){m='Vui lòng nhập số điện thoại hợp lệ.';bad=F.phone}else if(!F.province.value){m='Vui lòng chọn khu vực.';bad=F.province}
+if(m){err.textContent=m;err.hidden=false;bad.setAttribute('aria-invalid','true');bad.focus({preventScroll:true});bad.scrollIntoView({block:'nearest'});return}err.hidden=true;
 const ok=(t,pv)=>{F.hidden=true;done.textContent=t;done.classList.toggle('pv',!!pv);done.hidden=false;done.focus&&done.setAttribute('tabindex','-1');done.focus()};
 if(!LIVE){ok('Đây là bản xem thử nên thông tin chưa được gửi. Quý khách vui lòng gọi hotline 1900 9365 để được tư vấn.',1);return}
 const btn=F.querySelector('.lp-sub');btn.disabled=true;btn.textContent='Đang gửi...';
