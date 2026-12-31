@@ -138,10 +138,10 @@ body{margin:0}
 .a365 .place>div{padding:18px;display:flex;flex-direction:column;flex:1}
 .a365 .place h3{margin-bottom:6px}
 .a365 .place p{font-size:14px;color:var(--body);margin-bottom:12px}
-.a365 .place dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;margin:0 0 14px;font-size:14px}
-.a365 .place dt{color:var(--muted)}.a365 .place dd{margin:0;font-weight:400;color:var(--body)}
-.a365 .place dd a{text-decoration:none;font-weight:500;color:var(--ink);white-space:nowrap}
-.a365 .place .acts{margin-top:auto}
+
+
+
+.a365 .place .acts{margin-top:auto;padding-top:12px}.a365 #tru-so-chinh .place p{margin-bottom:0}.a365 #tru-so-chinh .place p.addr{margin-top:4px;font-size:13px;color:var(--muted)}
 .a365 .press{margin-top:20px;border-top:1px solid var(--line);padding-top:16px}
 .a365 .press h3{font-size:16px;margin-bottom:10px}
 .a365 .press ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
@@ -315,7 +315,7 @@ body{margin:0}
 .a365 .row-x>*{scroll-snap-align:start;min-width:0}
 
 .a365 .band{padding:18px 16px}.a365 .band .acts{display:grid;grid-template-columns:1fr;gap:8px;width:100%}
-.a365 .place dl{grid-template-columns:1fr;gap:2px}.a365 .place dd{margin-bottom:6px}
+
 .a365 .footer .wrap{display:block}.a365 .footer .wrap>div+div{margin-top:8px}
 }
 @media(prefers-reduced-motion:reduce){.a365{scroll-behavior:auto}.a365 .svc,.a365 .btn{transition:none}}
@@ -348,13 +348,13 @@ body{margin:0}
 .a365 .hqb-form input{flex:1;min-width:0;height:46px;padding:0 14px;border:1px solid #bfc9cd;border-radius:9px;font:inherit;font-size:15px;color:var(--ink)}
 .a365 .hqb-form button{padding:0 22px;border:0;border-radius:9px;background:var(--red);color:#fff;font:inherit;font-size:15px;font-weight:500;cursor:pointer}
 .a365 .hqb-regions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;flex:1}
-.a365 .hqb-r{position:relative;display:grid;align-content:center;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:#f4f6f7;text-decoration:none;color:var(--c)}
+.a365 .hqb-r{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;align-content:center;column-gap:6px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:#f4f6f7;text-decoration:none;color:var(--c)}
 .a365 .hqb-r.on,.a365 .hqb-r:hover{border-color:var(--c)}
 .a365 .hqb-r.r1{--c:#b8231f}.a365 .hqb-r.r2{--c:#2a65a8}.a365 .hqb-r.r3{--c:#1f7a4d}
-.a365 .hqb-r small{font-size:13px;font-weight:500;opacity:.75}
-.a365 .hqb-r svg{position:absolute;top:10px;right:10px;width:36px;height:36px}
-.a365 .hqb-r span{display:block;margin-top:12px;font-size:12px;font-weight:500;letter-spacing:.04em;color:var(--muted)}
-.a365 .hqb-r b{font-size:18px;font-weight:600;color:var(--c)}
+.a365 .hqb-r small{grid-column:1;grid-row:1;font-size:13px;font-weight:500;opacity:.75}
+.a365 .hqb-r svg{grid-column:2;grid-row:1;width:36px;height:36px}
+.a365 .hqb-r span{grid-column:1/-1;display:block;margin-top:10px;font-size:12px;font-weight:500;letter-spacing:.04em;color:var(--muted)}
+.a365 .hqb-r b{grid-column:1/-1;font-size:18px;font-weight:600;color:var(--c)}
 .a365 .hqb-out{margin-top:14px}
 .a365 .hqb-out:empty{display:none}
 .a365 .hqb-out>b{font-size:14px;font-weight:500;color:var(--ink)}
@@ -363,7 +363,7 @@ body{margin:0}
 .a365 .hqb-out li a:hover{color:var(--red)}.a365 .hqb-out p a{color:var(--red)}
 .a365 .hqb-out p{margin:4px 0 0;font-size:14px;line-height:1.5;text-align:left}
 @media(max-width:1023px){.a365 .hqb{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.a365 .hqb-card{padding:16px}.a365 .hqb-head{position:relative;align-items:flex-start}.a365 .hqb-head>div{padding-right:46px}.a365 #tim-chi-nhanh .hqb-head h3{font-size:15px}.a365 .hqb-facts{grid-template-columns:minmax(0,1fr)}.a365 .hqb-facts li{padding:10px 0;border-bottom:1px solid var(--line)}.a365 .hqb-facts li:nth-child(even){padding-left:0;border-left:0}.a365 .hqb-facts li:last-child{border-bottom:0}.a365 .hqb-acts a{padding:6px;gap:6px}.a365 .hqb-acts a[href^="tel:"] svg{display:none}.a365 .hqb-acts a span{white-space:nowrap}.a365 .hqb-form button{padding:0 16px}.a365 .hqb-near{position:absolute;top:-2px;right:0;width:40px;height:40px;min-height:0;padding:0;justify-content:center}.a365 .hqb-near span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.a365 .hqb-r{padding:10px 8px}.a365 .hqb-r svg{width:28px;height:28px;top:8px;right:6px}.a365 .hqb-r span{font-size:11px;letter-spacing:0;white-space:nowrap}.a365 .hqb-r b{font-size:16px}.a365 .hqb-form input{font-size:16px}.a365 .hqb-out ul{grid-template-columns:minmax(0,1fr)}.a365 .hqb-head:not(:has(.hqb-near))>div{padding-right:0}}
+@media(max-width:600px){.a365 .hqb-card{padding:16px}.a365 .hqb-head{position:relative;align-items:flex-start}.a365 .hqb-head>div{padding-right:46px}.a365 #tim-chi-nhanh .hqb-head h3{font-size:15px}.a365 .hqb-facts{grid-template-columns:minmax(0,1fr)}.a365 .hqb-facts li{padding:10px 0;border-bottom:1px solid var(--line)}.a365 .hqb-facts li:nth-child(even){padding-left:0;border-left:0}.a365 .hqb-facts li:last-child{border-bottom:0}.a365 .hqb-acts a{padding:6px;gap:6px}.a365 .hqb-acts a[href^="tel:"] svg{display:none}.a365 .hqb-acts a span{white-space:nowrap}.a365 .hqb-form button{padding:0 16px}.a365 .hqb-near{position:absolute;top:-2px;right:0;width:40px;height:40px;min-height:0;padding:0;justify-content:center}.a365 .hqb-near span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.a365 .hqb-r{padding:10px 8px}.a365 .hqb-r svg{width:28px;height:28px}.a365 .hqb-r span{font-size:11px;letter-spacing:0;white-space:nowrap}.a365 .hqb-r b{font-size:16px}.a365 .hqb-form input{font-size:16px}.a365 .hqb-out ul{grid-template-columns:minmax(0,1fr)}.a365 .hqb-head:not(:has(.hqb-near))>div{padding-right:0}}
 </style>
 </head>
 <body>
@@ -461,7 +461,7 @@ body{margin:0}
 <div class="acts"><a class="btn red" href="https://auto365.vn/tru-so-chinh">Xem Trụ sở chính</a><a class="btn line" href="https://maps.app.goo.gl/jretwrtDBxQQJmRH6" target="_blank" rel="noopener">Chỉ đường</a></div></div></article>
 <article class="place"><img src="hinh/3m-pro-shop-training-center-mat-tien.webp" width="701" height="436" loading="lazy" decoding="async" alt="Mặt tiền 3M Pro Shop và 3M Training Center trên Đường Số 3, phường Hiệp Bình"><div>
 <h3>3M Pro Shop &amp; 3M Training Center</h3><p>Dán phim cách nhiệt, PPF 3M và đào tạo kỹ thuật viên các chi nhánh.</p>
-<dl><dt>Địa chỉ</dt><dd>Số 4/4/3/3 Đường Số 3, phường Hiệp Bình, TP.HCM</dd><dt>Giờ mở cửa</dt><dd>Thứ 2 – Thứ 7, 08:30 – 18:30</dd><dt>Hotline</dt><dd><a href="tel:0365365365">0365 365 365</a> (phim, PPF)</dd></dl>
+<p class="addr">Địa chỉ: Số 4/4/3/3 Đường Số 3, phường Hiệp Bình, TP.HCM</p>
 <div class="acts"><a class="btn red" href="https://auto365.vn/3m-pro-shop-3m-training-center">Xem 3M Pro Shop</a><a class="btn line" href="https://www.google.com/maps/place/3M+Pro+Shop+-+Tr%E1%BB%A5+S%E1%BB%9F+Ch%C3%ADnh/@10.8405049,106.7117629,1107m/data=!3m2!1e3!4b1!4m6!3m5!1s0x31752913a36d582b:0xf92a0b6f200ee23b!8m2!3d10.8404996!4d106.7143378!16s%2Fg%2F11vx4t66yd" target="_blank" rel="noopener">Chỉ đường</a></div></div></article>
 </div>
 <div class="coop"><div><h3>Hợp tác mở chi nhánh</h3><p>Gara đang hoạt động có thể hợp tác để mang tên Auto365.vn. Kỹ thuật viên được đào tạo tại TP.HCM, gara được hỗ trợ giá sản phẩm và thiết bị.</p></div><div class="acts"><a class="btn call" href="tel:19009365"><svg class="ic-call" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.12.37 2.33.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span class="nw">1900 9365</span></a><button type="button" class="btn red js-tv" data-need="Khác">Liên hệ hợp tác</button></div></div>
