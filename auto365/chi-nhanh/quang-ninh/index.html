@@ -542,6 +542,40 @@
 @media(max-width:900px){.a365 .ln-list:not(#z):not(#y):not(#x){grid-auto-rows:auto}}
 .a365 .qh-one:not(#z):not(#y){position:relative;margin:0;aspect-ratio:3/2;align-self:stretch;border-radius:12px;overflow:hidden;background:#232833}
 .a365 .qh-one img:not(#z){position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:42% 50%;display:block}
+.a365 .qn-nudge:not(#z):not(#y){position:fixed;z-index:60;right:20px;bottom:calc(20px + var(--qn-nd-b,0px));left:auto;top:auto;width:360px;max-width:calc(100vw - 32px);box-sizing:border-box;margin:0;background:#fff;color:#171d24;border-radius:12px;box-shadow:0 14px 40px rgba(10,14,18,.22),0 0 0 1px rgba(10,14,18,.06);padding:18px 18px 16px;font-weight:500;line-height:1.5;opacity:0;transform:translateY(14px);transition:opacity .25s ease,transform .25s ease}
+.a365 .qn-nudge:not(#z):not(#y).is-in{opacity:1;transform:none}
+.a365 .qn-nudge:not(#z):not(#y)[hidden]{display:none}
+.a365 .qn-nudge:not(#z):not(#y) .qn-nd-h{margin:0 36px 6px 0;font-size:17px;line-height:1.35;font-weight:600;color:#171d24}
+.a365 .qn-nudge:not(#z):not(#y) .qn-nd-hot{display:inline-flex;align-items:center;gap:8px;min-height:40px;margin:0 0 6px;color:#c32028;text-decoration:none;font-weight:600;line-height:1.2}
+.a365 .qn-nudge:not(#z):not(#y) .qn-nd-hot small{font-size:14px;font-weight:500;color:#424245}
+.a365 .qn-nudge:not(#z):not(#y) .qn-nd-hot b{font-size:21px;font-weight:600;letter-spacing:.2px}
+.a365 .qn-nudge:not(#z):not(#y) .qn-nd-hot:hover b{text-decoration:underline}
+.a365 .qn-nudge:not(#z):not(#y) .qn-ico{flex:0 0 auto;width:18px;height:18px}
+.a365 .qn-nudge:not(#z):not(#y) .qn-nd-dir{margin:-4px 0 12px;font-size:14px;color:#424245}
+.a365 .qn-nudge:not(#z):not(#y) .qn-nd-dir[hidden]{display:none}
+.a365 .qn-nudge:not(#z):not(#y) .qn-nd-dir a{color:#c32028;font-weight:600;text-decoration:none;white-space:nowrap}
+.a365 .qn-nudge:not(#z):not(#y) .qn-nd-t{margin:0 0 12px;font-size:14px;color:#5d6870}
+.a365 .qn-nudge:not(#z):not(#y) .qn-nd-l{display:block;margin:0 0 4px;font-size:13px;font-weight:600;color:#424245}
+.a365 .qn-nudge:not(#z):not(#y) select{display:block;width:100%;height:44px;margin:0 0 12px;padding:0 10px;border:1px solid #cfd4d8;border-radius:8px;background:#fff;color:#171d24;font:inherit;font-size:15px;font-weight:500;box-sizing:border-box}
+.a365 .qn-nudge:not(#z):not(#y) .qn-nd-a{display:flex;gap:8px;margin:0}
+.a365 .qn-nudge:not(#z):not(#y) .qn-nd-go{flex:1 1 auto;min-height:44px;padding:0 14px;font-weight:600;border-radius:8px}
+.a365 .qn-nudge:not(#z):not(#y) .qn-nd-call{display:none;align-items:center;justify-content:center;min-height:44px;padding:0 14px;border:1px solid #cfd4d8;border-radius:8px;background:#fff;color:#1b232b;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;box-sizing:border-box}
+.a365 .qn-nudge:not(#z):not(#y) .qn-nd-call:hover{border-color:#9aa3a9}
+.a365 .qn-nudge:not(#z):not(#y) .qn-nd-call .qn-ico{width:16px;height:16px;margin-right:6px;color:#c32028}
+.a365 .qn-nudge:not(#z):not(#y) .qn-nd-x{position:absolute;top:8px;right:8px;width:40px;height:40px;padding:0;border:0;border-radius:50%;background:transparent;color:#424245;font-size:22px;line-height:1;display:grid;place-items:center;cursor:pointer}
+.a365 .qn-nudge:not(#z):not(#y) .qn-nd-x:hover{background:#f2f2f0}
+.a365 .qn-nudge:not(#z):not(#y) .qn-nd-sm{display:none}
+.a365 .qn-nudge:not(#z):not(#y) .qn-nd-go{width:100%}
+@media(max-width:600px){.a365 .qn-nudge:not(#z):not(#y){left:8px;right:8px;width:auto;max-width:none;max-height:120px;bottom:calc(8px + env(safe-area-inset-bottom,0px) + var(--qn-nd-b,0px));padding:8px 6px 10px 14px;display:grid;grid-template-columns:minmax(0,1fr) 40px;align-items:center;gap:2px 6px}
+.a365 .qn-nudge:not(#z):not(#y)[hidden]{display:none}
+.a365 .qn-nudge:not(#z):not(#y) .qn-nd-t,.a365 .qn-nudge:not(#z):not(#y) .qn-nd-l,.a365 .qn-nudge:not(#z):not(#y) select,.a365 .qn-nudge:not(#z):not(#y) .qn-nd-lg,.a365 .qn-nudge:not(#z):not(#y) .qn-nd-hot,.a365 .qn-nudge:not(#z):not(#y) .qn-nd-dir{display:none}
+.a365 .qn-nudge:not(#z):not(#y) .qn-nd-sm{display:inline}
+.a365 .qn-nudge:not(#z):not(#y) .qn-nd-h{grid-column:1;grid-row:1;min-width:0;margin:0;font-size:15px;line-height:1.3}
+.a365 .qn-nudge:not(#z):not(#y) .qn-nd-x{position:static;grid-column:2;grid-row:1}
+.a365 .qn-nudge:not(#z):not(#y) .qn-nd-a{grid-column:1/-1;grid-row:2;gap:8px;padding-right:8px}
+.a365 .qn-nudge:not(#z):not(#y) .qn-nd-go{flex:1 1 0;width:auto;padding:0 10px}
+.a365 .qn-nudge:not(#z):not(#y) .qn-nd-call{display:inline-flex;flex:1 1 0;padding:0 10px;font-size:15px}}
+@media(prefers-reduced-motion:reduce){.a365 .qn-nudge:not(#z):not(#y){transition:none;transform:none}}
 @media(prefers-reduced-motion:reduce){.a365 .place-card{transition:none}.a365{scroll-behavior:auto}}
 
 </style>
@@ -607,6 +641,7 @@
 <p class="qn-msg" role="status" aria-live="polite"></p>
 </form><p class="qn-alt">Hoặc gọi tổng đài <a href="tel:19009365"><span class="nw">1900 9365</span></a></p></div>
 <button type="button" class="qn-x" aria-label="Đóng">×</button></div></dialog>
+<div class="qn-nudge" id="qn-nudge" role="dialog" aria-modal="false" aria-labelledby="qn-nd-h" hidden><p class="qn-nd-h"><span class="qn-nd-lg" id="qn-nd-h">Cần tìm cơ sở gần nhất ở Quảng Ninh?</span><span class="qn-nd-sm" aria-hidden="true">Cần tìm cơ sở gần nhất?</span></p><a class="qn-nd-hot" href="tel:19009365"><svg class="qn-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><small>Hotline</small> <b><span class="nw">1900 9365</span></b></a><p class="qn-nd-t">Để lại số điện thoại, Auto365 gọi lại tư vấn và hẹn lịch.</p><label class="qn-nd-l" for="qn-nd-br">Chọn cơ sở</label><select id="qn-nd-br"><option value="">Chọn cơ sở gần nhất</option><option value="Auto365 Hạ Long" data-t="0388 888 636">Auto365 Hạ Long</option><option value="Auto365 Cẩm Phả" data-t="0965 438 777">Auto365 Cẩm Phả</option><option value="Auto365 Vân Đồn" data-t="0989 192 165">Auto365 Vân Đồn</option><option value="Auto365 Móng Cái CN1" data-t="0914 115 683">Auto365 Móng Cái CN1</option><option value="Auto365 Quảng Yên" data-t="0352 365 365">Auto365 Quảng Yên</option><option value="Auto365 Uông Bí" data-t="0904 199 497">Auto365 Uông Bí</option><option value="Auto365 Đông Triều" data-t="0928 318 388">Auto365 Đông Triều</option></select><p class="qn-nd-dir" hidden>Gọi thẳng <b></b>: <a href="#"></a></p><div class="qn-nd-a"><button type="button" class="btn qn-nd-go">Nhận tư vấn</button><a class="qn-nd-call" href="tel:19009365" aria-label="Gọi hotline 1900 9365"><svg class="qn-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span class="nw">1900 9365</span></a></div><button type="button" class="qn-nd-x" aria-label="Đóng gợi ý tư vấn">×</button></div>
 <script>(function(){var R=document.querySelector('.a365');if(!R)return;
 var cards=[].slice.call(R.querySelectorAll('.place-card')),panels=[].slice.call(R.querySelectorAll('.place-detail'));
 function show(id,scroll){panels.forEach(function(p){p.hidden=p.id!==id});cards.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.place===id))});if(scroll){var el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth',block:'nearest'})}}
@@ -633,11 +668,32 @@ function bad(el,t){m.textContent=t;m.classList.add('err');el.setAttribute('aria-
 function fix(e){e.target.removeAttribute('aria-invalid');if(m.classList.contains('err')&&!f.querySelector('[aria-invalid]')){m.className='qn-msg';m.textContent=m0}}f.addEventListener('input',fix);f.addEventListener('change',fix);
 var dl=d.querySelector('.qn-direct'),dPre=false,dOp=null;
 function setPri(v){[].forEach.call(f.querySelectorAll('input[name=priority]'),function(r){r.checked=r.value===v})}
-function open(pre,src){m.className='qn-msg';m.textContent=m0;clr();if(pre){f.branch.value=pre.b;setPri(pre.s);dl.querySelector('b').textContent=pre.b;var a=dl.querySelector('a');a.href='tel:'+pre.t.replace(/\s/g,'');a.textContent=pre.t;dl.hidden=false;dPre=true}else{if(dPre){f.branch.value='';setPri('')}dl.hidden=true;dPre=false}dOp=src||null;if(d.showModal)d.showModal();else d.setAttribute('open','');if(window.matchMedia&&matchMedia('(min-width:601px)').matches)f.phone.focus()}
+function open(pre,src){m.className='qn-msg';m.textContent=m0;clr();if(pre){f.branch.value=pre.b;setPri(pre.s);dl.querySelector('b').textContent=pre.b;var a=dl.querySelector('a');if(pre.t){a.href='tel:'+pre.t.replace(/\s/g,'');a.textContent=pre.t;dl.hidden=false}else dl.hidden=true;dPre=true}else{if(dPre){f.branch.value='';setPri('')}dl.hidden=true;dPre=false}dOp=src||null;if(d.showModal)d.showModal();else d.setAttribute('open','');if(window.matchMedia&&matchMedia('(min-width:601px)').matches)f.phone.focus()}
 R.querySelectorAll('.js-tv').forEach(function(b){b.addEventListener('click',function(){open(null,b)})});
 R.querySelectorAll('.js-br').forEach(function(b){b.addEventListener('click',function(){open({b:b.dataset.b,s:b.dataset.s,t:b.dataset.t},b)})});
 d.addEventListener('close',function(){if(dOp&&dOp.focus){dOp.focus();dOp=null}});
-d.querySelector('.qn-x').addEventListener('click',function(){d.close()});d.addEventListener('click',function(e){if(e.target===d)d.close()});
+d.querySelector('.qn-x').addEventListener('click',function(){d.close()});
+var N=document.getElementById('qn-nudge');if(N){var NK='qn_nudge_ts',NT=Date.now(),NU=false,NM=0,NI=null,NS=N.querySelector('select'),NB=window.matchMedia?matchMedia('(max-width:600px)'):{matches:false};
+function nSeen(){try{var v=+localStorage.getItem(NK);return !!v&&Date.now()-v<6048e5}catch(e){return false}}
+function nMark(){try{localStorage.setItem(NK,String(Date.now()))}catch(e){}}
+function nScr(){var h=document.documentElement.scrollHeight-innerHeight,r=h>0?(window.scrollY||window.pageYOffset)/h:1;if(r>NM)NM=r}
+function nBusy(){var a=document.activeElement;if(d.open||document.querySelector('dialog[open]'))return true;if(typeof QC!=='undefined'&&QC&&!QC.hidden)return true;if(a&&a!==document.body&&a.matches&&a.matches('input,select,textarea,[contenteditable="true"]'))return true;var o=document.querySelectorAll('[aria-modal="true"]');for(var i=0;i<o.length;i++)if(o[i].getClientRects().length)return true;return false}
+function nPlace(){if(N.hidden)return;var b=0,H=innerHeight,ws=document.body.getElementsByTagName('*');N.style.removeProperty('--qn-nd-b');var nr=N.getBoundingClientRect();for(var i=0;i<ws.length;i++){var e=ws[i];if(e===N||N.contains(e))continue;var cs=getComputedStyle(e);if(cs.position!=='fixed'&&cs.position!=='sticky')continue;if(cs.display==='none'||cs.visibility==='hidden')continue;var r=e.getBoundingClientRect();if(r.width<2||r.height<2||r.top<H/2||r.bottom<H-24||r.right<=nr.left||r.left>=nr.right)continue;b=Math.max(b,H-r.top)}if(b)N.style.setProperty('--qn-nd-b',Math.ceil(b)+'px')}
+function nStop(){if(NI){clearInterval(NI);NI=null}}
+function nShow(){nStop();N.hidden=false;nPlace();nMark();requestAnimationFrame(function(){requestAnimationFrame(function(){N.classList.add('is-in')})})}
+function nHide(){if(N.hidden)return;if(N.contains(document.activeElement))document.activeElement.blur();N.classList.remove('is-in');N.hidden=true}
+function nUse(){NU=true;nMark();nStop();nHide()}
+function nTick(){if(NU||nSeen()){nStop();return}nScr();if(Date.now()-NT<2e4||NM<.5||nBusy())return;nShow()}
+window.addEventListener('scroll',nScr,{passive:true});window.addEventListener('resize',function(){nPlace()});
+document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('.js-tv,.js-br,a[href^="tel:"],a[href*="zalo"]');if(t&&!N.contains(t))nUse()},true);
+f.addEventListener('submit',nUse);
+N.querySelector('.qn-nd-x').addEventListener('click',nHide);
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!N.hidden&&!d.open&&!e.defaultPrevented)nHide()});
+[].forEach.call(N.querySelectorAll('a[href^="tel:"]'),function(a){a.addEventListener('click',function(){nUse()})});
+var ND=N.querySelector('.qn-nd-dir');NS.addEventListener('change',function(){var o=NS.options[NS.selectedIndex],t=o.getAttribute('data-t');if(NS.value&&t){ND.querySelector('b').textContent=NS.value;var a=ND.querySelector('a');a.href='tel:'+t.replace(/\s/g,'');a.textContent=t;ND.hidden=false}else ND.hidden=true});
+N.querySelector('.qn-nd-go').addEventListener('click',function(){var o=NS.options[NS.selectedIndex],v=NB.matches?'':NS.value;nUse();open(v?{b:v,s:'',t:o.getAttribute('data-t')||''}:null,null)});
+if(!nSeen())NI=setInterval(nTick,1000);if(/[?&]popup=1(&|$)/.test(location.search))nShow();}
+d.addEventListener('click',function(e){if(e.target===d)d.close()});
 f.addEventListener('submit',function(e){e.preventDefault();var raw=f.phone.value.trim(),p=raw.replace(/\D/g,'').replace(/^84/,'0');m.className='qn-msg';clr();var M='Vui lòng điền số điện thoại, khu vực và tích vào ô đồng ý.';
 if(/[^\d\s.+()-]/.test(raw)||!/^0\d{9,10}$/.test(p)){if(!f.branch.value)f.branch.setAttribute('aria-invalid','true');if(!f.consent.checked)f.consent.setAttribute('aria-invalid','true');bad(f.phone,raw?'Số điện thoại chưa đúng, vui lòng kiểm tra lại.':M);return}
 if(!f.branch.value){if(!f.consent.checked)f.consent.setAttribute('aria-invalid','true');bad(f.branch,M);return}
