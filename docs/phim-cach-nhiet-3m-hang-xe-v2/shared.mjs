@@ -4,6 +4,7 @@ export const SITE = 'https://3m.365group.com.vn';
 export const HOTLINE = { tel: '19009365', label: '1900 9365' };
 export const LOGO = `${SITE}/assets/images/logo-3m-365group-480.webp`;
 export const LOGO_DARK = `${SITE}/assets/images/logo-3m-365group-dark.png`;
+export const PRICE_URL = `${SITE}/bang-gia-3m.html`;
 export const SPEC_URL = `${SITE}/thong-so-ky-thuat-3m.html`;
 export const DEALER_URL = `${SITE}/dai-ly-phim-cach-nhiet-3m-vn.html`;
 export const WARRANTY_URL = `${SITE}/bao-hanh-3m.html`;
@@ -20,13 +21,8 @@ export const CODE = {
   NR35: [43, 51], NR25: [29, 59], NR15: [14, 65], NR5: [7, 69],
 };
 
-// Ba nhóm giá: hình nét xe (SVG) + tên nhóm. Ví dụ dòng xe và lưu ý của nhóm nằm ở dữ liệu hãng.
+// Ba nhóm giá (khớp trang bảng giá 3M). Xe nào thuộc nhóm nào nằm ở dữ liệu hãng.
 export const GROUP_NAMES = ['Minicar', 'Sedan', 'SUV/MPV'];
-export const GROUP_SVG = [
-  ['M36 72V48L46 42L60 18H122Q132 18 135 28L141 48V72Z', 'M58 42L68 26H92V42ZM98 42V26H122L128 42Z', 60, 118],
-  ['M10 72V54Q12 46 28 44L54 40L76 22H112L138 40L160 44Q166 46 166 54V72Z', 'M64 40L80 27H94V40ZM100 40V27H110L128 40Z', 42, 134],
-  ['M10 72V48Q12 40 28 38L50 34L70 14H146Q154 14 157 24L164 44V72Z', 'M60 34L76 20H98V34ZM104 34V20H142L148 34Z', 42, 134],
-];
 
 // 6 gói: [tên, link trang dòng phim (hoặc ''), mã kính lái, mã sườn/lưng, giá Minicar, Sedan, SUV/MPV]
 export const PACKAGES = [
@@ -37,7 +33,6 @@ export const PACKAGES = [
   ['Crystalline CR BLK', `${SITE}/3m-crystalline-cr-blk.html`, 'CR BLK 60 hoặc 50', 'CR BLK 35, 15', '12.200.000đ', '14.800.000đ', '17.600.000đ'],
   ['Crystalline CR BLK PRO', '', 'CR BLK 40', 'CR BLK 35, 15', '12.900.000đ', '15.500.000đ', '18.300.000đ'],
 ];
-export const PRICE_NOTE = 'Giá áp dụng từ 06/2026. Trần kính toàn cảnh tính bằng giá một kính lái, cửa sổ trời nhỏ bằng giá một kính sườn cùng dòng phim.';
 
 // Công cụ chọn phim: [nhu cầu, gói, giá theo nhóm, lý do, [lái, sườn trước, sườn sau/lưng, kính nóc] = [mã, VLT, TSER]]
 export const NEEDS = [

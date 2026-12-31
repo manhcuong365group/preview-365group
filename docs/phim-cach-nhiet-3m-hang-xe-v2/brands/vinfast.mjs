@@ -12,13 +12,14 @@ export default {
   slug: 'phim-cach-nhiet-3m-vinfast', // canonical giữ nguyên
   outDir: 'phim-cach-nhiet-3m-vinfast-v2', // thư mục preview
   datePublished: '2026-12-29',
-  dateModified: '2026-12-30',
+  dateModified: '2026-12-31',
   title: 'Phim cách nhiệt 3M cho xe VinFast: mã phim, giá và đại lý',
-  meta: 'Chọn phim cách nhiệt 3M cho xe VinFast theo dòng xe và nhu cầu: mã phim từng vị trí kính, bảng giá 6 gói, xe đã dán thực tế và đại lý toàn quốc.',
+  meta: 'Phim cách nhiệt 3M cho 20 dòng xe VinFast: nhóm giá và giá trọn xe theo từng dòng, mã phim cho kính lái, kính sườn, trần kính, xe VinFast đã dán và đại lý 3M.',
   h1: 'Phim cách nhiệt 3M cho xe VinFast',
-  lead: 'Từ VF 3 đến VF 9, xe VinFast khác nhau ở HUD trên kính lái, trần kính và số hàng ghế. Chọn dòng xe để xem gói phim 3M, mã cho từng vị trí kính và giá trọn xe.',
+  lead: 'Từ VF 3 đến VF 9, xe VinFast khác nhau ở HUD, trần kính và số hàng ghế. Chọn dòng xe để xem nhóm giá, giá trọn xe và mã phim cho từng vị trí kính.',
   hero: { src: 'hinh/hero-dan-xe-vinfast.webp', w: 1600, h: 902, alt: 'Dàn xe điện VinFast VF 6, VF 7, VF 3, VF 8, VF 9, VF 5 và VF e34', mobile: { src: 'hinh/hero-dan-xe-vinfast-mobile.webp', w: 900, h: 600 } },
 
+  defaultCar: 'VF 8', // xe hiện sẵn trong khối giá khi mở trang
   tabs: [['personal', 'Xe điện cá nhân'], ['service', 'Xe dịch vụ & thương mại'], ['legacy', 'Xe đời trước']],
   // g: nhóm giá 0 Minicar, 1 Sedan, 2 SUV/MPV (giữ như V2; chỗ nghi sai ghi ở review)
   cars: [
@@ -43,21 +44,13 @@ export default {
     ['legacy', 'Lux SA2.0', 2, 'SUV/MPV', 'xe-lux-sa20.webp', 420, 280, '', 'Báo đại lý tình trạng phim cũ và xe có cửa sổ trời hay không để báo giá đủ.'],
     ['legacy', 'President', 2, 'SUV/MPV', 'xe-president.webp', 373, 280, '', 'Mang xe đến để đo độ sáng kính gốc, sau đó chọn mã riêng cho hàng ghế sau.'],
   ],
-  // Ví dụ dòng xe và lưu ý theo nhóm (công cụ chọn phim)
-  groupExamples: ['VF 2, VF 3, Minio Green', 'Herio Green, Fadil, Lux A2.0', 'VF 5 đến VF 9, Limo Green và các dòng còn lại'],
-  groupNotes: [
-    'VF 2, VF 3 và Minio Green là xe cỡ nhỏ, ghế lái gần kính: nên ngồi thử và nhìn gương qua mẫu phim sườn trước.',
-    'Fadil và Lux A2.0 có thể còn phim cũ, báo đại lý để tính thêm bước bóc phim.',
-    'VF 9, VF MPV 7 và Limo Green có ba hàng ghế, thêm kính sườn hàng ba: chốt mã cho cả vị trí này.',
-  ],
-
   // Khối 1: mã nên xem trước (thay bảng 12 mã)
   picksTitle: 'Mã phim 3M nên xem trước cho xe VinFast',
   picks: [
-    ['CR BLK 60', 'Kính lái', 'Giữ kính lái sáng cho VF 6 Plus, VF 7, VF 8 và VF 9, các bản có HUD. Bật HUD và nhìn qua mẫu phim trước khi dán.'],
-    ['IR50', 'Kính lái', 'Dòng Ceramic IR không kim loại theo tài liệu 3M, hợp với xe dịch vụ Green thường dùng thẻ thu phí ePass.'],
-    ['NR25', 'Sườn trước', 'VF 2, VF 3 và Minio Green có ghế lái ngồi gần kính sườn; NR25 vẫn để nhìn gương rõ mà vẫn giảm nắng ngang.'],
-    ['NR15', 'Sườn sau, kính lưng, kính nóc', 'Dùng cho trần kính VF 7 Plus, cửa sổ trời VF 8 Plus và kính hàng sau của xe 7 chỗ như VF MPV 7, Limo Green.'],
+    ['CR BLK 60', 'Kính lái', 'Giữ kính lái sáng cho VF 6 Plus, VF 7, VF 8 và VF 9, các bản có HUD. Bật HUD và nhìn qua mẫu phim trước khi dán.', { src: 'hinh/vf9-dan-kinh-lai.webp', alt: 'Kỹ thuật viên dán phim kính lái VinFast VF 9' }],
+    ['IR50', 'Kính lái', 'Dòng Ceramic IR không kim loại theo tài liệu 3M, hợp với xe dịch vụ Green thường dùng thẻ thu phí ePass.', { src: 'hinh/vf5-dan-kinh-suon.webp', alt: 'Kỹ thuật viên dán phim kính sườn VinFast VF 5' }],
+    ['NR25', 'Sườn trước', 'VF 2, VF 3 và Minio Green có ghế lái ngồi gần kính sườn; NR25 vẫn để nhìn gương rõ mà vẫn giảm nắng ngang.', { src: 'hinh/vf3-ben-hong.webp', alt: 'VinFast VF 3 nhìn từ bên hông sau khi dán phim 3M' }],
+    ['NR15', 'Sườn sau, kính lưng, kính nóc', 'Dùng cho trần kính VF 7 Plus, cửa sổ trời VF 8 Plus và kính hàng sau của xe 7 chỗ như VF MPV 7, Limo Green.', { src: 'hinh/vf-e34-kinh-lung.webp', alt: 'Kính lưng VinFast VF e34 đã dán phim 3M' }],
   ],
 
   // Khối ca xe thật (chỉ ca có thật; nơi làm ghi đúng)
@@ -71,10 +64,10 @@ export default {
 
   glassTitle: 'Kính xe VinFast cần lưu ý gì khi dán phim?',
   glass: [
-    ['VF 5', 'Kính chắn gió chống tia UV', 'VinFast cho biết kính chắn gió VF 5 có khả năng chống tia UV. Khi chọn phim, phần cần so thêm là độ sáng và mức cản nhiệt.'],
-    ['VF 6, VF 7', 'HUD, trần kính tùy chọn', 'VF 7 và VF 6 Plus có HUD, nên thử hình hiển thị qua mẫu phim. VF 7 Plus có thêm tùy chọn trần kính toàn cảnh.'],
-    ['VF 8', 'Kính trước 2 lớp', 'Hàng ghế trước dùng kính cách âm 2 lớp, hàng sau 1 lớp. Bản Plus có cửa sổ trời toàn cảnh, cần chọn mã riêng.'],
-    ['VF 9', 'Trần kính bản Plus', 'Trần kính VF 9 Plus truyền sáng khoảng 5%, không cho tia UV đi qua theo VinFast. Có thể ưu tiên kính lái, sườn và lưng trước.'],
+    ['VF 5', 'Kính chắn gió chống tia UV', 'VinFast cho biết kính chắn gió VF 5 có khả năng chống tia UV. Khi chọn phim, phần cần so thêm là độ sáng và mức cản nhiệt.', { src: 'hinh/vf5-kinh-suon.webp', alt: 'Kính sườn VinFast VF 5 sau khi dán phim 3M' }],
+    ['VF 6, VF 7', 'HUD, trần kính tùy chọn', 'VF 7 và VF 6 Plus có HUD, nên thử hình hiển thị qua mẫu phim. VF 7 Plus có thêm tùy chọn trần kính toàn cảnh.', { src: 'hinh/vf7-sau-dan-phim.webp', alt: 'VinFast VF 7 với kính lái và kính sườn đã dán phim 3M' }],
+    ['VF 8', 'Kính trước 2 lớp', 'Hàng ghế trước dùng kính cách âm 2 lớp, hàng sau 1 lớp. Bản Plus có cửa sổ trời toàn cảnh, cần chọn mã riêng.', { src: 'hinh/vf8-kinh-suon-sau.webp', alt: 'Kính sườn sau VinFast VF 8 đã dán phim 3M' }],
+    ['VF 9', 'Trần kính bản Plus', 'Trần kính VF 9 Plus truyền sáng khoảng 5%, không cho tia UV đi qua theo VinFast. Có thể ưu tiên kính lái, sườn và lưng trước.', { src: 'hinh/vf9-dan-tran-kinh.webp', alt: 'Kỹ thuật viên dán phim trần kính VinFast VF 9' }],
   ],
 
   dealerTitle: 'Tìm đại lý dán phim 3M cho xe VinFast',
@@ -92,11 +85,14 @@ export default {
   // Khối Duyệt nội bộ: chỉ preview, build --cms bỏ đi.
   review: [
     'Kiểm duyệt nội dung: anh Hoàng. Trạng thái: CHƯA DUYỆT.',
+    'Bản 31/12 theo góp ý owner: hero thu gọn; bỏ bảng giá đủ 6 gói và phần so sánh phim chung, thay bằng khối giá theo từng xe VinFast (nhóm giá, giá trọn xe, mã theo vị trí kính) kèm link sang Bảng giá 3M, Phim cách nhiệt 3M, Thông số kỹ thuật; bỏ dải số liệu chung dưới hero. Số giá, nhóm giá và mã giữ nguyên.',
+    'Đã đối chiếu trang bảng giá live (bang-gia-3m.html) ngày 31/12: 18 mức giá trọn xe và mã từng gói khớp. Khác biệt cần chốt: trang live ghi nhóm "SUV", trang này ghi "SUV/MPV"; ghi chú Minicar trên trang live nêu VF 3 và Minio Green, không nêu VF 2 (trang này xếp VF 2 vào Minicar).',
     'Phân nhóm giá cần owner quyết (chưa tự đổi): Herio Green đang ở nhóm Sedan nhưng VinFast xếp là "xe dịch vụ" 5 chỗ, kích thước 3.967 × 1.723 × 1.579 mm gần VF 5 (đang ở SUV/MPV); Fadil là xe hatchback đời trước, đang tính nhóm Sedan; EC Van là xe vận tải 2 chỗ, đang tính nhóm SUV/MPV; VF Wild VinFast xếp là bán tải điện 5 chỗ, đang tính nhóm SUV/MPV.',
-    'Đã đối chiếu bảng giá 3M AutoFilm 260815: mã từng gói và 18 mức giá trọn xe khớp. Khác biệt cần chốt: bảng giá gọi gói NR35 + NR25/15/5 là "Ceramic Hybrid", trang ghi "Ceramic NR"; bảng giá ghi nhóm "SUV", trang ghi "SUV/MPV"; ghi chú Minicar của bảng giá chỉ nêu VF 3 và Minio Green, trang xếp thêm VF 2 vào Minicar.',
-    'Công cụ chọn phim: gói "Tăng riêng tư" dùng NR5 cho cả sườn sau và kính lưng, gói "Nhìn đường rõ" dùng CR BLK 35 cho sườn sau (bảng giá cho chọn 35/15 hoặc 25/15/5), cần xác nhận đây là cấu hình mặc định khi tư vấn.',
-    'Mã gợi ý (CR BLK 60, IR50, NR25, NR15) và câu lý do từng mã là đề xuất biên tập theo trang bị xe VinFast, cần anh Hoàng xác nhận trước khi đăng.',
+    'Khối giá theo xe: mỗi điều cần ưu tiên ứng với một gói và một bộ mã mặc định (ví dụ "Tăng riêng tư" dùng NR5 cho sườn sau và kính lưng, "Nhìn đường rõ" dùng CR BLK 35 cho sườn sau), cần xác nhận đây là cấu hình tư vấn mặc định.',
+    'Mã gợi ý (CR BLK 60, IR50, NR25, NR15) và câu lý do từng mã là đề xuất biên tập theo trang bị xe VinFast, cần anh Hoàng xác nhận.',
+    'Ảnh mới (8 ảnh) lấy từ NAS Auto365 "Hinh anh - Video thi cong/PHIM CACH NHIET/VINFAST": VF 9 (CR50 CR20, 11/2023), VF 5 (Ceramic IR, 10/2023), VF 3 (10/2024), VF 8 (Crystalline PRO), VF e34, và 1 khung hình trích từ video VF 7 dán CR BLK (09/2026). Đã cắt bỏ biển số và chữ chèn; cần xác nhận được dùng ảnh trên web 3M.',
     'Cần xác nhận quy định độ truyền sáng kính lái sau khi dán phim: các mã kính lái trên trang có VLT 41–57% (đo trên kính nền 73%).',
     'Ca xe: 4 ca đều làm tại Auto365 Trụ Sở Chính (bài trên auto365.vn), chưa có ca của đại lý khác.',
   ],
+
 };

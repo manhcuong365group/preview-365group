@@ -1,0 +1,1476 @@
+{
+ "375": {
+  "heroTop": 93,
+  "heroBottom": 506,
+  "heroH": 414,
+  "nextTop": 506,
+  "imgs": [
+   "hinh/hero-dan-xe-vinfast.webp",
+   "hinh/ca-vf3.webp",
+   "hinh/ca-vf6.webp",
+   "hinh/ca-vf7.webp",
+   "hinh/ca-vf8.webp",
+   "hinh/vf9-dan-kinh-lai.webp",
+   "hinh/vf5-dan-kinh-suon.webp",
+   "hinh/vf3-ben-hong.webp",
+   "hinh/vf-e34-kinh-lung.webp",
+   "hinh/vf5-kinh-suon.webp",
+   "hinh/vf7-sau-dan-phim.webp",
+   "hinh/vf8-kinh-suon-sau.webp",
+   "hinh/vf9-dan-tran-kinh.webp"
+  ],
+  "carImgs": 20,
+  "overflow": 0,
+  "sections": [
+   "hero",
+   "xe",
+   "case",
+   "ma-phim",
+   "ky-thuat",
+   "dai-ly",
+   "section faq",
+   "section review"
+  ],
+  "broken": [],
+  "cars": {
+   "VF 2": {
+    "for": "VinFast VF 2 Nhóm giá Minicar",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "9.800.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "12.200.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "9.000.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "5.900.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "7.200.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "VF 3": {
+    "for": "VinFast VF 3 Nhóm giá Minicar",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "9.800.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "12.200.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "9.000.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "5.900.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "7.200.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "VF 5": {
+    "for": "VinFast VF 5 Nhóm giá SUV/MPV",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "13.300.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "17.600.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "12.500.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "9.500.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "10.500.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "VF 6": {
+    "for": "VinFast VF 6 Nhóm giá SUV/MPV",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "13.300.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "17.600.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "12.500.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "9.500.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "10.500.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "VF 7": {
+    "for": "VinFast VF 7 Nhóm giá SUV/MPV",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "13.300.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "17.600.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "12.500.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "9.500.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "10.500.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "VF 8": {
+    "for": "VinFast VF 8 Nhóm giá SUV/MPV",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "13.300.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "17.600.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "12.500.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "9.500.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "10.500.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "VF 9": {
+    "for": "VinFast VF 9 Nhóm giá SUV/MPV",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "13.300.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "17.600.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "12.500.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "9.500.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "10.500.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "VF MPV 7": {
+    "for": "VinFast VF MPV 7 Nhóm giá SUV/MPV",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "13.300.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "17.600.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "12.500.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "9.500.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "10.500.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "VF Wild": {
+    "for": "VinFast VF Wild Nhóm giá SUV/MPV",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "13.300.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "17.600.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "12.500.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "9.500.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "10.500.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "Minio Green": {
+    "for": "VinFast Minio Green Nhóm giá Minicar",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "9.800.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "12.200.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "9.000.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "5.900.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "7.200.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "Herio Green": {
+    "for": "VinFast Herio Green Nhóm giá Sedan",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "11.600.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "14.800.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "10.800.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "7.900.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "9.000.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "VF 5 Green": {
+    "for": "VinFast VF 5 Green Nhóm giá SUV/MPV",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "13.300.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "17.600.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "12.500.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "9.500.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "10.500.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "Nerio Green": {
+    "for": "VinFast Nerio Green Nhóm giá SUV/MPV",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "13.300.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "17.600.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "12.500.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "9.500.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "10.500.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "Limo Green": {
+    "for": "VinFast Limo Green Nhóm giá SUV/MPV",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "13.300.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "17.600.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "12.500.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "9.500.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "10.500.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "EC Van": {
+    "for": "VinFast EC Van Nhóm giá SUV/MPV",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "13.300.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "17.600.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "12.500.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "9.500.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "10.500.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "VF e34": {
+    "for": "VinFast VF e34 Nhóm giá SUV/MPV",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "13.300.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "17.600.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "12.500.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "9.500.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "10.500.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "Fadil": {
+    "for": "VinFast Fadil Nhóm giá Sedan",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "11.600.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "14.800.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "10.800.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "7.900.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "9.000.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "Lux A2.0": {
+    "for": "VinFast Lux A2.0 Nhóm giá Sedan",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "11.600.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "14.800.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "10.800.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "7.900.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "9.000.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "Lux SA2.0": {
+    "for": "VinFast Lux SA2.0 Nhóm giá SUV/MPV",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "13.300.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "17.600.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "12.500.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "9.500.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "10.500.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "President": {
+    "for": "VinFast President Nhóm giá SUV/MPV",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "13.300.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "17.600.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "12.500.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "9.500.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "10.500.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   }
+  },
+  "errs": []
+ },
+ "1280": {
+  "heroTop": 108,
+  "heroBottom": 448,
+  "heroH": 340,
+  "nextTop": 448,
+  "imgs": [
+   "hinh/hero-dan-xe-vinfast.webp",
+   "hinh/ca-vf3.webp",
+   "hinh/ca-vf6.webp",
+   "hinh/ca-vf7.webp",
+   "hinh/ca-vf8.webp",
+   "hinh/vf9-dan-kinh-lai.webp",
+   "hinh/vf5-dan-kinh-suon.webp",
+   "hinh/vf3-ben-hong.webp",
+   "hinh/vf-e34-kinh-lung.webp",
+   "hinh/vf5-kinh-suon.webp",
+   "hinh/vf7-sau-dan-phim.webp",
+   "hinh/vf8-kinh-suon-sau.webp",
+   "hinh/vf9-dan-tran-kinh.webp"
+  ],
+  "carImgs": 20,
+  "overflow": 0,
+  "sections": [
+   "hero",
+   "xe",
+   "case",
+   "ma-phim",
+   "ky-thuat",
+   "dai-ly",
+   "section faq",
+   "section review"
+  ],
+  "broken": [],
+  "cars": {
+   "VF 2": {
+    "for": "VinFast VF 2 Nhóm giá Minicar",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "9.800.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "12.200.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "9.000.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "5.900.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "7.200.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "VF 3": {
+    "for": "VinFast VF 3 Nhóm giá Minicar",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "9.800.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "12.200.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "9.000.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "5.900.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "7.200.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "VF 5": {
+    "for": "VinFast VF 5 Nhóm giá SUV/MPV",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "13.300.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "17.600.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "12.500.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "9.500.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "10.500.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "VF 6": {
+    "for": "VinFast VF 6 Nhóm giá SUV/MPV",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "13.300.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "17.600.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "12.500.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "9.500.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "10.500.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "VF 7": {
+    "for": "VinFast VF 7 Nhóm giá SUV/MPV",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "13.300.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "17.600.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "12.500.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "9.500.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "10.500.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "VF 8": {
+    "for": "VinFast VF 8 Nhóm giá SUV/MPV",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "13.300.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "17.600.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "12.500.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "9.500.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "10.500.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "VF 9": {
+    "for": "VinFast VF 9 Nhóm giá SUV/MPV",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "13.300.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "17.600.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "12.500.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "9.500.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "10.500.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "VF MPV 7": {
+    "for": "VinFast VF MPV 7 Nhóm giá SUV/MPV",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "13.300.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "17.600.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "12.500.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "9.500.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "10.500.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "VF Wild": {
+    "for": "VinFast VF Wild Nhóm giá SUV/MPV",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "13.300.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "17.600.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "12.500.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "9.500.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "10.500.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "Minio Green": {
+    "for": "VinFast Minio Green Nhóm giá Minicar",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "9.800.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "12.200.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "9.000.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "5.900.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "7.200.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "Herio Green": {
+    "for": "VinFast Herio Green Nhóm giá Sedan",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "11.600.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "14.800.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "10.800.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "7.900.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "9.000.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "VF 5 Green": {
+    "for": "VinFast VF 5 Green Nhóm giá SUV/MPV",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "13.300.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "17.600.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "12.500.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "9.500.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "10.500.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "Nerio Green": {
+    "for": "VinFast Nerio Green Nhóm giá SUV/MPV",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "13.300.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "17.600.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "12.500.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "9.500.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "10.500.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "Limo Green": {
+    "for": "VinFast Limo Green Nhóm giá SUV/MPV",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "13.300.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "17.600.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "12.500.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "9.500.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "10.500.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "EC Van": {
+    "for": "VinFast EC Van Nhóm giá SUV/MPV",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "13.300.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "17.600.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "12.500.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "9.500.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "10.500.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "VF e34": {
+    "for": "VinFast VF e34 Nhóm giá SUV/MPV",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "13.300.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "17.600.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "12.500.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "9.500.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "10.500.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "Fadil": {
+    "for": "VinFast Fadil Nhóm giá Sedan",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "11.600.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "14.800.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "10.800.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "7.900.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "9.000.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "Lux A2.0": {
+    "for": "VinFast Lux A2.0 Nhóm giá Sedan",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "11.600.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "14.800.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "10.800.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "7.900.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "9.000.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "Lux SA2.0": {
+    "for": "VinFast Lux SA2.0 Nhóm giá SUV/MPV",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "13.300.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "17.600.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "12.500.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "9.500.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "10.500.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   },
+   "President": {
+    "for": "VinFast President Nhóm giá SUV/MPV",
+    "needs": [
+     [
+      "Giảm nóng cabin",
+      "Crystalline Hybrid PRO",
+      "13.300.000đ",
+      "Kính lái CR BLK 40 41% 58% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Nhìn đường rõ",
+      "Crystalline CR BLK",
+      "17.600.000đ",
+      "Kính lái CR BLK 60 57% 54% ; Sườn trước CR BLK 35 33% 60% ; Sườn sau, kính lưng CR BLK 35 33% 60% ; Kính nóc (nếu có) CR BLK 15 14% 64%"
+     ],
+     [
+      "Tăng riêng tư",
+      "Crystalline Hybrid",
+      "12.500.000đ",
+      "Kính lái CR BLK 50 48% 56% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR5 7% 69% ; Kính nóc (nếu có) NR5 7% 69%"
+     ],
+     [
+      "Cân đối ngân sách",
+      "Ceramic NR",
+      "9.500.000đ",
+      "Kính lái NR35 43% 51% ; Sườn trước NR25 29% 59% ; Sườn sau, kính lưng NR15 14% 65% ; Kính nóc (nếu có) NR15 14% 65%"
+     ],
+     [
+      "Hay dùng ePass, GPS",
+      "Ceramic IR",
+      "10.500.000đ",
+      "Kính lái IR50 50% 54% ; Sườn trước IR25 25% 61% ; Sườn sau, kính lưng IR15 16% 63% ; Kính nóc (nếu có) IR15 16% 63%"
+     ]
+    ]
+   }
+  },
+  "errs": []
+ }
+}
