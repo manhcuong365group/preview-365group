@@ -61,7 +61,7 @@ if (cms) {
   if (/xem thử|__leadTest/.test(js) || js.length === n0) throw new Error('CMS: chưa bỏ được nhánh bản xem thử trong page.js');
 }
 
-const html = `<!doctype html>
+let html = `<!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(B.title)}</title><meta name="description" content="${esc(B.meta)}">${cms ? '' : '<meta name="robots" content="noindex,nofollow">'}
 <link rel="canonical" href="${url}">
@@ -101,11 +101,17 @@ ${js}
 
 const outDir = cms || path.join(root, 'auto365/3m.365group.com.vn', B.outDir);
 fs.mkdirSync(outDir, { recursive: true });
+// Bản CMS: ảnh gom một thư mục theo nếp web 3M (/assets/images/<slug>/), đường dẫn tuyệt đối để không phụ thuộc dấu "/" cuối URL.
+const IMG = `/assets/images/${B.slug}/`;
+if (cms) {
+  html = html.replaceAll(`${url}/hinh/`, `${S.SITE}${IMG}`).replace(/(src|srcset)="hinh\//g, `$1="${IMG}`);
+  if (/hinh\//.test(html)) throw new Error('CMS: còn đường dẫn ảnh tương đối hinh/');
+}
 fs.writeFileSync(path.join(outDir, 'index.html'), html);
 if (cms) {
   const src = path.join(root, 'auto365/3m.365group.com.vn', B.outDir, 'hinh');
-  fs.mkdirSync(path.join(outDir, 'hinh'), { recursive: true });
+  const dst = path.join(outDir, IMG);
   const used = new Set([B.hero.src, B.hero.mobile.src, ...B.cars.map((c) => 'hinh/' + c[4]), ...B.cars.map((c) => 'hinh/' + c[4].replace(/\.webp$/, '-800.webp')), ...B.cases.map((c) => c[1]), ...B.picks.map((c) => c[3]?.src), ...B.glass.map((c) => c[3]?.src)].filter(Boolean).map((p) => p.replace(/^hinh\//, '')));
-  for (const f of used) { fs.mkdirSync(path.dirname(path.join(outDir, 'hinh', f)), { recursive: true }); fs.copyFileSync(path.join(src, f), path.join(outDir, 'hinh', f)); }
-  console.log('CMS:', outDir, used.size, 'ảnh');
+  for (const f of used) { fs.mkdirSync(path.dirname(path.join(dst, f)), { recursive: true }); fs.copyFileSync(path.join(src, f), path.join(dst, f)); }
+  console.log('CMS:', outDir, used.size, 'ảnh trong', IMG);
 } else console.log('Preview:', path.join(outDir, 'index.html'));
