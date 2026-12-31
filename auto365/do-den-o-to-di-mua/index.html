@@ -177,7 +177,50 @@ body{margin:0;background:#fff}.site-head{border-bottom:1px solid #e2e2e2;font:14
 .a365x .ax-lgrid>.ax-fig,.a365x .ax-glass>.ax-fig{display:flex;flex-direction:column}
 .a365x .ax-lgrid>.ax-fig img,.a365x .ax-glass>.ax-fig img{flex:1 1 0;min-height:200px;height:0;aspect-ratio:auto;object-fit:cover}
 }
+/* lan2: the xe mot kieu */
+:is(.a365,.a365x):not(#u):not(#v) ul.xc{list-style:none;padding:0;margin-left:auto;margin-right:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+:is(.a365,.a365x):not(#u):not(#v) ul.xc.xc3{grid-template-columns:repeat(3,minmax(0,1fr))}
+:is(.a365,.a365x):not(#u):not(#v) .xc-c{position:relative;display:flex;flex-direction:column;margin:0;padding:0;background:#fff;border:1px solid rgba(15,23,42,.1);border-radius:12px;overflow:hidden;box-shadow:none;transform:none}
+:is(.a365,.a365x):not(#u):not(#v) .xc-img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:0;margin:0}
+:is(.a365,.a365x):not(#u):not(#v) .xc-b{display:flex;flex-direction:column;gap:4px;flex:0 0 auto;padding:12px 14px 14px}
+:is(.a365,.a365x):not(#u):not(#v) .xc-b>*{margin:0;text-align:left}
+:is(.a365,.a365x):not(#u):not(#v) .xc-t{font-size:16px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+:is(.a365,.a365x):not(#u):not(#v) .xc-t a{color:var(--ink,#0f172a);text-decoration:none}
+:is(.a365,.a365x):not(#u):not(#v) .xc-t a::after{content:"";position:absolute;inset:0;z-index:1}
+:is(.a365,.a365x):not(#u):not(#v) .xc-s{font-size:13.5px;line-height:1.4;color:var(--mu,#5f6670);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+:is(.a365,.a365x):not(#u):not(#v) .xc-d{font-size:14px;line-height:1.45;min-height:2.9em;flex:none}
+:is(.a365,.a365x):not(#u):not(#v) :is(.xc-f,.xc-dt,.xc-m){display:none}
+/* lan2: the san pham mau A (bai Top) */
+.a365:not(#u):not(#v) .pick.pa{display:grid;grid-template-columns:230px minmax(0,1fr);gap:20px;align-items:center;padding:16px;background:#fff;border:1px solid var(--bd);border-radius:12px;box-shadow:none}
+.a365:not(#u):not(#v) .pick.pa .pick-img{width:230px;height:230px;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;margin:0;background:#fff;border-radius:10px;overflow:hidden}
+.a365:not(#u):not(#v) .pick.pa .pick-img img{width:100%;height:100%;object-fit:contain;margin:0 auto}
+.a365:not(#u):not(#v) .pick.pa .pick-copy{display:flex;flex-direction:column;gap:8px;min-width:0}
+.a365:not(#u):not(#v) .pick.pa .pick-copy>*{margin:0;text-align:left}
+.a365:not(#u):not(#v) .pick.pa .pa-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.a365:not(#u):not(#v) .pick.pa .pa-h h3{margin:0;font-size:18px;line-height:1.35}
+.a365:not(#u):not(#v) .pick.pa .pa-p{font-size:18px;font-weight:700;color:var(--ac,#c41d30);white-space:nowrap}
+.a365:not(#u):not(#v) .pick.pa .pa-s{font-size:14px;color:var(--mu,#5f6670);line-height:1.45}
+.a365:not(#u):not(#v) .pick.pa .pa-l{font-size:15px;line-height:1.5}
+.a365:not(#u):not(#v) .pick.pa .pick-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:4px;padding-top:0}
+/* lan2: khoi san pham gon (bai tu van) */
+:is(.a365,.a365x):not(#u):not(#v) .sp4 .sp4-img{aspect-ratio:auto;height:150px;display:flex;align-items:center;justify-content:center}
+:is(.a365,.a365x):not(#u):not(#v) .sp4 .sp4-img img{width:100%;height:100%;object-fit:contain;margin:0 auto}
+:is(.a365,.a365x):not(#u):not(#v) .sp4 .sp4-b{gap:4px;padding:10px 12px 12px}
+:is(.a365,.a365x):not(#u):not(#v) .sp4 .sp4-d{flex:0 0 auto;font-size:14px;color:var(--mu,#5f6670);text-align:left}
+/* lan2: cau ngan, cau co nut: can trai */
+:is(.a365,.a365x):not(#u):not(#v) :is(.mid-cta,.band,.cta,.ax-cta,.ctas,.callout,.ax-note) p,:is(.a365,.a365x):not(#u):not(#v) p:has(.btn,.ax-btn),:is(.a365,.a365x):not(#u):not(#v) p:has(+:is(.btn,.ax-btn,.ctas,.ax-acts)){text-align:left}
 @media(max-width:760px){
+.a365:not(#u):not(#v) .picks:has(>.pick.pa){display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:8px;align-items:stretch}
+.a365:not(#u):not(#v) .picks>.pick.pa{flex:0 0 84%;scroll-snap-align:start;display:flex;flex-direction:column;align-items:stretch;gap:12px;padding:12px;margin:0}
+.a365:not(#u):not(#v) .pick.pa .pick-img{width:100%;height:180px;aspect-ratio:auto}
+.a365:not(#u):not(#v) .pick.pa .pa-h{flex-direction:column;gap:2px}
+.a365:not(#u):not(#v) .pick.pa .pick-copy{flex:1}
+.a365:not(#u):not(#v) .pick.pa .pick-actions{margin-top:auto;padding-top:8px}
+:is(.a365,.a365x):not(#u):not(#v) ul.xc,:is(.a365,.a365x):not(#u):not(#v) ul.xc.xc3{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding-bottom:8px}
+:is(.a365,.a365x):not(#u):not(#v) .xc-c{flex:0 0 78%;scroll-snap-align:start}
+:is(.a365,.a365x):not(#u):not(#v) .sp4 .sp4-img{height:150px}
+:is(.a365,.a365x):not(#u):not(#v) :is(.pick-img,.sp4-img,.ax-pcard__img) img{margin-left:auto;margin-right:auto;object-position:center}
+
 .a365 .pick-img,.a365 .pick-media figure,.a365 .picks .pick-media figure{aspect-ratio:auto;height:200px}
 .a365 .pick-img img,.a365 .pick-media img,.a365 .picks .pick-media img{height:100%;width:100%;aspect-ratio:auto;object-fit:contain}
 .sp4 .sp4-img,.a365x .ax-prods .ax-pcard__img,.a365x .ax-pcard__img{aspect-ratio:auto;height:200px}
@@ -283,7 +326,7 @@ body{margin:0;background:#fff}.site-head{border-bottom:1px solid #e2e2e2;font:14
 <tr><th scope="row">Căn chỉnh góc chiếu</th><td data-label="Khi nào cần">Vùng sáng lệch, sáng sát đầu xe, xa lại tối</td><td data-label="Chi phí tham khảo">Báo giá sau khi kiểm tra tại chi nhánh</td></tr>
 <tr><th scope="row">Phục hồi kính đèn</th><td data-label="Khi nào cần">Mặt kính đèn ố, mờ, ánh sáng loang</td><td data-label="Chi phí tham khảo">Báo giá theo xe và tình trạng mặt kính</td></tr>
 <tr><th scope="row">Thay bóng LED</th><td data-label="Khi nào cần">Cụm đèn zin tương thích, bóng zin yếu</td><td data-label="Chi phí tham khảo">Theo mã chân bóng, xem <a href="https://auto365.vn/nang-cap-anh-sang-bong-led">bảng giá bóng LED</a></td></tr>
-<tr><th scope="row">Lắp bi gầm</th><td data-label="Khi nào cần">Đèn chính tốt, xe có hốc đèn sương mù, vùng gần và mép đường thiếu sáng</td><td data-label="Chi phí tham khảo">4.500.000–5.500.000đ/bộ 02 đèn với các mẫu bên dưới, chưa VAT, chưa công lắp</td></tr>
+<tr><th scope="row">Lắp bi gầm</th><td data-label="Khi nào cần">Đèn chính tốt, xe có hốc đèn sương mù, vùng gần và mép đường thiếu sáng</td><td data-label="Chi phí tham khảo">Theo mẫu, xem <a href="#mau-tham-khao">bảng mẫu đèn gầm</a> bên dưới</td></tr>
 <tr><th scope="row">Nâng cấp đèn chính</th><td data-label="Khi nào cần">Đèn chính yếu cả lúc trời khô dù mặt kính và điện đã ổn</td><td data-label="Chi phí tham khảo">Theo mẫu và đời xe, xem <a href="https://auto365.vn/nang-cap-anh-sang-bi-led">bảng giá bi LED</a></td></tr>
 </tbody></table></div>
 <p class="swipe" aria-hidden="true">Vuốt ngang để xem đủ 6 việc →</p>
@@ -309,20 +352,18 @@ body{margin:0;background:#fff}.site-head{border-bottom:1px solid #e2e2e2;font:14
 <p class="swipe" aria-hidden="true">Vuốt ngang để xem cột "Có thể chưa cần" →</p>
 <figure class="pic fig2"><div class="g"><img src="hinh/do-den-o-to-di-mua-fortuner-den-gam-zin-halogen.webp" alt="Đèn gầm nguyên bản halogen của Toyota Fortuner đang bật, ánh sáng vàng trong chóa" width="800" height="450" loading="lazy" decoding="async"><img src="hinh/do-den-o-to-di-mua-fortuner-bi-gam-f10-turbo-v2-bat.webp" alt="Bi gầm X-Light F10 Turbo V2 bật sáng trắng trong hốc đèn gầm Toyota Fortuner sau khi lắp" width="800" height="450" loading="lazy" decoding="async"></div><figcaption>Cùng một hốc đèn gầm trên Toyota Fortuner tại Auto365.vn. Trái: đèn gầm nguyên bản halogen đang bật. Phải: sau khi thay bi gầm X-Light F10 Turbo V2, đèn bật sáng trắng qua thấu kính.</figcaption></figure>
 <h3 id="xe-thuc-te">Xe thực tế đã lắp đèn gầm tại Auto365</h3>
-<ul class="cases">
-<li><a href="https://auto365.vn/honda-hr-v-2021-lap-bi-gam-x-light-x3-ultra-3000k">Honda HR-V 2021</a><span>X-Light X3 Ultra, bản 3000K</span><em>Thi công tại Auto365.vn - Trụ sở chính, TP.HCM · bài đăng 31/10/2026</em></li>
-<li><a href="https://auto365.vn/mitsubishi-xforce-premium-2025-lap-bi-gam-x-light-x3-ultra-3000k">Mitsubishi Xforce Premium 2025</a><span>X-Light X3 Ultra, bản 3000K</span><em>Thi công tại Auto365.vn - Trụ sở chính, TP.HCM · bài đăng 30/10/2026</em></li>
-<li><a href="https://auto365.vn/toyota-vios-15e-cvt-2021-lap-bi-gam-x-light-f10-20-new">Toyota Vios 1.5E CVT 2021</a><span>X-Light F10 2.0 New</span><em>Thi công tại Auto365.vn - Trụ sở chính, TP.HCM · bài đăng 27/08/2026</em></li>
-<li><a href="https://auto365.vn/kia-morning-si-at-2016-lap-bi-gam-x-light-f10-20-new">Kia Morning Si AT 2016</a><span>X-Light F10 2.0 New</span><em>Thi công tại Auto365.vn - Trụ sở chính, TP.HCM · bài đăng 09/10/2026</em></li>
-<li><a href="https://auto365.vn/toyota-corolla-cross-2024-lap-bi-gam-f10-hyper-20">Toyota Corolla Cross 2024</a><span>X-Light F10 Hyper 2.0, bản 5000K</span><em>Thi công tại Auto365.vn - Trụ sở chính, TP.HCM · bài đăng 26/10/2026</em></li>
+<ul class="xc xc3">
+<li class="xc-c"><img class="xc-img" src="hinh/xe-toyota-vios-2021-f10-20-new.webp" alt="Toyota Vios 2021 bật bi gầm X-Light F10 2.0 New, lắp tại Auto365.vn - Trụ sở chính, biển số đã che" width="800" height="450" loading="lazy" decoding="async"/><div class="xc-b"><h3 class="xc-t"><a href="https://auto365.vn/toyota-vios-15e-cvt-2021-lap-bi-gam-x-light-f10-20-new">Toyota Vios 2021</a></h3><p class="xc-s">X-Light F10 2.0 New</p><p class="xc-d">Lens 2.0 inch, đổi được ba màu 3000K, 4300K, 5500K</p></div></li>
+<li class="xc-c"><img class="xc-img" src="hinh/xe-kia-morning-2016-f10-20-new.webp" alt="Bi gầm X-Light F10 2.0 New bật sáng ở hốc đèn sương mù Kia Morning 2016, lắp tại Auto365.vn - Trụ sở chính" width="800" height="450" loading="lazy" decoding="async"/><div class="xc-b"><h3 class="xc-t"><a href="https://auto365.vn/kia-morning-si-at-2016-lap-bi-gam-x-light-f10-20-new">Kia Morning 2016</a></h3><p class="xc-s">X-Light F10 2.0 New</p><p class="xc-d">Thay cả cụm vào hốc đèn sương mù nguyên bản</p></div></li>
+<li class="xc-c"><img class="xc-img" src="hinh/xe-toyota-corolla-cross-2024-f10-hyper-20.webp" alt="Thấu kính bi gầm X-Light F10 Hyper 2.0 trong hốc đèn gầm Toyota Corolla Cross 2024, lắp tại Auto365.vn - Trụ sở chính" width="800" height="450" loading="lazy" decoding="async"/><div class="xc-b"><h3 class="xc-t"><a href="https://auto365.vn/toyota-corolla-cross-2024-lap-bi-gam-f10-hyper-20">Toyota Corolla Cross 2024</a></h3><p class="xc-s">X-Light F10 Hyper 2.0</p><p class="xc-d">Lắp bản 5000K, lens 2.0 inch</p></div></li>
 </ul>
-<p class="swipe" aria-hidden="true">Vuốt ngang để xem đủ 5 xe →</p>
-<p class="note">Mỗi bài xe thực tế đều có thông tin cấu hình và hình ảnh lắp đặt. Vùng sáng có thể khác biệt trên từng xe tùy theo vị trí hốc đèn và góc chiếu.</p>
+<p class="swipe" aria-hidden="true">Vuốt ngang để xem đủ 3 xe →</p>
+<p class="note">Thêm hai ca lắp X-Light X3 Ultra bản 3000K: <a href="https://auto365.vn/honda-hr-v-2021-lap-bi-gam-x-light-x3-ultra-3000k">Honda HR-V 2021</a>, <a href="https://auto365.vn/mitsubishi-xforce-premium-2025-lap-bi-gam-x-light-x3-ultra-3000k">Mitsubishi Xforce 2025</a>. Mỗi bài xe thực tế đều có thông tin cấu hình và hình ảnh lắp đặt. Vùng sáng có thể khác biệt trên từng xe tùy theo vị trí hốc đèn và góc chiếu.</p>
 
 <h2 id="khi-lai-xe">Khi đang lái xe gặp mưa lớn</h2>
 <p>Đèn chỉ hỗ trợ quan sát. Giảm tốc theo tầm nhìn, tăng khoảng cách với xe trước, bật Cos kèm đèn sương mù và chỉnh gạt mưa ở tốc độ phù hợp. Nếu khoảng đường quan sát được không đủ để dừng xe an toàn, hãy tìm nơi dừng hợp pháp và an toàn để chờ mưa nhẹ bớt.</p>
 <h2 id="lap-o-dau">Địa chỉ nâng cấp đèn ô tô đi mưa uy tín</h2>
-<p>Với xe hay đi mưa, Auto365.vn - Trụ sở chính tại TP.HCM kiểm tra, lắp và căn chỉnh cả đèn gầm lẫn bi gầm. Năm xe thực tế ở trên đều được lắp tại đây.</p>
+<p>Với xe hay đi mưa, Auto365.vn - Trụ sở chính tại TP.HCM kiểm tra, lắp và căn chỉnh cả đèn gầm lẫn bi gầm. Các xe thực tế nêu ở trên đều được lắp tại đây.</p>
 <div class="hqx"><div class="hqx-img"><img src="hinh/tru-so-chinh-vinfast-lux-sa-f10-turbo-v2-bat-den.webp" alt="VinFast Lux SA2.0 bật bi gầm X-Light F10 Turbo V2 trong xưởng Auto365.vn - Trụ sở chính, biển số đã che" width="1280" height="720" loading="lazy" decoding="async"/></div><div class="hqx-i"><h3>Auto365.vn - Trụ sở chính</h3><ul>
 <li><b>Địa chỉ:</b> Số 4/4/1/7 Đường Số 3, P. Hiệp Bình, TP.HCM · <a href="https://maps.app.goo.gl/sPeztDd996rHyLQM8" target="_blank" rel="noopener">Chỉ đường</a></li>
 <li><b>Giờ mở cửa:</b> T2–T7 08:30–18:30, Chủ nhật nghỉ</li>

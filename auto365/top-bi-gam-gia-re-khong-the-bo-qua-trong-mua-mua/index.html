@@ -188,7 +188,50 @@ body{margin:0;background:#fff}.site-head{border-bottom:1px solid #e2e2e2;font:14
 .a365x .ax-lgrid>.ax-fig,.a365x .ax-glass>.ax-fig{display:flex;flex-direction:column}
 .a365x .ax-lgrid>.ax-fig img,.a365x .ax-glass>.ax-fig img{flex:1 1 0;min-height:200px;height:0;aspect-ratio:auto;object-fit:cover}
 }
+/* lan2: the xe mot kieu */
+:is(.a365,.a365x):not(#u):not(#v) ul.xc{list-style:none;padding:0;margin-left:auto;margin-right:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+:is(.a365,.a365x):not(#u):not(#v) ul.xc.xc3{grid-template-columns:repeat(3,minmax(0,1fr))}
+:is(.a365,.a365x):not(#u):not(#v) .xc-c{position:relative;display:flex;flex-direction:column;margin:0;padding:0;background:#fff;border:1px solid rgba(15,23,42,.1);border-radius:12px;overflow:hidden;box-shadow:none;transform:none}
+:is(.a365,.a365x):not(#u):not(#v) .xc-img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:0;margin:0}
+:is(.a365,.a365x):not(#u):not(#v) .xc-b{display:flex;flex-direction:column;gap:4px;flex:0 0 auto;padding:12px 14px 14px}
+:is(.a365,.a365x):not(#u):not(#v) .xc-b>*{margin:0;text-align:left}
+:is(.a365,.a365x):not(#u):not(#v) .xc-t{font-size:16px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+:is(.a365,.a365x):not(#u):not(#v) .xc-t a{color:var(--ink,#0f172a);text-decoration:none}
+:is(.a365,.a365x):not(#u):not(#v) .xc-t a::after{content:"";position:absolute;inset:0;z-index:1}
+:is(.a365,.a365x):not(#u):not(#v) .xc-s{font-size:13.5px;line-height:1.4;color:var(--mu,#5f6670);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+:is(.a365,.a365x):not(#u):not(#v) .xc-d{font-size:14px;line-height:1.45;min-height:2.9em;flex:none}
+:is(.a365,.a365x):not(#u):not(#v) :is(.xc-f,.xc-dt,.xc-m){display:none}
+/* lan2: the san pham mau A (bai Top) */
+.a365:not(#u):not(#v) .pick.pa{display:grid;grid-template-columns:230px minmax(0,1fr);gap:20px;align-items:center;padding:16px;background:#fff;border:1px solid var(--bd);border-radius:12px;box-shadow:none}
+.a365:not(#u):not(#v) .pick.pa .pick-img{width:230px;height:230px;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;margin:0;background:#fff;border-radius:10px;overflow:hidden}
+.a365:not(#u):not(#v) .pick.pa .pick-img img{width:100%;height:100%;object-fit:contain;margin:0 auto}
+.a365:not(#u):not(#v) .pick.pa .pick-copy{display:flex;flex-direction:column;gap:8px;min-width:0}
+.a365:not(#u):not(#v) .pick.pa .pick-copy>*{margin:0;text-align:left}
+.a365:not(#u):not(#v) .pick.pa .pa-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.a365:not(#u):not(#v) .pick.pa .pa-h h3{margin:0;font-size:18px;line-height:1.35}
+.a365:not(#u):not(#v) .pick.pa .pa-p{font-size:18px;font-weight:700;color:var(--ac,#c41d30);white-space:nowrap}
+.a365:not(#u):not(#v) .pick.pa .pa-s{font-size:14px;color:var(--mu,#5f6670);line-height:1.45}
+.a365:not(#u):not(#v) .pick.pa .pa-l{font-size:15px;line-height:1.5}
+.a365:not(#u):not(#v) .pick.pa .pick-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:4px;padding-top:0}
+/* lan2: khoi san pham gon (bai tu van) */
+:is(.a365,.a365x):not(#u):not(#v) .sp4 .sp4-img{aspect-ratio:auto;height:150px;display:flex;align-items:center;justify-content:center}
+:is(.a365,.a365x):not(#u):not(#v) .sp4 .sp4-img img{width:100%;height:100%;object-fit:contain;margin:0 auto}
+:is(.a365,.a365x):not(#u):not(#v) .sp4 .sp4-b{gap:4px;padding:10px 12px 12px}
+:is(.a365,.a365x):not(#u):not(#v) .sp4 .sp4-d{flex:0 0 auto;font-size:14px;color:var(--mu,#5f6670);text-align:left}
+/* lan2: cau ngan, cau co nut: can trai */
+:is(.a365,.a365x):not(#u):not(#v) :is(.mid-cta,.band,.cta,.ax-cta,.ctas,.callout,.ax-note) p,:is(.a365,.a365x):not(#u):not(#v) p:has(.btn,.ax-btn),:is(.a365,.a365x):not(#u):not(#v) p:has(+:is(.btn,.ax-btn,.ctas,.ax-acts)){text-align:left}
 @media(max-width:760px){
+.a365:not(#u):not(#v) .picks:has(>.pick.pa){display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:8px;align-items:stretch}
+.a365:not(#u):not(#v) .picks>.pick.pa{flex:0 0 84%;scroll-snap-align:start;display:flex;flex-direction:column;align-items:stretch;gap:12px;padding:12px;margin:0}
+.a365:not(#u):not(#v) .pick.pa .pick-img{width:100%;height:180px;aspect-ratio:auto}
+.a365:not(#u):not(#v) .pick.pa .pa-h{flex-direction:column;gap:2px}
+.a365:not(#u):not(#v) .pick.pa .pick-copy{flex:1}
+.a365:not(#u):not(#v) .pick.pa .pick-actions{margin-top:auto;padding-top:8px}
+:is(.a365,.a365x):not(#u):not(#v) ul.xc,:is(.a365,.a365x):not(#u):not(#v) ul.xc.xc3{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding-bottom:8px}
+:is(.a365,.a365x):not(#u):not(#v) .xc-c{flex:0 0 78%;scroll-snap-align:start}
+:is(.a365,.a365x):not(#u):not(#v) .sp4 .sp4-img{height:150px}
+:is(.a365,.a365x):not(#u):not(#v) :is(.pick-img,.sp4-img,.ax-pcard__img) img{margin-left:auto;margin-right:auto;object-position:center}
+
 .a365 .pick-img,.a365 .pick-media figure,.a365 .picks .pick-media figure{aspect-ratio:auto;height:200px}
 .a365 .pick-img img,.a365 .pick-media img,.a365 .picks .pick-media img{height:100%;width:100%;aspect-ratio:auto;object-fit:contain}
 .sp4 .sp4-img,.a365x .ax-prods .ax-pcard__img,.a365x .ax-pcard__img{aspect-ratio:auto;height:200px}
@@ -289,10 +332,10 @@ body{margin:0;background:#fff}.site-head{border-bottom:1px solid #e2e2e2;font:14
 
 <h2 id="xe-thuc-te">Xe thực tế: thay bi gầm và bảo hành tại Auto365</h2>
 <ul class="xc xc4">
-<li class="xc-c"><img class="xc-img" src="hinh/xe-ford-focus-2012-x3-ultra-dau-xe-bat-den.webp" alt="Ford Focus 2012 2.0L bật bi gầm X-Light X3 Ultra sau khi lắp tại Auto365.vn" width="800" height="450" loading="lazy" decoding="async"/><div class="xc-b"><h3 class="xc-t"><a href="https://auto365.vn/ford-focus-2012-20l-lap-bi-gam-x-light-x3-ultra">Ford Focus 2012 2.0L</a></h3><p class="xc-s">Bi gầm LED cũ xuống cấp, hỏng hoàn toàn</p><p class="xc-d">Thay bộ bi gầm LED cũ đã hỏng bằng X-Light X3 Ultra bản 4300K</p><p class="xc-f"><span class="xc-m" aria-hidden="true">Xem bài lắp đặt →</span><span class="xc-dt">31/10/2026</span></p></div></li>
-<li class="xc-c"><img class="xc-img" src="hinh/xe-mitsubishi-outlander-2018-g1-turbo-v2-dang-lap.webp" alt="Kỹ thuật viên lắp bi gầm GTR G1 Turbo V2 vào hốc đèn gầm Mitsubishi Outlander 2.0 CVT 2018" width="800" height="450" loading="lazy" decoding="async"/><div class="xc-b"><h3 class="xc-t"><a href="https://auto365.vn/mitsubishi-outlander-2-0-cvt-2018-lap-bi-gam-gtr-g1-turbo-v2">Mitsubishi Outlander 2.0 CVT 2018</a></h3><p class="xc-d">GTR G1 Turbo V2, kích hoạt bảo hành điện tử theo số serial</p><p class="xc-f"><span class="xc-m" aria-hidden="true">Xem bài lắp đặt →</span><span class="xc-dt">01/12/2026</span></p></div></li>
-<li class="xc-c"><img class="xc-img" src="hinh/xe-mazda-cx-5-2022-f10-20-new-dau-xe.webp" alt="Mazda CX-5 2.0L 2022 bật bi gầm X-Light F10 2.0 New sau khi lắp tại Auto365.vn" width="800" height="450" loading="lazy" decoding="async"/><div class="xc-b"><h3 class="xc-t"><a href="https://auto365.vn/mazda-cx-5-20l-2022-nang-cap-bi-gam-x-light-f10-20-new">Mazda CX-5 2.0L 2022</a></h3><p class="xc-s">Bi gầm cũ ố vàng, ánh sáng yếu</p><p class="xc-d">X-Light F10 2.0 New, tra cứu trên hệ thống bảo hành điện tử</p><p class="xc-f"><span class="xc-m" aria-hidden="true">Xem bài lắp đặt →</span><span class="xc-dt">26/10/2026</span></p></div></li>
-<li class="xc-c"><img class="xc-img" src="hinh/xe-bmw-520i-2015-f10-new-2025-hoc-den-bat-sang.webp" alt="Bi gầm X-Light F10 New 2025 bật sáng tại hốc đèn gầm BMW 520i 2015" width="800" height="450" loading="lazy" decoding="async"/><div class="xc-b"><h3 class="xc-t"><a href="https://auto365.vn/bmw-520i-2015-lap-bi-gam-x-light-f10-new-2025">BMW 520i 2015</a></h3><p class="xc-s">Đèn gầm cũ ố vàng, ánh sáng yếu</p><p class="xc-d">X-Light F10 New 2025 4800K thay đèn gầm cũ ố vàng, dùng pát nguyên bản</p><p class="xc-f"><span class="xc-m" aria-hidden="true">Xem bài lắp đặt →</span><span class="xc-dt">30/11/2026</span></p></div></li>
+<li class="xc-c"><img class="xc-img" src="hinh/xe-ford-focus-2012-x3-ultra-dau-xe-bat-den.webp" alt="Ford Focus 2012 2.0L bật bi gầm X-Light X3 Ultra sau khi lắp tại Auto365.vn" width="800" height="450" loading="lazy" decoding="async"/><div class="xc-b"><h3 class="xc-t"><a href="https://auto365.vn/ford-focus-2012-20l-lap-bi-gam-x-light-x3-ultra">Ford Focus 2012</a></h3><p class="xc-s">X-Light X3 Ultra 4300K</p><p class="xc-d">Thay bộ bi gầm LED cũ đã hỏng hoàn toàn</p></div></li>
+<li class="xc-c"><img class="xc-img" src="hinh/xe-mitsubishi-outlander-2018-g1-turbo-v2-dang-lap.webp" alt="Kỹ thuật viên lắp bi gầm GTR G1 Turbo V2 vào hốc đèn gầm Mitsubishi Outlander 2.0 CVT 2018" width="800" height="450" loading="lazy" decoding="async"/><div class="xc-b"><h3 class="xc-t"><a href="https://auto365.vn/mitsubishi-outlander-2-0-cvt-2018-lap-bi-gam-gtr-g1-turbo-v2">Mitsubishi Outlander 2018</a></h3><p class="xc-s">GTR G1 Turbo V2</p><p class="xc-d">Kích hoạt bảo hành điện tử theo số serial</p></div></li>
+<li class="xc-c"><img class="xc-img" src="hinh/xe-mazda-cx-5-2022-f10-20-new-dau-xe.webp" alt="Mazda CX-5 2.0L 2022 bật bi gầm X-Light F10 2.0 New sau khi lắp tại Auto365.vn" width="800" height="450" loading="lazy" decoding="async"/><div class="xc-b"><h3 class="xc-t"><a href="https://auto365.vn/mazda-cx-5-20l-2022-nang-cap-bi-gam-x-light-f10-20-new">Mazda CX-5 2022</a></h3><p class="xc-s">X-Light F10 2.0 New</p><p class="xc-d">Tra cứu được trên hệ thống bảo hành điện tử</p></div></li>
+<li class="xc-c"><img class="xc-img" src="hinh/xe-bmw-520i-2015-f10-new-2025-hoc-den-bat-sang.webp" alt="Bi gầm X-Light F10 New 2025 bật sáng tại hốc đèn gầm BMW 520i 2015" width="800" height="450" loading="lazy" decoding="async"/><div class="xc-b"><h3 class="xc-t"><a href="https://auto365.vn/bmw-520i-2015-lap-bi-gam-x-light-f10-new-2025">BMW 520i 2015</a></h3><p class="xc-s">X-Light F10 New 2025</p><p class="xc-d">Bản 4800K thay đèn gầm cũ ố vàng, dùng pát zin</p></div></li>
 </ul>
 <p class="swipe" aria-hidden="true">Vuốt ngang để xem đủ 4 xe →</p>
 <p class="note">Mỗi bài xe thực tế ghi cấu hình, cách lắp và thông tin bảo hành của xe đó.</p>
@@ -314,7 +357,7 @@ body{margin:0;background:#fff}.site-head{border-bottom:1px solid #e2e2e2;font:14
 <details><summary>Mất hóa đơn có còn được bảo hành bi gầm không?</summary><p>Theo hướng dẫn của X-Light, nếu tra cứu ra thông tin bảo hành điện tử thì đèn vẫn được bảo hành dù mất hóa đơn. Thông tin này gồm serial, ngày kích hoạt và ngày hết hạn. Tuy nhiên, chủ xe vẫn nên giữ lại hóa đơn, chứng từ nếu còn.</p></details>
 <details><summary>Tra cứu không thấy thông tin bảo hành thì làm sao?</summary><p>Kiểm tra lại biển số đã viết liền chưa (không có dấu gạch hay dấu chấm), thử tra bằng số serial và đúng 4 số cuối điện thoại đã đăng ký. Nếu vẫn không thấy, hỏi nơi đã lắp xem đèn đã được kích hoạt bảo hành điện tử chưa.</p></details>
 <details><summary>Bi gầm bị hấp hơi nước có được bảo hành không?</summary><p>Tùy nguyên nhân. Theo mục IV chính sách bảo hành đèn Auto365, nếu đèn hấp hơi liên quan đến kỹ thuật thi công hoặc keo tràn vào mạch thì thuộc diện nhà máy từ chối bảo hành. Còn lỗi do nhà sản xuất được xét theo điều kiện bảo hành. Nên mang xe đến kiểm tra sớm để xác định nguyên nhân.</p></details>
-<p class="src">Đọc thêm: <a href="https://auto365.vn/bi-gam-o-to-di-mua-nhieu-kiem-tra-chong-nuoc">Kiểm tra chống nước bi gầm khi đi mưa nhiều</a> · <a href="https://auto365.vn/nang-cap-anh-sang-bi-gam/theo-hang-xe">Bi gầm theo hãng xe</a>.<br>Nguồn: Chính sách bảo hành Auto365; x-light.vn; aescar.vn; gtrvietnam.com; baohanh.365group.com.vn; hub và trang sản phẩm Auto365 (đối chiếu 28/12/2026).</p>
+<p class="src">Đọc thêm: <a href="https://auto365.vn/bi-gam-o-to-di-mua-nhieu-kiem-tra-chong-nuoc">Kiểm tra chống nước bi gầm khi đi mưa nhiều</a> · <a href="https://auto365.vn/nang-cap-anh-sang-bi-gam/theo-hang-xe">Bi gầm theo hãng xe</a>.<br>Nguồn: Chính sách bảo hành Auto365; x-light.vn; aescar.vn; gtrvietnam.com; baohanh.365group.com.vn; danh mục và trang sản phẩm Auto365 (đối chiếu 28/12/2026).</p>
 <!--CMS-END-->
 </article></main>
 <div class="qf" id="qf" hidden role="dialog" aria-modal="true" aria-labelledby="qf-t"><div class="qf__box"><button type="button" class="qf__x" aria-label="Đóng">×</button><form id="qf-form" action="/api/leads" method="post" novalidate><h2 id="qf-t">Tư vấn bi gầm chính hãng theo ngân sách</h2><p>Kỹ thuật viên Auto365 gọi lại hỏi đời xe, ngân sách và báo giá mẫu bi gầm chính hãng phù hợp.</p><label>Họ và tên<input name="fullname" placeholder="Nhập họ tên" autocomplete="name" required></label><label>Số điện thoại<input name="phone" type="tel" inputmode="tel" placeholder="Nhập số điện thoại" autocomplete="tel" required></label><label>Khu vực<select name="city" autocomplete="address-level1" required><option value="">Chọn tỉnh / thành phố</option><option>Thành phố Hồ Chí Minh</option><option>Hà Nội</option><option>Đà Nẵng</option><option>Cần Thơ</option><option>Hải Phòng</option><option>An Giang</option><option>Bắc Ninh</option><option>Cà Mau</option><option>Cao Bằng</option><option>Đắk Lắk</option><option>Điện Biên</option><option>Đồng Nai</option><option>Đồng Tháp</option><option>Gia Lai</option><option>Hà Tĩnh</option><option>Hưng Yên</option><option>Khánh Hòa</option><option>Lai Châu</option><option>Lâm Đồng</option><option>Lạng Sơn</option><option>Lào Cai</option><option>Nghệ An</option><option>Ninh Bình</option><option>Phú Thọ</option><option>Quảng Ngãi</option><option>Quảng Ninh</option><option>Quảng Trị</option><option>Sơn La</option><option>Tây Ninh</option><option>Thái Nguyên</option><option>Thanh Hóa</option><option>Thành phố Huế</option><option>Tuyên Quang</option><option>Vĩnh Long</option></select></label><label>Dòng xe<input name="car_model" placeholder="VD: Honda City 2021" autocomplete="off"></label><label>Sản phẩm quan tâm<select name="package_name" id="qf-pk"><option>Chưa rõ, cần tư vấn</option><option>Bi gầm</option><option>Bi gầm dưới 5 triệu</option><option>Kiểm tra, căn chỉnh đèn</option><option>Thay bi gầm cũ bị hỏng</option></select></label><label>Ghi chú <small style="font-weight:400">(không bắt buộc)</small><textarea name="note" rows="2" placeholder="VD: ngân sách dưới 5 triệu, đèn cũ bị hấp hơi…"></textarea></label><input type="text" name="form-honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true"><label class="ck"><input type="checkbox" name="consent" required><span>Tôi đồng ý để Auto365 sử dụng thông tin này để liên hệ tư vấn theo <a href="https://auto365.vn/chinh-sach-bao-mat-tai-auto365" target="_blank" rel="noopener">Chính sách bảo mật</a>.</span></label><button type="submit">Gửi thông tin</button><div class="msg" role="status" aria-live="polite"></div></form></div></div>
