@@ -98,6 +98,6 @@ if (cms) {
   const src = path.join(root, 'auto365/3m.365group.com.vn', B.outDir, 'hinh');
   fs.mkdirSync(path.join(outDir, 'hinh'), { recursive: true });
   const used = new Set([B.hero.src, B.hero.mobile.src, ...B.cars.map((c) => 'hinh/' + c[4]), ...B.cases.map((c) => c[1]), ...B.picks.map((c) => c[3]?.src), ...B.glass.map((c) => c[3]?.src)].filter(Boolean).map((p) => p.replace(/^hinh\//, '')));
-  for (const f of used) fs.copyFileSync(path.join(src, f), path.join(outDir, 'hinh', f));
+  for (const f of used) { fs.mkdirSync(path.dirname(path.join(outDir, 'hinh', f)), { recursive: true }); fs.copyFileSync(path.join(src, f), path.join(outDir, 'hinh', f)); }
   console.log('CMS:', outDir, used.size, 'ảnh');
 } else console.log('Preview:', path.join(outDir, 'index.html'));
