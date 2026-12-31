@@ -68,10 +68,10 @@ ${css}
 <div class="wrap"><div class="crumb"><div><a href="${S.SITE}/">Trang chủ</a> / <a href="${S.SITE}/phim-cach-nhiet-3m">Phim cách nhiệt</a> / ${B.brand}</div><div>Biên soạn: 365 Group · Cập nhật <time datetime="${B.dateModified}">${fmtDate(B.dateModified)}</time></div></div>
 <section id="xe" class="section"><div class="head"><div><h2>Chọn dòng xe ${B.brand}</h2></div><label class="searchbox"><span aria-hidden="true">⌕</span><input id="model-search" type="search" placeholder="Tìm dòng xe..." aria-label="Tìm dòng xe"></label></div>
 <div class="cartabs" role="group" aria-label="Nhóm xe">${[['all', 'Tất cả'], ...B.tabs].map(([k, l], i) => `<button data-tab="${k}" aria-pressed="${i === 0}">${esc(l)}</button>`).join('')}</div><div class="cargrid" id="car-grid">${B.cars.map(carBtn).join('')}</div><div class="carfooter"><span id="car-count" aria-live="polite"></span></div>
-<div class="pick" id="gia" aria-live="polite"><div class="pl"><span class="for"></span><span class="gr"></span><div class="version-field" id="version-field" hidden><label for="version">Phiên bản xe</label><select id="version"></select></div><p class="gn"></p><p class="same"></p></div>
-<div class="pr"><div class="needs" role="group" aria-label="Điều cần ưu tiên"></div><div class="res"><h3 id="result-title"></h3><div class="price"></div></div>
-<div class="codes"><table><thead><tr><th scope="col">Vị trí kính</th><th scope="col">Mã 3M</th><th scope="col">VLT</th><th scope="col">TSER</th></tr></thead><tbody></tbody></table></div></div></div>
-<p class="common">Giá trọn xe đã gồm phim, công dán và VAT, chưa gồm kính nóc. Giá đủ 6 gói theo nhóm xe: <a href="${S.PRICE_URL}">Bảng giá phim 3M</a> · So sánh các dòng phim: <a href="${S.SITE}/phim-cach-nhiet-3m">Phim cách nhiệt 3M</a> · Số liệu 12 mã: <a href="${S.SPEC_URL}">Thông số kỹ thuật</a>.</p></section>
+<div class="kg" id="gia" aria-live="polite"><div class="kg-car"><div class="kg-ph"><img id="kg-img" src="" width="800" height="450" alt="" decoding="async"></div><div class="kg-vi"><span class="for"></span><span class="gr"></span></div></div>
+<div class="kg-c"><div class="kg-tabs" role="group" aria-label="Điều cần ưu tiên"></div><div class="kg-pkg"><div><small>Gói phim 3M</small><strong id="result-title"></strong></div><span class="kg-price"></span></div>
+<div class="kg-specs"></div><div class="kg-bot"><p class="gn"></p><a class="btn red kg-cta" href="${S.SITE}/#lead-form">Nhận tư vấn</a></div></div></div>
+<p class="common">Giá trọn xe đã gồm phim, công dán và VAT, chưa gồm kính nóc. Kính nóc tính riêng: trần kính toàn cảnh bằng giá một kính lái, cửa sổ trời nhỏ bằng giá một kính sườn. VLT là độ truyền sáng, TSER là tổng năng lượng mặt trời bị cản. Giá đủ 6 gói theo nhóm xe: <a href="${S.PRICE_URL}">Bảng giá phim 3M</a> · So sánh các dòng phim: <a href="${S.SITE}/phim-cach-nhiet-3m">Phim cách nhiệt 3M</a> · Số liệu 12 mã: <a href="${S.SPEC_URL}">Thông số kỹ thuật</a>.</p></section>
 <section id="case" class="section"><div class="head"><div><h2>Xe ${B.brand} đã dán phim 3M</h2></div><a class="lk" href="${B.casesMore.href}">${esc(B.casesMore.label)}</a></div><div class="cards">${cases}</div></section>
 <section id="ma-phim" class="section"><div class="head"><div><h2>${esc(B.picksTitle)}</h2></div></div><div class="cards sx">${picks}</div></section>
 <section class="section" id="ky-thuat"><div class="head"><div><h2>${esc(B.glassTitle)}</h2></div></div><div class="cards sx">${glass}</div></section>
@@ -97,7 +97,7 @@ fs.writeFileSync(path.join(outDir, 'index.html'), html);
 if (cms) {
   const src = path.join(root, 'auto365/3m.365group.com.vn', B.outDir, 'hinh');
   fs.mkdirSync(path.join(outDir, 'hinh'), { recursive: true });
-  const used = new Set([B.hero.src, B.hero.mobile.src, ...B.cars.map((c) => 'hinh/' + c[4]), ...B.cases.map((c) => c[1]), ...B.picks.map((c) => c[3]?.src), ...B.glass.map((c) => c[3]?.src)].filter(Boolean).map((p) => p.replace(/^hinh\//, '')));
+  const used = new Set([B.hero.src, B.hero.mobile.src, ...B.cars.map((c) => 'hinh/' + c[4]), ...B.cars.map((c) => 'hinh/' + c[4].replace(/\.webp$/, '-800.webp')), ...B.cases.map((c) => c[1]), ...B.picks.map((c) => c[3]?.src), ...B.glass.map((c) => c[3]?.src)].filter(Boolean).map((p) => p.replace(/^hinh\//, '')));
   for (const f of used) { fs.mkdirSync(path.dirname(path.join(outDir, 'hinh', f)), { recursive: true }); fs.copyFileSync(path.join(src, f), path.join(outDir, 'hinh', f)); }
   console.log('CMS:', outDir, used.size, 'ảnh');
 } else console.log('Preview:', path.join(outDir, 'index.html'));
