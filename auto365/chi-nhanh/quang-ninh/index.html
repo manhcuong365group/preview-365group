@@ -432,7 +432,7 @@
 .a365 .brand-grid p.qn-side-p:not(#z):not(#y):not(#x){font-size:14px;line-height:1.55;margin:0 0 12px}
 .a365 .qn-num{width:28px;height:28px;font-size:14px;transition:transform .15s}
 .a365 .qn-mk:hover .qn-num,.a365 .qn-mk.is-hi .qn-num{transform:scale(1.18);background:#9e1219}
-.a365 .qn-mk:focus-visible{outline:none}.a365 .qn-mk:focus-visible .qn-num{outline:2px solid #1b232b;outline-offset:2px}
+@media(max-width:600px){.a365 .qn-map.pop-open .leaflet-top{visibility:hidden}}.a365 .qn-mk:focus-visible{outline:none}.a365 .qn-mk:focus-visible .qn-num{outline:2px solid #1b232b;outline-offset:2px}
 @media(max-width:850px){.a365 .brand-grid>div:last-child:not(#z):not(#y):not(#x){display:contents}.a365 .brand-grid h2:not(#z):not(#y):not(#x){order:-1;margin:0}.a365 .brand-map:not(#z):not(#y):not(#x){order:0}.a365 .qn-legend:not(#z){order:1;margin:-4px 0 0}.a365 .brand-grid p.qn-side-p:not(#z):not(#y):not(#x){order:2;margin:0}.a365 .brand-grid .brand-link:not(#z):not(#y):not(#x){order:3;justify-self:start;margin:0}}
 @media(max-width:600px){.a365 .qn-leg:not(#z){gap:10px;padding:3px 4px;min-height:44px}.a365 .qn-leg b:not(#z):not(#y):not(#x){font-size:13.5px}.a365 .qn-leg small:not(#z):not(#y):not(#x){font-size:12px}.a365 .qn-num{width:24px;height:24px;font-size:12.5px}.a365 .brand-map:not(#z):not(#y):not(#x){margin:0 -16px}.a365 .brand-map .qn-map:not(#z):not(#y):not(#x){min-height:250px;flex:0 0 250px;border-radius:0}}
 @media(prefers-reduced-motion:reduce){.a365 .place-card{transition:none}.a365{scroll-behavior:auto}}
@@ -531,6 +531,7 @@ var q0=p;p={l:G+pb.l-U.l,t:G+pb.t-U.t,r:G+U.r-pb.r,b:G+U.b-pb.b};var hit=0,st=Ma
 var L1=o.l<W/2,T1=o.t<H/2,dx=L1?o.r+S-r.l:r.r-(o.l-S),dy=T1?o.b+S-r.t:r.b-(o.t-S);if(dx<dy)ex[L1?'l':'r']+=dx;else ex[T1?'t':'b']+=dy}})});
 if(!hit&&st)break}
 m.setMinZoom(m.getZoom());m.setMaxBounds(m.getBounds());fc=m.getCenter();busy=0}
+m.on('popupopen',function(){mp.classList.add('pop-open')});m.on('popupclose',function(){mp.classList.remove('pop-open')});
 m.on('zoomend',function(){if(!busy&&fc&&m.getZoom()<=m.getMinZoom()+.01&&!m.getCenter().equals(fc,1e-7))m.setView(fc,m.getMinZoom(),{animate:false})});
 fit();mp.classList.add('is-on');ms.forEach(function(mk,i){if(mk._icon){mk._icon.setAttribute('aria-label',P[i].k+'. '+P[i].n+', xem thông tin');mk._icon.setAttribute('role','button')}});
 function pick(i){var mk=ms[i];if(!mk)return;m.closePopup();m.setView(mk.getLatLng(),Math.max(m.getZoom(),m.getMinZoom()+2),{animate:true});m.once('moveend',function(){mk.openPopup();hi(i,true)})}MP.pick=pick;MP.hi=function(i,on){var mk=ms[i];if(mk&&mk._icon)mk._icon.classList.toggle('is-hi',on||i===cu)};if(MP.q!=null){var q=MP.q;MP.q=null;pick(q)}
