@@ -114,6 +114,7 @@ function build(slug) {
  const OTHER = C.length && C.length < 3 ? ALL.filter(c => !norm(c.s).startsWith(prefix) && !norm(c.h1).startsWith(prefix) && !/^vinfast/.test(c.s) && (!c.add || slug === "mg")).map(c => ({ ...c, t: c.h1.replace(/s*|s*Auto365$/, "").replace(/s*tại Auto365$/, ""), cm: c.cam ? P.find(p => p[0] === c.cam) : camOf(c.h1) })).filter(c => c.cm).sort((x, y) => (myCams.has(y.cm[0]) - myCams.has(x.cm[0])) || y.date.localeCompare(x.date)).slice(0, 4) : [];
  const sameN = OTHER.filter(c => myCams.has(c.cm[0])).length, SAME = sameN === OTHER.length;
  const NC = !C.length;
+ const GOM = OTHER.length > 0; // hãng 1–2 ca: gom chung với ca xe hãng khác, xe đúng hãng đứng trước (owner chốt 31/12/2026)
  const RC = NC ? REFC(slug, ALL).map(c => { const t = c.h1.replace(/\s*\|\s*Auto365$/, "").replace(/\s*tại Auto365$/, "").replace(/–/g, " – ").replace(/ +/g, " ").replace(/trước-sau/g, "trước – sau"); return { ...c, t, d: c.lap ? "Lắp " + c.lap : "Đăng " + vnDate(c.date) }; }) : [];
  const refSec = NC ? `<section class="vf-sec vf-sec--g" id="ca-xe-khac"><div class="vf-wrap">
  <h2 class="vf-h2">Ca lắp camera trên xe hãng khác cùng kiểu xe</h2>
@@ -287,7 +288,7 @@ function build(slug) {
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 ${css}
 ${extraCss}
-${["honda","hyundai","peugeot"].includes(slug) ? "<style>@media(max-width:767px){.vf-case__xe{flex-wrap:wrap}.vf-case__xe img{width:auto;max-width:64px;object-fit:contain}}</style>\n" : ""}${SCR ? "<style>.vf-cam-pick #vf-models.is-scroll{overflow-x:hidden!important;overflow-y:scroll!important;position:relative;align-content:start;padding:0 8px 2px 0;scrollbar-width:thin;scrollbar-color:#9aa0aa #eceef2}</style>\n" : ""}</head>
+${["honda","hyundai","peugeot"].includes(slug) ? "<style>@media(max-width:767px){.vf-case__xe{flex-wrap:wrap}.vf-case__xe img{width:auto;max-width:64px;object-fit:contain}}</style>\n" : ""}${SCR ? "<style>.vf-cam-pick #vf-models.is-scroll{overflow-x:hidden!important;overflow-y:scroll!important;position:relative;align-content:start;padding:0 8px 2px 0;scrollbar-width:thin;scrollbar-color:#9aa0aa #eceef2}</style>\n" : ""}${GOM ? "<style>.vf-cases--gom{margin-top:14px}.vf-cases--gom .vf-case__b{height:100%}.vf-cases--gom .vf-case__f{margin-top:auto}</style>\n" : ""}</head>
 <body>
 <header class="vf-top"><div class="vf-wrap vf-top__in">
  <a class="vf-logo" href="https://auto365.vn">AUTO<b>365</b></a>
@@ -367,22 +368,16 @@ ${["honda","hyundai","peugeot"].includes(slug) ? "<style>@media(max-width:767px)
 h1{font-size:clamp(24px,2.6vw,32px)!important;line-height:1.2!important}@media(max-width:767px){.vf-chk>*,.vf-gds>*,.vf-vids>*,.vf-w3>*,.vf-w6>*{flex:0 0 78vw!important;width:78vw!important;max-width:none!important;min-width:0!important}.vf-gds>*{flex-basis:74vw!important;width:74vw!important}}</style>
 
 ${NC ? refSec : `<section class="vf-sec vf-sec--g" id="xe-thuc-te"><div class="vf-wrap">
- <div class="vf-cx-hd"><div><h2 class="vf-h2">Xe <em>${B}</em> đã lắp camera hành trình tại Auto365</h2></div><a class="vf-btn vf-cx-all" href="https://auto365.vn/camera-hanh-trinh-o-to" target="_blank" rel="noopener">Xem tất cả camera hành trình →</a></div>
- ${slug === "kia" ? `<p class="vf-sub">Sedona là tên Kia dùng cho dòng MPV này tại Việt Nam trước khi đổi sang Carnival; bộ lọc gộp “Carnival/Sedona”, còn thẻ ca giữ đúng tên và đời xe. Trang bị hỗ trợ lái khác nhau giữa các đời, kỹ thuật viên kiểm tra theo từng xe trước khi lắp.</p>` : ""}<div class="vf-cx-f"><span>Dòng xe:</span><div class="vf-cx-chips" id="vf-chips">${chips}</div></div>
- <div class="vf-cases" id="vf-cases">
-  ${cases}
+ <div class="vf-cx-hd"><div><h2 class="vf-h2">${GOM ? `Ca lắp camera hành trình trên xe <em>${B}</em> và xe hãng khác` : `Xe <em>${B}</em> đã lắp camera hành trình tại Auto365`}</h2></div><a class="vf-btn vf-cx-all" href="https://auto365.vn/camera-hanh-trinh-o-to" target="_blank" rel="noopener">Xem tất cả camera hành trình →</a></div>
+ ${slug === "kia" ? `<p class="vf-sub">Sedona là tên Kia dùng cho dòng MPV này tại Việt Nam trước khi đổi sang Carnival; bộ lọc gộp “Carnival/Sedona”, còn thẻ ca giữ đúng tên và đời xe. Trang bị hỗ trợ lái khác nhau giữa các đời, kỹ thuật viên kiểm tra theo từng xe trước khi lắp.</p>` : ""}${GOM ? "" : `<div class="vf-cx-f"><span>Dòng xe:</span><div class="vf-cx-chips" id="vf-chips">${chips}</div></div>`}
+ <div class="vf-cases${GOM ? " vf-cases--gom" : ""}" id="vf-cases">
+  ${cases}${GOM ? "\n  " + OTHER.slice(0, 3).map(c => `<a class="vf-case" href="https://auto365.vn/${c.s}" target="_blank" rel="noopener"><span class="vf-case__img"><img src="${c.img}" alt="${esc(c.t)} tại Auto365" loading="lazy" width="800" height="450"></span><span class="vf-case__b"><span class="vf-case__xe">Xe hãng khác</span><span class="vf-case__t">${c.t.replace(/–/g, " – ").replace(/ +/g, " ")}</span><span class="vf-case__loc">Trụ Sở Chính, TP.HCM · ${c.lap ? "Lắp " + c.lap : "Đăng " + vnDate(c.date)}</span><span class="vf-case__f"><span class="vf-case__p">${c.cm[0]}</span><strong>Xem chi tiết →</strong></span></span></a>`).join("\n  ") : ""}
  </div>
- <button type="button" class="vf-btn vf-btn--ghost vf-cx-more" id="vf-cx-more" hidden></button>
+${GOM ? "" : ` <button type="button" class="vf-btn vf-btn--ghost vf-cx-more" id="vf-cx-more" hidden></button>
  <p class="vf-cx-empty" id="vf-cx-empty" hidden>Chưa có ca đã đăng cho dòng xe này. <a href="#theo-dong-xe" onclick="document.getElementById('vf-gdw').open=true">Xem điểm cần kiểm tra theo ${X ? "dòng" : "nhóm"} xe ↓</a> · <button type="button" id="vf-cx-reset">Xem tất cả ca</button></p>
-</div></section>`}
+`}</div></section>`}
 
-${OTHER.length ? `<section class="vf-sec" id="ca-xe-khac"><div class="vf-wrap">
- <h2 class="vf-h2">${FIX8[slug] && !SAME ? "Ca lắp camera tham khảo trên xe hãng khác" : "Ca lắp cùng mẫu camera trên xe hãng khác"}</h2>
- <p class="vf-sub">Các ca dưới đây là xe hãng khác, ${FIX8[slug] ? (SAME ? "lắp cùng mẫu camera" : "gồm cả mẫu camera khác với ca " + B) : "lắp cùng mẫu camera hoặc cùng quy trình"} tại Auto365.vn – Trụ Sở Chính.</p>
- <div class="vf-cases">${OTHER.map(c => `<a class="vf-case" href="https://auto365.vn/${c.s}" target="_blank" rel="noopener"><span class="vf-case__img"><img src="${c.img}" alt="${esc(c.t)}" loading="lazy" width="800" height="450"></span><span class="vf-case__b"><span class="vf-case__xe">Xe hãng khác · ${c.cm[0]}</span><span class="vf-case__t">${c.t}</span><span class="vf-case__f"><strong>Đọc bài →</strong></span></span></a>`).join("")}</div>
-</div></section>
-
-` : ""}${(REL[slug] || []).length ? `<section class="vf-sec" id="lien-quan"><div class="vf-wrap">
+${(REL[slug] || []).length ? `<section class="vf-sec" id="lien-quan"><div class="vf-wrap">
  <h2 class="vf-h2">Bài viết khác về camera trên xe <em>${B}</em></h2>
  <div class="vf-cases">${REL[slug].map(([u, t, im, tag]) => `<a class="vf-case" href="https://auto365.vn/${u}" target="_blank" rel="noopener"><span class="vf-case__img"><img src="${im}" alt="${esc(t)}" loading="lazy" width="800" height="450"></span><span class="vf-case__b"><span class="vf-case__xe">${tag}</span><span class="vf-case__t">${t}</span><span class="vf-case__f"><strong>Đọc bài →</strong></span></span></a>`).join("")}</div>
 </div></section>
@@ -451,7 +446,7 @@ ${FAQ.map(([q, a]) => `  <details><summary>${q}</summary><p>${a}</p></details>`)
 var BR=${JSON.stringify(B)},VF_MG=${JSON.stringify(MG)},VF_CASES=${JSON.stringify(C.map(c => [c.k, c.cam[0], c.s]))},VF_IMG=${JSON.stringify(Object.fromEntries(MODELS.filter(m => m.img).map(m => [m.k, m.img])))},VF_PR=${JSON.stringify(cams.map(p => [p[0], p[1], p[2], p[3]]))};
 (function(){
 var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
-${NC ? `var cxAll=false;function filterCases(){}
+${NC || GOM ? `var cxAll=false;function filterCases(){}
 ` : `var cases=$$('#vf-cases .vf-case'),chips=$$('#vf-chips button'),empty=$('#vf-cx-empty');
 var cxAll=false,cxMore=$('#vf-cx-more');function cxCap(){return innerWidth<=900?99:8}
 function filterCases(k){chips.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v===k)});var n=0,cap=cxCap();cases.forEach(function(c){var on=!k||c.dataset.m===k;if(on)n++;c.hidden=!on||(!cxAll&&n>cap)});empty.hidden=n>0;cxMore.hidden=cxAll||n<=cap;cxMore.textContent='Xem thêm '+(n-cap)+' ca thực tế ↓';cxMore.dataset.k=k||''}
