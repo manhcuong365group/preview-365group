@@ -28,7 +28,7 @@ export default {
     ['personal', 'VF 5', 2, 'SUV/MPV', 'xe/vf5.webp', 360, 240, 'VF 5|VF 5 Mới', 'VinFast cho biết kính chắn gió VF 5 có khả năng chống tia UV, nên khi chọn phim hãy so thêm độ sáng (VLT) và mức cản nhiệt (TSER).'],
     ['personal', 'VF 6', 2, 'SUV/MPV', 'xe/vf6.webp', 360, 240, 'VF 6|VF 6 Mới', 'VF 6 Plus có HUD thay cụm đồng hồ sau vô lăng. Bật HUD và nhìn qua mẫu phim trước khi dán kính lái.'],
     ['personal', 'VF 7', 2, 'SUV/MPV', 'xe/vf7.webp', 360, 240, '', 'VF 7 có HUD, bản Plus có tùy chọn trần kính toàn cảnh. Thử HUD qua mẫu phim và chọn mã riêng cho trần kính.'],
-    ['personal', 'VF 8', 2, 'SUV/MPV', 'xe/vf8.webp', 360, 240, 'VF 8|VF 8 Thế hệ mới', 'VF 8 dùng kính cách âm 2 lớp ở hàng trước, 1 lớp ở hàng sau; bản Plus có cửa sổ trời toàn cảnh. Nên đo độ sáng ở từng vị trí kính.'],
+    ['personal', 'VF 8', 2, 'SUV/MPV', 'xe/vf8.webp', 360, 240, 'VF 8|VF 8 Thế hệ mới', 'VF 8 dùng kính cách âm 2 lớp ở hàng trước, 1 lớp ở hàng sau; bản Plus có cửa sổ trời toàn cảnh.'],
     ['personal', 'VF 9', 2, 'SUV/MPV', 'xe/vf9.webp', 360, 240, '', 'VF 9 có 7 chỗ, ba hàng ghế. Trần kính VF 9 Plus chỉ truyền sáng khoảng 5%, có thể dành ngân sách cho kính lái, sườn và lưng trước.'],
     ['personal', 'VF MPV 7', 2, 'SUV/MPV', 'xe/vf-mpv7.webp', 360, 240, '', 'VF MPV 7 là xe 7 chỗ. Khi báo giá, đề nghị đại lý ghi mã cho cả kính sườn hàng ba để phần kính phía sau đồng đều.'],
     ['personal', 'VF Wild', 2, 'SUV/MPV', 'xe/vf-wild.webp', 360, 240, '', 'VinFast xếp VF Wild vào nhóm bán tải điện 5 chỗ. Số ô kính khác xe SUV, nên gửi ảnh xe để đại lý báo đúng phần cần dán.'],
@@ -74,13 +74,12 @@ export default {
 
   faq: [
     ['Mỗi dòng VinFast hợp với gói phim 3M nào?', 'Tùy dòng xe. Các bản có HUD như VF 6 Plus, VF 7, VF 8, VF 9 nên giữ kính lái sáng, chẳng hạn CR BLK 60 trong gói Crystalline CR BLK, và thử HUD qua mẫu phim. Xe dịch vụ Green thường dùng thẻ thu phí có thể xem Ceramic IR, dòng không kim loại. VF 2, VF 3 cần tiết kiệm chi phí thì gói Ceramic NR có giá thấp hơn 5 gói còn lại.'],
-    ['Dán phim 3M trọn xe VinFast giá bao nhiêu?', 'VF 2, VF 3 và Minio Green tính theo nhóm Minicar, từ 5,9 đến 12,9 triệu đồng. VF 5 đến VF 9 và Limo Green tính theo nhóm SUV/MPV, từ 9,5 đến 18,3 triệu đồng. Giá đã gồm phim, công dán và VAT. Trần kính toàn cảnh (tùy chọn trên VF 7 Plus, có trên VF 8 Plus và VF 9 Plus) tính thêm bằng giá một kính lái cùng dòng phim.'],
-    ['Xe VinFast có HUD hoặc trần kính thì cần lưu ý gì?', 'Báo trước cho đại lý. Với xe có HUD như VF 7 hoặc VF 6 Plus, nên bật HUD và nhìn qua mẫu phim trước khi dán. Trần kính cần chọn mã riêng và tính giá riêng. Riêng trần kính VF 9 Plus vốn chỉ truyền sáng khoảng 5%, nên cân nhắc nhu cầu dán thêm.'],
+    ['Dán phim 3M trọn xe VinFast giá bao nhiêu?', 'VF 2, VF 3 và Minio Green tính theo nhóm Minicar, từ 5,9 đến 12,9 triệu đồng. VF 5 đến VF 9 và Limo Green tính theo nhóm SUV/MPV, từ 9,5 đến 18,3 triệu đồng. Giá đã gồm phim, công dán và VAT. Kính nóc tính riêng: trần kính toàn cảnh (tùy chọn trên VF 7 Plus, có trên VF 8 Plus và VF 9 Plus) bằng giá một kính lái, cửa sổ trời nhỏ bằng giá một kính sườn, cùng dòng phim. Giá từng gói theo nhóm xe có trong [bảng giá phim 3M](https://3m.365group.com.vn/bang-gia-3m.html).'],
+    ['Xe VinFast có HUD hoặc trần kính thì cần lưu ý gì?', `Báo trước cho đại lý. Theo [hỏi đáp sản phẩm của VinFast](${FAQ_VF}), VF 7 và VF 6 Plus có HUD, nên bật HUD và nhìn qua mẫu phim trước khi dán. Trần kính cần chọn mã riêng và tính giá riêng. Riêng trần kính VF 9 Plus vốn chỉ truyền sáng khoảng 5% [theo VinFast](${VF9_ROOF}), nên cân nhắc nhu cầu dán thêm.`],
     ['Xe VinFast 7 chỗ như VF 9, VF MPV 7, Limo Green cần lưu ý gì?', 'Ba dòng này có ba hàng ghế nên có thêm kính sườn hàng ba. Khi báo giá, đề nghị đại lý ghi rõ mã cho từng vị trí, kể cả hàng ba, để phần kính phía sau có cùng độ sáng.'],
-    ['Xe VinFast chạy dịch vụ hay qua trạm thu phí nên chọn phim nào?', 'Crystalline và Ceramic IR có cấu trúc không kim loại theo tài liệu 3M, còn Ceramic NR có lớp phủ kim loại. Với Herio Green, Nerio Green, Limo Green hay VF 5 Green dùng thẻ ePass hoặc VETC hằng ngày, nên thử thẻ thu phí, GPS và điện thoại ngay trên xe trước khi nhận bàn giao.'],
+    ['Xe VinFast chạy dịch vụ hay qua trạm thu phí nên chọn phim nào?', 'Crystalline và Ceramic IR có cấu trúc không kim loại theo [thông số kỹ thuật 3M](https://3m.365group.com.vn/thong-so-ky-thuat-3m.html), còn Ceramic NR có lớp phủ kim loại. Với Herio Green, Nerio Green, Limo Green hay VF 5 Green dùng thẻ ePass hoặc VETC hằng ngày, nên thử thẻ thu phí, GPS và điện thoại ngay trên xe trước khi nhận bàn giao.'],
   ],
 
-  sources: [['Thông số kỹ thuật phim 3M', 'https://3m.365group.com.vn/thong-so-ky-thuat-3m.html'], ['3M Việt Nam', 'https://www.3m.com.vn/3M/vi_VN/car-personalization-vn/products/automotive-window-tint/'], ['Hỏi đáp sản phẩm VinFast', FAQ_VF], ['Trần kính VF 9', VF9_ROOF]],
 
   // Khối Duyệt nội bộ: chỉ preview, build --cms bỏ đi.
   review: [
@@ -93,6 +92,8 @@ export default {
     'Ảnh mới (8 ảnh) lấy từ NAS Auto365 "Hinh anh - Video thi cong/PHIM CACH NHIET/VINFAST": VF 9 (CR50 CR20, 11/2023), VF 5 (Ceramic IR, 10/2023), VF 3 (10/2024), VF 8 (Crystalline PRO), VF e34, và 1 khung hình trích từ video VF 7 dán CR BLK (09/2026). Đã cắt bỏ biển số và chữ chèn; cần xác nhận được dùng ảnh trên web 3M.',
     'Cần xác nhận quy định độ truyền sáng kính lái sau khi dán phim: các mã kính lái trên trang có VLT 41–57% (đo trên kính nền 73%).',
     'Ca xe: 4 ca đều làm tại Auto365 Trụ Sở Chính (bài trên auto365.vn), chưa có ca của đại lý khác.',
+    'Cho IT – popup Nhận tư vấn: trên 3m.365group.com.vn popup gửi giống form #lead-form trang chủ: POST /lead/submit (cùng tên miền), JSON, header X-CSRF-TOKEN lấy từ thẻ meta csrf-token; trường full_name, phone, service=phim, product_interest=Phim cách nhiệt 3M, notes (xe · gói · giá đang xem), type=consultation, form=quick_3m, car_brand=VinFast, car_model, car_year, province (giá trị như ô Tỉnh/thành trang chủ), preferred_date, contact_via=call, website (bẫy spam, để trống). Chỉ báo thành công khi máy chủ trả success=true. Khi đưa trang lên web thật cần có thẻ meta csrf-token trong head (trang dựng trong layout Laravel), nếu không máy chủ sẽ từ chối (419). Chưa gửi thử lên web thật; trên preview popup không gửi và báo là bản xem thử.',
+    'Đã bỏ theo owner (31/12): đoạn ghi chú dưới khối giá (giá gồm gì, kính nóc, VLT/TSER, link bảng giá/so sánh/số liệu 12 mã), dòng Nguồn cuối trang, câu "Nên đo độ sáng ở từng vị trí kính" ở ghi chú VF 8. Giá gồm gì và cách tính kính nóc chuyển vào câu FAQ về giá; link nguồn VinFast và thông số 3M gắn vào câu FAQ.',
   ],
 
 };

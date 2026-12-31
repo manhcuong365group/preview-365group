@@ -71,7 +71,7 @@ ${css}
 <div class="kg" id="gia" aria-live="polite"><div class="kg-car"><div class="kg-ph"><img id="kg-img" src="" width="800" height="450" alt="" decoding="async"></div><div class="kg-vi"><span class="for"></span><span class="gr"></span></div></div>
 <div class="kg-c"><div class="kg-tabs" role="group" aria-label="Điều cần ưu tiên"></div><div class="kg-pkg"><div><small>Gói phim 3M</small><strong id="result-title"></strong></div><span class="kg-price"></span></div>
 <div class="kg-specs"></div><div class="kg-bot"><p class="gn"></p><a class="btn red kg-cta" href="${S.SITE}/#lead-form">Nhận tư vấn</a></div></div></div>
-<p class="common">Giá trọn xe đã gồm phim, công dán và VAT, chưa gồm kính nóc. Kính nóc tính riêng: trần kính toàn cảnh bằng giá một kính lái, cửa sổ trời nhỏ bằng giá một kính sườn. VLT là độ truyền sáng, TSER là tổng năng lượng mặt trời bị cản. Giá đủ 6 gói theo nhóm xe: <a href="${S.PRICE_URL}">Bảng giá phim 3M</a> · So sánh các dòng phim: <a href="${S.SITE}/phim-cach-nhiet-3m">Phim cách nhiệt 3M</a> · Số liệu 12 mã: <a href="${S.SPEC_URL}">Thông số kỹ thuật</a>.</p></section>
+</section>
 <section id="case" class="section"><div class="head"><div><h2>Xe ${B.brand} đã dán phim 3M</h2></div><a class="lk" href="${B.casesMore.href}">${esc(B.casesMore.label)}</a></div><div class="cards">${cases}</div></section>
 <section id="ma-phim" class="section"><div class="head"><div><h2>${esc(B.picksTitle)}</h2></div></div><div class="cards sx">${picks}</div></section>
 <section class="section" id="ky-thuat"><div class="head"><div><h2>${esc(B.glassTitle)}</h2></div></div><div class="cards sx">${glass}</div></section>
@@ -79,9 +79,9 @@ ${css}
 <section class="section faq"><div class="head"><div><h2>Câu hỏi thường gặp</h2></div></div>
 ${B.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${faqHtml(a)}</p></details>`).join('\n')}
 </section>
-<div class="sources"><strong>Nguồn:</strong> ${B.sources.map(([l, h]) => `<a href="${h}">${esc(l)}</a>`).join(' · ')}</div>
 ${review}
 </div></main><footer class="foot"><div class="wrap"><div><div class="brand"><img src="${S.LOGO_DARK}" width="240" height="30" alt="3M 365 Group" loading="lazy"></div><small>Nhà phân phối ủy quyền phim cách nhiệt ô tô 3M · Hotline ${S.HOTLINE.label}</small></div><a class="btn light" href="${S.SITE}/">Về website 3M.365 Group ↗</a></div></footer>
+<div class="lp-bk" hidden></div><div class="lp" id="lp" role="dialog" aria-modal="true" aria-labelledby="lp-h" hidden><button type="button" class="lp-x" aria-label="Đóng">×</button><div class="lp-side"><img src="hinh/vf9-dan-kinh-lai.webp" width="640" height="480" alt="" loading="lazy" decoding="async"></div><div class="lp-main"><h2 id="lp-h">Nhận tư vấn <em>phim 3M cho xe ${B.brand}</em></h2><p class="lp-ctx"></p><form class="lp-form" novalidate><input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="lp-hp"><label>Họ tên<input name="full_name" autocomplete="name" maxlength="60" required></label><label>Số điện thoại<input name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" required></label><label>Dòng xe<input name="car_model" maxlength="80"></label><label>Khu vực<select name="province" required><option value="">Chọn tỉnh, thành phố</option>${S.LEAD_PROVINCES.map((p) => `<option>${p}</option>`).join('')}</select></label><p class="lp-err" role="alert" hidden></p><button type="submit" class="btn red lp-sub">Gửi yêu cầu tư vấn</button></form><div class="lp-done" role="status" hidden></div><a class="lp-hot" href="tel:${S.HOTLINE.tel}">Hotline ${S.HOTLINE.label}</a></div></div>
 <div class="mobilebar"><a class="btn outline" href="tel:${S.HOTLINE.tel}">Gọi tư vấn</a><a class="btn red" href="#dai-ly">Tìm đại lý</a></div>
 <script>
 const BRAND=${JSON.stringify(B.brand)},DEALER=${JSON.stringify(S.DEALER_URL)};
