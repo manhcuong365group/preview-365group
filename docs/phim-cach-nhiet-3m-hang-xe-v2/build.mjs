@@ -47,11 +47,19 @@ const cases = B.cases.map(([href, src, alt, h, p]) =>
 
 const glass = B.glass.map(([h, b, p, im]) => `<div class="cd">${pic(im)}<div><h3>${esc(h)}</h3><b>${esc(b)}</b><p>${esc(p)}</p></div></div>`).join('');
 
-const review = cms ? '' : `<section class="section review" aria-label="Duyệt nội bộ"><div class="head"><div><h2>Duyệt nội bộ</h2><p>Khối này chỉ có trên bản preview, không đưa lên CMS.</p></div><span class="st">CHƯA DUYỆT</span></div><ul>${B.review.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></section>`;
+const review = cms ? '' : `<section class="section review" aria-label="Duyệt nội bộ"><div class="head"><div><h2>Duyệt nội bộ</h2><p>Khối này chỉ có trên bản preview, không đưa lên CMS.</p></div><span class="st">${esc(B.status || 'CHƯA DUYỆT')}</span></div><ul>${B.review.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></section>`;
 
 
 const css = fs.readFileSync(path.join(here, 'page.css'), 'utf8').trim();
-const js = fs.readFileSync(path.join(here, 'page.js'), 'utf8').trim();
+let js = fs.readFileSync(path.join(here, 'page.js'), 'utf8').trim();
+if (cms) {
+  // Bản CMS chỉ chạy trên 3m.365group.com.vn: popup luôn gửi thật, bỏ nhánh và chữ "bản xem thử" của preview.
+  const n0 = js.length;
+  js = js.replace(/^\/\/ Chỉ gửi thật khi trang nằm trên 3m\.365group\.com\.vn;.*\n/m, '')
+    .replace("const LIVE=location.hostname==='3m.365group.com.vn'||window.__leadTest;", 'const LIVE=true;')
+    .replace(/^if\(!LIVE\)\{ok\('Đây là bản xem thử[^\n]*\n/m, '');
+  if (/xem thử|__leadTest/.test(js) || js.length === n0) throw new Error('CMS: chưa bỏ được nhánh bản xem thử trong page.js');
+}
 
 const html = `<!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">

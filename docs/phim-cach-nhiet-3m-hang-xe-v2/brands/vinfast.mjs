@@ -82,16 +82,13 @@ export default {
 
 
   // Khối Duyệt nội bộ: chỉ preview, build --cms bỏ đi.
+  status: 'ĐÃ DUYỆT',
   review: [
-    'Kiểm duyệt nội dung: anh Hoàng. Trạng thái: CHƯA DUYỆT.',
-    'Bản 31/12 theo góp ý owner: hero thu gọn; bỏ bảng giá đủ 6 gói và phần so sánh phim chung, thay bằng khối giá theo từng xe VinFast (nhóm giá, giá trọn xe, mã theo vị trí kính) kèm link sang Bảng giá 3M, Phim cách nhiệt 3M, Thông số kỹ thuật; bỏ dải số liệu chung dưới hero. Số giá, nhóm giá và mã giữ nguyên.',
-    'Đã đối chiếu trang bảng giá live (bang-gia-3m.html) ngày 31/12: 18 mức giá trọn xe và mã từng gói khớp. Khác biệt cần chốt: trang live ghi nhóm "SUV", trang này ghi "SUV/MPV"; ghi chú Minicar trên trang live nêu VF 3 và Minio Green, không nêu VF 2 (trang này xếp VF 2 vào Minicar).',
-    'Phân nhóm giá cần owner quyết (chưa tự đổi): Herio Green đang ở nhóm Sedan nhưng VinFast xếp là "xe dịch vụ" 5 chỗ, kích thước 3.967 × 1.723 × 1.579 mm gần VF 5 (đang ở SUV/MPV); Fadil là xe hatchback đời trước, đang tính nhóm Sedan; EC Van là xe vận tải 2 chỗ, đang tính nhóm SUV/MPV; VF Wild VinFast xếp là bán tải điện 5 chỗ, đang tính nhóm SUV/MPV.',
-    'Khối giá theo xe: mỗi điều cần ưu tiên ứng với một gói và một bộ mã mặc định (ví dụ "Tăng riêng tư" dùng NR5 cho sườn sau và kính lưng, "Nhìn đường rõ" dùng CR BLK 35 cho sườn sau), cần xác nhận đây là cấu hình tư vấn mặc định.',
-    'Mã gợi ý (CR BLK 60, IR50, NR25, NR15) và câu lý do từng mã là đề xuất biên tập theo trang bị xe VinFast, cần anh Hoàng xác nhận.',
-    'Ảnh mới (8 ảnh) lấy từ NAS Auto365 "Hinh anh - Video thi cong/PHIM CACH NHIET/VINFAST": VF 9 (CR50 CR20, 11/2023), VF 5 (Ceramic IR, 10/2023), VF 3 (10/2024), VF 8 (Crystalline PRO), VF e34, và 1 khung hình trích từ video VF 7 dán CR BLK (09/2026). Đã cắt bỏ biển số và chữ chèn; cần xác nhận được dùng ảnh trên web 3M.',
-    'Cần xác nhận quy định độ truyền sáng kính lái sau khi dán phim: các mã kính lái trên trang có VLT 41–57% (đo trên kính nền 73%).',
-    'Ca xe: 4 ca đều làm tại Auto365 Trụ Sở Chính (bài trên auto365.vn), chưa có ca của đại lý khác.',
+    'Kiểm duyệt nội dung: anh Hoàng, theo owner báo ngày 31/12/2026. Trạng thái: ĐÃ DUYỆT.',
+    'Giữ nguyên theo bản đã duyệt: nhóm giá từng dòng xe, tên gói và giá trọn xe, độ sáng (VLT) mã kính lái, mã gợi ý theo vị trí kính và câu lý do, ảnh thi công lấy từ NAS Auto365.',
+    'Chỉnh giao diện sau duyệt (31/12): popup Nhận tư vấn trên mobile gọn 2 cột (Họ tên | Số điện thoại, Dòng xe | Khu vực). Không đổi nội dung, giá hay mã phim.',
+    'Còn mở – nguồn ảnh xe: 8 ảnh xe studio trong khối chọn xe (VF 5, VF 6, VF 7, VF Wild, Fadil, Lux A2.0, Lux SA2.0, President) chưa rõ nguồn gốc, cần xác nhận được dùng trên web 3M.',
+    'Còn mở – ghi chú kỹ thuật cho IT (dưới đây): thẻ meta csrf-token và cách popup gửi form.',
     'Cho IT – popup Nhận tư vấn: trên 3m.365group.com.vn popup gửi giống form #lead-form trang chủ: POST /lead/submit (cùng tên miền), JSON, header X-CSRF-TOKEN lấy từ thẻ meta csrf-token; trường full_name, phone, service=phim, product_interest=Phim cách nhiệt 3M, notes (xe · gói · giá đang xem), type=consultation, form=quick_3m, car_brand=VinFast, car_model, car_year, province (giá trị như ô Tỉnh/thành trang chủ), preferred_date, contact_via=call, website (bẫy spam, để trống). Chỉ báo thành công khi máy chủ trả success=true. Khi đưa trang lên web thật cần có thẻ meta csrf-token trong head (trang dựng trong layout Laravel), nếu không máy chủ sẽ từ chối (419). Chưa gửi thử lên web thật; trên preview popup không gửi và báo là bản xem thử.',
     'Đã bỏ theo owner (31/12): đoạn ghi chú dưới khối giá (giá gồm gì, kính nóc, VLT/TSER, link bảng giá/so sánh/số liệu 12 mã), dòng Nguồn cuối trang, câu "Nên đo độ sáng ở từng vị trí kính" ở ghi chú VF 8. Giá gồm gì và cách tính kính nóc chuyển vào câu FAQ về giá; link nguồn VinFast và thông số 3M gắn vào câu FAQ.',
   ],
