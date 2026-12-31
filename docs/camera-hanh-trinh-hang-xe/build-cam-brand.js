@@ -139,7 +139,7 @@ function build(slug) {
  { const bad = x => /minh họa|mô phỏng|hộp|thân máy|thumbnail|infographic|sơ đồ/i.test(x.alt) || /-tn|thumb|hop-san-pham|than-may|hop-camera/i.test(x.src); const ok = x => !bad(x) && !/hiển thị|màn hình|giao diện/i.test(x.alt + x.src) && !/hien-thi|man-hinh/.test(x.src); let pk = null; for (const pass of [1, 2]) { for (const c of C) { const x = (CIMG[c.s] || []).find(x => x.src !== c.img && ok(x) && (pass === 2 || x.alt.includes(B))); if (x) { pk = { ...c, img: x.src, t: x.alt.replace(/^Hình \d+[.:]\s*/, "").replace(/\s*tại Auto365.*$|\.\s*$/, "").trim() || c.t }; break; } } if (pk) break; } if (pk) HERO = pk; }
  // Mercedes: ảnh đầu trang là camera đã gắn cạnh gương, không dùng ảnh ngoại thất xe đời cũ (owner 31/12/2026)
  if (slug === "mercedes") HERO = { ...C[0], img: "https://auto365.vn/uploads/images/pages/can-canh-camera-hanh-trinh.webp", t: "Camera Vietmap TS-2K Lite lắp trên Mercedes-Benz E280 2009" };
- const SCR = MODELS.length > 12; // hơn 3 hàng xe thì cuộn trong khung
+ const NM = MODELS.filter(m => m.img).length, COLS = NM > 6 ? 3 : NM > 3 ? 2 : 1; // khung xe cao bằng form bên cạnh, tối đa 3 hàng, dư thì cuộn (owner 31/12/2026)
  const RIMG = JSON.parse(fs.readFileSync(path.join(__dirname, "rel-images.json"), "utf8"));
  for (const [u] of (REL[slug] || [])) for (const x of (RIMG[u] || [])) if (/thi công thật|trong ca|ca [A-Z0-9]|ca CX-5|ca Mazda|Ảnh tham khảo: (A510|camera sau|thao tác)/i.test(x.alt) && !/mockup|mô phỏng|minh họa|infographic|sơ đồ|nguồn hãng|checklist|giá/i.test(x.alt)) POOL.push({ c: { s: u, t: B }, src: x.src, alt: x.alt.replace(/^Ảnh (thi công thật Auto365|tham khảo): /,"").replace(/. (Bài|Ảnh|Không|Hotline|vị trí xe|quan sát)[^]*$/,"").trim() });
  const used = new Set(slug === "mercedes" ? [HERO.img] : []), usedCase = {};
@@ -159,7 +159,7 @@ function build(slug) {
  const LAST = C[0] ? C[0].t.replace(/ lắp .*/, "") : "";
  // ---- markup
  const logo = hasLogo ? `<img src="hinh/logo.webp" alt="" width="40" height="20">` : "";
- const models = MODELS.filter(m => m.img).map(m => `<button type="button" class="vf-model" data-name="${esc(m.n)}" data-m="${m.k}" aria-pressed="${m === def}">${caseKeys.includes(m.k) ? "<i>Đã lắp camera</i>" : ""}<img src="hinh/${m.img}.webp" alt="${esc(B + " " + m.n)}" loading="lazy" width="300" height="200"><span><b>${m.n}</b></span></button>`).join("");
+ const models = MODELS.filter(m => m.img).sort((a, b) => (b === def) - (a === def)).map(m => `<button type="button" class="vf-model" data-name="${esc(m.n)}" data-m="${m.k}" aria-pressed="${m === def}">${caseKeys.includes(m.k) ? "<i>Đã lắp camera</i>" : ""}<img src="hinh/${m.img}.webp" alt="${esc(B + " " + m.n)}" loading="lazy" width="300" height="200"><span><b>${m.n}</b></span></button>`).join("");
  const cases = C.map(c => `<a class="vf-case" data-m="${c.k}" href="https://auto365.vn/${c.s}" target="_blank" rel="noopener"><span class="vf-case__img"><img src="${c.img}" alt="${esc(c.t)} tại Auto365" loading="lazy" width="800" height="450"></span><span class="vf-case__b"><span class="vf-case__xe">${logo}${M(c.k).n.startsWith(B) ? "" : B + " "}${/sedona/i.test(c.t) ? "Sedona" : /carnival/i.test(c.t) ? "Carnival" : M(c.k).n}</span><span class="vf-case__t">${c.t}</span><span class="vf-case__loc">Trụ Sở Chính, TP.HCM · ${c.d}</span><span class="vf-case__f"><span class="vf-case__p"${X ? ` style="white-space:normal"` : ""}>${c.cam[1] ? c.cam[0] + " " + casePrice(c.cam, c.t).replace(/\s*·\s*<b>.*<\/b>/, "") : c.cam[0]}${X && !/trước/.test(c.cam[1] ? casePrice(c.cam, c.t) : "") ? " " + X.cfg : ""}</span>${X ? `<span class="vf-case__loc" style="white-space:normal">Parking Mode: ${X.pk}</span>` : ""}<strong>Xem chi tiết →</strong></span></span></a>`).join("\n  ");
  const chips = ["", ...caseKeys].map(k => `<button type="button" data-v="${k}" aria-pressed="${!k}">${k ? M(k).n : "Tất cả"}</button>`).join("");
  const bre = new RegExp(B.split("-")[0], "i");
@@ -288,7 +288,8 @@ function build(slug) {
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 ${css}
 ${extraCss}
-${["honda","hyundai","peugeot"].includes(slug) ? "<style>@media(max-width:767px){.vf-case__xe{flex-wrap:wrap}.vf-case__xe img{width:auto;max-width:64px;object-fit:contain}}</style>\n" : ""}${SCR ? "<style>.vf-cam-pick #vf-models.is-scroll{overflow-x:hidden!important;overflow-y:scroll!important;position:relative;align-content:start;padding:0 8px 2px 0;scrollbar-width:thin;scrollbar-color:#9aa0aa #eceef2}</style>\n" : ""}${GOM ? "<style>.vf-cases--gom{margin-top:14px}.vf-cases--gom .vf-case__b{height:100%}.vf-cases--gom .vf-case__f{margin-top:auto}</style>\n" : ""}</head>
+${["honda","hyundai","peugeot"].includes(slug) ? "<style>@media(max-width:767px){.vf-case__xe{flex-wrap:wrap}.vf-case__xe img{width:auto;max-width:64px;object-fit:contain}}</style>\n" : ""}<style>#vf-models.is-fit{grid-template-columns:repeat(${COLS},minmax(0,1fr))!important;position:relative;align-content:start;padding:0;margin:0}#vf-models.is-fit .vf-model{display:flex;flex-direction:column;min-height:0;height:100%;box-sizing:border-box}#vf-models.is-fit .vf-model img{flex:1 1 0;min-height:0;aspect-ratio:auto;object-fit:contain;background:#fff}#vf-models.is-fit .vf-model span{flex:none;padding:7px 12px 9px}#vf-models.is-fit.is-scroll{overflow-x:hidden!important;overflow-y:scroll!important;padding-right:8px;scrollbar-width:thin;scrollbar-color:#9aa0aa #eceef2}</style>
+${GOM ? "<style>.vf-cases--gom{margin-top:14px}.vf-cases--gom .vf-case__b{height:100%}.vf-cases--gom .vf-case__f{margin-top:auto}</style>\n" : ""}</head>
 <body>
 <header class="vf-top"><div class="vf-wrap vf-top__in">
  <a class="vf-logo" href="https://auto365.vn">AUTO<b>365</b></a>
@@ -454,12 +455,12 @@ chips.forEach(function(b){b.addEventListener('click',function(){cxAll=false;filt
 cxMore.addEventListener('click',function(){cxAll=true;filterCases(cxMore.dataset.k)});
 $('#vf-cx-reset').addEventListener('click',function(){filterCases('')});
 filterCases('');
-`}${SCR ? `var mBox=$('#vf-models');
-function fitCars(){mBox.classList.remove('is-scroll');mBox.style.maxHeight='';var t=[];$$('#vf-models .vf-model').forEach(function(x){var y=Math.round(x.getBoundingClientRect().top);if(t.indexOf(y)<0)t.push(y)});if(t.length>3&&innerWidth>767){mBox.classList.add('is-scroll');var a=$$('#vf-models .vf-model'),y0=a[0].getBoundingClientRect().top,h=0;a.forEach(function(x){var q=x.getBoundingClientRect();if(q.top-y0<q.height*2+60)h=Math.max(h,q.bottom-y0)});mBox.style.maxHeight=Math.ceil(h+4)+'px'}}
-function seeCar(b){if(b&&mBox.classList.contains('is-scroll'))mBox.scrollTop+=b.getBoundingClientRect().top-mBox.getBoundingClientRect().top-8}
+`}var mBox=$('#vf-models'),mForm=$('#bao-gia');
+function fitCars(){mBox.classList.remove('is-fit','is-scroll');mBox.style.maxHeight=mBox.style.gridAutoRows='';if(innerWidth<768||mForm.getBoundingClientRect().left<mBox.getBoundingClientRect().right-4)return;var n=mBox.children.length,all=Math.ceil(n/${COLS}),rows=Math.min(3,all);mBox.classList.add('is-fit');var H=mForm.offsetHeight,g=parseFloat(getComputedStyle(mBox).rowGap)||0;mBox.style.gridAutoRows=(H-g*(rows-1))/rows+'px';mBox.style.maxHeight=H+'px';if(all>rows)mBox.classList.add('is-scroll')}
+function seeCar(b){if(b&&mBox.classList.contains('is-scroll'))mBox.scrollTop+=b.getBoundingClientRect().top-mBox.getBoundingClientRect().top}
 fitCars();addEventListener('load',fitCars);addEventListener('resize',function(){var y=mBox.scrollTop;fitCars();mBox.scrollTop=y});
-` : ''}function setCar(nm){['#f-car','#f-car-m'].forEach(function(i){var c=$(i);if(c&&c.value!==nm)c.value=nm})}
-['#f-car','#f-car-m'].forEach(function(i){var c=$(i);if(c)c.addEventListener('change',function(){setCar(c.value);var m=$$('#vf-models .vf-model').filter(function(x){return BR+' '+x.dataset.name===c.value})[0];${SCR ? 'seeCar(m);' : ''}$$('#vf-models .vf-model').forEach(function(x){x.setAttribute('aria-pressed',x===m)});if(m){cxAll=false;filterCases(m.dataset.m)}})});
+function setCar(nm){['#f-car','#f-car-m'].forEach(function(i){var c=$(i);if(c&&c.value!==nm)c.value=nm})}
+['#f-car','#f-car-m'].forEach(function(i){var c=$(i);if(c)c.addEventListener('change',function(){setCar(c.value);var m=$$('#vf-models .vf-model').filter(function(x){return BR+' '+x.dataset.name===c.value})[0];seeCar(m);$$('#vf-models .vf-model').forEach(function(x){x.setAttribute('aria-pressed',x===m)});if(m){cxAll=false;filterCases(m.dataset.m)}})});
 $$('#vf-models .vf-model').forEach(function(b){b.addEventListener('click',function(){
  $$('#vf-models .vf-model').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
  var nm=BR+' '+b.dataset.name;setCar(nm);
