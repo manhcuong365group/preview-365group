@@ -511,9 +511,9 @@ function go(id){var c=R.querySelector('[data-place="'+id+'"]');if(!c)return;show
 function init(){if(!window.L)return;var P=JSON.parse(mp.getAttribute('data-pins')),mob=L.Browser.mobile;
 var m=L.map(mp,{scrollWheelZoom:false,dragging:!mob,touchZoom:true,tap:false,zoomSnap:0,maxBoundsViscosity:1});
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'}).addTo(m);
-var bs=[],ms=[],LG=[].slice.call(R.querySelectorAll('.qn-leg[data-k]'));function hi(i,on){LG.forEach(function(b,j){b.classList.toggle('is-hi',on&&j===i)});ms.forEach(function(mk,j){if(mk._icon)mk._icon.classList.toggle('is-hi',on&&j===i)})}
+var cu=-1,bs=[],ms=[],LG=[].slice.call(R.querySelectorAll('.qn-leg[data-k]'));function hi(i,on){LG.forEach(function(b,j){b.classList.toggle('is-hi',on&&j===i)});ms.forEach(function(mk,j){if(mk._icon)mk._icon.classList.toggle('is-hi',on&&j===i)})}
 P.forEach(function(p,i){var ic=L.divIcon({className:'qn-mk',html:'<span class="qn-num" aria-hidden="true">'+p.k+'</span>',iconSize:[28,28],iconAnchor:[14,14],popupAnchor:[0,-12]});var mk=L.marker([p.lat,p.lng],{icon:ic,title:p.k+'. '+p.n,alt:p.n,riseOnHover:true}).addTo(m);bs.push([p.lat,p.lng]);ms.push(mk);
-mk.on('mouseover focus popupopen',function(){hi(i,true)});mk.on('mouseout blur',function(){if(!mk.isPopupOpen())hi(i,false)});mk.on('popupclose',function(){hi(i,false)});mk.on('click',function(){hi(i,true)});
+mk.on('mouseover focus',function(){hi(i,true)});mk.on('popupopen',function(){cu=i;hi(i,true)});mk.on('mouseout blur',function(){hi(cu,cu>=0)});mk.on('popupclose',function(){if(cu===i)cu=-1;hi(cu,cu>=0)});
 var box=document.createElement('div');box.className='qn-pop-map';var st=document.createElement('strong');st.textContent=p.n;var ad=document.createElement('p');ad.textContent=p.a;
 var ac=document.createElement('div'),a=document.createElement('a');a.href=p.m;a.target='_blank';a.rel='noopener';a.textContent='Chỉ đường';
 var bt=document.createElement('button');bt.type='button';bt.textContent='Xem cơ sở';bt.addEventListener('click',function(){m.closePopup();fit();go(p.id)});
@@ -533,7 +533,7 @@ if(!hit&&st)break}
 m.setMinZoom(m.getZoom());m.setMaxBounds(m.getBounds());fc=m.getCenter();busy=0}
 m.on('zoomend',function(){if(!busy&&fc&&m.getZoom()<=m.getMinZoom()+.01&&!m.getCenter().equals(fc,1e-7))m.setView(fc,m.getMinZoom(),{animate:false})});
 fit();mp.classList.add('is-on');ms.forEach(function(mk,i){if(mk._icon){mk._icon.setAttribute('aria-label',P[i].k+'. '+P[i].n+', xem thông tin');mk._icon.setAttribute('role','button')}});
-function pick(i){var mk=ms[i];if(!mk)return;m.closePopup();m.setView(mk.getLatLng(),Math.max(m.getZoom(),m.getMinZoom()+2),{animate:true});m.once('moveend',function(){mk.openPopup();hi(i,true)})}MP.pick=pick;MP.hi=function(i,on){var mk=ms[i];if(mk&&mk._icon)mk._icon.classList.toggle('is-hi',on)};if(MP.q!=null){var q=MP.q;MP.q=null;pick(q)}
+function pick(i){var mk=ms[i];if(!mk)return;m.closePopup();m.setView(mk.getLatLng(),Math.max(m.getZoom(),m.getMinZoom()+2),{animate:true});m.once('moveend',function(){mk.openPopup();hi(i,true)})}MP.pick=pick;MP.hi=function(i,on){var mk=ms[i];if(mk&&mk._icon)mk._icon.classList.toggle('is-hi',on||i===cu)};if(MP.q!=null){var q=MP.q;MP.q=null;pick(q)}
 var t;function re(){clearTimeout(t);t=setTimeout(function(){if(m._animatingZoom){m.once('zoomend',re);return}var z=m.getZoom(),ce=m.getCenter(),u=z>m.getMinZoom()+.01;m.invalidateSize({pan:false});fit();if(u)m.setView(ce,Math.max(z,m.getMinZoom()),{animate:false})},150)}
 if(window.ResizeObserver)new ResizeObserver(re).observe(mp);else window.addEventListener('resize',re);
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(re)}
