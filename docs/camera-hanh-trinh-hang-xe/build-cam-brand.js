@@ -136,9 +136,12 @@ function build(slug) {
  const SLOT = [/camera (trước|chính)|gần gương|sau gương|gương chiếu hậu/i, /dây|kỹ thuật viên|thi công|trụ A|nẹp|trần/i, /nguồn|cầu chì|kit|hộp|bộ sản phẩm|set/i, /camera sau|kính (hậu|lưng|sau)|cửa hậu/i, /ứng dụng|điện thoại|app|giao diện/i];
  const POOL = C.flatMap(c => (CIMG[c.s] || []).map(x => ({ ...x, alt: x.alt.replace(/^Hình \d+[.:]\s*/, "").trim(), c })));
  { const bad = x => /minh họa|mô phỏng|hộp|thân máy|thumbnail|infographic|sơ đồ/i.test(x.alt) || /-tn|thumb|hop-san-pham|than-may|hop-camera/i.test(x.src); const ok = x => !bad(x) && !/hiển thị|màn hình|giao diện/i.test(x.alt + x.src) && !/hien-thi|man-hinh/.test(x.src); let pk = null; for (const pass of [1, 2]) { for (const c of C) { const x = (CIMG[c.s] || []).find(x => x.src !== c.img && ok(x) && (pass === 2 || x.alt.includes(B))); if (x) { pk = { ...c, img: x.src, t: x.alt.replace(/^Hình \d+[.:]\s*/, "").replace(/\s*tại Auto365.*$|\.\s*$/, "").trim() || c.t }; break; } } if (pk) break; } if (pk) HERO = pk; }
+ // Mercedes: ảnh đầu trang là camera đã gắn cạnh gương, không dùng ảnh ngoại thất xe đời cũ (owner 31/12/2026)
+ if (slug === "mercedes") HERO = { ...C[0], img: "https://auto365.vn/uploads/images/pages/can-canh-camera-hanh-trinh.webp", t: "Camera Vietmap TS-2K Lite lắp trên Mercedes-Benz E280 2009" };
+ const SCR = MODELS.length > 12; // hơn 3 hàng xe thì cuộn trong khung
  const RIMG = JSON.parse(fs.readFileSync(path.join(__dirname, "rel-images.json"), "utf8"));
  for (const [u] of (REL[slug] || [])) for (const x of (RIMG[u] || [])) if (/thi công thật|trong ca|ca [A-Z0-9]|ca CX-5|ca Mazda|Ảnh tham khảo: (A510|camera sau|thao tác)/i.test(x.alt) && !/mockup|mô phỏng|minh họa|infographic|sơ đồ|nguồn hãng|checklist|giá/i.test(x.alt)) POOL.push({ c: { s: u, t: B }, src: x.src, alt: x.alt.replace(/^Ảnh (thi công thật Auto365|tham khảo): /,"").replace(/. (Bài|Ảnh|Không|Hotline|vị trí xe|quan sát)[^]*$/,"").trim() });
- const used = new Set(), usedCase = {};
+ const used = new Set(slug === "mercedes" ? [HERO.img] : []), usedCase = {};
  const KI = SLOT.map(re => { const cand = POOL.filter(x => re.test(x.alt) && !used.has(x.src)).sort((a, b) => (usedCase[a.c.s] || 0) - (usedCase[b.c.s] || 0))[0];
   if (!cand) return { re: true }; used.add(cand.src); usedCase[cand.c.s] = (usedCase[cand.c.s] || 0) + 1;
   const alt = /Ford|Toyota|Kia|Honda|Hyundai|Mazda|Mitsubishi|Subaru|Audi|Jeep|Mercedes|Peugeot|Suzuki/.test(cand.alt) ? cand.alt : cand.alt + " – " + cand.c.t.replace(/ lắp .*/, "");
@@ -234,7 +237,7 @@ function build(slug) {
  const LEAD = SAPO17[slug] || (X && X.lead) || LEAD_X[slug] || `Chọn camera hành trình cho xe ${B} theo dòng xe, vị trí gắn và nhu cầu ghi hình khi đỗ. ${FACT.length > 130 ? FACT.split(/;\s*/)[0].replace(/\.?$/, ".") : FACT} ${NC ? `Kỹ thuật viên kiểm tra xe trước khi tư vấn mẫu, lắp tại Trụ Sở Chính TP.HCM và hơn 90 chi nhánh.` : `Auto365 tư vấn và lắp camera hành trình cho xe ${B} tại Trụ Sở Chính TP.HCM và hơn 90 chi nhánh, kèm ảnh thi công các ca thực tế.`}`;
  const URL = "https://auto365.vn/camera-hanh-trinh/" + slug;
  const ld = { "@context": "https://schema.org", "@graph": [
-  { "@type": "WebPage", "name": "Lắp camera hành trình cho xe " + B, "url": URL, "description": LEAD, "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".vf-lead", "#faq summary"] }, "inLanguage": "vi", "datePublished": ["toyota", "ford", "mitsubishi", "kia"].includes(slug) ? "2026-12-10" : NEW14.includes(slug) ? "2026-12-14" : TODAY, "dateModified": "2026-12-30", "lastReviewed": SAPO17[slug] ? "2026-12-30" : NEW22.includes(slug) ? "2026-12-25" : NEW22B.includes(slug) ? "2026-12-26" : NEW14B.includes(slug) ? "2026-12-14" : NEW14.includes(slug) ? "2026-12-14" : NEW12.includes(slug) ? "2026-12-12" : "2026-12-11", "reviewedBy": { "@type": "Person", "@id": "https://auto365.vn/tac-gia/nguyen-quang-dao#person", "name": "Nguyễn Quang Đạo", "url": "https://auto365.vn/tac-gia/nguyen-quang-dao", "jobTitle": "Giám đốc điều hành Auto365.vn – Trụ sở chính" }, "publisher": { "@type": "Organization", "name": "Auto365", "url": "https://auto365.vn/" }, "primaryImageOfPage": HERO.img },
+  { "@type": "WebPage", "name": "Lắp camera hành trình cho xe " + B, "url": URL, "description": LEAD, "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".vf-lead", "#faq summary"] }, "inLanguage": "vi", "datePublished": ["toyota", "ford", "mitsubishi", "kia"].includes(slug) ? "2026-12-10" : NEW14.includes(slug) ? "2026-12-14" : TODAY, "dateModified": SCR ? "2026-12-31" : "2026-12-30", "lastReviewed": SAPO17[slug] ? "2026-12-30" : NEW22.includes(slug) ? "2026-12-25" : NEW22B.includes(slug) ? "2026-12-26" : NEW14B.includes(slug) ? "2026-12-14" : NEW14.includes(slug) ? "2026-12-14" : NEW12.includes(slug) ? "2026-12-12" : "2026-12-11", "reviewedBy": { "@type": "Person", "@id": "https://auto365.vn/tac-gia/nguyen-quang-dao#person", "name": "Nguyễn Quang Đạo", "url": "https://auto365.vn/tac-gia/nguyen-quang-dao", "jobTitle": "Giám đốc điều hành Auto365.vn – Trụ sở chính" }, "publisher": { "@type": "Organization", "name": "Auto365", "url": "https://auto365.vn/" }, "primaryImageOfPage": HERO.img },
   { "@type": "BreadcrumbList", "itemListElement": [{ "@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://auto365.vn/" }, { "@type": "ListItem", "position": 2, "name": "Camera hành trình ô tô", "item": "https://auto365.vn/camera-hanh-trinh-o-to" }, { "@type": "ListItem", "position": 3, "name": B, "item": URL }] },
   { "@type": "Service", "name": "Lắp camera hành trình cho xe " + B, "serviceType": "Lắp đặt camera hành trình ô tô", "areaServed": "VN", "provider": { "@type": "AutoRepair", "name": "Auto365", "url": "https://auto365.vn/", "telephone": "+84365365911" },
    "hasOfferCatalog": { "@type": "OfferCatalog", "name": "Camera hành trình cho " + B, "itemListElement": camsP.flatMap(p => { const o = (pr, cfg) => ({ "@type": "Offer", "price": pr.replace(/\./g, ""), "priceCurrency": "VND", "priceSpecification": { "@type": "PriceSpecification", "price": pr.replace(/\./g, ""), "priceCurrency": "VND", "valueAddedTaxIncluded": true }, "description": "Giá thiết bị tham khảo " + cfg + ", đã gồm VAT; công lắp, bộ kit và thẻ nhớ báo giá riêng.", "url": "https://auto365.vn/" + p[2], "itemOffered": { "@type": "Product", "name": "Camera hành trình " + p[0] + " (" + cfg + ")", "image": p[3] } }); if (p[0] === "70mai T400") return [o(p[1], "bộ trước/sau/cabin")]; if (FR[p[0]]) return [o(p[1], "camera trước"), o(FR[p[0]], "bộ trước – sau")]; return [o(p[1], "theo cấu hình trên trang sản phẩm")]; }) } },
@@ -278,7 +281,7 @@ function build(slug) {
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 ${css}
 ${extraCss}
-${["honda","hyundai","peugeot"].includes(slug) ? "<style>@media(max-width:767px){.vf-case__xe{flex-wrap:wrap}.vf-case__xe img{width:auto;max-width:64px;object-fit:contain}}</style>\n" : ""}</head>
+${["honda","hyundai","peugeot"].includes(slug) ? "<style>@media(max-width:767px){.vf-case__xe{flex-wrap:wrap}.vf-case__xe img{width:auto;max-width:64px;object-fit:contain}}</style>\n" : ""}${SCR ? "<style>.vf-cam-pick #vf-models.is-scroll{overflow-x:hidden!important;overflow-y:scroll!important;position:relative;align-content:start;padding:0 8px 2px 0;scrollbar-width:thin;scrollbar-color:#9aa0aa #eceef2}</style>\n" : ""}</head>
 <body>
 <header class="vf-top"><div class="vf-wrap vf-top__in">
  <a class="vf-logo" href="https://auto365.vn">AUTO<b>365</b></a>
@@ -290,7 +293,7 @@ ${["honda","hyundai","peugeot"].includes(slug) ? "<style>@media(max-width:767px)
  <nav class="vf-bc" aria-label="Breadcrumb"><a href="https://auto365.vn">Trang chủ</a> › <a href="https://auto365.vn/camera-hanh-trinh-o-to">Camera hành trình</a> › <span>${B}</span></nav>
  <h1>Camera hành trình cho xe <em>${B}</em></h1>
  <p class="vf-lead">${LEAD}</p>
- <p class="vf-upd">Cập nhật 30/12/2026 · Kiểm duyệt kỹ thuật: <a href="https://auto365.vn/tac-gia/nguyen-quang-dao" rel="noopener">anh Nguyễn Quang Đạo</a> ·${NC ? "" : " " + C.length + " ca lắp thực tế tại Auto365 ·"} Giá thiết bị theo niêm yết trên auto365.vn</p>
+ <p class="vf-upd">Cập nhật ${SCR ? "31" : "30"}/12/2026 · Kiểm duyệt kỹ thuật: <a href="https://auto365.vn/tac-gia/nguyen-quang-dao" rel="noopener">anh Nguyễn Quang Đạo</a> ·${NC ? "" : " " + C.length + " ca lắp thực tế tại Auto365 ·"} Giá thiết bị theo niêm yết trên auto365.vn</p>
  <ul class="vf-ico">
   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg><span>Ghi hình<br>2K – 4K</span></li>
   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M8 8l-4 4 4 4M16 8l4 4-4 4"/></svg><span>Ghi trước<br>và sau</span></li>
@@ -441,8 +444,12 @@ chips.forEach(function(b){b.addEventListener('click',function(){cxAll=false;filt
 cxMore.addEventListener('click',function(){cxAll=true;filterCases(cxMore.dataset.k)});
 $('#vf-cx-reset').addEventListener('click',function(){filterCases('')});
 filterCases('');
-`}function setCar(nm){['#f-car','#f-car-m'].forEach(function(i){var c=$(i);if(c&&c.value!==nm)c.value=nm})}
-['#f-car','#f-car-m'].forEach(function(i){var c=$(i);if(c)c.addEventListener('change',function(){setCar(c.value);var m=$$('#vf-models .vf-model').filter(function(x){return BR+' '+x.dataset.name===c.value})[0];$$('#vf-models .vf-model').forEach(function(x){x.setAttribute('aria-pressed',x===m)});if(m){cxAll=false;filterCases(m.dataset.m)}})});
+`}${SCR ? `var mBox=$('#vf-models');
+function fitCars(){mBox.classList.remove('is-scroll');mBox.style.maxHeight='';var t=[];$$('#vf-models .vf-model').forEach(function(x){var y=Math.round(x.getBoundingClientRect().top);if(t.indexOf(y)<0)t.push(y)});if(t.length>3&&innerWidth>767){mBox.classList.add('is-scroll');var a=$$('#vf-models .vf-model'),y0=a[0].getBoundingClientRect().top,h=0;a.forEach(function(x){var q=x.getBoundingClientRect();if(q.top-y0<q.height*2+60)h=Math.max(h,q.bottom-y0)});mBox.style.maxHeight=Math.ceil(h+4)+'px'}}
+function seeCar(b){if(b&&mBox.classList.contains('is-scroll'))mBox.scrollTop+=b.getBoundingClientRect().top-mBox.getBoundingClientRect().top-8}
+fitCars();addEventListener('load',fitCars);addEventListener('resize',function(){var y=mBox.scrollTop;fitCars();mBox.scrollTop=y});
+` : ''}function setCar(nm){['#f-car','#f-car-m'].forEach(function(i){var c=$(i);if(c&&c.value!==nm)c.value=nm})}
+['#f-car','#f-car-m'].forEach(function(i){var c=$(i);if(c)c.addEventListener('change',function(){setCar(c.value);var m=$$('#vf-models .vf-model').filter(function(x){return BR+' '+x.dataset.name===c.value})[0];${SCR ? 'seeCar(m);' : ''}$$('#vf-models .vf-model').forEach(function(x){x.setAttribute('aria-pressed',x===m)});if(m){cxAll=false;filterCases(m.dataset.m)}})});
 $$('#vf-models .vf-model').forEach(function(b){b.addEventListener('click',function(){
  $$('#vf-models .vf-model').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
  var nm=BR+' '+b.dataset.name;setCar(nm);

@@ -15,21 +15,21 @@
 
 | Hãng | Preview | Số ca | Nội dung /30 | SEO /30 | GEO /25 | UX /15 | Tổng | Kết luận | SHA-256 |
 |---|---|---:|---:|---:|---:|---:|---:|---|---|
-| Toyota | [link](https://preview-365group.pages.dev/camera-hanh-trinh-toyota/) | 16 | 28.75 | 28.75 | 24.75 | 15 | **97,25** | QUA 3 ngưỡng – NỘP | `c481d62c8edf…` |
-| Ford | [link](https://preview-365group.pages.dev/camera-hanh-trinh-ford/) | 14 | 28.75 | 28.75 | 24.75 | 15 | **97,25** | QUA 3 ngưỡng – NỘP | `10106a8f9f37…` |
-| Hyundai | [link](https://preview-365group.pages.dev/camera-hanh-trinh-hyundai/) | 12 | 28.75 | 28.75 | 24.75 | 15 | **97,25** | QUA 3 ngưỡng – NỘP | `0cea8fc6cf64…` |
-| Mazda | [link](https://preview-365group.pages.dev/camera-hanh-trinh-mazda/) | 11 | 28.75 | 28.75 | 24.75 | 15 | **97,25** | QUA 3 ngưỡng – NỘP | `298dc9f84e28…` |
+| Toyota | [link](https://preview-365group.pages.dev/camera-hanh-trinh-toyota/) | 16 | 28.75 | 28.75 | 24.75 | 15 | **97,25** | QUA 3 ngưỡng – NỘP | `01febe758240…` |
+| Ford | [link](https://preview-365group.pages.dev/camera-hanh-trinh-ford/) | 14 | 28.75 | 28.75 | 24.75 | 15 | **97,25** | QUA 3 ngưỡng – NỘP | `6007734b3891…` |
+| Hyundai | [link](https://preview-365group.pages.dev/camera-hanh-trinh-hyundai/) | 12 | 28.75 | 28.75 | 24.75 | 15 | **97,25** | QUA 3 ngưỡng – NỘP | `bd29436e977d…` |
+| Mazda | [link](https://preview-365group.pages.dev/camera-hanh-trinh-mazda/) | 11 | 28.75 | 28.75 | 24.75 | 15 | **97,25** | QUA 3 ngưỡng – NỘP | `56ae230932ac…` |
 | Kia | [link](https://preview-365group.pages.dev/camera-hanh-trinh-kia/) | 9 | 28.75 | 28.75 | 24.75 | 15 | **97,25** | QUA 3 ngưỡng – NỘP | `5e1005771b56…` |
 | Honda | [link](https://preview-365group.pages.dev/camera-hanh-trinh-honda/) | 8 | 28.25 | 28.75 | 24.25 | 15 | **96,25** | QUA 3 ngưỡng – NỘP | `708c5a6ec0c6…` |
-| Mitsubishi | [link](https://preview-365group.pages.dev/camera-hanh-trinh-mitsubishi/) | 7 | 28.25 | 28.75 | 24.75 | 15 | **96,75** | QUA 3 ngưỡng – NỘP | `d67235f21b41…` |
+| Mitsubishi | [link](https://preview-365group.pages.dev/camera-hanh-trinh-mitsubishi/) | 7 | 28.25 | 28.75 | 24.75 | 15 | **96,75** | QUA 3 ngưỡng – NỘP | `dcabb68069c7…` |
 | Subaru | [link](https://preview-365group.pages.dev/camera-hanh-trinh-subaru/) | 4 | 28.25 | 28.75 | 24.25 | 15 | **96,25** | QUA 3 ngưỡng – NỘP | `f58a92ef643d…` |
-| Audi | [link](https://preview-365group.pages.dev/camera-hanh-trinh-audi/) | 1 | 27.75 | 28.75 | 24.5 | 15 | **96,00** | QUA 3 ngưỡng – NỘP | `fdda06388a6d…` |
+| Audi | [link](https://preview-365group.pages.dev/camera-hanh-trinh-audi/) | 1 | 27.75 | 28.75 | 24.5 | 15 | **96,00** | QUA 3 ngưỡng – NỘP | `7c2315409d7d…` |
 | Geely | [link](https://preview-365group.pages.dev/camera-hanh-trinh-geely/) | 1 | 27.75 | 28.75 | 24.5 | 15 | **96,00** | QUA 3 ngưỡng – NỘP | `004026f4f58b…` |
 | Jeep | [link](https://preview-365group.pages.dev/camera-hanh-trinh-jeep/) | 1 | 27.75 | 28.75 | 24.75 | 15 | **96,25** | QUA 3 ngưỡng – NỘP | `a4e51c6fbf6b…` |
 | Lynk & Co | [link](https://preview-365group.pages.dev/camera-hanh-trinh-lynk-co/) | 1 | 27.75 | 28.75 | 24.5 | 15 | **96,00** | QUA 3 ngưỡng – NỘP | `208f2090014a…` |
-| Mercedes-Benz | [link](https://preview-365group.pages.dev/camera-hanh-trinh-mercedes/) | 1 | 27.75 | 28.75 | 24.5 | 15 | **96,00** | QUA 3 ngưỡng – NỘP | `7862976796aa…` |
+| Mercedes-Benz | [link](https://preview-365group.pages.dev/camera-hanh-trinh-mercedes/) | 1 | 27.75 | 28.75 | 24.5 | 15 | **96,00** | QUA 3 ngưỡng – NỘP | `0ff5cbd8f5f0…` |
 | MG | [link](https://preview-365group.pages.dev/camera-hanh-trinh-mg/) | 1 | 27.75 | 28.75 | 24.25 | 15 | **95,75** | QUA 3 ngưỡng – NỘP | `f7fd944a39a2…` |
-| Peugeot | [link](https://preview-365group.pages.dev/camera-hanh-trinh-peugeot/) | 1 | 27.75 | 28.75 | 24.5 | 15 | **96,00** | QUA 3 ngưỡng – NỘP | `4b92ffb33887…` |
+| Peugeot | [link](https://preview-365group.pages.dev/camera-hanh-trinh-peugeot/) | 1 | 27.75 | 28.75 | 24.5 | 15 | **96,00** | QUA 3 ngưỡng – NỘP | `5fb130640056…` |
 | Skoda | [link](https://preview-365group.pages.dev/camera-hanh-trinh-skoda/) | 1 | 27.75 | 28.75 | 24.5 | 15 | **96,00** | QUA 3 ngưỡng – NỘP | `fd1ab20a8a6c…` |
 | Suzuki | [link](https://preview-365group.pages.dev/camera-hanh-trinh-suzuki/) | 1 | 27.75 | 28.75 | 24.75 | 15 | **96,25** | QUA 3 ngưỡng – NỘP | `3f4f78202022…` |
 
